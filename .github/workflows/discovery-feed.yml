@@ -1,0 +1,39 @@
+# Copy to .github/workflows/discovery-feed.yml in the dedicated data repository.
+name: Publish repository discovery feeds
+
+on:
+  schedule:
+    - cron: '23 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: discovery-feed-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check feed rules
+        env:
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: python3 -m unittest -v
+      - name: Collect public feeds
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 collect.py --output data
+      - name: Publish one snapshot commit
+        run: |
+          git add -- data
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Update discovery feeds'
+            git push
+          fi
