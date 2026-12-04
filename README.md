@@ -1,22 +1,26 @@
 # 公开仓库榜数据发布
 
-把新建高星项目和社区讨论过的项目发成两份 JSON。KitGit 的发现页可以从公开数据仓库读取它们；采集、缓存历史和排序都留在数据仓库。
+把新建高星项目和社区讨论过的项目发布为「新库 榜」和「热榜」。KitGit 的发现页可以从公开数据仓库读取它们；采集、缓存历史和排序都留在数据仓库。
 
 ## 首次运行
 
-把整个 `scripts/discovery-feed/` 复制到专用数据仓库的同一路径，把其中的 `discovery-feed.workflow.yml` 复制为 `.github/workflows/discovery-feed.yml`，放上默认分支。到 Actions 手动运行 **Publish repository discovery feeds**。成功后，默认分支上会出现：
+在专用数据仓库根目录放置 `collect.py` 和 `test_collect.py`，将工作流放在 `.github/workflows/discovery-feed.yml`，放上默认分支。到 Actions 手动运行 **Publish repository discovery feeds**。工作流将生成：
 
 - `data/v1/new-stars.json`：最近 7×24 小时创建的公开、非 Fork、未归档仓库，按累计 Star 排序，最多 20 条。
 - `data/v1/community.json`：过去 7×24 小时见于 HN、HelloGitHub 或 Linux.do 的公开项目。先按独立社区来源数，再优先看实测 7 天涨星；最多 20 条。
 - `data/history/YYYY-MM-DD.json`：采集器用来计算星数变化的历史，不是客户端接口。
+
+- `data/v1/archive/YYYY-MM-DD/{board}.json`：同一天最后一次成功发布的完整日榜。日期是 UTC 发布日，内容依然统计过去 7 天。某榜当日始终失败或没有运行，不会生成该日榜单。
+- `data/v1/index.json`：`schemaVersion: 1`，`boards` 按 `new-stars` 和 `community` 提供各自升序的 `days`。`months` 暂为空，等月榜启用。首次升级时已有 v1 榜单按自己的 `generatedAt` 归档。
+- `data/monthly-inputs/`：每次采集的月内高星候选以及带原帖时间和来源覆盖的讨论。供之后生成自然月榜，不是客户端接口。
 
 工作流每天 02:23 UTC（新加坡 10:23）运行；也可手动重跑。仓库须允许工作流向默认分支提交；如果分支规则不允许机器提交，先调整发布分支策略，别把 GitHub PAT 填到代码里。工作流用内置 `GITHUB_TOKEN`，无额外密钥。定时运行可能延迟，以 JSON 的 `generatedAt` 为准。
 
 本机可先生成到临时目录，无需发布：
 
 ```sh
-python3 -m unittest discover -s scripts/discovery-feed -v
-python3 scripts/discovery-feed/collect.py --output /tmp/kitgit-discovery
+python3 -m unittest -v
+python3 collect.py --output /tmp/kitgit-discovery
 ```
 
 ## 读取 v1

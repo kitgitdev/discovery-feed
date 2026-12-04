@@ -5,7 +5,7 @@ import os
 import re
 import sys
 from collections import defaultdict
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from html import unescape
 from html.parser import HTMLParser
@@ -20,6 +20,7 @@ OSS_RADAR = "https://ossradar.net/api/v1/trending"
 HELLO_GITHUB = "https://hellogithub.com/rss"
 LINUX_DO = "https://linux.do/latest.rss"
 WINDOW = timedelta(days=7)
+BOARDS = ("new-stars", "community")
 REPO = re.compile(r"(?<![\w/])https?://(?:www\.)?github\.com/([\w-]+)/([\w.-]+)", re.I | re.ASCII)
 NON_REPO = {"about", "apps", "collections", "features", "orgs", "settings", "sponsors", "topics", "users"}
 
@@ -143,7 +144,8 @@ def rss_mentions(xml, now):
         link = item.findtext("link", "")
         if published and now - WINDOW <= published <= now and public_url(link):
             body = " ".join(item.itertext())
-            entries.extend((name, link, item.findtext("title", "")) for name in sorted(github_repo_names(body)))
+            entries.extend((name, link, item.findtext("title", ""), link, published)
+                           for name in sorted(github_repo_names(body)))
     return entries
 
 
@@ -162,9 +164,10 @@ def fetch_json(url, token=None):
     return json.loads(request(url, token))
 
 
-def new_repositories(now, token):
+def new_repositories(now, token, since=None):
+    created = f">={stamp(now - WINDOW)}" if since is None else f"{stamp(since)}..{stamp(now)}"
     options = {
-        "q": f"is:public fork:false archived:false created:>={stamp(now - WINDOW)}",
+        "q": f"is:public fork:false archived:false created:{created}",
         "sort": "stars", "order": "desc", "per_page": 30,
     }
     result = fetch_json(f"{GITHUB}/search/repositories?{urlencode(options)}", token)
@@ -185,7 +188,8 @@ def hn_mentions(now):
         # An article syndicated across sites is one mention; two different discussions
         # linking directly to the repo are separate posts (but the HN source counts once).
         origin = target if urlsplit(target).hostname != "github.com" else thread
-        entries.extend((name, thread, hit.get("title") or "", origin) for name in sorted(names))
+        published = datetime.fromtimestamp(hit["created_at_i"], timezone.utc)
+        entries.extend((name, thread, hit.get("title") or "", origin, published) for name in sorted(names))
     return entries
 
 
@@ -215,7 +219,7 @@ def hello_mentions(now):
         page.feed(request(link).decode())
         if not page.repos:
             raise ValueError("HelloGitHub issue has no recognizable project links")
-        entries.extend((name, link, item.findtext("title", "")) for name in sorted(page.repos))
+        entries.extend((name, link, item.findtext("title", ""), link, published) for name in sorted(page.repos))
     return entries
 
 
@@ -291,6 +295,77 @@ def read_history(path, since):
     return snapshot["stars"], snapshot["observedAt"]
 
 
+def archive_latest(base, board):
+    """Preserve an existing published edition when the archive is enabled."""
+    latest = base / f"{board}.json"
+    if not latest.is_file():
+        return
+    feed = json.loads(latest.read_text(encoding="utf-8"))
+    if feed.get("schemaVersion") != 1 or feed.get("kind") != board:
+        return
+    day = date_of(feed["generatedAt"]).astimezone(timezone.utc).date().isoformat()
+    archived = base / "archive" / day / latest.name
+    if not archived.exists():
+        write_json(archived, feed)
+
+
+def publish_index(base):
+    archive = base / "archive"
+    days = []
+    if archive.is_dir():
+        for entry in archive.iterdir():
+            try:
+                valid_day = date.fromisoformat(entry.name).isoformat() == entry.name
+            except ValueError:
+                valid_day = False
+            if valid_day and entry.is_dir():
+                days.append(entry)
+    write_json(base / "index.json", {
+        "schemaVersion": 1,
+        "boards": {
+            board: {
+                "days": sorted(day.name for day in days if (day / f"{board}.json").is_file()),
+                "months": [],
+            }
+            for board in BOARDS
+        },
+    })
+
+
+def record_month_inputs(root, cutoff, search_observed, monthly, posts, repos, coverage):
+    """Save pre-ranking observations with their original times, not the daily top 20."""
+    month_start = cutoff.replace(day=1, hour=0, minute=0, second=0, microsecond=0)
+    same_month = search_observed.date().replace(day=1) == month_start.date()
+    new_repos = [
+        repo for repo in (monthly or [])
+        if same_month and public_repo(repo)
+        and month_start <= date_of(repo["created_at"]) <= cutoff
+    ]
+    mentions = []
+    for source, entries in posts.items():
+        for name, url, title, origin, published in entries:
+            repo = repos.get(name)
+            if public_url(url) and published <= cutoff:
+                mentions.append({
+                    "repoId": repo["id"] if repo and public_repo(repo) else None,
+                    "fullName": repo["full_name"] if repo and public_repo(repo) else name,
+                    "source": source, "url": url, "title": title,
+                    "articleKey": article_key(origin if public_url(origin) else url),
+                    "publishedAt": stamp(published),
+                })
+    write_json(root / "monthly-inputs" / cutoff.strftime("%Y-%m") / f"{cutoff:%Y-%m-%dT%H%M%SZ}.json", {
+        "cutoffAt": stamp(cutoff),
+        "newRepoObservedAt": stamp(search_observed) if same_month and monthly is not None else None,
+        "sources": {**coverage, "monthly-github-search": coverage["monthly-github-search"] if same_month else "unavailable"},
+        "newRepos": [
+            {"id": repo["id"], "fullName": repo["full_name"], "stars": repo["stargazers_count"],
+             "description": repo["description"], "language": repo["language"], "createdAt": repo["created_at"]}
+            for repo in new_repos
+        ],
+        "mentions": mentions,
+    })
+
+
 def publish(root, now, fresh, discussed, tracked):
     coverage = discussed["sources"]
     new_ready = fresh["sources"]["github-search"] == "ok"
@@ -301,10 +376,14 @@ def publish(root, now, fresh, discussed, tracked):
             coverage[source] == "unavailable" for source in ("hacker-news", "hello-github", "linux-do")
         ))
     )
-    if new_ready:
-        write_json(root / "v1/new-stars.json", fresh)
-    if community_ready:
-        write_json(root / "v1/community.json", discussed)
+    base = root / "v1"
+    for board, ready, feed in zip(BOARDS, (new_ready, community_ready), (fresh, discussed)):
+        archive_latest(base, board)
+        if ready:
+            day = now.astimezone(timezone.utc).date().isoformat()
+            write_json(base / "archive" / day / f"{board}.json", feed)
+            write_json(base / f"{board}.json", feed)
+    publish_index(base)
     if tracked:
         write_json(root / f"history/{now.date().isoformat()}.json", {
             "observedAt": stamp(now),
@@ -339,11 +418,18 @@ def main():
         gain = item["starsGained7d"]
         if gain and gain["source"] == "github-snapshots":
             gain["baselineAt"] = baseline
+    monthly_coverage = dict(coverage)
+    month_start = now.replace(day=1, hour=0, minute=0, second=0, microsecond=0)
+    monthly = capture(monthly_coverage, "monthly-github-search", lambda: new_repositories(now, token, month_start))
+    search_observed = datetime.now(timezone.utc)
+    record_month_inputs(args.output, now, search_observed, monthly, posts, repos, monthly_coverage)
     fresh_ready, community_ready = publish(args.output, now, fresh, discussed, repos.values())
     for feed, ready in ((fresh, fresh_ready), (discussed, community_ready)):
         print(f"{feed['kind']}: {'published' if ready else 'kept previous'} "
               f"({len(feed['items'])} items); coverage={feed['sources']}")
-    return 0 if fresh_ready or community_ready else 1
+    if not (fresh_ready or community_ready):
+        print("::warning::No daily board refreshed; recorded collection coverage for this run.")
+    return 0
 
 
 if __name__ == "__main__":

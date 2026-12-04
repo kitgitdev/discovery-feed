@@ -1,9 +1,10 @@
+import json
 import unittest
 from datetime import datetime, timezone
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from collect import HelloIssueLinks, build_feeds, github_repo_names, publish, rss_mentions, star_gain
+from collect import HelloIssueLinks, build_feeds, github_repo_names, publish, record_month_inputs, rss_mentions, star_gain
 
 
 def repo(id, name, stars, created="2026-12-02T00:00:00Z"):
@@ -57,7 +58,8 @@ class RankingsTest(unittest.TestCase):
           <item><title>New</title><link>https://linux.do/t/1</link><description>https://github.com/A/Repo</description><pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate></item>
           <item><link>https://linux.do/t/2</link><description>https://github.com/A/Stale</description><pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate></item>
         </channel></rss>"""
-        self.assertEqual(rss_mentions(xml, self.now), [("a/repo", "https://linux.do/t/1", "New")])
+        self.assertEqual(rss_mentions(xml, self.now), [("a/repo", "https://linux.do/t/1", "New", "https://linux.do/t/1",
+             datetime(2026, 12, 3, 12, tzinfo=timezone.utc))])
         with self.assertRaises(ValueError):
             rss_mentions(b"<html/>", self.now)
 
@@ -66,6 +68,28 @@ class RankingsTest(unittest.TestCase):
         page.feed("""<a class="block truncate" href="https://github.com/A/Featured">Featured</a>
           <a href="https://github.com/HelloGitHub-Team/HelloGitHub">Footer</a>""")
         self.assertEqual(page.repos, {"a/featured"})
+
+    def test_month_inputs_preserve_pre_ranking_observations(self):
+        old = repo(2, "A/Old", 3, "2026-11-30T00:00:00Z")
+        candidates = [repo(i, f"A/Repo{i}", i) for i in range(10, 36)]
+        published = datetime(2026, 11, 30, 22, tzinfo=timezone.utc)
+        posts = {"hacker-news": [("a/old", "https://news.ycombinator.com/item?id=42",
+                                  "Post", "https://example.com/story?utm_source=hn", published)]}
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            record_month_inputs(root, self.now, self.now, [old, *candidates], posts,
+                                {"a/old": old}, {"monthly-github-search": "ok"})
+            path = root / "monthly-inputs/2026-12/2026-12-04T022300Z.json"
+            observation = json.loads(path.read_text())
+            self.assertEqual(len(observation["newRepos"]), 26)
+            self.assertEqual(observation["mentions"][0]["publishedAt"], "2026-11-30T22:00:00Z")
+            self.assertEqual(observation["mentions"][0]["articleKey"], "https://example.com/story")
+            self.assertEqual(observation["mentions"][0]["repoId"], 2)
+            record_month_inputs(root, self.now, datetime(2027, 1, 1, tzinfo=timezone.utc),
+                                candidates, posts, {"a/old": old}, {"monthly-github-search": "ok"})
+            observation = json.loads(path.read_text())
+            self.assertEqual(observation["newRepos"], [])
+            self.assertIsNone(observation["newRepoObservedAt"])
 
     def test_one_failed_board_keeps_its_last_good_snapshot(self):
         item = repo(1, "A/New", 40)
@@ -81,6 +105,17 @@ class RankingsTest(unittest.TestCase):
             self.assertEqual(last_community.read_text(encoding="utf-8"), '{"last":"good"}')
             self.assertTrue((root / "v1/new-stars.json").exists())
             self.assertTrue((root / "history/2026-12-04.json").exists())
+            index = json.loads((root / "v1/index.json").read_text())
+            self.assertEqual(index["boards"]["new-stars"]["days"], ["2026-12-04"])
+            self.assertEqual(index["boards"]["community"]["days"], [])
+            snapshot = root / "v1/archive/2026-12-04/new-stars.json"
+            self.assertEqual(json.loads(snapshot.read_text()), new)
+            new["items"][0]["stars"] = 41
+            publish(root, self.now, new, community, [item])
+            self.assertEqual(json.loads(snapshot.read_text())["items"][0]["stars"], 41)
+            new["sources"]["github-search"] = "unavailable"
+            publish(root, self.now, new, community, [item])
+            self.assertEqual(json.loads(snapshot.read_text())["items"][0]["stars"], 41)
 
 
 if __name__ == "__main__":
