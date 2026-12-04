@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "community",
-  "generatedAt": "2026-12-04T11:33:32Z",
+  "generatedAt": "2026-12-04T12:33:15Z",
   "window": {
-    "start": "2026-11-27T11:33:32Z",
-    "end": "2026-12-04T11:33:32Z"
+    "start": "2026-11-27T12:33:15Z",
+    "end": "2026-12-04T12:33:15Z"
   },
   "sources": {
     "github-search": "ok",
@@ -22,7 +22,7 @@
       "url": "https://github.com/wrong-nebula/forma",
       "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "language": "Rust",
-      "stars": 6550,
+      "stars": 6672,
       "createdAt": "2026-12-02T18:09:07Z",
       "communitySourceCount": 1,
       "starsGained7d": {
@@ -46,7 +46,7 @@
       "url": "https://github.com/erkamyaman/rust-anything",
       "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
       "language": "Rust",
-      "stars": 13635,
+      "stars": 13643,
       "createdAt": "2026-11-16T12:10:36Z",
       "communitySourceCount": 1,
       "starsGained7d": {
@@ -70,7 +70,7 @@
       "url": "https://github.com/microsoft/FreeHand",
       "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
       "language": "Python",
-      "stars": 1446,
+      "stars": 1470,
       "createdAt": "2026-11-17T09:07:41Z",
       "communitySourceCount": 1,
       "starsGained7d": {
@@ -94,7 +94,7 @@
       "url": "https://github.com/xbox/cli",
       "description": "Build, release, and operate XBOX games from your terminal, scripts, and AI agents.",
       "language": "C#",
-      "stars": 508,
+      "stars": 514,
       "createdAt": "2026-10-21T18:05:35Z",
       "communitySourceCount": 1,
       "starsGained7d": {
@@ -118,7 +118,7 @@
       "url": "https://github.com/cullenwebber/wprs",
       "description": "WPRS: a standalone native Rust CMS compiled into a single binary. No PHP.",
       "language": "Rust",
-      "stars": 391,
+      "stars": 419,
       "createdAt": "2026-11-15T13:31:16Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
@@ -142,7 +142,7 @@
       "url": "https://github.com/ActionRetro/nugget-linux",
       "description": "Mainline Linux on a stock 4 MB Macintosh Plus, from floppies: a shell, networking and a desktop",
       "language": "C",
-      "stars": 109,
+      "stars": 111,
       "createdAt": "2026-11-29T21:44:54Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
@@ -161,7 +161,7 @@
       "url": "https://github.com/ADevBelgie/zmb-audit",
       "description": null,
       "language": "Python",
-      "stars": 2,
+      "stars": 3,
       "createdAt": "2026-07-30T14:42:39Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
@@ -251,25 +251,6 @@
     },
     {
       "rank": 12,
-      "id": 1165650268,
-      "fullName": "atifcodesalot/hazelnut-gb-emu",
-      "url": "https://github.com/atifcodesalot/hazelnut-gb-emu",
-      "description": "Gameboy \\ Gameboy Color emulator written in python and pygame.",
-      "language": "Python",
-      "stars": 10,
-      "createdAt": "2026-02-24T11:52:05Z",
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50748072",
-          "title": "Show HN: A Python written GameBoy Color emulator survives its 8 MHz clock"
-        }
-      ]
-    },
-    {
-      "rank": 13,
       "id": 1470510338,
       "fullName": "badedokun/readback",
       "url": "https://github.com/badedokun/readback",
@@ -288,13 +269,13 @@
       ]
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": 1266779681,
       "fullName": "Blacksheep909/Domino-ESP32-Quadruped",
       "url": "https://github.com/Blacksheep909/Domino-ESP32-Quadruped",
       "description": "Domino, a carbon-frame ESP32 quadruped robot with CRSF radio control, CAD/electronics notes, and Isaac Sim exploration",
       "language": "JavaScript",
-      "stars": 28,
+      "stars": 29,
       "createdAt": "2026-06-12T00:17:13Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
@@ -307,7 +288,7 @@
       ]
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": 1449048668,
       "fullName": "brysonjl/remy",
       "url": "https://github.com/brysonjl/remy",
@@ -326,7 +307,7 @@
       ]
     },
     {
-      "rank": 16,
+      "rank": 15,
       "id": 1334685429,
       "fullName": "c4milo/chapulin",
       "url": "https://github.com/c4milo/chapulin",
@@ -345,7 +326,7 @@
       ]
     },
     {
-      "rank": 17,
+      "rank": 16,
       "id": 1476800740,
       "fullName": "Capybara-Consulting/say-my-name",
       "url": "https://github.com/Capybara-Consulting/say-my-name",
@@ -364,7 +345,7 @@
       ]
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": 1482455523,
       "fullName": "chi-feng/square-detection-lean",
       "url": "https://github.com/chi-feng/square-detection-lean",
@@ -383,7 +364,7 @@
       ]
     },
     {
-      "rank": 19,
+      "rank": 18,
       "id": 1458150921,
       "fullName": "chowderai/chowder",
       "url": "https://github.com/chowderai/chowder",
@@ -402,7 +383,7 @@
       ]
     },
     {
-      "rank": 20,
+      "rank": 19,
       "id": 1400865027,
       "fullName": "codeyam-ai/codespaces-starter",
       "url": "https://github.com/codeyam-ai/codespaces-starter",
@@ -417,6 +398,25 @@
           "source": "hacker-news",
           "url": "https://news.ycombinator.com/item?id=50748910",
           "title": "Show HN: CodeYam, a free software factory for the coding agent you use"
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "id": 1481731731,
+      "fullName": "contrastdata/lakeserve",
+      "url": "https://github.com/contrastdata/lakeserve",
+      "description": "Lakeserve: Ultrafast, realtime database on Iceberg, Spark Connect compatible.",
+      "language": "Rust",
+      "stars": 83,
+      "createdAt": "2026-12-03T06:19:36Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50751206",
+          "title": "Show HN: OSS Lakeserve, subsecond SQL on the Iceberg tables you have"
         }
       ]
     }

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "new-stars",
-  "generatedAt": "2026-12-04T11:33:32Z",
+  "generatedAt": "2026-12-04T12:33:15Z",
   "window": {
-    "start": "2026-11-27T11:33:32Z",
-    "end": "2026-12-04T11:33:32Z"
+    "start": "2026-11-27T12:33:15Z",
+    "end": "2026-12-04T12:33:15Z"
   },
   "sources": {
     "github-search": "ok"
@@ -17,7 +17,7 @@
       "url": "https://github.com/wrong-nebula/forma",
       "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "language": "Rust",
-      "stars": 6550,
+      "stars": 6672,
       "createdAt": "2026-12-02T18:09:07Z"
     },
     {
@@ -27,7 +27,7 @@
       "url": "https://github.com/nvdriver/nvdriver",
       "description": null,
       "language": "Rust",
-      "stars": 6483,
+      "stars": 6503,
       "createdAt": "2026-11-27T20:42:34Z"
     },
     {
@@ -37,7 +37,7 @@
       "url": "https://github.com/mxhm11cr/WSM",
       "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
       "language": "C++",
-      "stars": 2716,
+      "stars": 2776,
       "createdAt": "2026-12-02T08:36:55Z"
     },
     {
@@ -47,7 +47,7 @@
       "url": "https://github.com/Nwflower/Reims-Go",
       "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
       "language": "Go",
-      "stars": 2184,
+      "stars": 2191,
       "createdAt": "2026-11-28T10:38:22Z"
     },
     {
@@ -57,7 +57,7 @@
       "url": "https://github.com/lobomfz/VIctory-xmem",
       "description": null,
       "language": "Rust",
-      "stars": 1961,
+      "stars": 1979,
       "createdAt": "2026-11-28T02:16:43Z"
     },
     {
@@ -67,7 +67,7 @@
       "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
       "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
       "language": "HTML",
-      "stars": 1172,
+      "stars": 1177,
       "createdAt": "2026-12-01T11:45:03Z"
     },
     {
@@ -87,28 +87,28 @@
       "url": "https://github.com/eikkapine/jaxe",
       "description": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.",
       "language": "Rust",
-      "stars": 1117,
+      "stars": 1118,
       "createdAt": "2026-11-27T13:53:26Z"
     },
     {
       "rank": 9,
-      "id": 1477246405,
-      "fullName": "EchoStretch/kstuff-ng",
-      "url": "https://github.com/EchoStretch/kstuff-ng",
-      "description": null,
-      "language": "C",
-      "stars": 1075,
-      "createdAt": "2026-11-30T01:52:39Z"
-    },
-    {
-      "rank": 10,
       "id": 1481287807,
       "fullName": "luka0x12/Lyra",
       "url": "https://github.com/luka0x12/Lyra",
       "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
       "language": "Python",
-      "stars": 1058,
+      "stars": 1095,
       "createdAt": "2026-12-02T20:52:39Z"
+    },
+    {
+      "rank": 10,
+      "id": 1477246405,
+      "fullName": "EchoStretch/kstuff-ng",
+      "url": "https://github.com/EchoStretch/kstuff-ng",
+      "description": null,
+      "language": "C",
+      "stars": 1081,
+      "createdAt": "2026-11-30T01:52:39Z"
     },
     {
       "rank": 11,
@@ -117,7 +117,7 @@
       "url": "https://github.com/Futureppo/fuck_baidunetdisk",
       "description": "去你妈的限速，百度网盘不限速下载！",
       "language": "Go",
-      "stars": 894,
+      "stars": 896,
       "createdAt": "2026-11-30T11:52:19Z"
     },
     {
@@ -127,7 +127,7 @@
       "url": "https://github.com/wespreadjam/openaeo",
       "description": null,
       "language": "Python",
-      "stars": 884,
+      "stars": 886,
       "createdAt": "2026-11-29T19:24:32Z"
     },
     {
@@ -137,7 +137,7 @@
       "url": "https://github.com/antfu/img-auto-parallax",
       "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
       "language": "TypeScript",
-      "stars": 868,
+      "stars": 869,
       "createdAt": "2026-11-30T07:59:14Z"
     },
     {
@@ -147,7 +147,7 @@
       "url": "https://github.com/finiteloop/truss",
       "description": "Truss is a programming language designed for agent-written software",
       "language": "Rust",
-      "stars": 797,
+      "stars": 800,
       "createdAt": "2026-11-30T05:06:40Z"
     },
     {
@@ -157,7 +157,7 @@
       "url": "https://github.com/ReTerryDavis/ReVIctory",
       "description": null,
       "language": "Rust",
-      "stars": 780,
+      "stars": 795,
       "createdAt": "2026-11-27T20:34:18Z"
     },
     {
@@ -167,7 +167,7 @@
       "url": "https://github.com/MiniMax-AI/MiniMax-M4",
       "description": null,
       "language": null,
-      "stars": 768,
+      "stars": 786,
       "createdAt": "2026-12-03T07:05:26Z"
     },
     {
@@ -177,7 +177,7 @@
       "url": "https://github.com/DEEIX-AI/cpui",
       "description": "Native desktop apps in Rust, rendered on the CPU.",
       "language": "Rust",
-      "stars": 746,
+      "stars": 776,
       "createdAt": "2026-11-28T09:44:59Z"
     },
     {
@@ -187,7 +187,7 @@
       "url": "https://github.com/NebuSec/ArtexPot",
       "description": "Honeypots that hack the hacking agent back",
       "language": "Python",
-      "stars": 693,
+      "stars": 708,
       "createdAt": "2026-11-30T23:33:35Z"
     },
     {
@@ -207,7 +207,7 @@
       "url": "https://github.com/mocasus/unprompted",
       "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
       "language": "JavaScript",
-      "stars": 628,
+      "stars": 629,
       "createdAt": "2026-11-29T15:09:21Z"
     }
   ]
