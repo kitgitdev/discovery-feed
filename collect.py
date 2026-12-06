@@ -19,8 +19,12 @@ GITHUB = "https://api.github.com"
 OSS_RADAR = "https://ossradar.net/api/v1/trending"
 HELLO_GITHUB = "https://hellogithub.com/rss"
 LINUX_DO = "https://linux.do/latest.rss"
+WEEKLY_API = f"{GITHUB}/repos/ruanyf/weekly"
+WEEKLY_RAW = "https://raw.githubusercontent.com/ruanyf/weekly"
 WINDOW = timedelta(days=7)
 BOARDS = ("new-stars", "community")
+LEGACY_COMMUNITIES = ("hacker-news", "hello-github", "linux-do")
+COMMUNITIES = (*LEGACY_COMMUNITIES, "ruanyf-weekly")
 REPO = re.compile(r"(?<![\w/])https?://(?:www\.)?github\.com/([\w-]+)/([\w.-]+)", re.I | re.ASCII)
 NON_REPO = {"about", "apps", "collections", "features", "orgs", "settings", "sponsors", "topics", "users"}
 
@@ -68,6 +72,17 @@ def star_gain(repo, history, radar):
     return None
 
 
+def repo_data(repo):
+    return {"id": repo["id"], "fullName": repo["full_name"],
+            "url": f"https://github.com/{repo['full_name']}", "description": repo["description"],
+            "language": repo["language"], "stars": repo["stargazers_count"],
+            "createdAt": repo["created_at"]}
+
+
+def repo_card(repo, rank):
+    return {"rank": rank, **repo_data(repo)}
+
+
 def build_feeds(now, new, repos, posts, history, radar, sources):
     since = now - WINDOW
 
@@ -75,12 +90,6 @@ def build_feeds(now, new, repos, posts, history, radar, sources):
         return {"schemaVersion": 1, "kind": kind, "generatedAt": stamp(now),
                 "window": {"start": stamp(since), "end": stamp(now)}, "sources": coverage,
                 "items": items}
-
-    def card(repo, rank):
-        return {"rank": rank, "id": repo["id"], "fullName": repo["full_name"],
-                "url": f"https://github.com/{repo['full_name']}", "description": repo["description"],
-                "language": repo["language"], "stars": repo["stargazers_count"],
-                "createdAt": repo["created_at"]}
 
     fresh = sorted(
         (repo for repo in new if public_repo(repo) and since <= date_of(repo["created_at"]) <= now),
@@ -113,11 +122,11 @@ def build_feeds(now, new, repos, posts, history, radar, sources):
         ranked.append((key, repo, source_count, gain, evidence))
 
     discussed = [
-        {**card(repo, rank), "communitySourceCount": count, "starsGained7d": gain, "mentions": evidence}
+        {**repo_card(repo, rank), "communitySourceCount": count, "starsGained7d": gain, "mentions": evidence}
         for rank, (_, repo, count, gain, evidence) in enumerate(sorted(ranked)[:20], 1)
     ]
     return (
-        envelope("new-stars", [card(repo, rank) for rank, repo in enumerate(fresh, 1)], {"github-search": "ok"}),
+        envelope("new-stars", [repo_card(repo, rank) for rank, repo in enumerate(fresh, 1)], {"github-search": "ok"}),
         envelope("community", discussed, sources),
     )
 
@@ -189,7 +198,8 @@ def hn_mentions(now):
         # linking directly to the repo are separate posts (but the HN source counts once).
         origin = target if urlsplit(target).hostname != "github.com" else thread
         published = datetime.fromtimestamp(hit["created_at_i"], timezone.utc)
-        entries.extend((name, thread, hit.get("title") or "", origin, published) for name in sorted(names))
+        if now - WINDOW <= published <= now:
+            entries.extend((name, thread, hit.get("title") or "", origin, published) for name in sorted(names))
     return entries
 
 
@@ -223,6 +233,37 @@ def hello_mentions(now):
     return entries
 
 
+def weekly_mentions(now, token):
+    """Read published issues, never GitHub Issues submissions or update timestamps."""
+    index = request(f"{WEEKLY_RAW}/master/README.md").decode()
+    issues = re.findall(r"^- 第 (\d+) 期：\[(.+?)\]\(docs/issue-\1\.md\)$", index, re.M)
+    if not issues:
+        raise ValueError("weekly archive has no recognizable published issues")
+    entries = []
+    for number, title in issues[:3]:
+        path = f"docs/issue-{number}.md"
+        query = urlencode({"path": path, "per_page": 100})
+        commits = fetch_json(f"{WEEKLY_API}/commits?{query}", token)
+        if not commits or len(commits) == 100:
+            raise ValueError(f"could not determine first publication of weekly issue {number}")
+        initial = commits[-1]
+        published = date_of(initial["commit"]["committer"]["date"])
+        if not now - WINDOW <= published <= now:
+            continue
+        revision = initial["sha"]
+        if not re.fullmatch(r"[a-f0-9]{40}", revision):
+            raise ValueError("invalid weekly publication revision")
+        # Use the original publication, so projects added by later edits are not backdated.
+        original_index = request(f"{WEEKLY_RAW}/{revision}/README.md").decode()
+        if not re.search(rf"^- 第 {number} 期：\[.+?\]\({re.escape(path)}\)$", original_index, re.M):
+            raise ValueError(f"weekly issue {number} was not indexed in its initial revision")
+        contents = request(f"{WEEKLY_RAW}/{revision}/{path}").decode()
+        issue = f"https://github.com/ruanyf/weekly/blob/master/{path}"
+        entries.extend((name, issue, title, issue, published)
+                       for name in sorted(github_repo_names(contents) - {"ruanyf/weekly"}))
+    return entries
+
+
 def radar_snapshot(now):
     result = fetch_json(OSS_RADAR)
     generated = date_of(result["generatedAt"])
@@ -245,8 +286,9 @@ def capture(coverage, id, fetch):
     return result
 
 
-def resolve_mentions(new, posts, radar, token, coverage):
+def resolve_mentions(new, posts, radar, token, coverage, known=None):
     by_name = {repo["full_name"].lower(): repo for repo in new}
+    by_name.update(known or {})
     source_counts = defaultdict(set)
     for source, entries in posts.items():
         for name, *_ in entries:
@@ -300,42 +342,121 @@ def archive_latest(base, board):
     latest = base / f"{board}.json"
     if not latest.is_file():
         return
-    feed = json.loads(latest.read_text(encoding="utf-8"))
-    if feed.get("schemaVersion") != 1 or feed.get("kind") != board:
+    try:
+        feed = json.loads(latest.read_text(encoding="utf-8"))
+        day = date_of(feed["generatedAt"]).astimezone(timezone.utc).date().isoformat()
+    except (OSError, ValueError, TypeError, AttributeError, KeyError):
         return
-    day = date_of(feed["generatedAt"]).astimezone(timezone.utc).date().isoformat()
+    if snapshot_ranks(feed, board, day, 1 if base.name == "v1" else 2) is None:
+        return
     archived = base / "archive" / day / latest.name
     if not archived.exists():
         write_json(archived, feed)
 
 
-def publish_index(base):
-    archive = base / "archive"
-    days = []
-    if archive.is_dir():
-        for entry in archive.iterdir():
+def period_files(base, board, monthly=False):
+    directory = base / ("monthly" if monthly else "archive")
+    if not directory.is_dir():
+        return []
+    periods = []
+    for entry in directory.iterdir():
+        value = entry.name
+        day = value + "-01" if monthly else value
+        try:
+            valid = date.fromisoformat(day).isoformat() == day
+        except ValueError:
+            valid = False
+        if valid and (entry / f"{board}.json").is_file():
+            periods.append(value)
+    return sorted(periods)
+
+
+def snapshot_ranks(feed, board, day, version):
+    """A malformed prior edition is unknown, not an empty top 20."""
+    try:
+        generated = date_of(feed["generatedAt"])
+        start, end = (date_of(feed["window"][limit]) for limit in ("start", "end"))
+        if (generated.tzinfo is None or generated.astimezone(timezone.utc).date().isoformat() != day
+                or start >= end or end != generated
+                or feed["schemaVersion"] != version or feed["kind"] != board
+                or not isinstance(feed["items"], list) or len(feed["items"]) > 20):
+            return None
+        ranks = {}
+        for expected, item in enumerate(feed["items"], 1):
+            id, rank = item["id"], item["rank"]
+            if (type(id) is not int or id < 1 or type(rank) is not int
+                    or rank != expected or id in ranks):
+                return None
+            ranks[id] = rank
+        return ranks
+    except (ValueError, KeyError, TypeError, AttributeError):
+        return None
+
+
+def mark_movement(base, day, feed, fallback=None):
+    board = feed["kind"]
+    current = day.isoformat()
+    editions = set(period_files(base, board))
+    legacy_days = set(period_files(fallback, board)) if fallback else set()
+    previous = sorted(value for value in editions | legacy_days if value < current)
+    cache = {}
+
+    def ranks(value):
+        if value not in cache:
+            legacy = value not in editions and value in legacy_days
+            path = (fallback if legacy else base) / "archive" / value / f"{board}.json"
             try:
-                valid_day = date.fromisoformat(entry.name).isoformat() == entry.name
-            except ValueError:
-                valid_day = False
-            if valid_day and entry.is_dir():
-                days.append(entry)
+                document = json.loads(path.read_text(encoding="utf-8"))
+            except (OSError, ValueError):
+                document = None
+            cache[value] = snapshot_ranks(document, board, value, 1 if legacy else feed["schemaVersion"])
+        return cache[value]
+
+    prior = ranks(previous[-1]) if previous else None
+    running = {item["id"]: 1 for item in feed["items"]}
+    yesterday = day - timedelta(days=1)
+    present = set(running)
+    while present:
+        edition = ranks(yesterday.isoformat())
+        if not edition:
+            break
+        present.intersection_update(edition)
+        for id in present:
+            running[id] += 1
+        yesterday -= timedelta(days=1)
+    for item in feed["items"]:
+        id = item["id"]
+        item["streakDays"] = running[id]
+        # The same day's previous successful run is not a comparison edition.
+        item.pop("rankChange", None)
+        if prior is not None:
+            if id not in prior:
+                item["rankChange"] = "new"
+            elif prior[id] != item["rank"]:
+                item["rankChange"] = prior[id] - item["rank"]
+    return feed
+
+
+def publish_index(base):
     write_json(base / "index.json", {
         "schemaVersion": 1,
         "boards": {
             board: {
-                "days": sorted(day.name for day in days if (day / f"{board}.json").is_file()),
-                "months": [],
+                "days": period_files(base, board),
+                "months": period_files(base, board, monthly=True),
+                **({"enhancedDays": period_files(base.parent / "v2", board)} if board == "community" else {}),
             }
             for board in BOARDS
         },
     })
 
 
-def record_month_inputs(root, cutoff, search_observed, monthly, posts, repos, coverage):
+def record_month_inputs(root, cutoff, search_observed, monthly, posts, repos, coverage,
+                        community_observed=None):
     """Save pre-ranking observations with their original times, not the daily top 20."""
     month_start = cutoff.replace(day=1, hour=0, minute=0, second=0, microsecond=0)
     same_month = search_observed.date().replace(day=1) == month_start.date()
+    community_observed = community_observed or cutoff
     new_repos = [
         repo for repo in (monthly or [])
         if same_month and public_repo(repo)
@@ -356,33 +477,167 @@ def record_month_inputs(root, cutoff, search_observed, monthly, posts, repos, co
     write_json(root / "monthly-inputs" / cutoff.strftime("%Y-%m") / f"{cutoff:%Y-%m-%dT%H%M%SZ}.json", {
         "cutoffAt": stamp(cutoff),
         "newRepoObservedAt": stamp(search_observed) if same_month and monthly is not None else None,
+        "communityObservedAt": stamp(community_observed),
         "sources": {**coverage, "monthly-github-search": coverage["monthly-github-search"] if same_month else "unavailable"},
-        "newRepos": [
-            {"id": repo["id"], "fullName": repo["full_name"], "stars": repo["stargazers_count"],
-             "description": repo["description"], "language": repo["language"], "createdAt": repo["created_at"]}
-            for repo in new_repos
-        ],
+        "newRepos": [repo_data(repo) for repo in new_repos],
+        "repoObservations": [repo_data(repo) for repo in
+                             {repo["id"]: repo for repo in repos.values() if public_repo(repo)}.values()],
         "mentions": mentions,
     })
 
 
-def publish(root, now, fresh, discussed, tracked):
-    coverage = discussed["sources"]
+def month_bounds(month):
+    start = datetime.fromisoformat(f"{month}-01T00:00:00+00:00")
+    end = (start + timedelta(days=32)).replace(day=1)
+    return start, end
+
+
+def read_month_inputs(directory, start, end, now):
+    inputs = []
+    for path in sorted(directory.glob("*.json")):
+        try:
+            record = json.loads(path.read_text(encoding="utf-8"))
+            cutoff = date_of(record["cutoffAt"])
+            if start <= cutoff < end and cutoff <= now:
+                inputs.append((cutoff, record))
+        except (OSError, ValueError, TypeError, KeyError) as error:
+            print(f"{path}: {error}", file=sys.stderr)
+    return inputs
+
+
+def monthly_feed(board, now, start, end, inputs):
+    community = board == "community"
+    sources = (*COMMUNITIES, "github-repository-metadata") if community else ("monthly-github-search",)
+    observed = {}
+    mentions = defaultdict(dict)
+    source_states = defaultdict(dict)
+    board_days = set()
+    first = last = None
+
+    for cutoff, record in inputs:
+        states = record["sources"]
+        day = cutoff.date()
+        observation = record.get("communityObservedAt" if community else "newRepoObservedAt")
+        at = date_of(observation) if observation else None
+        within_month = at is not None and start <= at < end and at <= now
+        for source in sources:
+            status = states.get(source, "unavailable") if within_month else "unavailable"
+            previous = source_states[source].get(day, "unavailable")
+            if previous != "ok" and (previous != "partial" or status == "ok"):
+                source_states[source][day] = status
+        if community:
+            for mention in record["mentions"]:
+                if mention["repoId"] is not None and start <= date_of(mention["publishedAt"]) <= cutoff:
+                    item = {key: mention[key] for key in ("source", "url", "title")}
+                    mentions[mention["repoId"]].setdefault(mention["articleKey"], item)
+            ready = (any(states.get(source) == "ok" for source in COMMUNITIES)
+                     and states.get("github-repository-metadata") != "unavailable")
+        else:
+            ready = states.get("monthly-github-search") == "ok"
+        if not (within_month and ready):
+            continue
+        board_days.add(day)
+        first = min(first, cutoff) if first else cutoff
+        last = max(last, at) if last else at
+        for repo in record.get("repoObservations" if community else "newRepos", []):
+            created = date_of(repo["createdAt"])
+            if created > at or (not community and created < start):
+                continue
+            id = repo["id"]
+            if id not in observed or at >= observed[id][0]:
+                observed[id] = (at, repo)
+
+    if not board_days:
+        return None
+    ranked = []
+    for id, (_, repo) in observed.items():
+        item = {key: repo[key] for key in ("id", "fullName", "description", "language", "stars", "createdAt")}
+        item["url"] = f"https://github.com/{item['fullName']}"
+        if community:
+            evidence = list(mentions[id].values())
+            if not evidence:
+                continue
+            by_source = {mention["source"]: mention for mention in reversed(evidence)}
+            # Keep a link for every source; the full observation set determines ranking.
+            visible = list(by_source.values())
+            visible.extend(mention for mention in evidence if mention not in by_source.values())
+            item.update(communitySourceCount=len(by_source), mentionCount=len(evidence), mentions=visible[:20])
+            key = (-len(by_source), -len(evidence), item["fullName"].lower(), id)
+        else:
+            key = (-repo["stars"], item["fullName"].lower(), id)
+        ranked.append((key, item))
+    items = [{**item, "rank": rank}
+             for rank, (_, item) in enumerate(sorted(ranked)[:20], 1)]
+    status = "final" if now >= end else "collecting"
+    expected_days = (end.date() - start.date()).days if status == "final" else (last.date() - start.date()).days + 1
+    source_days = {source: sum(state == "ok" for state in days.values()) for source, days in source_states.items()}
+    coverage = {
+        source: ("ok" if source_days[source] == expected_days else
+                 "partial" if any(value != "unavailable" for value in days.values()) else "unavailable")
+        for source, days in source_states.items()
+    }
+    return {"schemaVersion": 1, "kind": board, "generatedAt": stamp(now),
+            "window": {"start": stamp(start), "end": stamp(end)}, "sources": coverage, "items": items,
+            "monthly": {"status": status, "coveredFrom": stamp(first), "asOf": stamp(last),
+                        "observedDays": len(board_days), "sourceDays": source_days}}
+
+
+def publish_months(root, now):
+    inputs = root / "monthly-inputs"
+    if not inputs.is_dir():
+        return
+    for directory in sorted(inputs.iterdir()):
+        if not directory.is_dir() or not re.fullmatch(r"\d{4}-(?:0[1-9]|1[0-2])", directory.name):
+            continue
+        try:
+            start, end = month_bounds(directory.name)
+        except (ValueError, OverflowError) as error:
+            print(f"{directory}: {error}", file=sys.stderr)
+            continue
+        records = None
+        for board in BOARDS:
+            path = root / "v1" / "monthly" / directory.name / f"{board}.json"
+            try:
+                if now >= end and path.is_file():
+                    previous = json.loads(path.read_text(encoding="utf-8"))
+                    if previous["monthly"]["status"] == "final":
+                        continue
+                if records is None:
+                    records = read_month_inputs(directory, start, end, now)
+                feed = monthly_feed(board, now, start, end, records)
+                if feed is not None:
+                    write_json(path, feed)
+            except (OSError, ValueError, TypeError, KeyError) as error:
+                # A broken monthly input must not prevent today's daily publication.
+                print(f"{path}: {error}", file=sys.stderr)
+
+
+def ready_community(feed, source_names):
+    coverage = feed["sources"]
+    return (any(coverage.get(source) == "ok" for source in source_names)
+            and coverage["github-repository-metadata"] != "unavailable"
+            and bool(feed["items"] or not any(coverage.get(source) == "unavailable" for source in source_names)))
+
+
+def publish(root, now, fresh, discussed, tracked, *, enhanced=None, monthly_at=None):
     new_ready = fresh["sources"]["github-search"] == "ok"
-    community_ready = (
-        any(coverage[source] == "ok" for source in ("hacker-news", "hello-github", "linux-do"))
-        and coverage["github-repository-metadata"] != "unavailable"
-        and bool(discussed["items"] or not any(
-            coverage[source] == "unavailable" for source in ("hacker-news", "hello-github", "linux-do")
-        ))
-    )
+    community_ready = ready_community(discussed, LEGACY_COMMUNITIES)
     base = root / "v1"
-    for board, ready, feed in zip(BOARDS, (new_ready, community_ready), (fresh, discussed)):
-        archive_latest(base, board)
+    day = now.astimezone(timezone.utc).date()
+
+    def daily(version, ready, feed, fallback=None):
+        board = feed["kind"]
+        archive_latest(version, board)
         if ready:
-            day = now.astimezone(timezone.utc).date().isoformat()
-            write_json(base / "archive" / day / f"{board}.json", feed)
-            write_json(base / f"{board}.json", feed)
+            write_json(version / "archive" / day.isoformat() / f"{board}.json", mark_movement(version, day, feed, fallback))
+            write_json(version / f"{board}.json", feed)
+
+    daily(base, new_ready, fresh)
+    daily(base, community_ready, discussed)
+    if enhanced is not None:
+        enhanced["schemaVersion"] = 2
+        daily(root / "v2", community_ready or ready_community(enhanced, COMMUNITIES), enhanced, base)
+    publish_months(root, monthly_at or now)
     publish_index(base)
     if tracked:
         write_json(root / f"history/{now.date().isoformat()}.json", {
@@ -414,16 +669,33 @@ def main():
     repos = resolve_mentions(new or [], posts, radar, token, coverage)
     fresh, discussed = build_feeds(now, new or [], repos, posts, history, radar, coverage)
     fresh["sources"]["github-search"] = coverage["github-search"]
-    for item in discussed["items"]:
-        gain = item["starsGained7d"]
-        if gain and gain["source"] == "github-snapshots":
-            gain["baselineAt"] = baseline
-    monthly_coverage = dict(coverage)
+    enhanced_coverage = dict(coverage)
+    weekly = capture(enhanced_coverage, "ruanyf-weekly", lambda: weekly_mentions(now, token)) or []
+    enhanced_posts = {**posts, "ruanyf-weekly": weekly}
+    # Weekly lookups do not displace a legacy candidate from its metadata budget.
+    all_repos = resolve_mentions(new or [], {"ruanyf-weekly": weekly}, radar, token,
+                                 enhanced_coverage, known=repos)
+    metadata = "github-repository-metadata"
+    old, added = coverage[metadata], enhanced_coverage[metadata]
+    if weekly and old != added:
+        enhanced_coverage[metadata] = "partial"
+    elif not weekly:
+        enhanced_coverage[metadata] = old
+    _, enhanced = build_feeds(now, new or [], all_repos, enhanced_posts, history, radar, enhanced_coverage)
+    community_observed = datetime.now(timezone.utc)
+    for feed in (discussed, enhanced):
+        for item in feed["items"]:
+            gain = item["starsGained7d"]
+            if gain and gain["source"] == "github-snapshots":
+                gain["baselineAt"] = baseline
+    monthly_coverage = dict(enhanced_coverage)
     month_start = now.replace(day=1, hour=0, minute=0, second=0, microsecond=0)
     monthly = capture(monthly_coverage, "monthly-github-search", lambda: new_repositories(now, token, month_start))
     search_observed = datetime.now(timezone.utc)
-    record_month_inputs(args.output, now, search_observed, monthly, posts, repos, monthly_coverage)
-    fresh_ready, community_ready = publish(args.output, now, fresh, discussed, repos.values())
+    record_month_inputs(args.output, now, search_observed, monthly, enhanced_posts, all_repos, monthly_coverage,
+                        community_observed)
+    fresh_ready, community_ready = publish(args.output, now, fresh, discussed, all_repos.values(),
+                                           enhanced=enhanced, monthly_at=search_observed)
     for feed, ready in ((fresh, fresh_ready), (discussed, community_ready)):
         print(f"{feed['kind']}: {'published' if ready else 'kept previous'} "
               f"({len(feed['items'])} items); coverage={feed['sources']}")

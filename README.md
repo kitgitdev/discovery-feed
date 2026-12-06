@@ -1,36 +1,35 @@
-# 公开仓库榜数据发布
+# KitGit 发现榜单发布
 
-把新建高星项目和社区讨论过的项目发布为「新库 榜」和「热榜」。KitGit 的发现页可以从公开数据仓库读取它们；采集、缓存历史和排序都留在数据仓库。
+根目录的 `collect.py` 由 `.github/workflows/discovery-feed.yml` 运行。工作流每天 02:23 UTC 采集，也可手动运行 **Publish repository discovery feeds**。它使用内置 `GITHUB_TOKEN`，在一次提交中更新成功发布的榜单、索引与观测记录。
 
-## 首次运行
-
-在专用数据仓库根目录放置 `collect.py` 和 `test_collect.py`，将工作流放在 `.github/workflows/discovery-feed.yml`，放上默认分支。到 Actions 手动运行 **Publish repository discovery feeds**。工作流将生成：
-
-- `data/v1/new-stars.json`：最近 7×24 小时创建的公开、非 Fork、未归档仓库，按累计 Star 排序，最多 20 条。
-- `data/v1/community.json`：过去 7×24 小时见于 HN、HelloGitHub 或 Linux.do 的公开项目。先按独立社区来源数，再优先看实测 7 天涨星；最多 20 条。
-- `data/history/YYYY-MM-DD.json`：采集器用来计算星数变化的历史，不是客户端接口。
-
-- `data/v1/archive/YYYY-MM-DD/{board}.json`：同一天最后一次成功发布的完整日榜。日期是 UTC 发布日，内容依然统计过去 7 天。某榜当日始终失败或没有运行，不会生成该日榜单。
-- `data/v1/index.json`：`schemaVersion: 1`，`boards` 按 `new-stars` 和 `community` 提供各自升序的 `days`。`months` 暂为空，等月榜启用。首次升级时已有 v1 榜单按自己的 `generatedAt` 归档。
-- `data/monthly-inputs/`：每次采集的月内高星候选以及带原帖时间和来源覆盖的讨论。供之后生成自然月榜，不是客户端接口。
-
-工作流每天 02:23 UTC（新加坡 10:23）运行；也可手动重跑。仓库须允许工作流向默认分支提交；如果分支规则不允许机器提交，先调整发布分支策略，别把 GitHub PAT 填到代码里。工作流用内置 `GITHUB_TOKEN`，无额外密钥。定时运行可能延迟，以 JSON 的 `generatedAt` 为准。
-
-本机可先生成到临时目录，无需发布：
+在本机验证规则，或用公开接口生成到临时目录：
 
 ```sh
-python3 -m unittest -v
+PYTHONDONTWRITEBYTECODE=1 python3 -m unittest -v
 python3 collect.py --output /tmp/kitgit-discovery
 ```
 
-## 读取 v1
+## 日榜：按 UTC 发布日归档
 
-榜单包含 `schemaVersion: 1`、`kind`（`new-stars` / `community`）、UTC `generatedAt`、`window.start/end`、按顺序排列的 `items` 和 `sources`。客户端保留生产者排序，按 GitHub 仓库数值 `id` 匹配项目。每条包括 `rank`、`fullName`、`url`、`description`、`language`、累计 `stars` 和 `createdAt`。
+| 路径 | 数据 |
+| --- | --- |
+| `data/v1/{board}.json` | 最新日榜（`new-stars` 或 `community`）；旧客户端入口不变 |
+| `data/v1/archive/YYYY-MM-DD/{board}.json` | 同一榜当天最后一次成功发布的快照 |
+| `data/v2/community.json`、`data/v2/archive/YYYY-MM-DD/community.json` | 新客户端使用的热榜，额外纳入已刊登的阮一峰周刊 |
+| `data/v1/index.json` | 每榜可用 `days`、`months`；`enhancedDays` 另列 v2 热榜日期 |
 
-社区条目还提供：
+日榜统计发布前 7×24 小时。新库榜取期间内创建的公开、非 Fork、未归档仓库，按累计 Star 排名。热榜先比较独立社区来源数，再比较 7 天涨星。HN、HelloGitHub 和 Linux.do 仍是 v1 热榜的讨论源；v2 另读阮一峰的正式期次目录，以首次发布期次文件的提交时间和内容为准，不读投稿 Issue。缺源时各榜独立判断是否发布，失败保留上一次成功内容。
 
-- `mentions`：来源 ID、原帖链接和标题。重复文章链接只算一次，`communitySourceCount` 统计其独立来源。
-- `starsGained7d`：可能为 `null`。自采历史有匹配基线时提供 `value`（允许负数）、`estimated: false`、`source: "github-snapshots"` 和实际 `baselineAt`。若只有 OSS Radar 数值，保留 `estimated` 与原始链接，显示时标注 [OSS Radar](https://ossradar.net/)；它不增加社区来源数。没基线且没外部数值时不显示涨星。
-- `sources` 中的 `ok` 表示源可读（可能没有近 7 天条目），`partial` 表示候选超出补全预算或部分不可读，`unavailable` 表示源失败。每次最多补查 25 个仓库，优先跨来源命中的仓库。HelloGitHub 只在当期发布落入时间窗时贡献记录。当某个榜无法生成可靠结果时保留旧文件，另一个榜可以独立发布；消费者应根据各自时间戳标明过期。
+每项使用 GitHub 数值 `id`。日榜 `rankChange` 只在较上次同榜上升、下降或新进前 20 时提供，值为有符号名次数或 `"new"`。上一期无法读取时省略该字段。`streakDays` 从本期起按 UTC 日历倒数，断档、不在前 20 或不可读即终止；同日重跑不增加天数。新版热榜使用已有的 v2 前期快照，升级前的日期使用同日 v1 快照。
 
-OSS Radar 用公开接口补涨星；Trendshift 不入 Feed。AI 和登录后的个性化榜不在这个工作流内。
+日榜 `starsGained7d` 优先使用 `data/history/` 中真实历史基线（`estimated: false`、`source: "github-snapshots"`、`baselineAt`），其次才用带原链接和估计标记的 OSS Radar 数值。缺基线且无可信外部值时为 `null`。OSS Radar 不计为社区讨论来源。
+
+## 月榜：按 UTC 自然月统计
+
+`data/v1/monthly/YYYY-MM/{board}.json` 的 `window` 是完整 UTC 月区间，`monthly` 同时记录实际 `coveredFrom`、数据截至时间 `asOf`、实采天数 `observedDays`、各来源成功采集天数 `sourceDays`、`collecting` 或 `final` 状态。只有来自实际观测的月份才列入索引；定稿保留月末界线之前最后一次观测，不使用下月的 Star 回填。来源级 `partial` 或 `unavailable` 显示覆盖缺口。
+
+- 月度新库榜使用月内单独采集的高星候选（不是日榜前 20），按各仓最后一次有效观测的累计 Star 排序。
+- 月度热榜使用原帖发布时间，合并同仓改名并按规范化文章 URL 去重。先按独立来源数，再按去重讨论数排行；每仓最多附 20 条代表链接，完整去重讨论数为 `mentionCount`。不计算 7 天涨星。
+- `data/monthly-inputs/` 保留原始观测与覆盖，不是客户端接口。部署前的旧输入可用于可靠的新库 Star 观测与原帖证据；旧输入未记录的热榜仓库指标不会回填为历史数据。
+
+日榜 v1 维持旧来源与 schema；新版客户端校验正式周刊期次链接，并在 v2 日榜不存在时读同一期 v1。月份文件与日榜各自缓存。

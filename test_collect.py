@@ -4,7 +4,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from collect import HelloIssueLinks, build_feeds, github_repo_names, publish, record_month_inputs, rss_mentions, star_gain
+from collect import HelloIssueLinks, build_feeds, github_repo_names, publish, publish_index, record_month_inputs, rss_mentions, star_gain
 
 
 def repo(id, name, stars, created="2026-12-02T00:00:00Z"):
@@ -116,6 +116,126 @@ class RankingsTest(unittest.TestCase):
             new["sources"]["github-search"] = "unavailable"
             publish(root, self.now, new, community, [item])
             self.assertEqual(json.loads(snapshot.read_text())["items"][0]["stars"], 41)
+
+
+    def test_daily_movement_uses_previous_publication_and_streak_uses_utc_dates(self):
+        days = [datetime(2026, 12, day, 2, tzinfo=timezone.utc) for day in (1, 2, 4, 5)]
+        a, b, c = repo(1, "A/First", 20), repo(2, "A/B", 10), repo(3, "A/C", 5)
+        for candidate in (a, b, c):
+            candidate["created_at"] = "2026-11-30T00:00:00Z"
+        coverage = dict.fromkeys(("hacker-news", "hello-github", "linux-do"), "ok")
+        coverage["github-repository-metadata"] = "ok"
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+
+            def edition(day, candidates):
+                fresh, community = build_feeds(day, candidates, {}, {}, {}, {}, coverage)
+                publish(root, day, fresh, community, [])
+                return json.loads((root / "v1/new-stars.json").read_text())["items"]
+
+            first = edition(days[0], [a, b])
+            self.assertNotIn("rankChange", first[0])
+            self.assertEqual(first[0]["streakDays"], 1)
+            a.update(full_name="A/Renamed", stargazers_count=6)
+            second = edition(days[1], [a, b, c])
+            self.assertEqual([(item.get("rankChange"), item["streakDays"]) for item in second],
+                             [(1, 2), (-1, 2), ("new", 1)])
+            fourth = edition(days[2], [a, b])
+            self.assertEqual([(item.get("rankChange"), item["streakDays"]) for item in fourth],
+                             [(None, 1), (None, 1)])
+            self.assertEqual(edition(days[2], [a, b]), fourth)
+            (root / "v1/archive/2026-12-04/new-stars.json").write_text("corrupt")
+            fifth = edition(days[3], [a, b, c])
+            self.assertTrue(all("rankChange" not in item and item["streakDays"] == 1 for item in fifth))
+
+    def test_published_weekly_uses_first_publication_not_latest_edit_or_submission(self):
+        from unittest.mock import patch
+        from collect import weekly_mentions, WEEKLY_API, WEEKLY_RAW
+
+        original = "2026-12-04T00:15:07Z"
+        commits = [
+            {"sha": "a" * 40, "commit": {"committer": {"date": "2026-12-04T08:15:07Z"}}},
+            {"sha": "b" * 40, "commit": {"committer": {"date": original}}},
+        ]
+        index = "- 第 422 期：[Official](docs/issue-422.md)\n- [Submission](https://github.com/ruanyf/weekly/issues/42)"
+        contents = "# Official\n[Weekly](https://github.com/ruanyf/weekly) [One](https://github.com/A/One) [Again](https://github.com/A/One)"
+        with patch("collect.request", side_effect=lambda url: (
+            index if url.endswith("README.md") else contents
+        ).encode()) as raw, patch("collect.fetch_json", return_value=commits) as api:
+            mentions = weekly_mentions(self.now, None)
+            self.assertTrue(api.call_args.args[0].startswith(f"{WEEKLY_API}/commits?"))
+            self.assertEqual(raw.call_args.args[0], f"{WEEKLY_RAW}/{'b' * 40}/docs/issue-422.md")
+        self.assertEqual(mentions, [("a/one", "https://github.com/ruanyf/weekly/blob/master/docs/issue-422.md",
+                                      "Official", "https://github.com/ruanyf/weekly/blob/master/docs/issue-422.md",
+                                      datetime(2026, 12, 4, 0, 15, 7, tzinfo=timezone.utc))])
+
+    def test_weekly_is_an_independent_source_without_changing_legacy_feed(self):
+        item = repo(1, "A/New", 40)
+        issue = "https://github.com/ruanyf/weekly/blob/master/docs/issue-422.md"
+        base = dict.fromkeys(("hacker-news", "hello-github", "linux-do", "github-repository-metadata"), "ok")
+        posts = {"hacker-news": [("a/new", "https://news.ycombinator.com/item?id=1", "Original")]}
+        new, legacy = build_feeds(self.now, [item], {"a/new": item}, posts, {}, {}, base)
+        _, enhanced = build_feeds(self.now, [item], {"a/new": item}, {
+            **posts, "ruanyf-weekly": [("a/new", issue, "Weekly"), ("a/new", issue, "Weekly")],
+        }, {}, {}, {**base, "ruanyf-weekly": "ok"})
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            publish(root, self.now, new, legacy, [item], enhanced=enhanced)
+            legacy = json.loads((root / "v1/community.json").read_text())
+            enhanced = json.loads((root / "v2/community.json").read_text())
+            self.assertEqual((legacy["schemaVersion"], enhanced["schemaVersion"]), (1, 2))
+            self.assertEqual(legacy["items"][0]["communitySourceCount"], 1)
+            self.assertEqual(enhanced["items"][0]["communitySourceCount"], 2)
+            index = json.loads((root / "v1/index.json").read_text())
+            self.assertEqual(index["boards"]["community"]["days"], ["2026-12-04"])
+
+    def test_month_finalization_uses_observed_stars_and_timestamped_posts_not_daily_top_twenty(self):
+        from collect import publish_months
+        late = datetime(2026, 12, 30, 2, tzinfo=timezone.utc)
+        january = datetime(2027, 1, 1, 2, tzinfo=timezone.utc)
+        start = self.now
+        a = repo(1, "A/OldName", 50)
+        b = repo(2, "A/New", 30)
+        c = [repo(id, f"C/Repo{id}", 27) for id in range(10, 35)]
+        early_post = start.replace(month=11, day=30)
+        url = "https://news.ycombinator.com/item?id=1"
+        second_url = "https://linux.do/t/topic/2"
+        coverage = dict.fromkeys(("hacker-news", "linux-do", "monthly-github-search", "github-repository-metadata"), "ok")
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            record_month_inputs(root, start, start, [a, b, *c], {
+                "hacker-news": [("a/oldname", url, "Same article", "https://example.com/story?utm_source=hn", start),
+                                ("a/new", url, "November", url, early_post)],
+            }, {"a/oldname": a, "a/new": b}, coverage)
+            a.update(full_name="A/Renamed", stargazers_count=55)
+            record_month_inputs(root, late, late, [b, a], {
+                "hacker-news": [("a/renamed", url, "Same article", "https://example.com/story", start)],
+                "linux-do": [("a/renamed", second_url, "Another article", second_url, late)],
+            }, {"a/renamed": a}, {**coverage, "hacker-news": "unavailable"})
+            a["stargazers_count"] = 9999
+            record_month_inputs(root, january, january, [a], {}, {}, coverage)
+            publish_months(root, january)
+            new = json.loads((root / "v1/monthly/2026-12/new-stars.json").read_text())
+            hot = json.loads((root / "v1/monthly/2026-12/community.json").read_text())
+            self.assertEqual(new["items"][0]["stars"], 55)
+            self.assertEqual(new["items"][0]["fullName"], "A/Renamed")
+            self.assertEqual(len(new["items"]), 20)
+            self.assertNotIn("starsGained7d", hot["items"][0])
+            self.assertEqual(hot["items"][0]["stars"], 55)
+            self.assertEqual(hot["items"][0]["communitySourceCount"], 2)
+            self.assertEqual(len(hot["items"][0]["mentions"]), 2)
+            self.assertEqual(hot["monthly"]["status"], "final")
+            self.assertEqual(hot["monthly"]["coveredFrom"], "2026-12-04T02:23:00Z")
+            self.assertEqual(hot["monthly"]["asOf"], "2026-12-30T02:00:00Z")
+            self.assertEqual(hot["monthly"]["observedDays"], 2)
+            self.assertEqual(hot["monthly"]["sourceDays"]["hacker-news"], 1)
+            self.assertEqual(new["window"]["end"], "2027-01-01T00:00:00Z")
+            current = json.loads((root / "v1/monthly/2027-01/new-stars.json").read_text())
+            self.assertEqual(current["items"], [])
+            self.assertEqual(current["monthly"]["status"], "collecting")
+            publish_index(root / "v1")
+            index = json.loads((root / "v1/index.json").read_text())
+            self.assertEqual(index["boards"]["new-stars"]["months"], ["2026-12", "2027-01"])
 
 
 if __name__ == "__main__":
