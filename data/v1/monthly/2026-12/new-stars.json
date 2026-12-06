@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "new-stars",
-  "generatedAt": "2026-12-06T00:59:59Z",
+  "generatedAt": "2026-12-06T10:38:31Z",
   "window": {
     "start": "2026-12-01T00:00:00Z",
     "end": "2027-01-01T00:00:00Z"
@@ -15,7 +15,7 @@
       "fullName": "wrong-nebula/forma",
       "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "language": "Rust",
-      "stars": 9792,
+      "stars": 10559,
       "createdAt": "2026-12-02T18:09:07Z",
       "url": "https://github.com/wrong-nebula/forma",
       "rank": 1
@@ -25,7 +25,7 @@
       "fullName": "mxhm11cr/WSM",
       "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
       "language": "C++",
-      "stars": 3741,
+      "stars": 3971,
       "createdAt": "2026-12-02T08:36:55Z",
       "url": "https://github.com/mxhm11cr/WSM",
       "rank": 2
@@ -35,7 +35,7 @@
       "fullName": "gamingwithhomie/larp",
       "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
       "language": "HLSL",
-      "stars": 2053,
+      "stars": 3572,
       "createdAt": "2026-12-05T11:09:19Z",
       "url": "https://github.com/gamingwithhomie/larp",
       "rank": 3
@@ -45,7 +45,7 @@
       "fullName": "openai/mcpfs",
       "description": "MCP Filesystem Tools",
       "language": "Rust",
-      "stars": 1667,
+      "stars": 2143,
       "createdAt": "2026-12-01T22:52:12Z",
       "url": "https://github.com/openai/mcpfs",
       "rank": 4
@@ -55,59 +55,59 @@
       "fullName": "luka0x12/Lyra",
       "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
       "language": "Python",
-      "stars": 1641,
+      "stars": 1670,
       "createdAt": "2026-12-02T20:52:39Z",
       "url": "https://github.com/luka0x12/Lyra",
       "rank": 5
-    },
-    {
-      "id": 1479234983,
-      "fullName": "paipiange/uncensored-nsfw-ai-zh",
-      "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-      "language": "HTML",
-      "stars": 1260,
-      "createdAt": "2026-12-01T11:45:03Z",
-      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-      "rank": 6
-    },
-    {
-      "id": 1479797392,
-      "fullName": "seeARMS/keystone",
-      "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
-      "language": "Python",
-      "stars": 1087,
-      "createdAt": "2026-12-01T19:40:17Z",
-      "url": "https://github.com/seeARMS/keystone",
-      "rank": 7
-    },
-    {
-      "id": 1481773725,
-      "fullName": "MiniMax-AI/MiniMax-M4",
-      "description": null,
-      "language": null,
-      "stars": 1024,
-      "createdAt": "2026-12-03T07:05:26Z",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "rank": 8
     },
     {
       "id": 1483645702,
       "fullName": "rinbayconra1977/mit-institute-free-ai-api",
       "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
       "language": null,
-      "stars": 1009,
+      "stars": 1297,
       "createdAt": "2026-12-04T15:01:52Z",
       "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
-      "rank": 9
+      "rank": 6
     },
     {
       "id": 1483664307,
       "fullName": "okimesem1983/blender-ai-mcp-addon",
       "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
       "language": null,
-      "stars": 992,
+      "stars": 1278,
       "createdAt": "2026-12-04T15:18:15Z",
       "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "rank": 7
+    },
+    {
+      "id": 1479234983,
+      "fullName": "paipiange/uncensored-nsfw-ai-zh",
+      "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "language": "HTML",
+      "stars": 1276,
+      "createdAt": "2026-12-01T11:45:03Z",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "rank": 8
+    },
+    {
+      "id": 1479797392,
+      "fullName": "seeARMS/keystone",
+      "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+      "language": "Python",
+      "stars": 1126,
+      "createdAt": "2026-12-01T19:40:17Z",
+      "url": "https://github.com/seeARMS/keystone",
+      "rank": 9
+    },
+    {
+      "id": 1481773725,
+      "fullName": "MiniMax-AI/MiniMax-M4",
+      "description": null,
+      "language": null,
+      "stars": 1065,
+      "createdAt": "2026-12-03T07:05:26Z",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
       "rank": 10
     },
     {
@@ -115,7 +115,7 @@
       "fullName": "RX-003/g1-multiline-research",
       "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
       "language": "Python",
-      "stars": 844,
+      "stars": 899,
       "createdAt": "2026-12-03T15:07:52Z",
       "url": "https://github.com/RX-003/g1-multiline-research",
       "rank": 11
@@ -145,7 +145,7 @@
       "fullName": "DimitriFourny/vibeOS",
       "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
       "language": "Rust",
-      "stars": 599,
+      "stars": 659,
       "createdAt": "2026-12-04T07:40:42Z",
       "url": "https://github.com/DimitriFourny/vibeOS",
       "rank": 14
@@ -155,39 +155,39 @@
       "fullName": "VRonGitHub/RustCord",
       "description": "Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine.",
       "language": "Rust",
-      "stars": 560,
+      "stars": 581,
       "createdAt": "2026-12-02T18:00:25Z",
       "url": "https://github.com/VRonGitHub/RustCord",
       "rank": 15
+    },
+    {
+      "id": 1482853152,
+      "fullName": "xikhar/pixelcore",
+      "description": "An Agent Skill for making pixel art games and animations",
+      "language": "JavaScript",
+      "stars": 540,
+      "createdAt": "2026-12-04T00:52:37Z",
+      "url": "https://github.com/xikhar/pixelcore",
+      "rank": 16
+    },
+    {
+      "id": 1483794163,
+      "fullName": "google-deepmind/formal-papers",
+      "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+      "language": "Lean",
+      "stars": 526,
+      "createdAt": "2026-12-04T17:14:54Z",
+      "url": "https://github.com/google-deepmind/formal-papers",
+      "rank": 17
     },
     {
       "id": 1481388614,
       "fullName": "Kenzamn/lily",
       "description": null,
       "language": "HTML",
-      "stars": 486,
+      "stars": 494,
       "createdAt": "2026-12-02T22:51:25Z",
       "url": "https://github.com/Kenzamn/lily",
-      "rank": 16
-    },
-    {
-      "id": 1483727280,
-      "fullName": "viante-ai/free-face-recognition",
-      "description": "face recognition, face recognition sdk, face detection, face match, face attributes, open source face recognition",
-      "language": "Python",
-      "stars": 455,
-      "createdAt": "2026-12-04T16:13:10Z",
-      "url": "https://github.com/viante-ai/free-face-recognition",
-      "rank": 17
-    },
-    {
-      "id": 1479105237,
-      "fullName": "l0K1ngg/how-to-train-your-gpt-zh",
-      "description": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
-      "language": "Jupyter Notebook",
-      "stars": 436,
-      "createdAt": "2026-12-01T09:45:30Z",
-      "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
       "rank": 18
     },
     {
@@ -195,26 +195,26 @@
       "fullName": "huladabang/luci-theme-maofan",
       "description": "MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘",
       "language": "JavaScript",
-      "stars": 423,
+      "stars": 476,
       "createdAt": "2026-12-02T13:34:33Z",
       "url": "https://github.com/huladabang/luci-theme-maofan",
       "rank": 19
     },
     {
-      "id": 1482853152,
-      "fullName": "xikhar/pixelcore",
-      "description": "An Agent Skill for making pixel art games and animations",
-      "language": "JavaScript",
-      "stars": 408,
-      "createdAt": "2026-12-04T00:52:37Z",
-      "url": "https://github.com/xikhar/pixelcore",
+      "id": 1483727280,
+      "fullName": "viante-ai/free-face-recognition",
+      "description": "face recognition, face recognition sdk, face detection, face match, face attributes, open source face recognition",
+      "language": "Python",
+      "stars": 456,
+      "createdAt": "2026-12-04T16:13:10Z",
+      "url": "https://github.com/viante-ai/free-face-recognition",
       "rank": 20
     }
   ],
   "monthly": {
     "status": "collecting",
     "coveredFrom": "2026-12-04T12:33:15Z",
-    "asOf": "2026-12-06T00:59:59Z",
+    "asOf": "2026-12-06T10:38:31Z",
     "observedDays": 3,
     "sourceDays": {
       "monthly-github-search": 3

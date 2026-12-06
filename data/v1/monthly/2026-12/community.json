@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "community",
-  "generatedAt": "2026-12-06T00:59:59Z",
+  "generatedAt": "2026-12-06T10:38:31Z",
   "window": {
     "start": "2026-12-01T00:00:00Z",
     "end": "2027-01-01T00:00:00Z"
@@ -15,11 +15,35 @@
   },
   "items": [
     {
+      "id": 1453357079,
+      "fullName": "Aaryan1524/Visualize",
+      "description": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
+      "language": "TypeScript",
+      "stars": 921,
+      "createdAt": "2026-11-11T00:46:03Z",
+      "url": "https://github.com/Aaryan1524/Visualize",
+      "communitySourceCount": 1,
+      "mentionCount": 2,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50770010",
+          "title": "/visualize Turn a prompt into an interactive visual explainer"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50779997",
+          "title": "Visualize: Agent Skill that turns a one-line request into a step-through visual"
+        }
+      ],
+      "rank": 1
+    },
+    {
       "id": 1477088548,
       "fullName": "ActionRetro/nugget-linux",
       "description": "Mainline Linux on a stock 4 MB Macintosh Plus, from floppies: a shell, networking and a desktop",
       "language": "C",
-      "stars": 124,
+      "stars": 167,
       "createdAt": "2026-11-29T21:44:54Z",
       "url": "https://github.com/ActionRetro/nugget-linux",
       "communitySourceCount": 1,
@@ -36,14 +60,38 @@
           "title": "Linux 7.3 on a stock 4 MB Macintosh Plus"
         }
       ],
-      "rank": 1
+      "rank": 2
+    },
+    {
+      "id": 1427964461,
+      "fullName": "Dev-qvinfor/BloatTokenizer32K",
+      "description": "BloatTokenizer32k is a high-performance, 32K-vocabulary tokenizer for language models, built with C++/Rust and designed for efficient tokenization of natural language, code, and mathematics.",
+      "language": "C++",
+      "stars": 4,
+      "createdAt": "2026-10-21T06:22:35Z",
+      "url": "https://github.com/Dev-qvinfor/BloatTokenizer32K",
+      "communitySourceCount": 1,
+      "mentionCount": 2,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50771146",
+          "title": "A 32k-vocab tokenizer that matches GPT-4’s 100k compression"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50781691",
+          "title": "• Matching GPT-4's 100k tokenizer compression with a 32k vocabulary"
+        }
+      ],
+      "rank": 3
     },
     {
       "id": 1480450111,
       "fullName": "mxhm11cr/WSM",
       "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
       "language": "C++",
-      "stars": 3741,
+      "stars": 3971,
       "createdAt": "2026-12-02T08:36:55Z",
       "url": "https://github.com/mxhm11cr/WSM",
       "communitySourceCount": 1,
@@ -60,14 +108,14 @@
           "title": "Windows Subsystem for macOS"
         }
       ],
-      "rank": 2
+      "rank": 4
     },
     {
       "id": 190788736,
       "fullName": "2DGD-F0TH/2DGD_F0TH",
       "description": "[CC BY-NC-SA] A compendium of the community knowledge on game design and development",
       "language": "Rust",
-      "stars": 570,
+      "stars": 576,
       "createdAt": "2019-06-07T18:10:51Z",
       "url": "https://github.com/2DGD-F0TH/2DGD_F0TH",
       "communitySourceCount": 1,
@@ -79,26 +127,7 @@
           "title": "Anthropic 员工怎么看待 AI"
         }
       ],
-      "rank": 3
-    },
-    {
-      "id": 1453357079,
-      "fullName": "Aaryan1524/Visualize",
-      "description": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
-      "language": "TypeScript",
-      "stars": 691,
-      "createdAt": "2026-11-11T00:46:03Z",
-      "url": "https://github.com/Aaryan1524/Visualize",
-      "communitySourceCount": 1,
-      "mentionCount": 1,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50770010",
-          "title": "/visualize Turn a prompt into an interactive visual explainer"
-        }
-      ],
-      "rank": 4
+      "rank": 5
     },
     {
       "id": 1421786736,
@@ -117,7 +146,7 @@
           "title": "Show HN: Weft – A Harness for Creating"
         }
       ],
-      "rank": 5
+      "rank": 6
     },
     {
       "id": 1001969741,
@@ -136,7 +165,26 @@
           "title": "QNET Blockchain: An open-source post-quantum Layer 1 project"
         }
       ],
-      "rank": 6
+      "rank": 7
+    },
+    {
+      "id": 1485432939,
+      "fullName": "aivideosuz46-creator/telepulse",
+      "description": "Zero-dependency anti-flood rate limiter and generation-guarded scoped async timer toolkit for Python Telegram bots.",
+      "language": "Python",
+      "stars": 0,
+      "createdAt": "2026-12-06T05:43:36Z",
+      "url": "https://github.com/aivideosuz46-creator/telepulse",
+      "communitySourceCount": 1,
+      "mentionCount": 1,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50782359",
+          "title": "TelePulse"
+        }
+      ],
+      "rank": 8
     },
     {
       "id": 1238352328,
@@ -155,7 +203,7 @@
           "title": "Show HN: I've built contextzip, a tool to package codebase for a free AI chat"
         }
       ],
-      "rank": 7
+      "rank": 9
     },
     {
       "id": 1481195958,
@@ -174,7 +222,7 @@
           "title": "Show HN: Lord of the Maps"
         }
       ],
-      "rank": 8
+      "rank": 10
     },
     {
       "id": 1484229105,
@@ -193,14 +241,33 @@
           "title": "Enable 10Gbp/s on ezcap401 GameDock Extreme Pro capture card on macOS"
         }
       ],
-      "rank": 9
+      "rank": 11
+    },
+    {
+      "id": 1483502980,
+      "fullName": "Ali120B/latch-browser",
+      "description": "A private Android browser with an Arc-inspired layout, Firefox GeckoView, built-in ad blocking, Firefox Sync, AI tools, and installable web apps.",
+      "language": "JavaScript",
+      "stars": 3,
+      "createdAt": "2026-12-04T12:54:20Z",
+      "url": "https://github.com/Ali120B/latch-browser",
+      "communitySourceCount": 1,
+      "mentionCount": 1,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50782379",
+          "title": "Latch Browser(Android)"
+        }
+      ],
+      "rank": 12
     },
     {
       "id": 1482036568,
       "fullName": "allenjoseph05/pithio",
       "description": "Local context compression for AI coding agents: fewer tokens, same answers. Works with Claude Code, Codex, Cursor, Copilot CLI, Gemini CLI and MCP.",
       "language": "Rust",
-      "stars": 6,
+      "stars": 12,
       "createdAt": "2026-12-03T11:20:53Z",
       "url": "https://github.com/allenjoseph05/pithio",
       "communitySourceCount": 1,
@@ -212,7 +279,7 @@
           "title": "Show HN: Fewer AI tokens. Better context. No silent information loss"
         }
       ],
-      "rank": 10
+      "rank": 13
     },
     {
       "id": 1305424740,
@@ -231,7 +298,7 @@
           "title": "Show HN: Pi-tva-toolbox Session-tree tools for the Pi coding agent"
         }
       ],
-      "rank": 11
+      "rank": 14
     },
     {
       "id": 1484334281,
@@ -250,7 +317,7 @@
           "title": "Show HN: Pulse – Give your AI harnesses subscription usage context"
         }
       ],
-      "rank": 12
+      "rank": 15
     },
     {
       "id": 1477002469,
@@ -269,7 +336,7 @@
           "title": "I'm building an everything app for Windows"
         }
       ],
-      "rank": 13
+      "rank": 16
     },
     {
       "id": 1476464139,
@@ -288,7 +355,7 @@
           "title": "Flint: Faster Rust Builds than cargo with LLVM free back end"
         }
       ],
-      "rank": 14
+      "rank": 17
     },
     {
       "id": 1423540870,
@@ -307,14 +374,14 @@
           "title": "Show HN: SDF World – Exploring and editing a soft 3D world in Rust and WebGPU"
         }
       ],
-      "rank": 15
+      "rank": 18
     },
     {
       "id": 263967166,
       "fullName": "aws/aws-lc",
       "description": "AWS-LC is a general-purpose cryptographic library maintained by the AWS Cryptography team for AWS and their customers. It іs based on code from the Google BoringSSL project and the OpenSSL project.",
       "language": "Assembly",
-      "stars": 885,
+      "stars": 888,
       "createdAt": "2020-05-14T16:25:57Z",
       "url": "https://github.com/aws/aws-lc",
       "communitySourceCount": 1,
@@ -326,80 +393,23 @@
           "title": "AWS-LC is a general-purpose cryptographic library"
         }
       ],
-      "rank": 16
-    },
-    {
-      "id": 1458416794,
-      "fullName": "bgweber/AdtechBook",
-      "description": "Free, open-source book on ML for mobile ad bidding, with a simulated ad market, a Go DSP bidder, and Python training code.",
-      "language": "Python",
-      "stars": 19,
-      "createdAt": "2026-11-15T03:45:48Z",
-      "url": "https://github.com/bgweber/AdtechBook",
-      "communitySourceCount": 1,
-      "mentionCount": 1,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50778476",
-          "title": "Open-source ML book with simulated ecosystem for AdTech"
-        }
-      ],
-      "rank": 17
-    },
-    {
-      "id": 1462437773,
-      "fullName": "bluelikeness/roundtable-agent",
-      "description": "Seat the AI assistant apps on your phone (Pickle, Muse, Vooy, Cue) at one round table and let Claude Code chair the meeting. Self-hosted multi-agent orchestration over MCP + an Android accessibility worker.",
-      "language": "Python",
-      "stars": 2,
-      "createdAt": "2026-11-18T07:01:25Z",
-      "url": "https://github.com/bluelikeness/roundtable-agent",
-      "communitySourceCount": 1,
-      "mentionCount": 1,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50772204",
-          "title": "Show HN: Roundtable-agent – Claude Code chairs the AI apps on my Android phone"
-        }
-      ],
-      "rank": 18
-    },
-    {
-      "id": 1163854175,
-      "fullName": "bobjansen/Ibex",
-      "description": "Ibex: Fast data frame manipulation",
-      "language": "C++",
-      "stars": 7,
-      "createdAt": "2026-02-22T08:56:32Z",
-      "url": "https://github.com/bobjansen/Ibex",
-      "communitySourceCount": 1,
-      "mentionCount": 1,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50776426",
-          "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL"
-        }
-      ],
       "rank": 19
     },
     {
-      "id": 1482390096,
-      "fullName": "chativy/raf",
-      "description": null,
-      "language": "Go",
-      "stars": 1,
-      "createdAt": "2026-12-03T16:22:28Z",
-      "url": "https://github.com/chativy/raf",
+      "id": 1438628497,
+      "fullName": "azeynel/infinite-monkey-racket",
+      "description": "Exploring the Infinite Monkey Theorem with Racket and Shakespeare's Hamlet",
+      "language": "Racket",
+      "stars": 0,
+      "createdAt": "2026-10-29T15:45:48Z",
+      "url": "https://github.com/azeynel/infinite-monkey-racket",
       "communitySourceCount": 1,
       "mentionCount": 1,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50774128",
-          "title": "Reactive Agent Filesystem over pi-durable"
+          "url": "https://news.ycombinator.com/item?id=50781582",
+          "title": "Ask HN: Where can I run a Racket program that generates 1T random characters?"
         }
       ],
       "rank": 20
@@ -408,7 +418,7 @@
   "monthly": {
     "status": "collecting",
     "coveredFrom": "2026-12-06T00:59:38Z",
-    "asOf": "2026-12-06T00:59:57Z",
+    "asOf": "2026-12-06T10:38:30Z",
     "observedDays": 1,
     "sourceDays": {
       "hacker-news": 1,

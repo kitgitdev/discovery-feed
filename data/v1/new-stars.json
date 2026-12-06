@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "new-stars",
-  "generatedAt": "2026-12-06T00:59:38Z",
+  "generatedAt": "2026-12-06T10:38:16Z",
   "window": {
-    "start": "2026-11-29T00:59:38Z",
-    "end": "2026-12-06T00:59:38Z"
+    "start": "2026-11-29T10:38:16Z",
+    "end": "2026-12-06T10:38:16Z"
   },
   "sources": {
     "github-search": "ok"
@@ -17,7 +17,7 @@
       "url": "https://github.com/wrong-nebula/forma",
       "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "language": "Rust",
-      "stars": 9792,
+      "stars": 10559,
       "createdAt": "2026-12-02T18:09:07Z",
       "streakDays": 3
     },
@@ -28,7 +28,7 @@
       "url": "https://github.com/mxhm11cr/WSM",
       "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
       "language": "C++",
-      "stars": 3741,
+      "stars": 3971,
       "createdAt": "2026-12-02T08:36:55Z",
       "streakDays": 3
     },
@@ -39,7 +39,7 @@
       "url": "https://github.com/gamingwithhomie/larp",
       "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
       "language": "HLSL",
-      "stars": 2052,
+      "stars": 3572,
       "createdAt": "2026-12-05T11:09:19Z",
       "streakDays": 1,
       "rankChange": "new"
@@ -51,7 +51,7 @@
       "url": "https://github.com/openai/mcpfs",
       "description": "MCP Filesystem Tools",
       "language": "Rust",
-      "stars": 1667,
+      "stars": 2143,
       "createdAt": "2026-12-01T22:52:12Z",
       "streakDays": 1,
       "rankChange": "new"
@@ -63,46 +63,46 @@
       "url": "https://github.com/luka0x12/Lyra",
       "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
       "language": "Python",
-      "stars": 1641,
+      "stars": 1670,
       "createdAt": "2026-12-02T20:52:39Z",
       "streakDays": 3,
       "rankChange": -2
     },
     {
       "rank": 6,
+      "id": 1483645702,
+      "fullName": "rinbayconra1977/mit-institute-free-ai-api",
+      "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+      "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+      "language": null,
+      "stars": 1297,
+      "createdAt": "2026-12-04T15:01:52Z",
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 7,
+      "id": 1483664307,
+      "fullName": "okimesem1983/blender-ai-mcp-addon",
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+      "language": null,
+      "stars": 1278,
+      "createdAt": "2026-12-04T15:18:15Z",
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 8,
       "id": 1479234983,
       "fullName": "paipiange/uncensored-nsfw-ai-zh",
       "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
       "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
       "language": "HTML",
-      "stars": 1260,
+      "stars": 1276,
       "createdAt": "2026-12-01T11:45:03Z",
       "streakDays": 3,
-      "rankChange": -2
-    },
-    {
-      "rank": 7,
-      "id": 1477246405,
-      "fullName": "EchoStretch/kstuff-ng",
-      "url": "https://github.com/EchoStretch/kstuff-ng",
-      "description": null,
-      "language": "C",
-      "stars": 1167,
-      "createdAt": "2026-11-30T01:52:39Z",
-      "streakDays": 3,
-      "rankChange": -1
-    },
-    {
-      "rank": 8,
-      "id": 1478103803,
-      "fullName": "Wangdev0/ebti",
-      "url": "https://github.com/Wangdev0/ebti",
-      "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
-      "language": "TypeScript",
-      "stars": 1162,
-      "createdAt": "2026-11-30T16:12:36Z",
-      "streakDays": 3,
-      "rankChange": -3
+      "rankChange": -4
     },
     {
       "rank": 9,
@@ -111,58 +111,58 @@
       "url": "https://github.com/Futureppo/fuck_baidunetdisk",
       "description": "去你妈的限速，百度网盘不限速下载！",
       "language": "Go",
-      "stars": 1136,
+      "stars": 1224,
       "createdAt": "2026-11-30T11:52:19Z",
       "streakDays": 3,
       "rankChange": -2
     },
     {
       "rank": 10,
+      "id": 1477246405,
+      "fullName": "EchoStretch/kstuff-ng",
+      "url": "https://github.com/EchoStretch/kstuff-ng",
+      "description": null,
+      "language": "C",
+      "stars": 1195,
+      "createdAt": "2026-11-30T01:52:39Z",
+      "streakDays": 3,
+      "rankChange": -4
+    },
+    {
+      "rank": 11,
+      "id": 1478103803,
+      "fullName": "Wangdev0/ebti",
+      "url": "https://github.com/Wangdev0/ebti",
+      "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+      "language": "TypeScript",
+      "stars": 1162,
+      "createdAt": "2026-11-30T16:12:36Z",
+      "streakDays": 3,
+      "rankChange": -6
+    },
+    {
+      "rank": 12,
       "id": 1479797392,
       "fullName": "seeARMS/keystone",
       "url": "https://github.com/seeARMS/keystone",
       "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
       "language": "Python",
-      "stars": 1087,
+      "stars": 1126,
       "createdAt": "2026-12-01T19:40:17Z",
       "streakDays": 2,
-      "rankChange": 1
+      "rankChange": -1
     },
     {
-      "rank": 11,
+      "rank": 13,
       "id": 1481773725,
       "fullName": "MiniMax-AI/MiniMax-M4",
       "url": "https://github.com/MiniMax-AI/MiniMax-M4",
       "description": null,
       "language": null,
-      "stars": 1024,
+      "stars": 1065,
       "createdAt": "2026-12-03T07:05:26Z",
       "streakDays": 3,
-      "rankChange": -3
-    },
-    {
-      "rank": 12,
-      "id": 1483645702,
-      "fullName": "rinbayconra1977/mit-institute-free-ai-api",
-      "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
-      "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
-      "language": null,
-      "stars": 1009,
-      "createdAt": "2026-12-04T15:01:52Z",
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 13,
-      "id": 1483664307,
-      "fullName": "okimesem1983/blender-ai-mcp-addon",
-      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-      "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
-      "language": null,
-      "stars": 991,
-      "createdAt": "2026-12-04T15:18:15Z",
-      "streakDays": 1,
-      "rankChange": "new"
+      "rankChange": -5
     },
     {
       "rank": 14,
@@ -171,61 +171,73 @@
       "url": "https://github.com/wespreadjam/openaeo",
       "description": null,
       "language": "Python",
-      "stars": 948,
+      "stars": 958,
       "createdAt": "2026-11-29T19:24:32Z",
       "streakDays": 3,
       "rankChange": -5
     },
     {
       "rank": 15,
-      "id": 1477542128,
-      "fullName": "antfu/img-auto-parallax",
-      "url": "https://github.com/antfu/img-auto-parallax",
-      "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
-      "language": "TypeScript",
-      "stars": 914,
-      "createdAt": "2026-11-30T07:59:14Z",
-      "streakDays": 3,
-      "rankChange": -5
-    },
-    {
-      "rank": 16,
       "id": 1478572029,
       "fullName": "NebuSec/ArtexPot",
       "url": "https://github.com/NebuSec/ArtexPot",
       "description": "Honeypots that hack the hacking agent back",
       "language": "Python",
-      "stars": 891,
+      "stars": 937,
       "createdAt": "2026-11-30T23:33:35Z",
       "streakDays": 3,
-      "rankChange": -3
+      "rankChange": -2
+    },
+    {
+      "rank": 16,
+      "id": 1477542128,
+      "fullName": "antfu/img-auto-parallax",
+      "url": "https://github.com/antfu/img-auto-parallax",
+      "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+      "language": "TypeScript",
+      "stars": 919,
+      "createdAt": "2026-11-30T07:59:14Z",
+      "streakDays": 3,
+      "rankChange": -6
     },
     {
       "rank": 17,
-      "id": 1477388943,
-      "fullName": "finiteloop/truss",
-      "url": "https://github.com/finiteloop/truss",
-      "description": "Truss is a programming language designed for agent-written software",
-      "language": "Rust",
-      "stars": 844,
-      "createdAt": "2026-11-30T05:06:40Z",
-      "streakDays": 3,
-      "rankChange": -5
-    },
-    {
-      "rank": 18,
       "id": 1482299968,
       "fullName": "RX-003/g1-multiline-research",
       "url": "https://github.com/RX-003/g1-multiline-research",
       "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
       "language": "Python",
-      "stars": 844,
+      "stars": 899,
       "createdAt": "2026-12-03T15:07:52Z",
       "streakDays": 2,
-      "rankChange": -4
+      "rankChange": -3
+    },
+    {
+      "rank": 18,
+      "id": 1477388943,
+      "fullName": "finiteloop/truss",
+      "url": "https://github.com/finiteloop/truss",
+      "description": "Truss is a programming language designed for agent-written software",
+      "language": "Rust",
+      "stars": 852,
+      "createdAt": "2026-11-30T05:06:40Z",
+      "streakDays": 3,
+      "rankChange": -6
     },
     {
       "rank": 19,
+      "id": 1477558518,
+      "fullName": "ibelick/skills",
+      "url": "https://github.com/ibelick/skills",
+      "description": "Making things with agents.",
+      "language": "Markdown",
+      "stars": 784,
+      "createdAt": "2026-11-30T08:15:42Z",
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 20,
       "id": 1482049523,
       "fullName": "sarvarbekabdupattoyev/dictator-win",
       "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
@@ -234,19 +246,7 @@
       "stars": 759,
       "createdAt": "2026-12-03T11:33:09Z",
       "streakDays": 2,
-      "rankChange": -4
-    },
-    {
-      "rank": 20,
-      "id": 1483635613,
-      "fullName": "GTA-Vl-Port-PC/.github",
-      "url": "https://github.com/GTA-Vl-Port-PC/.github",
-      "description": "Grand Theft Auto VI takes players into the fictional state of Leonida, featuring the iconic Vice City alongside diverse environments, detailed streets, and an expansive criminal underworld.",
-      "language": null,
-      "stars": 713,
-      "createdAt": "2026-12-04T14:53:13Z",
-      "streakDays": 1,
-      "rankChange": "new"
+      "rankChange": -5
     }
   ]
 }
