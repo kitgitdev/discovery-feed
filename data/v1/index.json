@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "boards": {
+    "new-stars": {
+      "days": [
+        "2026-12-04",
+        "2026-12-05"
+      ],
+      "months": []
+    },
+    "community": {
+      "days": [
+        "2026-12-04",
+        "2026-12-05"
+      ],
+      "months": []
+    }
+  }
+}

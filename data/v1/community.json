@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "community",
-  "generatedAt": "2026-12-04T11:33:32Z",
+  "generatedAt": "2026-12-05T10:57:02Z",
   "window": {
-    "start": "2026-11-27T11:33:32Z",
-    "end": "2026-12-04T11:33:32Z"
+    "start": "2026-11-28T10:57:02Z",
+    "end": "2026-12-05T10:57:02Z"
   },
   "sources": {
     "github-search": "ok",
@@ -17,40 +17,16 @@
   "items": [
     {
       "rank": 1,
-      "id": 1481116531,
-      "fullName": "wrong-nebula/forma",
-      "url": "https://github.com/wrong-nebula/forma",
-      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "language": "Rust",
-      "stars": 6550,
-      "createdAt": "2026-12-02T18:09:07Z",
-      "communitySourceCount": 1,
-      "starsGained7d": {
-        "value": 6391,
-        "estimated": false,
-        "source": "oss-radar",
-        "url": "https://ossradar.net/repo/wrong-nebula/forma"
-      },
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50758319",
-          "title": "1.2 MB pure-Rust rewrite of headless Blender built for AI agents"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "id": 1459971684,
       "fullName": "erkamyaman/rust-anything",
       "url": "https://github.com/erkamyaman/rust-anything",
       "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
       "language": "Rust",
-      "stars": 13635,
+      "stars": 14190,
       "createdAt": "2026-11-16T12:10:36Z",
       "communitySourceCount": 1,
       "starsGained7d": {
-        "value": 2876,
+        "value": 2941,
         "estimated": false,
         "source": "oss-radar",
         "url": "https://ossradar.net/repo/erkamyaman/rust-anything"
@@ -58,23 +34,71 @@
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50757061",
-          "title": "Rust Anything: Migrate your app to Rust and check it still behaves the same"
+          "url": "https://news.ycombinator.com/item?id=50767806",
+          "title": "Port your codebase to Rust with AI coding agents"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "id": 1185389803,
+      "fullName": "ai-job-search-dev/ai-job-search",
+      "url": "https://github.com/ai-job-search-dev/ai-job-search",
+      "description": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.",
+      "language": "Python",
+      "stars": 74623,
+      "createdAt": "2026-03-18T14:33:04Z",
+      "communitySourceCount": 1,
+      "starsGained7d": {
+        "value": 745,
+        "estimated": false,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/ai-job-search-dev/ai-job-search"
+      },
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50768084",
+          "title": "Show HN: Job Hunt"
         }
       ]
     },
     {
       "rank": 3,
+      "id": 1483184272,
+      "fullName": "DimitriFourny/vibeOS",
+      "url": "https://github.com/DimitriFourny/vibeOS",
+      "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+      "language": "Rust",
+      "stars": 433,
+      "createdAt": "2026-12-04T07:40:42Z",
+      "communitySourceCount": 1,
+      "starsGained7d": {
+        "value": 336,
+        "estimated": false,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/DimitriFourny/vibeOS"
+      },
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50762327",
+          "title": "Complete OS+Desktop in Rust with just 800kb kernel written by LLMs"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "id": 1461163610,
       "fullName": "microsoft/FreeHand",
       "url": "https://github.com/microsoft/FreeHand",
       "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
       "language": "Python",
-      "stars": 1446,
+      "stars": 1965,
       "createdAt": "2026-11-17T09:07:41Z",
       "communitySourceCount": 1,
       "starsGained7d": {
-        "value": 1427,
+        "value": 1748,
         "estimated": true,
         "source": "oss-radar",
         "url": "https://ossradar.net/repo/microsoft/FreeHand"
@@ -82,156 +106,170 @@
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50749520",
-          "title": "FreeHand, an agent harness that leaves the decisions to the model"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "id": 1428752627,
-      "fullName": "xbox/cli",
-      "url": "https://github.com/xbox/cli",
-      "description": "Build, release, and operate XBOX games from your terminal, scripts, and AI agents.",
-      "language": "C#",
-      "stars": 508,
-      "createdAt": "2026-10-21T18:05:35Z",
-      "communitySourceCount": 1,
-      "starsGained7d": {
-        "value": 504,
-        "estimated": true,
-        "source": "oss-radar",
-        "url": "https://ossradar.net/repo/xbox/cli"
-      },
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50751738",
-          "title": "Xbox CLI"
+          "url": "https://news.ycombinator.com/item?id=50763150",
+          "title": "Freehand: A hands-off harness from MS"
         }
       ]
     },
     {
       "rank": 5,
-      "id": 1458832380,
-      "fullName": "cullenwebber/wprs",
-      "url": "https://github.com/cullenwebber/wprs",
-      "description": "WPRS: a standalone native Rust CMS compiled into a single binary. No PHP.",
+      "id": 1451867290,
+      "fullName": "weavon/weavon",
+      "url": "https://github.com/weavon/weavon",
+      "description": "Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly.",
       "language": "Rust",
-      "stars": 391,
-      "createdAt": "2026-11-15T13:31:16Z",
+      "stars": 453,
+      "createdAt": "2026-11-09T20:51:25Z",
       "communitySourceCount": 1,
-      "starsGained7d": null,
+      "starsGained7d": {
+        "value": 280,
+        "estimated": true,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/weavon/weavon"
+      },
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50755562",
-          "title": "WordPress Rust"
-        },
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50749434",
-          "title": "WordPress Rust"
+          "url": "https://news.ycombinator.com/item?id=50762625",
+          "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX"
         }
       ]
     },
     {
       "rank": 6,
-      "id": 1477088548,
-      "fullName": "ActionRetro/nugget-linux",
-      "url": "https://github.com/ActionRetro/nugget-linux",
-      "description": "Mainline Linux on a stock 4 MB Macintosh Plus, from floppies: a shell, networking and a desktop",
-      "language": "C",
-      "stars": 109,
-      "createdAt": "2026-11-29T21:44:54Z",
+      "id": 1453357079,
+      "fullName": "Aaryan1524/Visualize",
+      "url": "https://github.com/Aaryan1524/Visualize",
+      "description": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
+      "language": "TypeScript",
+      "stars": 433,
+      "createdAt": "2026-11-11T00:46:03Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50757006",
-          "title": "Nugget: Mainline Linux on a stock Mac Plus with shell, networking and a desktop"
+          "url": "https://news.ycombinator.com/item?id=50770010",
+          "title": "/visualize Turn a prompt into an interactive visual explainer"
         }
       ]
     },
     {
       "rank": 7,
-      "id": 1317372382,
-      "fullName": "ADevBelgie/zmb-audit",
-      "url": "https://github.com/ADevBelgie/zmb-audit",
-      "description": null,
-      "language": "Python",
-      "stars": 2,
-      "createdAt": "2026-07-30T14:42:39Z",
+      "id": 1458151651,
+      "fullName": "aburkard/youtube-thumbnails",
+      "url": "https://github.com/aburkard/youtube-thumbnails",
+      "description": "A browser extension that replaces YouTube thumbnails with frames from the videos.",
+      "language": "JavaScript",
+      "stars": 1,
+      "createdAt": "2026-11-14T20:34:21Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50752974",
-          "title": "Show HN: Zmb-audit – Zero-dep Python AST auditor for AI-generated dead code"
+          "url": "https://news.ycombinator.com/item?id=50765457",
+          "title": "Show HN: YouTube Neutral Thumbnails"
         }
       ]
     },
     {
       "rank": 8,
-      "id": 1458583516,
-      "fullName": "AdityaJandu/rpc-dart",
-      "url": "https://github.com/AdityaJandu/rpc-dart",
+      "id": 1483314427,
+      "fullName": "acechain-io/ace-pqc-toolkit",
+      "url": "https://github.com/acechain-io/ace-pqc-toolkit",
       "description": null,
-      "language": "TypeScript",
-      "stars": 2,
-      "createdAt": "2026-11-15T08:12:22Z",
+      "language": "Rust",
+      "stars": 0,
+      "createdAt": "2026-12-04T09:51:44Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50758957",
-          "title": "Show HN: Flutter with Node.js with type-safe interface"
+          "url": "https://news.ycombinator.com/item?id=50764140",
+          "title": "Show HN: Ace PQC Toolkit – A 30-min Migration Tool for Chrome's P-256 cutoff"
         }
       ]
     },
     {
       "rank": 9,
-      "id": 1466885413,
-      "fullName": "allenai/olmicro",
-      "url": "https://github.com/allenai/olmicro",
-      "description": null,
-      "language": "Python",
-      "stars": 285,
-      "createdAt": "2026-11-21T19:28:13Z",
+      "id": 1421786736,
+      "fullName": "aimhuge/weft",
+      "url": "https://github.com/aimhuge/weft",
+      "description": "The ultimate tool for AI Creators",
+      "language": "TypeScript",
+      "stars": 2,
+      "createdAt": "2026-10-16T07:08:46Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50754332",
-          "title": "Olmicro"
+          "url": "https://news.ycombinator.com/item?id=50770406",
+          "title": "Show HN: Weft – A Harness for Creating"
         }
       ]
     },
     {
       "rank": 10,
-      "id": 33817841,
-      "fullName": "anael-seghezzi/Maratis-Tiny-C-library",
-      "url": "https://github.com/anael-seghezzi/Maratis-Tiny-C-library",
-      "description": "tiny math and image processing in C",
-      "language": "C",
-      "stars": 218,
-      "createdAt": "2015-04-12T13:27:03Z",
+      "id": 1238352328,
+      "fullName": "akadeepesh/contextzip",
+      "url": "https://github.com/akadeepesh/contextzip",
+      "description": "Use free ChatGPT, Claude or Gemini on your whole codebase. Send the right files as a ZIP, get the changes written back. No paid plan, no agent, no API key.",
+      "language": "Python",
+      "stars": 32,
+      "createdAt": "2026-05-14T03:34:35Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50750231",
-          "title": "Roberts quasirandom sequences in fixed point"
+          "url": "https://news.ycombinator.com/item?id=50771415",
+          "title": "Show HN: I've built contextzip, a tool to package codebase for a free AI chat"
         }
       ]
     },
     {
       "rank": 11,
+      "id": 1481195958,
+      "fullName": "alanvillalobos/lord-of-the-maps",
+      "url": "https://github.com/alanvillalobos/lord-of-the-maps",
+      "description": null,
+      "language": "TypeScript",
+      "stars": 2,
+      "createdAt": "2026-12-02T19:22:15Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50770324",
+          "title": "Show HN: Lord of the Maps"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "id": 1484229105,
+      "fullName": "alex0com/ezcap401-mac",
+      "url": "https://github.com/alex0com/ezcap401-mac",
+      "description": "Get the ezcap401 (GameDock Extreme Pro) USB capture card to connect at 10 Gb/s on a Mac",
+      "language": "C",
+      "stars": 1,
+      "createdAt": "2026-12-05T02:40:52Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50770639",
+          "title": "Enable 10Gbp/s on ezcap401 GameDock Extreme Pro capture card on macOS"
+        }
+      ]
+    },
+    {
+      "rank": 13,
       "id": 1221369134,
       "fullName": "aniket-ray/ccbuild",
       "url": "https://github.com/aniket-ray/ccbuild",
@@ -244,179 +282,141 @@
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50752628",
+          "url": "https://news.ycombinator.com/item?id=50763727",
           "title": "Show HN: [ccbuild] A C++ build system where your build scripts are C++"
         }
       ]
     },
     {
-      "rank": 12,
-      "id": 1165650268,
-      "fullName": "atifcodesalot/hazelnut-gb-emu",
-      "url": "https://github.com/atifcodesalot/hazelnut-gb-emu",
-      "description": "Gameboy \\ Gameboy Color emulator written in python and pygame.",
-      "language": "Python",
-      "stars": 10,
-      "createdAt": "2026-02-24T11:52:05Z",
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50748072",
-          "title": "Show HN: A Python written GameBoy Color emulator survives its 8 MHz clock"
-        }
-      ]
-    },
-    {
-      "rank": 13,
-      "id": 1470510338,
-      "fullName": "badedokun/readback",
-      "url": "https://github.com/badedokun/readback",
-      "description": "Hear Claude Code: spoken turn summaries, attention alerts and voice approval of permission prompts. Local by default. Claude Code plugin.",
-      "language": "JavaScript",
-      "stars": 2,
-      "createdAt": "2026-11-24T17:15:11Z",
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50754759",
-          "title": "Show HN: Readback – hear Claude Code and approve its prompts by voice"
-        }
-      ]
-    },
-    {
       "rank": 14,
-      "id": 1266779681,
-      "fullName": "Blacksheep909/Domino-ESP32-Quadruped",
-      "url": "https://github.com/Blacksheep909/Domino-ESP32-Quadruped",
-      "description": "Domino, a carbon-frame ESP32 quadruped robot with CRSF radio control, CAD/electronics notes, and Isaac Sim exploration",
-      "language": "JavaScript",
-      "stars": 28,
-      "createdAt": "2026-06-12T00:17:13Z",
+      "id": 1477750033,
+      "fullName": "arsentev-ai/arsguard",
+      "url": "https://github.com/arsentev-ai/arsguard",
+      "description": "ArsGuard by Evgenii Arsentev: open-source neural network that detects prompt injections in English, Spanish and Russian text before an AI agent reads it. pip install, CLI, MIT.",
+      "language": "Python",
+      "stars": 3,
+      "createdAt": "2026-11-30T11:17:09Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50756403",
-          "title": "Domino: A robot dog I designed and built from scratch"
+          "url": "https://news.ycombinator.com/item?id=50767881",
+          "title": "Show HN: ArsGuard – open-source prompt-injection detector for AI agents"
         }
       ]
     },
     {
       "rank": 15,
-      "id": 1449048668,
-      "fullName": "brysonjl/remy",
-      "url": "https://github.com/brysonjl/remy",
-      "description": "Native macOS dictation with local speech recognition and optional transcript cleanup",
-      "language": "Swift",
-      "stars": 2,
-      "createdAt": "2026-11-07T05:12:22Z",
+      "id": 1449394872,
+      "fullName": "arwidcool/BetterSPICE",
+      "url": "https://github.com/arwidcool/BetterSPICE",
+      "description": "Free, open-source circuit simulator that runs while you draw. Wires show their voltage live, and full SPICE analyses match ngspice. Windows, macOS, Linux and the browser. KiCad, EasyEDA and LTspice import, MCP server for AI agents.",
+      "language": "Rust",
+      "stars": 252,
+      "createdAt": "2026-11-07T13:44:00Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50752634",
-          "title": "Remy – Fast, Free, Local Dictation with Cleanup"
+          "url": "https://news.ycombinator.com/item?id=50764103",
+          "title": "BetterSPICE: An open-source circuit simulator that runs microcontroller code"
         }
       ]
     },
     {
       "rank": 16,
-      "id": 1334685429,
-      "fullName": "c4milo/chapulin",
-      "url": "https://github.com/c4milo/chapulin",
-      "description": "TLS 1.3 client and server in C11 for devices with a few kB of RAM: no heap, libc only, Apache-2.0. It also runs as QUIC's TLS layer, offers the X25519MLKEM768 post-quantum hybrid, and has a Zig API. Most sources carry a CBMC memory-safety proof, and CI compares the crypto with a Lean spec on every push to main.",
-      "language": "C",
-      "stars": 3,
-      "createdAt": "2026-08-15T00:45:48Z",
+      "id": 1305424740,
+      "fullName": "asakin/pi-tva-toolbox",
+      "url": "https://github.com/asakin/pi-tva-toolbox",
+      "description": "Session-tree tools for pi, the terminal coding agent",
+      "language": "TypeScript",
+      "stars": 0,
+      "createdAt": "2026-07-19T04:45:42Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50748686",
-          "title": "chapulin: TLS 1.3 client and server in C11"
+          "url": "https://news.ycombinator.com/item?id=50768780",
+          "title": "Show HN: Pi-tva-toolbox Session-tree tools for the Pi coding agent"
         }
       ]
     },
     {
       "rank": 17,
-      "id": 1476800740,
-      "fullName": "Capybara-Consulting/say-my-name",
-      "url": "https://github.com/Capybara-Consulting/say-my-name",
-      "description": "Say it — the command appears at your prompt. Voice/typed natural language to one shell command, fully local.",
-      "language": "Python",
-      "stars": 2,
-      "createdAt": "2026-11-29T16:01:24Z",
+      "id": 1484334281,
+      "fullName": "ashwnn/pulse",
+      "url": "https://github.com/ashwnn/pulse",
+      "description": "Check your coding subscription quotas from the terminal. Pulse shows usage, reset times, observed burn rates, and estimated runway for Claude, Codex, and OpenCode Go.",
+      "language": "Rust",
+      "stars": 0,
+      "createdAt": "2026-12-05T05:27:34Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50752498",
-          "title": "Show HN: Say My Name – talk to your terminal, you still press Enter"
+          "url": "https://news.ycombinator.com/item?id=50770648",
+          "title": "Show HN: Pulse – Give your AI harnesses subscription usage context"
         }
       ]
     },
     {
       "rank": 18,
-      "id": 1482455523,
-      "fullName": "chi-feng/square-detection-lean",
-      "url": "https://github.com/chi-feng/square-detection-lean",
-      "description": "Lean 4 proofs of two counting identities that reduce square counting in a 0-1 matrix to 4-hyperclique counting",
-      "language": "Lean",
+      "id": 1423540870,
+      "fullName": "ath92/sdf-world",
+      "url": "https://github.com/ath92/sdf-world",
+      "description": "Fast SDF/CSG renderer: portable core, teacher harness, and brickmap plan",
+      "language": "Rust",
       "stars": 0,
-      "createdAt": "2026-12-03T17:19:20Z",
+      "createdAt": "2026-10-17T16:47:33Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50749985",
-          "title": "Advent of Code 2026 day 3 as a 4-hyperclique counting problem [pdf]"
+          "url": "https://news.ycombinator.com/item?id=50771191",
+          "title": "Show HN: SDF World – Exploring and editing a soft 3D world in Rust and WebGPU"
         }
       ]
     },
     {
       "rank": 19,
-      "id": 1458150921,
-      "fullName": "chowderai/chowder",
-      "url": "https://github.com/chowderai/chowder",
-      "description": "Chowder™ is an AI-native SQL engine for multimodal data analytics",
-      "language": "Rust",
-      "stars": 18,
-      "createdAt": "2026-11-14T20:33:20Z",
+      "id": 1462437773,
+      "fullName": "bluelikeness/roundtable-agent",
+      "url": "https://github.com/bluelikeness/roundtable-agent",
+      "description": "Seat the AI assistant apps on your phone (Pickle, Muse, Vooy, Cue) at one round table and let Claude Code chair the meeting. Self-hosted multi-agent orchestration over MCP + an Android accessibility worker.",
+      "language": "Python",
+      "stars": 1,
+      "createdAt": "2026-11-18T07:01:25Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50749322",
-          "title": "Show HN: Chowder: an open-source AI-native SQL engine for multimodal data"
+          "url": "https://news.ycombinator.com/item?id=50772204",
+          "title": "Show HN: Roundtable-agent – Claude Code chairs the AI apps on my Android phone"
         }
       ]
     },
     {
       "rank": 20,
-      "id": 1400865027,
-      "fullName": "codeyam-ai/codespaces-starter",
-      "url": "https://github.com/codeyam-ai/codespaces-starter",
-      "description": "Open the CodeYam Editor in GitHub Codespaces with nothing installed locally",
-      "language": "Shell",
-      "stars": 3,
-      "createdAt": "2026-10-02T00:40:18Z",
+      "id": 1439703540,
+      "fullName": "boldare/askdare",
+      "url": "https://github.com/boldare/askdare",
+      "description": "Dare to ask. An AI chat for any website, served by your Next.js app on the official OpenAI SDK: one route, one script tag, no database.",
+      "language": "TypeScript",
+      "stars": 1,
+      "createdAt": "2026-10-30T12:32:07Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50748910",
-          "title": "Show HN: CodeYam, a free software factory for the coding agent you use"
+          "url": "https://news.ycombinator.com/item?id=50766850",
+          "title": "Show HN: Askdare, the Next.js successor to our Assistants API chatbot library"
         }
       ]
     }
