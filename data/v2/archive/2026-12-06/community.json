@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 2,
+  "kind": "community",
+  "generatedAt": "2026-12-06T00:59:38Z",
+  "window": {
+    "start": "2026-11-29T00:59:38Z",
+    "end": "2026-12-06T00:59:38Z"
+  },
+  "sources": {
+    "github-search": "ok",
+    "hacker-news": "ok",
+    "hello-github": "ok",
+    "linux-do": "unavailable",
+    "oss-radar": "ok",
+    "github-repository-metadata": "partial",
+    "ruanyf-weekly": "ok"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "id": 1479971891,
+      "fullName": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "description": "MCP Filesystem Tools",
+      "language": "Rust",
+      "stars": 1667,
+      "createdAt": "2026-12-01T22:52:12Z",
+      "communitySourceCount": 1,
+      "starsGained7d": {
+        "value": 1351,
+        "estimated": false,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/openai/mcpfs"
+      },
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50773105",
+          "title": "OpenAI mcpfs: MCP Filesystem Tools"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 2,
+      "id": 190788736,
+      "fullName": "2DGD-F0TH/2DGD_F0TH",
+      "url": "https://github.com/2DGD-F0TH/2DGD_F0TH",
+      "description": "[CC BY-NC-SA] A compendium of the community knowledge on game design and development",
+      "language": "Rust",
+      "stars": 570,
+      "createdAt": "2019-06-07T18:10:51Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "ruanyf-weekly",
+          "url": "https://github.com/ruanyf/weekly/blob/master/docs/issue-422.md",
+          "title": "Anthropic 员工怎么看待 AI"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 3,
+      "id": 1453357079,
+      "fullName": "Aaryan1524/Visualize",
+      "url": "https://github.com/Aaryan1524/Visualize",
+      "description": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
+      "language": "TypeScript",
+      "stars": 691,
+      "createdAt": "2026-11-11T00:46:03Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50770010",
+          "title": "/visualize Turn a prompt into an interactive visual explainer"
+        }
+      ],
+      "streakDays": 2,
+      "rankChange": 3
+    },
+    {
+      "rank": 4,
+      "id": 1477088548,
+      "fullName": "ActionRetro/nugget-linux",
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "description": "Mainline Linux on a stock 4 MB Macintosh Plus, from floppies: a shell, networking and a desktop",
+      "language": "C",
+      "stars": 124,
+      "createdAt": "2026-11-29T21:44:54Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50779630",
+          "title": "Linux 7.3 on a stock 4 MB Macintosh Plus"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 5,
+      "id": 1421786736,
+      "fullName": "aimhuge/weft",
+      "url": "https://github.com/aimhuge/weft",
+      "description": "The ultimate tool for AI Creators",
+      "language": "TypeScript",
+      "stars": 2,
+      "createdAt": "2026-10-16T07:08:46Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50770406",
+          "title": "Show HN: Weft – A Harness for Creating"
+        }
+      ],
+      "streakDays": 2,
+      "rankChange": 4
+    },
+    {
+      "rank": 6,
+      "id": 1001969741,
+      "fullName": "AIQnetLab/QNet-Blockchain",
+      "url": "https://github.com/AIQnetLab/QNet-Blockchain",
+      "description": "Post-Quantum Decentralized Network",
+      "language": "Rust",
+      "stars": 13,
+      "createdAt": "2025-06-14T12:37:25Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50775670",
+          "title": "QNET Blockchain: An open-source post-quantum Layer 1 project"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 7,
+      "id": 1238352328,
+      "fullName": "akadeepesh/contextzip",
+      "url": "https://github.com/akadeepesh/contextzip",
+      "description": "Use free ChatGPT, Claude or Gemini on your whole codebase. Send the right files as a ZIP, get the changes written back. No paid plan, no agent, no API key.",
+      "language": "Python",
+      "stars": 34,
+      "createdAt": "2026-05-14T03:34:35Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50771415",
+          "title": "Show HN: I've built contextzip, a tool to package codebase for a free AI chat"
+        }
+      ],
+      "streakDays": 2,
+      "rankChange": 3
+    },
+    {
+      "rank": 8,
+      "id": 1481195958,
+      "fullName": "alanvillalobos/lord-of-the-maps",
+      "url": "https://github.com/alanvillalobos/lord-of-the-maps",
+      "description": null,
+      "language": "TypeScript",
+      "stars": 2,
+      "createdAt": "2026-12-02T19:22:15Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50770324",
+          "title": "Show HN: Lord of the Maps"
+        }
+      ],
+      "streakDays": 2,
+      "rankChange": 3
+    },
+    {
+      "rank": 9,
+      "id": 1484229105,
+      "fullName": "alex0com/ezcap401-mac",
+      "url": "https://github.com/alex0com/ezcap401-mac",
+      "description": "Get the ezcap401 (GameDock Extreme Pro) USB capture card to connect at 10 Gb/s on a Mac",
+      "language": "C",
+      "stars": 2,
+      "createdAt": "2026-12-05T02:40:52Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50770639",
+          "title": "Enable 10Gbp/s on ezcap401 GameDock Extreme Pro capture card on macOS"
+        }
+      ],
+      "streakDays": 2,
+      "rankChange": 3
+    },
+    {
+      "rank": 10,
+      "id": 1482036568,
+      "fullName": "allenjoseph05/pithio",
+      "url": "https://github.com/allenjoseph05/pithio",
+      "description": "Local context compression for AI coding agents: fewer tokens, same answers. Works with Claude Code, Codex, Cursor, Copilot CLI, Gemini CLI and MCP.",
+      "language": "Rust",
+      "stars": 6,
+      "createdAt": "2026-12-03T11:20:53Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50776066",
+          "title": "Show HN: Fewer AI tokens. Better context. No silent information loss"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 11,
+      "id": 1305424740,
+      "fullName": "asakin/pi-tva-toolbox",
+      "url": "https://github.com/asakin/pi-tva-toolbox",
+      "description": "Session-tree tools for pi, the terminal coding agent",
+      "language": "TypeScript",
+      "stars": 2,
+      "createdAt": "2026-07-19T04:45:42Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50768780",
+          "title": "Show HN: Pi-tva-toolbox Session-tree tools for the Pi coding agent"
+        }
+      ],
+      "streakDays": 2,
+      "rankChange": 5
+    },
+    {
+      "rank": 12,
+      "id": 1484334281,
+      "fullName": "ashwnn/pulse",
+      "url": "https://github.com/ashwnn/pulse",
+      "description": "Check your coding subscription quotas from the terminal. Pulse shows usage, reset times, observed burn rates, and estimated runway for Claude, Codex, and OpenCode Go.",
+      "language": "Rust",
+      "stars": 1,
+      "createdAt": "2026-12-05T05:27:34Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50770648",
+          "title": "Show HN: Pulse – Give your AI harnesses subscription usage context"
+        }
+      ],
+      "streakDays": 2,
+      "rankChange": 5
+    },
+    {
+      "rank": 13,
+      "id": 1477002469,
+      "fullName": "askpext/nook",
+      "url": "https://github.com/askpext/nook",
+      "description": "Your Windows essentials in one minimal app. Files, processes, storage, apps, audio, downloads, notes, Excalidraw, and more. Built with Rust + Rune, with local MCP access.",
+      "language": "Rust",
+      "stars": 0,
+      "createdAt": "2026-11-29T19:49:59Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50773353",
+          "title": "I'm building an everything app for Windows"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 14,
+      "id": 1476464139,
+      "fullName": "Ataraxy-Labs/flint",
+      "url": "https://github.com/Ataraxy-Labs/flint",
+      "description": "A Rust compiler that emits C, checked against rustc's own run-pass tests",
+      "language": "Rust",
+      "stars": 3,
+      "createdAt": "2026-11-29T09:41:04Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50776569",
+          "title": "Flint: Faster Rust Builds than cargo with LLVM free back end"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 15,
+      "id": 1423540870,
+      "fullName": "ath92/sdf-world",
+      "url": "https://github.com/ath92/sdf-world",
+      "description": "Fast SDF/CSG renderer: portable core, teacher harness, and brickmap plan",
+      "language": "Rust",
+      "stars": 0,
+      "createdAt": "2026-10-17T16:47:33Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50771191",
+          "title": "Show HN: SDF World – Exploring and editing a soft 3D world in Rust and WebGPU"
+        }
+      ],
+      "streakDays": 2,
+      "rankChange": 3
+    },
+    {
+      "rank": 16,
+      "id": 263967166,
+      "fullName": "aws/aws-lc",
+      "url": "https://github.com/aws/aws-lc",
+      "description": "AWS-LC is a general-purpose cryptographic library maintained by the AWS Cryptography team for AWS and their customers. It іs based on code from the Google BoringSSL project and the OpenSSL project.",
+      "language": "Assembly",
+      "stars": 885,
+      "createdAt": "2020-05-14T16:25:57Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50779324",
+          "title": "AWS-LC is a general-purpose cryptographic library"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 17,
+      "id": 1458416794,
+      "fullName": "bgweber/AdtechBook",
+      "url": "https://github.com/bgweber/AdtechBook",
+      "description": "Free, open-source book on ML for mobile ad bidding, with a simulated ad market, a Go DSP bidder, and Python training code.",
+      "language": "Python",
+      "stars": 19,
+      "createdAt": "2026-11-15T03:45:48Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50778476",
+          "title": "Open-source ML book with simulated ecosystem for AdTech"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 18,
+      "id": 1462437773,
+      "fullName": "bluelikeness/roundtable-agent",
+      "url": "https://github.com/bluelikeness/roundtable-agent",
+      "description": "Seat the AI assistant apps on your phone (Pickle, Muse, Vooy, Cue) at one round table and let Claude Code chair the meeting. Self-hosted multi-agent orchestration over MCP + an Android accessibility worker.",
+      "language": "Python",
+      "stars": 2,
+      "createdAt": "2026-11-18T07:01:25Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50772204",
+          "title": "Show HN: Roundtable-agent – Claude Code chairs the AI apps on my Android phone"
+        }
+      ],
+      "streakDays": 2,
+      "rankChange": 1
+    },
+    {
+      "rank": 19,
+      "id": 1163854175,
+      "fullName": "bobjansen/Ibex",
+      "url": "https://github.com/bobjansen/Ibex",
+      "description": "Ibex: Fast data frame manipulation",
+      "language": "C++",
+      "stars": 7,
+      "createdAt": "2026-02-22T08:56:32Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50776426",
+          "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 20,
+      "id": 1482390096,
+      "fullName": "chativy/raf",
+      "url": "https://github.com/chativy/raf",
+      "description": null,
+      "language": "Go",
+      "stars": 1,
+      "createdAt": "2026-12-03T16:22:28Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50774128",
+          "title": "Reactive Agent Filesystem over pi-durable"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    }
+  ]
+}
