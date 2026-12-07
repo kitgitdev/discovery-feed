@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "kind": "community",
-  "generatedAt": "2026-12-06T10:38:16Z",
+  "generatedAt": "2026-12-07T11:49:37Z",
   "window": {
-    "start": "2026-11-29T10:38:16Z",
-    "end": "2026-12-06T10:38:16Z"
+    "start": "2026-11-30T11:49:37Z",
+    "end": "2026-12-07T11:49:37Z"
   },
   "sources": {
     "github-search": "ok",
@@ -18,25 +18,20 @@
   "items": [
     {
       "rank": 1,
-      "id": 1479971891,
-      "fullName": "openai/mcpfs",
-      "url": "https://github.com/openai/mcpfs",
-      "description": "MCP Filesystem Tools",
-      "language": "Rust",
-      "stars": 2143,
-      "createdAt": "2026-12-01T22:52:12Z",
+      "id": 830523531,
+      "fullName": "0xCUB3/wBlock",
+      "url": "https://github.com/0xCUB3/wBlock",
+      "description": "Free, open-source Safari ad blocker for macOS, iOS, iPadOS and visionOS. Up to 750,000 rules, custom filter lists, userscripts and userstyles. No subscription.",
+      "language": "Swift",
+      "stars": 3332,
+      "createdAt": "2024-07-18T12:49:38Z",
       "communitySourceCount": 1,
-      "starsGained7d": {
-        "value": 1765,
-        "estimated": false,
-        "source": "oss-radar",
-        "url": "https://ossradar.net/repo/openai/mcpfs"
-      },
+      "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50773105",
-          "title": "OpenAI mcpfs: MCP Filesystem Tools"
+          "url": "https://news.ycombinator.com/item?id=50789800",
+          "title": "wBlock 4.0.0 – New custom Rust filter engine built around uBlock Origin syntax"
         }
       ],
       "streakDays": 1,
@@ -44,38 +39,12 @@
     },
     {
       "rank": 2,
-      "id": 1427964461,
-      "fullName": "Dev-qvinfor/BloatTokenizer32K",
-      "url": "https://github.com/Dev-qvinfor/BloatTokenizer32K",
-      "description": "BloatTokenizer32k is a high-performance, 32K-vocabulary tokenizer for language models, built with C++/Rust and designed for efficient tokenization of natural language, code, and mathematics.",
-      "language": "C++",
-      "stars": 4,
-      "createdAt": "2026-10-21T06:22:35Z",
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50781691",
-          "title": "• Matching GPT-4's 100k tokenizer compression with a 32k vocabulary"
-        },
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50771146",
-          "title": "A 32k-vocab tokenizer that matches GPT-4’s 100k compression"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 3,
       "id": 190788736,
       "fullName": "2DGD-F0TH/2DGD_F0TH",
       "url": "https://github.com/2DGD-F0TH/2DGD_F0TH",
       "description": "[CC BY-NC-SA] A compendium of the community knowledge on game design and development",
       "language": "Rust",
-      "stars": 576,
+      "stars": 598,
       "createdAt": "2019-06-07T18:10:51Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
@@ -86,46 +55,67 @@
           "title": "Anthropic 员工怎么看待 AI"
         }
       ],
+      "streakDays": 2,
+      "rankChange": 1
+    },
+    {
+      "rank": 3,
+      "id": 1486168944,
+      "fullName": "aalquwayfili/camera-ready-skills",
+      "url": "https://github.com/aalquwayfili/camera-ready-skills",
+      "description": "A last check for your camera-ready submission.",
+      "language": "Python",
+      "stars": 0,
+      "createdAt": "2026-12-06T19:55:43Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50791923",
+          "title": "Show HN: A Claude skill for a last check on your camera-ready submission"
+        }
+      ],
       "streakDays": 1,
       "rankChange": "new"
     },
     {
       "rank": 4,
-      "id": 1453357079,
-      "fullName": "Aaryan1524/Visualize",
-      "url": "https://github.com/Aaryan1524/Visualize",
-      "description": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
-      "language": "TypeScript",
-      "stars": 921,
-      "createdAt": "2026-11-11T00:46:03Z",
+      "id": 1169168953,
+      "fullName": "aciderix/portable-retro-games",
+      "url": "https://github.com/aciderix/portable-retro-games",
+      "description": "Play retro games instantly — each game is a single standalone HTML file, no install, no server, works offline in any browser forever",
+      "language": "Python",
+      "stars": 28,
+      "createdAt": "2026-02-28T09:24:37Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50779997",
-          "title": "Visualize: Agent Skill that turns a one-line request into a step-through visual"
+          "url": "https://news.ycombinator.com/item?id=50786780",
+          "title": "Portable Retro Games"
         }
       ],
-      "streakDays": 2,
-      "rankChange": 2
+      "streakDays": 1,
+      "rankChange": "new"
     },
     {
       "rank": 5,
-      "id": 1477088548,
-      "fullName": "ActionRetro/nugget-linux",
-      "url": "https://github.com/ActionRetro/nugget-linux",
-      "description": "Mainline Linux on a stock 4 MB Macintosh Plus, from floppies: a shell, networking and a desktop",
-      "language": "C",
-      "stars": 167,
-      "createdAt": "2026-11-29T21:44:54Z",
+      "id": 1421689981,
+      "fullName": "AdityaGavit/emoji-cheat-sheet",
+      "url": "https://github.com/AdityaGavit/emoji-cheat-sheet",
+      "description": "An offline-ready emoji cheat sheet. ",
+      "language": null,
+      "stars": 1,
+      "createdAt": "2026-10-16T05:28:46Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50779630",
-          "title": "Linux 7.3 on a stock 4 MB Macintosh Plus"
+          "url": "https://news.ycombinator.com/item?id=50793252",
+          "title": "Show HN: Emoji Cheat Sheet"
         }
       ],
       "streakDays": 1,
@@ -133,20 +123,20 @@
     },
     {
       "rank": 6,
-      "id": 1001969741,
-      "fullName": "AIQnetLab/QNet-Blockchain",
-      "url": "https://github.com/AIQnetLab/QNet-Blockchain",
-      "description": "Post-Quantum Decentralized Network",
+      "id": 1485704508,
+      "fullName": "affinepoly/gitvault",
+      "url": "https://github.com/affinepoly/gitvault",
+      "description": "An alternative to GitLab, and GitHub",
       "language": "Rust",
-      "stars": 13,
-      "createdAt": "2025-06-14T12:37:25Z",
+      "stars": 1,
+      "createdAt": "2026-12-06T11:42:20Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50775670",
-          "title": "QNET Blockchain: An open-source post-quantum Layer 1 project"
+          "url": "https://news.ycombinator.com/item?id=50793762",
+          "title": "GitVault"
         }
       ],
       "streakDays": 1,
@@ -154,20 +144,20 @@
     },
     {
       "rank": 7,
-      "id": 1485432939,
-      "fullName": "aivideosuz46-creator/telepulse",
-      "url": "https://github.com/aivideosuz46-creator/telepulse",
-      "description": "Zero-dependency anti-flood rate limiter and generation-guarded scoped async timer toolkit for Python Telegram bots.",
+      "id": 1458858795,
+      "fullName": "aisyndicate-ch/victors-werkbank",
+      "url": "https://github.com/aisyndicate-ch/victors-werkbank",
+      "description": "Autonomy benchmark for self-hosted LLM. Verifiable task completion, stateful workflows, coding, and efficiency.",
       "language": "Python",
-      "stars": 0,
-      "createdAt": "2026-12-06T05:43:36Z",
+      "stars": 15,
+      "createdAt": "2026-11-15T13:59:28Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50782359",
-          "title": "TelePulse"
+          "url": "https://news.ycombinator.com/item?id=50784916",
+          "title": "Title: Show HN: Werkbank – 57 tool-using tasks to compare self-hosted LLM setups"
         }
       ],
       "streakDays": 1,
@@ -175,41 +165,41 @@
     },
     {
       "rank": 8,
-      "id": 1238352328,
-      "fullName": "akadeepesh/contextzip",
-      "url": "https://github.com/akadeepesh/contextzip",
-      "description": "Use free ChatGPT, Claude or Gemini on your whole codebase. Send the right files as a ZIP, get the changes written back. No paid plan, no agent, no API key.",
-      "language": "Python",
-      "stars": 34,
-      "createdAt": "2026-05-14T03:34:35Z",
+      "id": 620464012,
+      "fullName": "aiwnios/Aiwnios",
+      "url": "https://github.com/aiwnios/Aiwnios",
+      "description": "A HolyC Compiler/Runtime for aarch64/riscv64/amd64 windows/macos/linux/*bsd & native (really!) wasm64",
+      "language": "HolyC",
+      "stars": 166,
+      "createdAt": "2023-03-28T18:25:21Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50771415",
-          "title": "Show HN: I've built contextzip, a tool to package codebase for a free AI chat"
+          "url": "https://news.ycombinator.com/item?id=50792628",
+          "title": "WASM-native JIT compile/execution of HolyC/TempleOS with O CPU emulation"
         }
       ],
-      "streakDays": 2,
-      "rankChange": 2
+      "streakDays": 1,
+      "rankChange": "new"
     },
     {
       "rank": 9,
-      "id": 1483502980,
-      "fullName": "Ali120B/latch-browser",
-      "url": "https://github.com/Ali120B/latch-browser",
-      "description": "A private Android browser with an Arc-inspired layout, Firefox GeckoView, built-in ad blocking, Firefox Sync, AI tools, and installable web apps.",
+      "id": 1436154801,
+      "fullName": "andronaft/FileForge",
+      "url": "https://github.com/andronaft/FileForge",
+      "description": "Local-first image, PDF & file tools for the browser: crop, resize, compress, convert (incl. HEIC), merge/split PDFs, Markdown → PDF, CSV/JSON. Chrome & Firefox extension + web app. Nothing is uploaded.",
       "language": "JavaScript",
-      "stars": 3,
-      "createdAt": "2026-12-04T12:54:20Z",
+      "stars": 5,
+      "createdAt": "2026-10-27T18:56:13Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50782379",
-          "title": "Latch Browser(Android)"
+          "url": "https://news.ycombinator.com/item?id=50789406",
+          "title": "Show HN: FileForge – 85 file tools that run in the browser"
         }
       ],
       "streakDays": 1,
@@ -217,20 +207,20 @@
     },
     {
       "rank": 10,
-      "id": 1482036568,
-      "fullName": "allenjoseph05/pithio",
-      "url": "https://github.com/allenjoseph05/pithio",
-      "description": "Local context compression for AI coding agents: fewer tokens, same answers. Works with Claude Code, Codex, Cursor, Copilot CLI, Gemini CLI and MCP.",
-      "language": "Rust",
-      "stars": 12,
-      "createdAt": "2026-12-03T11:20:53Z",
+      "id": 1146452116,
+      "fullName": "AnghelLeonard/Hibernate-SpringBoot-4",
+      "url": "https://github.com/AnghelLeonard/Hibernate-SpringBoot-4",
+      "description": "Collection of 350+ best practices for Java persistence performance in Spring Boot 4 / Hibernate 7 applications provided by Vlad Mihalcea and Anghel Leonard",
+      "language": "Java",
+      "stars": 40,
+      "createdAt": "2026-01-31T05:39:04Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50776066",
-          "title": "Show HN: Fewer AI tokens. Better context. No silent information loss"
+          "url": "https://news.ycombinator.com/item?id=50784541",
+          "title": "Spring Boot Persistence Best Practices"
         }
       ],
       "streakDays": 1,
@@ -238,20 +228,20 @@
     },
     {
       "rank": 11,
-      "id": 1477002469,
-      "fullName": "askpext/nook",
-      "url": "https://github.com/askpext/nook",
-      "description": "Your Windows essentials in one minimal app. Files, processes, storage, apps, audio, downloads, notes, Excalidraw, and more. Built with Rust + Rune, with local MCP access.",
-      "language": "Rust",
-      "stars": 0,
-      "createdAt": "2026-11-29T19:49:59Z",
+      "id": 937253475,
+      "fullName": "anthropics/claude-code",
+      "url": "https://github.com/anthropics/claude-code",
+      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+      "language": "TypeScript",
+      "stars": 158394,
+      "createdAt": "2025-02-22T17:41:21Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50773353",
-          "title": "I'm building an everything app for Windows"
+          "url": "https://news.ycombinator.com/item?id=50790257",
+          "title": "Claude in Chrome blocks all of amazon.com"
         }
       ],
       "streakDays": 1,
@@ -259,41 +249,41 @@
     },
     {
       "rank": 12,
-      "id": 1423540870,
-      "fullName": "ath92/sdf-world",
-      "url": "https://github.com/ath92/sdf-world",
-      "description": "Fast SDF/CSG renderer: portable core, teacher harness, and brickmap plan",
-      "language": "Rust",
+      "id": 1464869376,
+      "fullName": "AshwinRaghavendra/kritado",
+      "url": "https://github.com/AshwinRaghavendra/kritado",
+      "description": "My take on To-Do App ",
+      "language": "JavaScript",
       "stars": 0,
-      "createdAt": "2026-10-17T16:47:33Z",
+      "createdAt": "2026-11-20T01:59:21Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50771191",
-          "title": "Show HN: SDF World – Exploring and editing a soft 3D world in Rust and WebGPU"
+          "url": "https://news.ycombinator.com/item?id=50784519",
+          "title": "Show HN: Kritado – my take on a to-do list and journal"
         }
       ],
-      "streakDays": 2,
-      "rankChange": 6
+      "streakDays": 1,
+      "rankChange": "new"
     },
     {
       "rank": 13,
-      "id": 263967166,
-      "fullName": "aws/aws-lc",
-      "url": "https://github.com/aws/aws-lc",
-      "description": "AWS-LC is a general-purpose cryptographic library maintained by the AWS Cryptography team for AWS and their customers. It іs based on code from the Google BoringSSL project and the OpenSSL project.",
-      "language": "Assembly",
-      "stars": 888,
-      "createdAt": "2020-05-14T16:25:57Z",
+      "id": 1321190202,
+      "fullName": "aurora-silicon/Glass",
+      "url": "https://github.com/aurora-silicon/Glass",
+      "description": "Windows on Apple Silicon",
+      "language": "C",
+      "stars": 158,
+      "createdAt": "2026-08-03T04:00:11Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50779324",
-          "title": "AWS-LC is a general-purpose cryptographic library"
+          "url": "https://news.ycombinator.com/item?id=50792850",
+          "title": "Windows 11 ARM64 on Apple Silicon Macs"
         }
       ],
       "streakDays": 1,
@@ -301,20 +291,20 @@
     },
     {
       "rank": 14,
-      "id": 1438628497,
-      "fullName": "azeynel/infinite-monkey-racket",
-      "url": "https://github.com/azeynel/infinite-monkey-racket",
-      "description": "Exploring the Infinite Monkey Theorem with Racket and Shakespeare's Hamlet",
-      "language": "Racket",
-      "stars": 0,
-      "createdAt": "2026-10-29T15:45:48Z",
+      "id": 1123956658,
+      "fullName": "backnotprop/plannotator",
+      "url": "https://github.com/backnotprop/plannotator",
+      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
+      "language": "TypeScript",
+      "stars": 16795,
+      "createdAt": "2025-12-28T02:09:40Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50781582",
-          "title": "Ask HN: Where can I run a Racket program that generates 1T random characters?"
+          "url": "https://news.ycombinator.com/item?id=50787423",
+          "title": "Show HN: A dedicated inbox for code review"
         }
       ],
       "streakDays": 1,
@@ -322,20 +312,20 @@
     },
     {
       "rank": 15,
-      "id": 1458416794,
-      "fullName": "bgweber/AdtechBook",
-      "url": "https://github.com/bgweber/AdtechBook",
-      "description": "Free, open-source book on ML for mobile ad bidding, with a simulated ad market, a Go DSP bidder, and Python training code.",
-      "language": "Python",
-      "stars": 20,
-      "createdAt": "2026-11-15T03:45:48Z",
+      "id": 1481802736,
+      "fullName": "Bhanuj-AI/context-coherence",
+      "url": "https://github.com/Bhanuj-AI/context-coherence",
+      "description": "Dependency-aware context validity and selective recomputation for AI agents and long-running computational workflows.",
+      "language": "Rust",
+      "stars": 0,
+      "createdAt": "2026-12-03T07:36:04Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50778476",
-          "title": "Open-source ML book with simulated ecosystem for AdTech"
+          "url": "https://news.ycombinator.com/item?id=50793841",
+          "title": "Show HN: CO2 – Incremental computation for AI agents"
         }
       ],
       "streakDays": 1,
@@ -343,41 +333,41 @@
     },
     {
       "rank": 16,
-      "id": 1462437773,
-      "fullName": "bluelikeness/roundtable-agent",
-      "url": "https://github.com/bluelikeness/roundtable-agent",
-      "description": "Seat the AI assistant apps on your phone (Pickle, Muse, Vooy, Cue) at one round table and let Claude Code chair the meeting. Self-hosted multi-agent orchestration over MCP + an Android accessibility worker.",
-      "language": "Python",
-      "stars": 2,
-      "createdAt": "2026-11-18T07:01:25Z",
+      "id": 1480955049,
+      "fullName": "boracomet/go-anything",
+      "url": "https://github.com/boracomet/go-anything",
+      "description": "Rewrite your app in Go, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+      "language": "Go",
+      "stars": 141,
+      "createdAt": "2026-12-02T15:53:40Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50772204",
-          "title": "Show HN: Roundtable-agent – Claude Code chairs the AI apps on my Android phone"
+          "url": "https://news.ycombinator.com/item?id=50792210",
+          "title": "Go Anything: Migrate your app to Go, and check it still behaves the same"
         }
       ],
-      "streakDays": 2,
-      "rankChange": 3
+      "streakDays": 1,
+      "rankChange": "new"
     },
     {
       "rank": 17,
-      "id": 7945139,
-      "fullName": "BlueM/cliclick",
-      "url": "https://github.com/BlueM/cliclick",
-      "description": "macOS CLI tool for emulating mouse and keyboard events",
-      "language": "Objective-C",
-      "stars": 2045,
-      "createdAt": "2013-01-31T20:49:12Z",
+      "id": 1485719383,
+      "fullName": "bppdddqqqq/antler",
+      "url": "https://github.com/bppdddqqqq/antler",
+      "description": "Jira, Confluence, Bitbucket, GitHub, GitLab and Jenkins from one CLI, a terminal browser and a Claude Code plugin",
+      "language": "Go",
+      "stars": 5,
+      "createdAt": "2026-12-06T11:59:09Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50780871",
-          "title": "Cliclick – execute mouse and keyboard related actions from the macOS shell"
+          "url": "https://news.ycombinator.com/item?id=50784247",
+          "title": "Antler: Role-based CLI and write-gated Claude Code plugin for Jira, PRs, and CI"
         }
       ],
       "streakDays": 1,
@@ -385,20 +375,20 @@
     },
     {
       "rank": 18,
-      "id": 1163854175,
-      "fullName": "bobjansen/Ibex",
-      "url": "https://github.com/bobjansen/Ibex",
-      "description": "Ibex: Fast data frame manipulation",
-      "language": "C++",
-      "stars": 7,
-      "createdAt": "2026-02-22T08:56:32Z",
+      "id": 1486305315,
+      "fullName": "bruuno-studio/weightmcp",
+      "url": "https://github.com/bruuno-studio/weightmcp",
+      "description": "Bring back prompt weights. Open-source stateless MCP server that translates classic ((weight)) syntax, locks, blends, negatives, and @img refs into natural language for modern AI.",
+      "language": "JavaScript",
+      "stars": 0,
+      "createdAt": "2026-12-06T23:00:15Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50776426",
-          "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL"
+          "url": "https://news.ycombinator.com/item?id=50789108",
+          "title": "WeightMCP – Deterministic prompt-weight compiler for modern LLMs (MCP)"
         }
       ],
       "streakDays": 1,
@@ -406,20 +396,20 @@
     },
     {
       "rank": 19,
-      "id": 1479423758,
-      "fullName": "brinker-ai/agent-barter",
-      "url": "https://github.com/brinker-ai/agent-barter",
-      "description": null,
-      "language": "JavaScript",
-      "stars": 1,
-      "createdAt": "2026-12-01T14:26:09Z",
+      "id": 1454685797,
+      "fullName": "chafian/splitnest",
+      "url": "https://github.com/chafian/splitnest",
+      "description": "A Windows terminal workspace for AI coding agents, with Claude Code, Codex, Gemini CLI, PowerShell and WSL support.",
+      "language": "TypeScript",
+      "stars": 8,
+      "createdAt": "2026-11-12T01:19:10Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50781814",
-          "title": "Agent Barter"
+          "url": "https://news.ycombinator.com/item?id=50790978",
+          "title": "Show HN: SplitNest – The Windows terminal workspace built for AI coding agents"
         }
       ],
       "streakDays": 1,
@@ -427,20 +417,20 @@
     },
     {
       "rank": 20,
-      "id": 1482390096,
-      "fullName": "chativy/raf",
-      "url": "https://github.com/chativy/raf",
-      "description": null,
-      "language": "Go",
-      "stars": 1,
-      "createdAt": "2026-12-03T16:22:28Z",
+      "id": 1483830006,
+      "fullName": "characalan-crypto/WinCore-Optimizer",
+      "url": "https://github.com/characalan-crypto/WinCore-Optimizer",
+      "description": "optimizer",
+      "language": null,
+      "stars": 0,
+      "createdAt": "2026-12-04T17:49:04Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50774128",
-          "title": "Reactive Agent Filesystem over pi-durable"
+          "url": "https://news.ycombinator.com/item?id=50790210",
+          "title": "WinCore Optimizer"
         }
       ],
       "streakDays": 1,

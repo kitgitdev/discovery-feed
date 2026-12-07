@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "community",
-  "generatedAt": "2026-12-06T10:38:31Z",
+  "generatedAt": "2026-12-07T11:49:56Z",
   "window": {
     "start": "2026-12-01T00:00:00Z",
     "end": "2027-01-01T00:00:00Z"
@@ -14,6 +14,35 @@
     "github-repository-metadata": "partial"
   },
   "items": [
+    {
+      "id": 1480450111,
+      "fullName": "mxhm11cr/WSM",
+      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "language": "C++",
+      "stars": 4763,
+      "createdAt": "2026-12-02T08:36:55Z",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "communitySourceCount": 1,
+      "mentionCount": 3,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50766671",
+          "title": "WSM 0.2.4"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50778583",
+          "title": "Windows Subsystem for macOS"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50792935",
+          "title": "WSM: Run macOS Applications on Windows"
+        }
+      ],
+      "rank": 1
+    },
     {
       "id": 1453357079,
       "fullName": "Aaryan1524/Visualize",
@@ -36,7 +65,7 @@
           "title": "Visualize: Agent Skill that turns a one-line request into a step-through visual"
         }
       ],
-      "rank": 1
+      "rank": 2
     },
     {
       "id": 1477088548,
@@ -60,7 +89,7 @@
           "title": "Linux 7.3 on a stock 4 MB Macintosh Plus"
         }
       ],
-      "rank": 2
+      "rank": 3
     },
     {
       "id": 1427964461,
@@ -84,38 +113,33 @@
           "title": "• Matching GPT-4's 100k tokenizer compression with a 32k vocabulary"
         }
       ],
-      "rank": 3
+      "rank": 4
     },
     {
-      "id": 1480450111,
-      "fullName": "mxhm11cr/WSM",
-      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-      "language": "C++",
-      "stars": 3971,
-      "createdAt": "2026-12-02T08:36:55Z",
-      "url": "https://github.com/mxhm11cr/WSM",
+      "id": 830523531,
+      "fullName": "0xCUB3/wBlock",
+      "description": "Free, open-source Safari ad blocker for macOS, iOS, iPadOS and visionOS. Up to 750,000 rules, custom filter lists, userscripts and userstyles. No subscription.",
+      "language": "Swift",
+      "stars": 3332,
+      "createdAt": "2024-07-18T12:49:38Z",
+      "url": "https://github.com/0xCUB3/wBlock",
       "communitySourceCount": 1,
-      "mentionCount": 2,
+      "mentionCount": 1,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50766671",
-          "title": "WSM 0.2.4"
-        },
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50778583",
-          "title": "Windows Subsystem for macOS"
+          "url": "https://news.ycombinator.com/item?id=50789800",
+          "title": "wBlock 4.0.0 – New custom Rust filter engine built around uBlock Origin syntax"
         }
       ],
-      "rank": 4
+      "rank": 5
     },
     {
       "id": 190788736,
       "fullName": "2DGD-F0TH/2DGD_F0TH",
       "description": "[CC BY-NC-SA] A compendium of the community knowledge on game design and development",
       "language": "Rust",
-      "stars": 576,
+      "stars": 598,
       "createdAt": "2019-06-07T18:10:51Z",
       "url": "https://github.com/2DGD-F0TH/2DGD_F0TH",
       "communitySourceCount": 1,
@@ -127,7 +151,83 @@
           "title": "Anthropic 员工怎么看待 AI"
         }
       ],
-      "rank": 5
+      "rank": 6
+    },
+    {
+      "id": 1486168944,
+      "fullName": "aalquwayfili/camera-ready-skills",
+      "description": "A last check for your camera-ready submission.",
+      "language": "Python",
+      "stars": 0,
+      "createdAt": "2026-12-06T19:55:43Z",
+      "url": "https://github.com/aalquwayfili/camera-ready-skills",
+      "communitySourceCount": 1,
+      "mentionCount": 1,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50791923",
+          "title": "Show HN: A Claude skill for a last check on your camera-ready submission"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "id": 1169168953,
+      "fullName": "aciderix/portable-retro-games",
+      "description": "Play retro games instantly — each game is a single standalone HTML file, no install, no server, works offline in any browser forever",
+      "language": "Python",
+      "stars": 28,
+      "createdAt": "2026-02-28T09:24:37Z",
+      "url": "https://github.com/aciderix/portable-retro-games",
+      "communitySourceCount": 1,
+      "mentionCount": 1,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50786780",
+          "title": "Portable Retro Games"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "id": 1421689981,
+      "fullName": "AdityaGavit/emoji-cheat-sheet",
+      "description": "An offline-ready emoji cheat sheet. ",
+      "language": null,
+      "stars": 1,
+      "createdAt": "2026-10-16T05:28:46Z",
+      "url": "https://github.com/AdityaGavit/emoji-cheat-sheet",
+      "communitySourceCount": 1,
+      "mentionCount": 1,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50793252",
+          "title": "Show HN: Emoji Cheat Sheet"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "id": 1485704508,
+      "fullName": "affinepoly/gitvault",
+      "description": "An alternative to GitLab, and GitHub",
+      "language": "Rust",
+      "stars": 1,
+      "createdAt": "2026-12-06T11:42:20Z",
+      "url": "https://github.com/affinepoly/gitvault",
+      "communitySourceCount": 1,
+      "mentionCount": 1,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50793762",
+          "title": "GitVault"
+        }
+      ],
+      "rank": 10
     },
     {
       "id": 1421786736,
@@ -146,7 +246,7 @@
           "title": "Show HN: Weft – A Harness for Creating"
         }
       ],
-      "rank": 6
+      "rank": 11
     },
     {
       "id": 1001969741,
@@ -165,7 +265,26 @@
           "title": "QNET Blockchain: An open-source post-quantum Layer 1 project"
         }
       ],
-      "rank": 7
+      "rank": 12
+    },
+    {
+      "id": 1458858795,
+      "fullName": "aisyndicate-ch/victors-werkbank",
+      "description": "Autonomy benchmark for self-hosted LLM. Verifiable task completion, stateful workflows, coding, and efficiency.",
+      "language": "Python",
+      "stars": 15,
+      "createdAt": "2026-11-15T13:59:28Z",
+      "url": "https://github.com/aisyndicate-ch/victors-werkbank",
+      "communitySourceCount": 1,
+      "mentionCount": 1,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50784916",
+          "title": "Title: Show HN: Werkbank – 57 tool-using tasks to compare self-hosted LLM setups"
+        }
+      ],
+      "rank": 13
     },
     {
       "id": 1485432939,
@@ -184,7 +303,26 @@
           "title": "TelePulse"
         }
       ],
-      "rank": 8
+      "rank": 14
+    },
+    {
+      "id": 620464012,
+      "fullName": "aiwnios/Aiwnios",
+      "description": "A HolyC Compiler/Runtime for aarch64/riscv64/amd64 windows/macos/linux/*bsd & native (really!) wasm64",
+      "language": "HolyC",
+      "stars": 166,
+      "createdAt": "2023-03-28T18:25:21Z",
+      "url": "https://github.com/aiwnios/Aiwnios",
+      "communitySourceCount": 1,
+      "mentionCount": 1,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50792628",
+          "title": "WASM-native JIT compile/execution of HolyC/TempleOS with O CPU emulation"
+        }
+      ],
+      "rank": 15
     },
     {
       "id": 1238352328,
@@ -203,7 +341,7 @@
           "title": "Show HN: I've built contextzip, a tool to package codebase for a free AI chat"
         }
       ],
-      "rank": 9
+      "rank": 16
     },
     {
       "id": 1481195958,
@@ -222,7 +360,7 @@
           "title": "Show HN: Lord of the Maps"
         }
       ],
-      "rank": 10
+      "rank": 17
     },
     {
       "id": 1484229105,
@@ -241,7 +379,7 @@
           "title": "Enable 10Gbp/s on ezcap401 GameDock Extreme Pro capture card on macOS"
         }
       ],
-      "rank": 11
+      "rank": 18
     },
     {
       "id": 1483502980,
@@ -260,7 +398,7 @@
           "title": "Latch Browser(Android)"
         }
       ],
-      "rank": 12
+      "rank": 19
     },
     {
       "id": 1482036568,
@@ -279,152 +417,19 @@
           "title": "Show HN: Fewer AI tokens. Better context. No silent information loss"
         }
       ],
-      "rank": 13
-    },
-    {
-      "id": 1305424740,
-      "fullName": "asakin/pi-tva-toolbox",
-      "description": "Session-tree tools for pi, the terminal coding agent",
-      "language": "TypeScript",
-      "stars": 2,
-      "createdAt": "2026-07-19T04:45:42Z",
-      "url": "https://github.com/asakin/pi-tva-toolbox",
-      "communitySourceCount": 1,
-      "mentionCount": 1,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50768780",
-          "title": "Show HN: Pi-tva-toolbox Session-tree tools for the Pi coding agent"
-        }
-      ],
-      "rank": 14
-    },
-    {
-      "id": 1484334281,
-      "fullName": "ashwnn/pulse",
-      "description": "Check your coding subscription quotas from the terminal. Pulse shows usage, reset times, observed burn rates, and estimated runway for Claude, Codex, and OpenCode Go.",
-      "language": "Rust",
-      "stars": 1,
-      "createdAt": "2026-12-05T05:27:34Z",
-      "url": "https://github.com/ashwnn/pulse",
-      "communitySourceCount": 1,
-      "mentionCount": 1,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50770648",
-          "title": "Show HN: Pulse – Give your AI harnesses subscription usage context"
-        }
-      ],
-      "rank": 15
-    },
-    {
-      "id": 1477002469,
-      "fullName": "askpext/nook",
-      "description": "Your Windows essentials in one minimal app. Files, processes, storage, apps, audio, downloads, notes, Excalidraw, and more. Built with Rust + Rune, with local MCP access.",
-      "language": "Rust",
-      "stars": 0,
-      "createdAt": "2026-11-29T19:49:59Z",
-      "url": "https://github.com/askpext/nook",
-      "communitySourceCount": 1,
-      "mentionCount": 1,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50773353",
-          "title": "I'm building an everything app for Windows"
-        }
-      ],
-      "rank": 16
-    },
-    {
-      "id": 1476464139,
-      "fullName": "Ataraxy-Labs/flint",
-      "description": "A Rust compiler that emits C, checked against rustc's own run-pass tests",
-      "language": "Rust",
-      "stars": 3,
-      "createdAt": "2026-11-29T09:41:04Z",
-      "url": "https://github.com/Ataraxy-Labs/flint",
-      "communitySourceCount": 1,
-      "mentionCount": 1,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50776569",
-          "title": "Flint: Faster Rust Builds than cargo with LLVM free back end"
-        }
-      ],
-      "rank": 17
-    },
-    {
-      "id": 1423540870,
-      "fullName": "ath92/sdf-world",
-      "description": "Fast SDF/CSG renderer: portable core, teacher harness, and brickmap plan",
-      "language": "Rust",
-      "stars": 0,
-      "createdAt": "2026-10-17T16:47:33Z",
-      "url": "https://github.com/ath92/sdf-world",
-      "communitySourceCount": 1,
-      "mentionCount": 1,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50771191",
-          "title": "Show HN: SDF World – Exploring and editing a soft 3D world in Rust and WebGPU"
-        }
-      ],
-      "rank": 18
-    },
-    {
-      "id": 263967166,
-      "fullName": "aws/aws-lc",
-      "description": "AWS-LC is a general-purpose cryptographic library maintained by the AWS Cryptography team for AWS and their customers. It іs based on code from the Google BoringSSL project and the OpenSSL project.",
-      "language": "Assembly",
-      "stars": 888,
-      "createdAt": "2020-05-14T16:25:57Z",
-      "url": "https://github.com/aws/aws-lc",
-      "communitySourceCount": 1,
-      "mentionCount": 1,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50779324",
-          "title": "AWS-LC is a general-purpose cryptographic library"
-        }
-      ],
-      "rank": 19
-    },
-    {
-      "id": 1438628497,
-      "fullName": "azeynel/infinite-monkey-racket",
-      "description": "Exploring the Infinite Monkey Theorem with Racket and Shakespeare's Hamlet",
-      "language": "Racket",
-      "stars": 0,
-      "createdAt": "2026-10-29T15:45:48Z",
-      "url": "https://github.com/azeynel/infinite-monkey-racket",
-      "communitySourceCount": 1,
-      "mentionCount": 1,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50781582",
-          "title": "Ask HN: Where can I run a Racket program that generates 1T random characters?"
-        }
-      ],
       "rank": 20
     }
   ],
   "monthly": {
     "status": "collecting",
     "coveredFrom": "2026-12-06T00:59:38Z",
-    "asOf": "2026-12-06T10:38:30Z",
-    "observedDays": 1,
+    "asOf": "2026-12-07T11:49:55Z",
+    "observedDays": 2,
     "sourceDays": {
-      "hacker-news": 1,
-      "hello-github": 1,
+      "hacker-news": 2,
+      "hello-github": 2,
       "linux-do": 0,
-      "ruanyf-weekly": 1,
+      "ruanyf-weekly": 2,
       "github-repository-metadata": 0
     }
   }
