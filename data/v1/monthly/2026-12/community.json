@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "community",
-  "generatedAt": "2026-12-07T11:49:56Z",
+  "generatedAt": "2026-12-08T13:28:29Z",
   "window": {
     "start": "2026-12-01T00:00:00Z",
     "end": "2027-01-01T00:00:00Z"
@@ -19,7 +19,7 @@
       "fullName": "mxhm11cr/WSM",
       "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
       "language": "C++",
-      "stars": 4763,
+      "stars": 5517,
       "createdAt": "2026-12-02T08:36:55Z",
       "url": "https://github.com/mxhm11cr/WSM",
       "communitySourceCount": 1,
@@ -139,7 +139,7 @@
       "fullName": "2DGD-F0TH/2DGD_F0TH",
       "description": "[CC BY-NC-SA] A compendium of the community knowledge on game design and development",
       "language": "Rust",
-      "stars": 598,
+      "stars": 615,
       "createdAt": "2019-06-07T18:10:51Z",
       "url": "https://github.com/2DGD-F0TH/2DGD_F0TH",
       "communitySourceCount": 1,
@@ -230,6 +230,25 @@
       "rank": 10
     },
     {
+      "id": 1478622616,
+      "fullName": "agentcapsule/agent-capsule",
+      "description": "Capsule is your dynamic agent skill that be extracted from sessions in any harness and resumed in any harness.",
+      "language": "JavaScript",
+      "stars": 41,
+      "createdAt": "2026-12-01T00:45:12Z",
+      "url": "https://github.com/agentcapsule/agent-capsule",
+      "communitySourceCount": 1,
+      "mentionCount": 1,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50803649",
+          "title": "Show HN: Agent Capsule – Commit interoperable context, migrate across harnesses"
+        }
+      ],
+      "rank": 11
+    },
+    {
       "id": 1421786736,
       "fullName": "aimhuge/weft",
       "description": "The ultimate tool for AI Creators",
@@ -246,7 +265,7 @@
           "title": "Show HN: Weft – A Harness for Creating"
         }
       ],
-      "rank": 11
+      "rank": 12
     },
     {
       "id": 1001969741,
@@ -265,7 +284,7 @@
           "title": "QNET Blockchain: An open-source post-quantum Layer 1 project"
         }
       ],
-      "rank": 12
+      "rank": 13
     },
     {
       "id": 1458858795,
@@ -284,7 +303,7 @@
           "title": "Title: Show HN: Werkbank – 57 tool-using tasks to compare self-hosted LLM setups"
         }
       ],
-      "rank": 13
+      "rank": 14
     },
     {
       "id": 1485432939,
@@ -303,7 +322,7 @@
           "title": "TelePulse"
         }
       ],
-      "rank": 14
+      "rank": 15
     },
     {
       "id": 620464012,
@@ -322,7 +341,7 @@
           "title": "WASM-native JIT compile/execution of HolyC/TempleOS with O CPU emulation"
         }
       ],
-      "rank": 15
+      "rank": 16
     },
     {
       "id": 1238352328,
@@ -341,7 +360,7 @@
           "title": "Show HN: I've built contextzip, a tool to package codebase for a free AI chat"
         }
       ],
-      "rank": 16
+      "rank": 17
     },
     {
       "id": 1481195958,
@@ -360,7 +379,26 @@
           "title": "Show HN: Lord of the Maps"
         }
       ],
-      "rank": 17
+      "rank": 18
+    },
+    {
+      "id": 1487506690,
+      "fullName": "AlbertCodex/meb-e8-kv",
+      "description": "Data-free E8 lattice KV-cache quantization with zero-bit unbiased radial key scaling and certified Badoiu-Clarkson MEB block skipping (CUDA sm_75-sm_90, Apache 2.0).",
+      "language": "Python",
+      "stars": 3,
+      "createdAt": "2026-12-07T19:21:16Z",
+      "url": "https://github.com/AlbertCodex/meb-e8-kv",
+      "communitySourceCount": 1,
+      "mentionCount": 1,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50799962",
+          "title": "MEB-E8-KV – Data-free E8 lattice KV-cache compression in CUDA"
+        }
+      ],
+      "rank": 19
     },
     {
       "id": 1484229105,
@@ -379,57 +417,19 @@
           "title": "Enable 10Gbp/s on ezcap401 GameDock Extreme Pro capture card on macOS"
         }
       ],
-      "rank": 18
-    },
-    {
-      "id": 1483502980,
-      "fullName": "Ali120B/latch-browser",
-      "description": "A private Android browser with an Arc-inspired layout, Firefox GeckoView, built-in ad blocking, Firefox Sync, AI tools, and installable web apps.",
-      "language": "JavaScript",
-      "stars": 3,
-      "createdAt": "2026-12-04T12:54:20Z",
-      "url": "https://github.com/Ali120B/latch-browser",
-      "communitySourceCount": 1,
-      "mentionCount": 1,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50782379",
-          "title": "Latch Browser(Android)"
-        }
-      ],
-      "rank": 19
-    },
-    {
-      "id": 1482036568,
-      "fullName": "allenjoseph05/pithio",
-      "description": "Local context compression for AI coding agents: fewer tokens, same answers. Works with Claude Code, Codex, Cursor, Copilot CLI, Gemini CLI and MCP.",
-      "language": "Rust",
-      "stars": 12,
-      "createdAt": "2026-12-03T11:20:53Z",
-      "url": "https://github.com/allenjoseph05/pithio",
-      "communitySourceCount": 1,
-      "mentionCount": 1,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50776066",
-          "title": "Show HN: Fewer AI tokens. Better context. No silent information loss"
-        }
-      ],
       "rank": 20
     }
   ],
   "monthly": {
     "status": "collecting",
     "coveredFrom": "2026-12-06T00:59:38Z",
-    "asOf": "2026-12-07T11:49:55Z",
-    "observedDays": 2,
+    "asOf": "2026-12-08T13:28:28Z",
+    "observedDays": 3,
     "sourceDays": {
-      "hacker-news": 2,
-      "hello-github": 2,
+      "hacker-news": 3,
+      "hello-github": 3,
       "linux-do": 0,
-      "ruanyf-weekly": 2,
+      "ruanyf-weekly": 3,
       "github-repository-metadata": 0
     }
   }

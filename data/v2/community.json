@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "kind": "community",
-  "generatedAt": "2026-12-07T11:49:37Z",
+  "generatedAt": "2026-12-08T13:28:11Z",
   "window": {
-    "start": "2026-11-30T11:49:37Z",
-    "end": "2026-12-07T11:49:37Z"
+    "start": "2026-12-01T13:28:11Z",
+    "end": "2026-12-08T13:28:11Z"
   },
   "sources": {
     "github-search": "ok",
@@ -18,20 +18,25 @@
   "items": [
     {
       "rank": 1,
-      "id": 830523531,
-      "fullName": "0xCUB3/wBlock",
-      "url": "https://github.com/0xCUB3/wBlock",
-      "description": "Free, open-source Safari ad blocker for macOS, iOS, iPadOS and visionOS. Up to 750,000 rules, custom filter lists, userscripts and userstyles. No subscription.",
-      "language": "Swift",
-      "stars": 3332,
-      "createdAt": "2024-07-18T12:49:38Z",
+      "id": 1460814476,
+      "fullName": "openartifactsai/open-artifacts",
+      "url": "https://github.com/openartifactsai/open-artifacts",
+      "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+      "language": "TypeScript",
+      "stars": 1310,
+      "createdAt": "2026-11-17T02:25:25Z",
       "communitySourceCount": 1,
-      "starsGained7d": null,
+      "starsGained7d": {
+        "value": 443,
+        "estimated": true,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/openartifactsai/open-artifacts"
+      },
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50789800",
-          "title": "wBlock 4.0.0 – New custom Rust filter engine built around uBlock Origin syntax"
+          "url": "https://news.ycombinator.com/item?id=50804171",
+          "title": "Open-Artifacts"
         }
       ],
       "streakDays": 1,
@@ -44,7 +49,7 @@
       "url": "https://github.com/2DGD-F0TH/2DGD_F0TH",
       "description": "[CC BY-NC-SA] A compendium of the community knowledge on game design and development",
       "language": "Rust",
-      "stars": 598,
+      "stars": 615,
       "createdAt": "2019-06-07T18:10:51Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
@@ -55,25 +60,24 @@
           "title": "Anthropic 员工怎么看待 AI"
         }
       ],
-      "streakDays": 2,
-      "rankChange": 1
+      "streakDays": 3
     },
     {
       "rank": 3,
-      "id": 1486168944,
-      "fullName": "aalquwayfili/camera-ready-skills",
-      "url": "https://github.com/aalquwayfili/camera-ready-skills",
-      "description": "A last check for your camera-ready submission.",
-      "language": "Python",
-      "stars": 0,
-      "createdAt": "2026-12-06T19:55:43Z",
+      "id": 1478622616,
+      "fullName": "agentcapsule/agent-capsule",
+      "url": "https://github.com/agentcapsule/agent-capsule",
+      "description": "Capsule is your dynamic agent skill that be extracted from sessions in any harness and resumed in any harness.",
+      "language": "JavaScript",
+      "stars": 41,
+      "createdAt": "2026-12-01T00:45:12Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50791923",
-          "title": "Show HN: A Claude skill for a last check on your camera-ready submission"
+          "url": "https://news.ycombinator.com/item?id=50803649",
+          "title": "Show HN: Agent Capsule – Commit interoperable context, migrate across harnesses"
         }
       ],
       "streakDays": 1,
@@ -81,20 +85,20 @@
     },
     {
       "rank": 4,
-      "id": 1169168953,
-      "fullName": "aciderix/portable-retro-games",
-      "url": "https://github.com/aciderix/portable-retro-games",
-      "description": "Play retro games instantly — each game is a single standalone HTML file, no install, no server, works offline in any browser forever",
+      "id": 1487506690,
+      "fullName": "AlbertCodex/meb-e8-kv",
+      "url": "https://github.com/AlbertCodex/meb-e8-kv",
+      "description": "Data-free E8 lattice KV-cache quantization with zero-bit unbiased radial key scaling and certified Badoiu-Clarkson MEB block skipping (CUDA sm_75-sm_90, Apache 2.0).",
       "language": "Python",
-      "stars": 28,
-      "createdAt": "2026-02-28T09:24:37Z",
+      "stars": 3,
+      "createdAt": "2026-12-07T19:21:16Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50786780",
-          "title": "Portable Retro Games"
+          "url": "https://news.ycombinator.com/item?id=50799962",
+          "title": "MEB-E8-KV – Data-free E8 lattice KV-cache compression in CUDA"
         }
       ],
       "streakDays": 1,
@@ -102,20 +106,20 @@
     },
     {
       "rank": 5,
-      "id": 1421689981,
-      "fullName": "AdityaGavit/emoji-cheat-sheet",
-      "url": "https://github.com/AdityaGavit/emoji-cheat-sheet",
-      "description": "An offline-ready emoji cheat sheet. ",
-      "language": null,
-      "stars": 1,
-      "createdAt": "2026-10-16T05:28:46Z",
+      "id": 1484071894,
+      "fullName": "ANG-Ventures/hue-bridge-ui",
+      "url": "https://github.com/ANG-Ventures/hue-bridge-ui",
+      "description": "Self-hosted web UI for Philips Hue bridges",
+      "language": "Python",
+      "stars": 3,
+      "createdAt": "2026-12-04T22:25:11Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50793252",
-          "title": "Show HN: Emoji Cheat Sheet"
+          "url": "https://news.ycombinator.com/item?id=50802978",
+          "title": "Show HN: Hue Bridge UI – I reverse engineered Hue so guests can run my lights"
         }
       ],
       "streakDays": 1,
@@ -123,20 +127,20 @@
     },
     {
       "rank": 6,
-      "id": 1485704508,
-      "fullName": "affinepoly/gitvault",
-      "url": "https://github.com/affinepoly/gitvault",
-      "description": "An alternative to GitLab, and GitHub",
-      "language": "Rust",
-      "stars": 1,
-      "createdAt": "2026-12-06T11:42:20Z",
+      "id": 1061953414,
+      "fullName": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Public repository for Agent Skills",
+      "language": "Python",
+      "stars": 205763,
+      "createdAt": "2025-09-22T15:53:31Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50793762",
-          "title": "GitVault"
+          "url": "https://news.ycombinator.com/item?id=50807566",
+          "title": "Anthropic front end design skill rules on colour choices"
         }
       ],
       "streakDays": 1,
@@ -144,20 +148,20 @@
     },
     {
       "rank": 7,
-      "id": 1458858795,
-      "fullName": "aisyndicate-ch/victors-werkbank",
-      "url": "https://github.com/aisyndicate-ch/victors-werkbank",
-      "description": "Autonomy benchmark for self-hosted LLM. Verifiable task completion, stateful workflows, coding, and efficiency.",
-      "language": "Python",
-      "stars": 15,
-      "createdAt": "2026-11-15T13:59:28Z",
+      "id": 1482520579,
+      "fullName": "antonpictures/TempleRust",
+      "url": "https://github.com/antonpictures/TempleRust",
+      "description": "Ring-0 OS Graphics Choreography",
+      "language": "Rust",
+      "stars": 1,
+      "createdAt": "2026-12-03T18:19:19Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50784916",
-          "title": "Title: Show HN: Werkbank – 57 tool-using tasks to compare self-hosted LLM setups"
+          "url": "https://news.ycombinator.com/item?id=50804364",
+          "title": "TempleRust or Tower of Babel OS"
         }
       ],
       "streakDays": 1,
@@ -165,20 +169,20 @@
     },
     {
       "rank": 8,
-      "id": 620464012,
-      "fullName": "aiwnios/Aiwnios",
-      "url": "https://github.com/aiwnios/Aiwnios",
-      "description": "A HolyC Compiler/Runtime for aarch64/riscv64/amd64 windows/macos/linux/*bsd & native (really!) wasm64",
-      "language": "HolyC",
-      "stars": 166,
-      "createdAt": "2023-03-28T18:25:21Z",
+      "id": 1486931366,
+      "fullName": "arnaudsm/Relecture",
+      "url": "https://github.com/arnaudsm/Relecture",
+      "description": "Multilingual proofreader in Rust",
+      "language": "Rust",
+      "stars": 5,
+      "createdAt": "2026-12-07T11:11:43Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50792628",
-          "title": "WASM-native JIT compile/execution of HolyC/TempleOS with O CPU emulation"
+          "url": "https://news.ycombinator.com/item?id=50807740",
+          "title": "Show HN: Trained a 2B LLM for multilingual grammar checking"
         }
       ],
       "streakDays": 1,
@@ -186,20 +190,20 @@
     },
     {
       "rank": 9,
-      "id": 1436154801,
-      "fullName": "andronaft/FileForge",
-      "url": "https://github.com/andronaft/FileForge",
-      "description": "Local-first image, PDF & file tools for the browser: crop, resize, compress, convert (incl. HEIC), merge/split PDFs, Markdown → PDF, CSV/JSON. Chrome & Firefox extension + web app. Nothing is uploaded.",
-      "language": "JavaScript",
-      "stars": 5,
-      "createdAt": "2026-10-27T18:56:13Z",
+      "id": 1255078718,
+      "fullName": "bethropolis/podbox",
+      "url": "https://github.com/bethropolis/podbox",
+      "description": "Basically Distrobox but as podman quadlets and declarative from one toml file [WIP]",
+      "language": "Rust",
+      "stars": 12,
+      "createdAt": "2026-05-31T11:29:58Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50789406",
-          "title": "Show HN: FileForge – 85 file tools that run in the browser"
+          "url": "https://news.ycombinator.com/item?id=50804985",
+          "title": "Show HN: Podbox – Distrobox-like environments you can commit to Git"
         }
       ],
       "streakDays": 1,
@@ -207,20 +211,20 @@
     },
     {
       "rank": 10,
-      "id": 1146452116,
-      "fullName": "AnghelLeonard/Hibernate-SpringBoot-4",
-      "url": "https://github.com/AnghelLeonard/Hibernate-SpringBoot-4",
-      "description": "Collection of 350+ best practices for Java persistence performance in Spring Boot 4 / Hibernate 7 applications provided by Vlad Mihalcea and Anghel Leonard",
-      "language": "Java",
-      "stars": 40,
-      "createdAt": "2026-01-31T05:39:04Z",
+      "id": 1476072217,
+      "fullName": "blinding-pixels/facets-client",
+      "url": "https://github.com/blinding-pixels/facets-client",
+      "description": "Source-available client code for Facets (macOS & iPhone) — published for security review and inspection.",
+      "language": "Rust",
+      "stars": 0,
+      "createdAt": "2026-11-28T22:56:46Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50784541",
-          "title": "Spring Boot Persistence Best Practices"
+          "url": "https://news.ycombinator.com/item?id=50801015",
+          "title": "Show HN: Facets – Local-first project management with end-to-end encrypted sync"
         }
       ],
       "streakDays": 1,
@@ -228,20 +232,20 @@
     },
     {
       "rank": 11,
-      "id": 937253475,
-      "fullName": "anthropics/claude-code",
-      "url": "https://github.com/anthropics/claude-code",
-      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+      "id": 1289691322,
+      "fullName": "blinding-pixels/kalandar",
+      "url": "https://github.com/blinding-pixels/kalandar",
+      "description": "Natural-language capture parser for tasks, reminders, calendar events, and thoughts.",
       "language": "TypeScript",
-      "stars": 158394,
-      "createdAt": "2025-02-22T17:41:21Z",
+      "stars": 0,
+      "createdAt": "2026-07-05T04:38:42Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50790257",
-          "title": "Claude in Chrome blocks all of amazon.com"
+          "url": "https://news.ycombinator.com/item?id=50801015",
+          "title": "Show HN: Facets – Local-first project management with end-to-end encrypted sync"
         }
       ],
       "streakDays": 1,
@@ -249,20 +253,20 @@
     },
     {
       "rank": 12,
-      "id": 1464869376,
-      "fullName": "AshwinRaghavendra/kritado",
-      "url": "https://github.com/AshwinRaghavendra/kritado",
-      "description": "My take on To-Do App ",
-      "language": "JavaScript",
-      "stars": 0,
-      "createdAt": "2026-11-20T01:59:21Z",
+      "id": 1437291621,
+      "fullName": "bochum-crypto/subexponential-ecdl",
+      "url": "https://github.com/bochum-crypto/subexponential-ecdl",
+      "description": null,
+      "language": "Lean",
+      "stars": 33,
+      "createdAt": "2026-10-28T15:43:39Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50784519",
-          "title": "Show HN: Kritado – my take on a to-do list and journal"
+          "url": "https://news.ycombinator.com/item?id=50800665",
+          "title": "A Subexponential Time Algorithm for Elliptic Curve Discrete Logarithm"
         }
       ],
       "streakDays": 1,
@@ -270,20 +274,20 @@
     },
     {
       "rank": 13,
-      "id": 1321190202,
-      "fullName": "aurora-silicon/Glass",
-      "url": "https://github.com/aurora-silicon/Glass",
-      "description": "Windows on Apple Silicon",
-      "language": "C",
-      "stars": 158,
-      "createdAt": "2026-08-03T04:00:11Z",
+      "id": 1487923677,
+      "fullName": "bubzillabutts-tech/steelscript",
+      "url": "https://github.com/bubzillabutts-tech/steelscript",
+      "description": "This is another coding language, I can only describe as 'an easier Rust', it is based off Rust but not really like a 1:1 copycat.",
+      "language": "Shell",
+      "stars": 0,
+      "createdAt": "2026-12-08T03:52:17Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50792850",
-          "title": "Windows 11 ARM64 on Apple Silicon Macs"
+          "url": "https://news.ycombinator.com/item?id=50804445",
+          "title": "SteelScript – a Rust-inspired compiled language for Arch Linux"
         }
       ],
       "streakDays": 1,
@@ -291,20 +295,20 @@
     },
     {
       "rank": 14,
-      "id": 1123956658,
-      "fullName": "backnotprop/plannotator",
-      "url": "https://github.com/backnotprop/plannotator",
-      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
-      "language": "TypeScript",
-      "stars": 16795,
-      "createdAt": "2025-12-28T02:09:40Z",
+      "id": 112024290,
+      "fullName": "caronc/apprise",
+      "url": "https://github.com/caronc/apprise",
+      "description": "Apprise - Push Notifications that work with just about every platform!",
+      "language": "Python",
+      "stars": 18000,
+      "createdAt": "2017-11-25T18:06:38Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50787423",
-          "title": "Show HN: A dedicated inbox for code review"
+          "url": "https://news.ycombinator.com/item?id=50800891",
+          "title": "Show HN: Apprise v2.4.0 – 200M+ Downloads, 200 Services – A WUPHF reality"
         }
       ],
       "streakDays": 1,
@@ -312,20 +316,20 @@
     },
     {
       "rank": 15,
-      "id": 1481802736,
-      "fullName": "Bhanuj-AI/context-coherence",
-      "url": "https://github.com/Bhanuj-AI/context-coherence",
-      "description": "Dependency-aware context validity and selective recomputation for AI agents and long-running computational workflows.",
-      "language": "Rust",
-      "stars": 0,
-      "createdAt": "2026-12-03T07:36:04Z",
+      "id": 1487769699,
+      "fullName": "casco-hq/callhome",
+      "url": "https://github.com/casco-hq/callhome",
+      "description": "Unauthenticated, MCP-first out-of-band (OOB) callback and webhook testing service (HTTP/HTTPS + authoritative DNS)",
+      "language": "Go",
+      "stars": 3,
+      "createdAt": "2026-12-08T00:36:32Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50793841",
-          "title": "Show HN: CO2 – Incremental computation for AI agents"
+          "url": "https://news.ycombinator.com/item?id=50807727",
+          "title": "Show HN: Callhome – Open-source, zero-auth MCP callback server in Go"
         }
       ],
       "streakDays": 1,
@@ -333,20 +337,20 @@
     },
     {
       "rank": 16,
-      "id": 1480955049,
-      "fullName": "boracomet/go-anything",
-      "url": "https://github.com/boracomet/go-anything",
-      "description": "Rewrite your app in Go, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
-      "language": "Go",
-      "stars": 141,
-      "createdAt": "2026-12-02T15:53:40Z",
+      "id": 1483487027,
+      "fullName": "chaosprint/podwire",
+      "url": "https://github.com/chaosprint/podwire",
+      "description": "python script to help local agents connect colab/pod easier with e2ee",
+      "language": "Python",
+      "stars": 4,
+      "createdAt": "2026-12-04T12:39:37Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50792210",
-          "title": "Go Anything: Migrate your app to Go, and check it still behaves the same"
+          "url": "https://news.ycombinator.com/item?id=50799666",
+          "title": "Show HN: Podwire – help local agents connect Colab/pod easier with E2EE"
         }
       ],
       "streakDays": 1,
@@ -354,20 +358,20 @@
     },
     {
       "rank": 17,
-      "id": 1485719383,
-      "fullName": "bppdddqqqq/antler",
-      "url": "https://github.com/bppdddqqqq/antler",
-      "description": "Jira, Confluence, Bitbucket, GitHub, GitLab and Jenkins from one CLI, a terminal browser and a Claude Code plugin",
-      "language": "Go",
-      "stars": 5,
-      "createdAt": "2026-12-06T11:59:09Z",
+      "id": 1410960439,
+      "fullName": "ComputerUseAgent/AutoCua",
+      "url": "https://github.com/ComputerUseAgent/AutoCua",
+      "description": "Automate with computer use agent (ComputerUse / CUA) for macOS, Windows, Linux, Browser, iOS & Android. It sees the screen, clicks, types, browses and writes the code too. One agent, every computer.",
+      "language": "Rust",
+      "stars": 1637,
+      "createdAt": "2026-10-08T21:12:54Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50784247",
-          "title": "Antler: Role-based CLI and write-gated Claude Code plugin for Jira, PRs, and CI"
+          "url": "https://news.ycombinator.com/item?id=50801818",
+          "title": "99.84% browser agent accuracy on WebVoyager (highest to date)"
         }
       ],
       "streakDays": 1,
@@ -375,20 +379,20 @@
     },
     {
       "rank": 18,
-      "id": 1486305315,
-      "fullName": "bruuno-studio/weightmcp",
-      "url": "https://github.com/bruuno-studio/weightmcp",
-      "description": "Bring back prompt weights. Open-source stateless MCP server that translates classic ((weight)) syntax, locks, blends, negatives, and @img refs into natural language for modern AI.",
-      "language": "JavaScript",
+      "id": 1478563655,
+      "fullName": "ComputerUseAgent/Benchmark",
+      "url": "https://github.com/ComputerUseAgent/Benchmark",
+      "description": "AutoCua benchmark results, one folder per benchmark, every per-task verdict public. Online-Mind2Web: WebJudge (official) and the Browser Use judge prompt (self-judged). WebVoyager: the Alumnium vanilla judge on GPT-5.5, 99.84%.",
+      "language": null,
       "stars": 0,
-      "createdAt": "2026-12-06T23:00:15Z",
+      "createdAt": "2026-11-30T23:21:49Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50789108",
-          "title": "WeightMCP – Deterministic prompt-weight compiler for modern LLMs (MCP)"
+          "url": "https://news.ycombinator.com/item?id=50801818",
+          "title": "99.84% browser agent accuracy on WebVoyager (highest to date)"
         }
       ],
       "streakDays": 1,
@@ -396,20 +400,20 @@
     },
     {
       "rank": 19,
-      "id": 1454685797,
-      "fullName": "chafian/splitnest",
-      "url": "https://github.com/chafian/splitnest",
-      "description": "A Windows terminal workspace for AI coding agents, with Claude Code, Codex, Gemini CLI, PowerShell and WSL support.",
-      "language": "TypeScript",
-      "stars": 8,
-      "createdAt": "2026-11-12T01:19:10Z",
+      "id": 1479794565,
+      "fullName": "davidnichols-ops/vulcan-egpu",
+      "url": "https://github.com/davidnichols-ops/vulcan-egpu",
+      "description": "Bare-metal AMD Polaris (RX 470/570/580, GCN3) eGPU DriverKit runtime & 22+ tok/s local LLM engine for Apple Silicon over Thunderbolt — zero kexts, zero macOS GPU drivers.",
+      "language": "C",
+      "stars": 2,
+      "createdAt": "2026-12-01T19:37:40Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50790978",
-          "title": "Show HN: SplitNest – The Windows terminal workspace built for AI coding agents"
+          "url": "https://news.ycombinator.com/item?id=50801166",
+          "title": "Running 7B/8B LLMs on a $50 AMD RX 470 EGPU over Thunderbolt on Apple Silicon"
         }
       ],
       "streakDays": 1,
@@ -417,20 +421,20 @@
     },
     {
       "rank": 20,
-      "id": 1483830006,
-      "fullName": "characalan-crypto/WinCore-Optimizer",
-      "url": "https://github.com/characalan-crypto/WinCore-Optimizer",
-      "description": "optimizer",
-      "language": null,
-      "stars": 0,
-      "createdAt": "2026-12-04T17:49:04Z",
+      "id": 1352552738,
+      "fullName": "dellarb/tiller-router",
+      "url": "https://github.com/dellarb/tiller-router",
+      "description": "One endpoint. One key per client. Steer the models behind it.  Tiller Router is a self-hosted LLM proxy that lets you switch models without reconfiguring clients. Route requests to real or virtual models, manage provider credentials centrally, and configure automatic fallback chains from a web UI.",
+      "language": "Go",
+      "stars": 5,
+      "createdAt": "2026-08-31T15:11:06Z",
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50790210",
-          "title": "WinCore Optimizer"
+          "url": "https://news.ycombinator.com/item?id=50807203",
+          "title": "Show HN: Tiller – Switch LLM providers without reconfiguring your apps"
         }
       ],
       "streakDays": 1,

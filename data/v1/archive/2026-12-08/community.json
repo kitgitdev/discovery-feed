@@ -1,0 +1,444 @@
+{
+  "schemaVersion": 1,
+  "kind": "community",
+  "generatedAt": "2026-12-08T13:28:11Z",
+  "window": {
+    "start": "2026-12-01T13:28:11Z",
+    "end": "2026-12-08T13:28:11Z"
+  },
+  "sources": {
+    "github-search": "ok",
+    "hacker-news": "ok",
+    "hello-github": "ok",
+    "linux-do": "unavailable",
+    "oss-radar": "ok",
+    "github-repository-metadata": "partial"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "id": 1460814476,
+      "fullName": "openartifactsai/open-artifacts",
+      "url": "https://github.com/openartifactsai/open-artifacts",
+      "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+      "language": "TypeScript",
+      "stars": 1310,
+      "createdAt": "2026-11-17T02:25:25Z",
+      "communitySourceCount": 1,
+      "starsGained7d": {
+        "value": 443,
+        "estimated": true,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/openartifactsai/open-artifacts"
+      },
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50804171",
+          "title": "Open-Artifacts"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 2,
+      "id": 1478622616,
+      "fullName": "agentcapsule/agent-capsule",
+      "url": "https://github.com/agentcapsule/agent-capsule",
+      "description": "Capsule is your dynamic agent skill that be extracted from sessions in any harness and resumed in any harness.",
+      "language": "JavaScript",
+      "stars": 41,
+      "createdAt": "2026-12-01T00:45:12Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50803649",
+          "title": "Show HN: Agent Capsule – Commit interoperable context, migrate across harnesses"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 3,
+      "id": 1487506690,
+      "fullName": "AlbertCodex/meb-e8-kv",
+      "url": "https://github.com/AlbertCodex/meb-e8-kv",
+      "description": "Data-free E8 lattice KV-cache quantization with zero-bit unbiased radial key scaling and certified Badoiu-Clarkson MEB block skipping (CUDA sm_75-sm_90, Apache 2.0).",
+      "language": "Python",
+      "stars": 3,
+      "createdAt": "2026-12-07T19:21:16Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50799962",
+          "title": "MEB-E8-KV – Data-free E8 lattice KV-cache compression in CUDA"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 4,
+      "id": 1484071894,
+      "fullName": "ANG-Ventures/hue-bridge-ui",
+      "url": "https://github.com/ANG-Ventures/hue-bridge-ui",
+      "description": "Self-hosted web UI for Philips Hue bridges",
+      "language": "Python",
+      "stars": 3,
+      "createdAt": "2026-12-04T22:25:11Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50802978",
+          "title": "Show HN: Hue Bridge UI – I reverse engineered Hue so guests can run my lights"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 5,
+      "id": 1061953414,
+      "fullName": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Public repository for Agent Skills",
+      "language": "Python",
+      "stars": 205763,
+      "createdAt": "2025-09-22T15:53:31Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50807566",
+          "title": "Anthropic front end design skill rules on colour choices"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 6,
+      "id": 1482520579,
+      "fullName": "antonpictures/TempleRust",
+      "url": "https://github.com/antonpictures/TempleRust",
+      "description": "Ring-0 OS Graphics Choreography",
+      "language": "Rust",
+      "stars": 1,
+      "createdAt": "2026-12-03T18:19:19Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50804364",
+          "title": "TempleRust or Tower of Babel OS"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 7,
+      "id": 1486931366,
+      "fullName": "arnaudsm/Relecture",
+      "url": "https://github.com/arnaudsm/Relecture",
+      "description": "Multilingual proofreader in Rust",
+      "language": "Rust",
+      "stars": 5,
+      "createdAt": "2026-12-07T11:11:43Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50807740",
+          "title": "Show HN: Trained a 2B LLM for multilingual grammar checking"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 8,
+      "id": 1255078718,
+      "fullName": "bethropolis/podbox",
+      "url": "https://github.com/bethropolis/podbox",
+      "description": "Basically Distrobox but as podman quadlets and declarative from one toml file [WIP]",
+      "language": "Rust",
+      "stars": 12,
+      "createdAt": "2026-05-31T11:29:58Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50804985",
+          "title": "Show HN: Podbox – Distrobox-like environments you can commit to Git"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 9,
+      "id": 1476072217,
+      "fullName": "blinding-pixels/facets-client",
+      "url": "https://github.com/blinding-pixels/facets-client",
+      "description": "Source-available client code for Facets (macOS & iPhone) — published for security review and inspection.",
+      "language": "Rust",
+      "stars": 0,
+      "createdAt": "2026-11-28T22:56:46Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50801015",
+          "title": "Show HN: Facets – Local-first project management with end-to-end encrypted sync"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 10,
+      "id": 1289691322,
+      "fullName": "blinding-pixels/kalandar",
+      "url": "https://github.com/blinding-pixels/kalandar",
+      "description": "Natural-language capture parser for tasks, reminders, calendar events, and thoughts.",
+      "language": "TypeScript",
+      "stars": 0,
+      "createdAt": "2026-07-05T04:38:42Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50801015",
+          "title": "Show HN: Facets – Local-first project management with end-to-end encrypted sync"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 11,
+      "id": 1437291621,
+      "fullName": "bochum-crypto/subexponential-ecdl",
+      "url": "https://github.com/bochum-crypto/subexponential-ecdl",
+      "description": null,
+      "language": "Lean",
+      "stars": 33,
+      "createdAt": "2026-10-28T15:43:39Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50800665",
+          "title": "A Subexponential Time Algorithm for Elliptic Curve Discrete Logarithm"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 12,
+      "id": 1487923677,
+      "fullName": "bubzillabutts-tech/steelscript",
+      "url": "https://github.com/bubzillabutts-tech/steelscript",
+      "description": "This is another coding language, I can only describe as 'an easier Rust', it is based off Rust but not really like a 1:1 copycat.",
+      "language": "Shell",
+      "stars": 0,
+      "createdAt": "2026-12-08T03:52:17Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50804445",
+          "title": "SteelScript – a Rust-inspired compiled language for Arch Linux"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 13,
+      "id": 112024290,
+      "fullName": "caronc/apprise",
+      "url": "https://github.com/caronc/apprise",
+      "description": "Apprise - Push Notifications that work with just about every platform!",
+      "language": "Python",
+      "stars": 18000,
+      "createdAt": "2017-11-25T18:06:38Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50800891",
+          "title": "Show HN: Apprise v2.4.0 – 200M+ Downloads, 200 Services – A WUPHF reality"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 14,
+      "id": 1487769699,
+      "fullName": "casco-hq/callhome",
+      "url": "https://github.com/casco-hq/callhome",
+      "description": "Unauthenticated, MCP-first out-of-band (OOB) callback and webhook testing service (HTTP/HTTPS + authoritative DNS)",
+      "language": "Go",
+      "stars": 3,
+      "createdAt": "2026-12-08T00:36:32Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50807727",
+          "title": "Show HN: Callhome – Open-source, zero-auth MCP callback server in Go"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 15,
+      "id": 1483487027,
+      "fullName": "chaosprint/podwire",
+      "url": "https://github.com/chaosprint/podwire",
+      "description": "python script to help local agents connect colab/pod easier with e2ee",
+      "language": "Python",
+      "stars": 4,
+      "createdAt": "2026-12-04T12:39:37Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50799666",
+          "title": "Show HN: Podwire – help local agents connect Colab/pod easier with E2EE"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 16,
+      "id": 1410960439,
+      "fullName": "ComputerUseAgent/AutoCua",
+      "url": "https://github.com/ComputerUseAgent/AutoCua",
+      "description": "Automate with computer use agent (ComputerUse / CUA) for macOS, Windows, Linux, Browser, iOS & Android. It sees the screen, clicks, types, browses and writes the code too. One agent, every computer.",
+      "language": "Rust",
+      "stars": 1637,
+      "createdAt": "2026-10-08T21:12:54Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50801818",
+          "title": "99.84% browser agent accuracy on WebVoyager (highest to date)"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 17,
+      "id": 1478563655,
+      "fullName": "ComputerUseAgent/Benchmark",
+      "url": "https://github.com/ComputerUseAgent/Benchmark",
+      "description": "AutoCua benchmark results, one folder per benchmark, every per-task verdict public. Online-Mind2Web: WebJudge (official) and the Browser Use judge prompt (self-judged). WebVoyager: the Alumnium vanilla judge on GPT-5.5, 99.84%.",
+      "language": null,
+      "stars": 0,
+      "createdAt": "2026-11-30T23:21:49Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50801818",
+          "title": "99.84% browser agent accuracy on WebVoyager (highest to date)"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 18,
+      "id": 1479794565,
+      "fullName": "davidnichols-ops/vulcan-egpu",
+      "url": "https://github.com/davidnichols-ops/vulcan-egpu",
+      "description": "Bare-metal AMD Polaris (RX 470/570/580, GCN3) eGPU DriverKit runtime & 22+ tok/s local LLM engine for Apple Silicon over Thunderbolt — zero kexts, zero macOS GPU drivers.",
+      "language": "C",
+      "stars": 2,
+      "createdAt": "2026-12-01T19:37:40Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50801166",
+          "title": "Running 7B/8B LLMs on a $50 AMD RX 470 EGPU over Thunderbolt on Apple Silicon"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 19,
+      "id": 1352552738,
+      "fullName": "dellarb/tiller-router",
+      "url": "https://github.com/dellarb/tiller-router",
+      "description": "One endpoint. One key per client. Steer the models behind it.  Tiller Router is a self-hosted LLM proxy that lets you switch models without reconfiguring clients. Route requests to real or virtual models, manage provider credentials centrally, and configure automatic fallback chains from a web UI.",
+      "language": "Go",
+      "stars": 5,
+      "createdAt": "2026-08-31T15:11:06Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50807203",
+          "title": "Show HN: Tiller – Switch LLM providers without reconfiguring your apps"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 20,
+      "id": 1488344378,
+      "fullName": "DesignByH/MT-IAMC-VFlow-UMA-study",
+      "url": "https://github.com/DesignByH/MT-IAMC-VFlow-UMA-study",
+      "description": "Zero-plaintext pure user-mode RAM crypto (0/8 infostealer leaks, 4.05 GB/s, 38.5–85.5 ns DOM) and Static-VA GPU UMA (73.56× BF16 prefill rescue on RTX 5080)",
+      "language": null,
+      "stars": 0,
+      "createdAt": "2026-12-08T11:06:13Z",
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50806772",
+          "title": "Zero-plaintext user-mode RAM crypto (4 GB/s) and 73x Windows VRAM spill rescue"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    }
+  ]
+}
