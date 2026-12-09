@@ -357,3 +357,47 @@ class TrendingTest(unittest.TestCase):
         self.assertEqual(failed, [1_000])
         self.assertEqual(feed["items"][0]["milestoneTarget"], 10_000)
         self.assertEqual(feed["items"][0]["starsToTarget"], 50)
+
+    def test_trending_baseline_falls_back_to_the_closest_snapshot_within_two_weeks(self):
+        with TemporaryDirectory() as root:
+            base = Path(root) / "trending-history"
+            base.mkdir(parents=True)
+            # 正好一周前的快照优先。
+            (base / "2026-12-02.json").write_text(json.dumps({
+                "observedAt": "2026-12-02T02:23:00Z", "stars": {"1": 1000}}), encoding="utf-8")
+            (base / "2026-12-08.json").write_text(json.dumps({
+                "observedAt": "2026-12-08T02:23:00Z", "stars": {"1": 1100}}), encoding="utf-8")
+            since = self.now - collect.WINDOW
+            stars, baseline = collect.read_trending_baseline(Path(root), self.now, since)
+            self.assertEqual(stars, {"1": 1000})
+            self.assertEqual(baseline, "2026-12-02T02:23:00Z")
+
+    def test_trending_baseline_uses_a_one_day_old_snapshot_when_the_week_is_missing(self):
+        with TemporaryDirectory() as root:
+            base = Path(root) / "trending-history"
+            base.mkdir(parents=True)
+            (base / "2026-12-08.json").write_text(json.dumps({
+                "observedAt": "2026-12-08T02:23:00Z", "stars": {"1": 1100}}), encoding="utf-8")
+            since = self.now - collect.WINDOW
+            stars, baseline = collect.read_trending_baseline(Path(root), self.now, since)
+            self.assertEqual(stars, {"1": 1100})
+            self.assertEqual(baseline, "2026-12-08T02:23:00Z")
+            # 客户端只接受 1–14 天的窗口：回退后窗口天数必须照实写。
+            feed = build_surge(self.now, [repo(1, "A/Known", 1200)], stars, baseline)
+            self.assertEqual(feed["gainWindowDays"], 1)
+            self.assertEqual(feed["items"][0]["starsGained7d"]["baselineAt"], baseline)
+
+    def test_trending_baseline_ignores_snapshots_older_than_two_weeks_or_too_fresh(self):
+        with TemporaryDirectory() as root:
+            base = Path(root) / "trending-history"
+            base.mkdir(parents=True)
+            (base / "2026-11-20.json").write_text(json.dumps({
+                "observedAt": "2026-11-20T02:23:00Z", "stars": {"1": 900}}), encoding="utf-8")
+            (base / "2026-12-09.json").write_text(json.dumps({
+                "observedAt": "2026-12-09T02:00:00Z", "stars": {"1": 1190}}), encoding="utf-8")
+            since = self.now - collect.WINDOW
+            self.assertEqual(collect.read_trending_baseline(Path(root), self.now, since), ({}, None))
+            # 没有基线就不该硬凑一张榜。
+            feed = build_surge(self.now, [repo(1, "A/Known", 1200)], {}, None)
+            self.assertEqual(feed["items"], [])
+            self.assertNotIn("gainWindowDays", feed)

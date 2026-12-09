@@ -46,12 +46,16 @@ MILESTONE_PER_PAGE = 50
 MILESTONE_ACTIVE_DAYS = 30
 MOVERS_MIN_BASELINE = 10
 TRENDING_BOARDS = ("surge", "movers", "milestone")
+# 涨星基线最老可以到 14 天：客户端只接受 1–14 天的窗口，更老的快照一律不用。
+TRENDING_BASELINE_MAX_DAYS = 14
 # The client rejects a feed with more than 100 items.
 BOARD_LIMIT = 100
 # GitHub Search allows 30 requests per minute with a token and 10 anonymously. Running
 # slowly is fine: the workflow has a generous timeout, and a late board beats a partial one.
+# 2.5s ≈ 24/min (20% headroom under 30); 7s ≈ 8.6/min (14% headroom under 10) — 6.5s left
+# only ~8% headroom, so a single retry could trip the anonymous limit.
 SEARCH_INTERVAL = 2.5
-ANONYMOUS_SEARCH_INTERVAL = 6.5
+ANONYMOUS_SEARCH_INTERVAL = 7.0
 SEARCH_RETRIES = 2
 SEARCH_TIMEOUT = 30
 
@@ -536,6 +540,33 @@ def read_history(path, since):
     return snapshot["stars"], snapshot["observedAt"]
 
 
+def read_trending_baseline(root, now, since):
+    """Trending 涨星基线：优先用正好一周前的快照，没有就退到 1–14 天内最接近的那一份。
+
+    采集端刚启用时历史只有一两天，硬要求「正好 7 天前」会让 surge / movers 永远空着
+    （空榜不覆盖，等于一直不发布）。客户端按 gainWindowDays 照实展示窗口，所以回退到
+    更短的窗口是诚实的；超过 14 天就不发了，客户端也会拒收。
+    """
+    exact, baseline = read_history(root / f"trending-history/{since.date().isoformat()}.json", since)
+    if exact:
+        return exact, baseline
+    candidates = []
+    for path in sorted((root / "trending-history").glob("*.json")):
+        try:
+            snapshot = json.loads(path.read_text(encoding="utf-8"))
+            observed = date_of(snapshot["observedAt"])
+            stars = snapshot["stars"]
+        except (OSError, ValueError, KeyError, TypeError):
+            continue
+        age = (now - observed).total_seconds() / 86400
+        if 1 <= age <= TRENDING_BASELINE_MAX_DAYS and stars:
+            candidates.append((abs(age - 7), observed, stars, snapshot["observedAt"]))
+    if not candidates:
+        return {}, None
+    candidates.sort(key=lambda row: row[:2])
+    return candidates[0][2], candidates[0][3]
+
+
 def archive_latest(base, board):
     """Preserve an existing published edition when the archive is enabled."""
     latest = base / f"{board}.json"
@@ -938,7 +969,9 @@ def write_trending_history(root, now, pools):
 
 def collect_trending(root, now, since, token):
     """Collect and publish the trending boards; never blocks the daily boards."""
-    history, baseline = read_history(root / f"trending-history/{since.date().isoformat()}.json", since)
+    history, baseline = read_trending_baseline(root, now, since)
+    if not baseline:
+        print("trending-surge/movers: 没有 1–14 天内的涨星基线快照，本次不发布这两张榜", file=sys.stderr)
     surge_pool = attempt("trending-surge-pool", lambda: pool_repositories(SURGE_QUERY, token))
     movers_pool = attempt("trending-movers-pool", lambda: pool_repositories(MOVERS_QUERY, token))
     milestone_repos, milestone_failed = None, []
@@ -957,6 +990,9 @@ def collect_trending(root, now, since, token):
     if milestone_repos is not None:
         feeds["milestone"] = build_milestone(now, milestone_repos, milestone_failed)
     published = publish_trending(root, now, feeds)
+    for board, feed in feeds.items():
+        if board not in published:
+            print(f"trending-{board}: 没有可发布的条目（基线里没有这些仓库的快照），保留上一期", file=sys.stderr)
     write_trending_history(root, now, (surge_pool, movers_pool))
     return published
 
