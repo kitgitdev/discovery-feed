@@ -1,10 +1,12 @@
 import json
 import unittest
+import unittest.mock
 from datetime import datetime, timezone
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from collect import HelloIssueLinks, build_feeds, github_repo_names, publish, publish_index, record_month_inputs, rss_mentions, star_gain
+import collect
+from collect import HelloIssueLinks, backfill_topics, build_feeds, build_milestone, build_movers, build_surge, github_repo_names, milestone_repositories, publish, publish_index, record_month_inputs, rss_mentions, search_repositories, star_gain, topics_of
 
 
 def repo(id, name, stars, created="2026-12-02T00:00:00Z"):
@@ -240,3 +242,118 @@ class RankingsTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TopicsTest(unittest.TestCase):
+    def setUp(self):
+        self.now = datetime(2026, 12, 4, 2, 23, tzinfo=timezone.utc)
+
+    def feed(self, *names):
+        return {"items": [{"fullName": name, "topics": []} for name in names]}
+
+    def test_keeps_only_real_topic_slugs(self):
+        self.assertEqual(topics_of({"topics": ["rust", "rust", "Bad Topic", "web-3", 7, None]}), ["rust", "web-3"])
+        self.assertEqual(topics_of({}), [])
+        self.assertEqual(topics_of({"topics": "rust"}), [])
+
+    def test_fetches_missing_topics_once_and_reuses_the_cache(self):
+        calls = []
+
+        def fake_fetch(url, token=None):
+            calls.append(url)
+            return {"topics": ["cli", "rust"]}
+
+        with TemporaryDirectory() as directory:
+            cache = Path(directory) / "topics-cache.json"
+            with unittest.mock.patch.object(collect, "fetch_json", fake_fetch):
+                feeds = [self.feed("A/One"), self.feed("a/one", "B/Two")]
+                backfill_topics(feeds, "token", cache, self.now)
+                # 同一个仓库在两个榜里只查一次；第二个榜直接吃缓存。
+                self.assertEqual(len(calls), 2)
+                self.assertEqual(feeds[0]["items"][0]["topics"], ["cli", "rust"])
+                self.assertEqual(feeds[1]["items"][1]["topics"], ["cli", "rust"])
+
+                calls.clear()
+                backfill_topics([self.feed("A/One")], "token", cache, self.now)
+                self.assertEqual(calls, [])
+
+    def test_never_asks_without_a_token_or_after_a_rate_limit(self):
+        calls = []
+
+        def fake_fetch(url, token=None):
+            calls.append(url)
+            raise collect.HTTPError(url, 403, "rate limited", {}, None)
+
+        with TemporaryDirectory() as directory:
+            cache = Path(directory) / "topics-cache.json"
+            feeds = [self.feed("A/One")]
+            backfill_topics(feeds, None, cache, self.now)
+            self.assertEqual(calls, [])
+
+            with unittest.mock.patch.object(collect, "fetch_json", fake_fetch):
+                feeds = [self.feed("A/One", "B/Two")]
+                backfill_topics(feeds, "token", cache, self.now)
+            # 第一次就被限流：不再继续问，条目保持无 topics（客户端显示未分类）。
+            self.assertEqual(len(calls), 1)
+            self.assertEqual(feeds[0]["items"][1]["topics"], [])
+
+    def test_expired_cache_entries_are_refetched(self):
+        calls = []
+
+        def fake_fetch(url, token=None):
+            calls.append(url)
+            return {"topics": ["ai"]}
+
+        with TemporaryDirectory() as directory:
+            cache = Path(directory) / "topics-cache.json"
+            cache.write_text(json.dumps({"schemaVersion": 1, "entries": {
+                "a/one": {"topics": ["old"], "fetchedAt": "2026-12-01T00:00:00Z"},
+            }}), encoding="utf-8")
+            with unittest.mock.patch.object(collect, "fetch_json", fake_fetch):
+                backfill_topics([self.feed("A/One")], "token", cache, self.now)
+            self.assertEqual(len(calls), 1)
+
+
+class TrendingTest(unittest.TestCase):
+    def setUp(self):
+        self.now = datetime(2026, 12, 9, 2, 23, tzinfo=timezone.utc)
+        self.baseline = "2026-12-02T02:23:00Z"
+
+    def test_a_repository_without_a_baseline_never_ranks(self):
+        pool = [repo(1, "A/Known", 1200), repo(2, "A/Unknown", 900)]
+        feed = build_surge(self.now, pool, {"1": 1000}, self.baseline)
+        self.assertEqual([item["id"] for item in feed["items"]], [1])
+        self.assertEqual(feed["items"][0]["starsGained7d"]["value"], 200)
+        self.assertFalse(feed["items"][0]["starsGained7d"]["estimated"])
+        self.assertEqual(feed["gainWindowDays"], 7)
+
+    def test_movers_drop_tiny_baselines(self):
+        pool = [repo(1, "A/Tiny", 30), repo(2, "A/Real", 1500)]
+        feed = build_movers(self.now, pool, {"1": 8, "2": 1000}, self.baseline)
+        self.assertEqual([item["id"] for item in feed["items"]], [2])
+        self.assertEqual(feed["items"][0]["growthPct"], 50.0)
+        self.assertEqual(feed["items"][0]["baselineStars"], 1000)
+
+    def test_a_partial_page_set_raises(self):
+        def fake_search(url, token=None):
+            if "page=2" in url:
+                raise OSError("page failed")
+            return {"incomplete_results": False, "items": [repo(1, "A/One", 10)]}
+
+        with unittest.mock.patch.object(collect, "search_json", fake_search):
+            with self.assertRaises(OSError):
+                search_repositories("stars:>1", None, pages=2)
+
+    def test_milestone_marks_degraded_when_a_tier_fails(self):
+        def fake_search(query, token, *, pages=1, per_page=100, sort="stars", order="desc"):
+            if "stars:920..999" in query:
+                raise OSError("tier failed")
+            return [repo(1, "A/Close", 9_950)]
+
+        with unittest.mock.patch.object(collect, "search_repositories", fake_search):
+            repos, failed = milestone_repositories(self.now, None)
+        feed = build_milestone(self.now, repos, failed)
+        self.assertTrue(feed["degraded"])
+        self.assertEqual(failed, [1_000])
+        self.assertEqual(feed["items"][0]["milestoneTarget"], 10_000)
+        self.assertEqual(feed["items"][0]["starsToTarget"], 50)

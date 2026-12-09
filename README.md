@@ -1,6 +1,6 @@
 # KitGit 发现榜单发布
 
-根目录的 `collect.py` 由 `.github/workflows/discovery-feed.yml` 运行。工作流每天 02:23 UTC 采集，也可手动运行 **Publish repository discovery feeds**。它使用内置 `GITHUB_TOKEN`，在一次提交中更新成功发布的榜单、索引与观测记录。
+将 `collect.py`、`test_collect.py` 放在数据仓库根目录，将 `discovery-feed.workflow.yml` 安装为 `.github/workflows/discovery-feed.yml`。工作流每天 02:23 UTC 采集，也可手动运行 **Publish repository discovery feeds**。它使用内置 `GITHUB_TOKEN`，在一次提交中更新成功发布的榜单、索引与观测记录。
 
 在本机验证规则，或用公开接口生成到临时目录：
 

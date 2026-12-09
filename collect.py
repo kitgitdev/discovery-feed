@@ -4,6 +4,7 @@ import json
 import os
 import re
 import sys
+import time
 from collections import defaultdict
 from datetime import date, datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -22,11 +23,37 @@ LINUX_DO = "https://linux.do/latest.rss"
 WEEKLY_API = f"{GITHUB}/repos/ruanyf/weekly"
 WEEKLY_RAW = "https://raw.githubusercontent.com/ruanyf/weekly"
 WINDOW = timedelta(days=7)
+# Topics are only ever read from GitHub, never guessed: a repository without topics stays
+# unclassified on the client instead of being forced into a category by name keywords.
+TOPIC = re.compile(r"[a-z0-9][a-z0-9-]{0,49}")
+TOPICS_TTL = timedelta(hours=24)
+TOPICS_BUDGET = 40
 BOARDS = ("new-stars", "community")
 LEGACY_COMMUNITIES = ("hacker-news", "hello-github", "linux-do")
 COMMUNITIES = (*LEGACY_COMMUNITIES, "ruanyf-weekly")
 REPO = re.compile(r"(?<![\w/])https?://(?:www\.)?github\.com/([\w-]+)/([\w.-]+)", re.I | re.ASCII)
 NON_REPO = {"about", "apps", "collections", "features", "orgs", "settings", "sponsors", "topics", "users"}
+
+# Trending boards (B9): star velocity from our own snapshots plus one narrow search per
+# milestone tier. The official Trending page is deliberately not scraped.
+SURGE_QUERY = "stars:>1000 fork:false"
+MOVERS_QUERY = "stars:100..1000 fork:false"
+POOL_PAGES = 5
+POOL_PER_PAGE = 100
+MILESTONE_THRESHOLDS = (1_000, 10_000, 50_000, 100_000)
+MILESTONE_SPAN = 80
+MILESTONE_PER_PAGE = 50
+MILESTONE_ACTIVE_DAYS = 30
+MOVERS_MIN_BASELINE = 10
+TRENDING_BOARDS = ("surge", "movers", "milestone")
+# The client rejects a feed with more than 100 items.
+BOARD_LIMIT = 100
+# GitHub Search allows 30 requests per minute with a token and 10 anonymously. Running
+# slowly is fine: the workflow has a generous timeout, and a late board beats a partial one.
+SEARCH_INTERVAL = 2.5
+ANONYMOUS_SEARCH_INTERVAL = 6.5
+SEARCH_RETRIES = 2
+SEARCH_TIMEOUT = 30
 
 
 def github_repo_names(text):
@@ -72,11 +99,21 @@ def star_gain(repo, history, radar):
     return None
 
 
+def topics_of(repo):
+    """GitHub topics are lowercase slugs; anything else is not a topic and is dropped."""
+    topics = repo.get("topics")
+    if not isinstance(topics, list):
+        return []
+    return list(dict.fromkeys(
+        topic for topic in topics if isinstance(topic, str) and TOPIC.fullmatch(topic)
+    ))[:20]
+
+
 def repo_data(repo):
     return {"id": repo["id"], "fullName": repo["full_name"],
             "url": f"https://github.com/{repo['full_name']}", "description": repo["description"],
             "language": repo["language"], "stars": repo["stargazers_count"],
-            "createdAt": repo["created_at"]}
+            "createdAt": repo["created_at"], "topics": topics_of(repo)}
 
 
 def repo_card(repo, rank):
@@ -183,6 +220,114 @@ def new_repositories(now, token, since=None):
     if result["incomplete_results"]:
         raise ValueError("GitHub returned incomplete search results")
     return result["items"]
+
+
+_last_search = None
+
+
+def search_slot(token):
+    """Space out Search requests; a rate-limited run is retried, never thinned out."""
+    global _last_search
+    interval = SEARCH_INTERVAL if token else ANONYMOUS_SEARCH_INTERVAL
+    if _last_search is not None:
+        wait = (_last_search + timedelta(seconds=interval) - datetime.now(timezone.utc)).total_seconds()
+        if wait > 0:
+            time.sleep(wait)
+    _last_search = datetime.now(timezone.utc)
+
+
+def retry_delay(error):
+    headers = getattr(error, "headers", None) or {}
+    retry_after = headers.get("Retry-After")
+    if retry_after and retry_after.isdigit():
+        return min(max(int(retry_after), 5), 120)
+    reset = headers.get("x-ratelimit-reset")
+    if reset and reset.isdigit():
+        return min(max(int(reset) - int(time.time()), 5), 120)
+    return 30
+
+
+def search_json(url, token=None):
+    headers = {"User-Agent": "KitGit-Discovery-Feed/1.0"}
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    for attempt in range(SEARCH_RETRIES + 1):
+        search_slot(token)
+        try:
+            with urlopen(Request(url, headers=headers), timeout=SEARCH_TIMEOUT) as response:
+                payload = response.read(8 * 1024 * 1024 + 1)
+            if len(payload) > 8 * 1024 * 1024:
+                raise ValueError("response exceeds 8 MiB")
+            return json.loads(payload)
+        except HTTPError as error:
+            if error.code in {403, 429} and attempt < SEARCH_RETRIES:
+                time.sleep(retry_delay(error))
+                continue
+            raise
+
+
+def search_repositories(query, token, *, pages=1, per_page=POOL_PER_PAGE, sort="stars", order="desc"):
+    """Serial repository search.
+
+    A partial page set is never returned: a silently shorter board moves every rank down
+    without anyone noticing, which is worse than failing the whole board.
+    """
+    items, seen = [], set()
+    for page in range(1, pages + 1):
+        options = {"q": query, "sort": sort, "order": order, "per_page": per_page, "page": page}
+        result = search_json(f"{GITHUB}/search/repositories?{urlencode(options)}", token)
+        if result.get("incomplete_results"):
+            raise ValueError(f"GitHub returned incomplete search results ({query!r} page {page})")
+        for repo in result.get("items") or []:
+            # Walking pages one at a time can return the same repository twice when the
+            # index shifts between requests; the first occurrence is the higher rank.
+            key = repo.get("id") or repo.get("full_name")
+            if key in seen:
+                continue
+            seen.add(key)
+            items.append(repo)
+    return items
+
+
+def pool_repositories(query, token):
+    return [repo for repo in search_repositories(query, token, pages=POOL_PAGES) if public_repo(repo)]
+
+
+def milestone_repositories(now, token):
+    """One narrow search per tier, covering only the band that has not crossed the line yet.
+
+    A tier that fails is reported instead of hidden: a board that silently covers three of
+    four tiers reads as complete coverage.
+    """
+    active = stamp(now - timedelta(days=MILESTONE_ACTIVE_DAYS))
+    repos, failed = {}, []
+    for threshold in MILESTONE_THRESHOLDS:
+        query = f"stars:{threshold - MILESTONE_SPAN}..{threshold - 1} pushed:>{active} fork:false"
+        try:
+            found = search_repositories(query, token, pages=1, per_page=MILESTONE_PER_PAGE)
+        except (OSError, ValueError, KeyError, TypeError, HTTPError) as error:
+            failed.append(threshold)
+            print(f"milestone {threshold}: {error}", file=sys.stderr)
+            continue
+        for repo in found:
+            if public_repo(repo):
+                repos.setdefault(repo["id"], repo)
+    return repos, failed
+
+
+def next_threshold(stars):
+    for threshold in MILESTONE_THRESHOLDS:
+        if stars < threshold:
+            return threshold
+    return None
+
+
+def attempt(label, fetch):
+    try:
+        return fetch()
+    except (OSError, ValueError, KeyError, TypeError, HTTPError) as error:
+        print(f"{label}: {error}", file=sys.stderr)
+        return None
 
 
 def hn_mentions(now):
@@ -327,6 +472,60 @@ def write_json(path, payload):
     temp.replace(path)
 
 
+def read_topics_cache(path, now):
+    """Only entries younger than TOPICS_TTL count; an unreadable cache is simply empty."""
+    if not path.is_file():
+        return {}
+    try:
+        entries = json.loads(path.read_text(encoding="utf-8"))["entries"]
+    except (OSError, ValueError, TypeError, KeyError):
+        return {}
+    fresh = {}
+    for name, entry in entries.items():
+        try:
+            if now - date_of(entry["fetchedAt"]) < TOPICS_TTL and isinstance(entry["topics"], list):
+                fresh[name] = entry
+        except (KeyError, TypeError, ValueError):
+            continue
+    return fresh
+
+
+def backfill_topics(feeds, token, cache_path, now):
+    """Give every ranked repository its topics so the client can classify deterministically.
+
+    Search results usually already carry topics; the rest cost one API call each, cached for
+    24 hours and capped per run so a rate limit cannot fail the whole publication.
+    """
+    cache = read_topics_cache(cache_path, now)
+    budget = TOPICS_BUDGET if token else 0
+    for feed in feeds:
+        for item in feed["items"]:
+            if item.get("topics"):
+                continue
+            name = item["fullName"].lower()
+            cached = cache.get(name)
+            if cached is not None:
+                item["topics"] = cached["topics"]
+                continue
+            if budget <= 0:
+                continue
+            budget -= 1
+            try:
+                repo = fetch_json(f"{GITHUB}/repos/{quote(name, safe='/')}", token)
+            except HTTPError as error:
+                # Out of budget or rate limited: stop asking, publish what we have.
+                if error.code in {403, 429}:
+                    budget = 0
+                continue
+            except (OSError, ValueError) as error:
+                print(f"github-topics: {error}", file=sys.stderr)
+                continue
+            topics = topics_of(repo)
+            cache[name] = {"topics": topics, "fetchedAt": stamp(now)}
+            item["topics"] = topics
+    write_json(cache_path, {"schemaVersion": 1, "entries": cache})
+
+
 def read_history(path, since):
     if not path.exists():
         return {}, None
@@ -446,7 +645,7 @@ def publish_index(base):
                 "months": period_files(base, board, monthly=True),
                 **({"enhancedDays": period_files(base.parent / "v2", board)} if board == "community" else {}),
             }
-            for board in BOARDS
+            for board in (*BOARDS, *TRENDING_BOARDS)
         },
     })
 
@@ -552,6 +751,7 @@ def monthly_feed(board, now, start, end, inputs):
     ranked = []
     for id, (_, repo) in observed.items():
         item = {key: repo[key] for key in ("id", "fullName", "description", "language", "stars", "createdAt")}
+        item["topics"] = repo.get("topics") or []
         item["url"] = f"https://github.com/{item['fullName']}"
         if community:
             evidence = list(mentions[id].values())
@@ -619,6 +819,148 @@ def ready_community(feed, source_names):
             and bool(feed["items"] or not any(coverage.get(source) == "unavailable" for source in source_names)))
 
 
+def snapshot_gain(repo, history):
+    """Trending boards only ever use our own snapshots; no external estimate is mixed in."""
+    before = history.get(str(repo["id"]))
+    if before is None:
+        return None, None
+    return repo["stargazers_count"] - before, before
+
+
+def gain_window_days(now, baseline):
+    if not baseline:
+        return None
+    return max(1, round((now - date_of(baseline)).total_seconds() / 86400))
+
+
+def trending_envelope(kind, items, now, window_start, *, source, degraded=False, window_days=None):
+    feed = {
+        "schemaVersion": 1,
+        "kind": kind,
+        "generatedAt": stamp(now),
+        "window": {"start": stamp(window_start), "end": stamp(now)},
+        "sources": {"github-search": "ok"},
+        "source": source,
+        "items": items,
+    }
+    if degraded:
+        feed["degraded"] = True
+    if window_days is not None:
+        feed["gainWindowDays"] = window_days
+    return feed
+
+
+def build_surge(now, pool, history, baseline):
+    ranked = []
+    for repo in pool:
+        gain, _ = snapshot_gain(repo, history)
+        if gain is None:
+            continue
+        ranked.append((-gain, repo["full_name"].lower(), repo, gain))
+    ranked.sort(key=lambda row: row[:2])
+    items = [
+        {**repo_card(repo, rank),
+         "starsGained7d": {"value": gain, "estimated": False, "source": "github-snapshots",
+                           "baselineAt": baseline}}
+        for rank, (_, _, repo, gain) in enumerate(ranked[:BOARD_LIMIT], 1)
+    ]
+    return trending_envelope("surge", items, now, now - WINDOW, source="github-snapshots",
+                             window_days=gain_window_days(now, baseline))
+
+
+def build_movers(now, pool, history, baseline):
+    ranked = []
+    for repo in pool:
+        gain, before = snapshot_gain(repo, history)
+        # A baseline of a few stars turns one star into a huge percentage: pure noise.
+        if gain is None or before < MOVERS_MIN_BASELINE:
+            continue
+        pct = round(gain / max(before, 1) * 100, 1)
+        ranked.append((-pct, repo["full_name"].lower(), repo, gain, before, pct))
+    ranked.sort(key=lambda row: row[:2])
+    items = [
+        {**repo_card(repo, rank),
+         "starsGained7d": {"value": gain, "estimated": False, "source": "github-snapshots",
+                           "baselineAt": baseline},
+         "baselineStars": before,
+         "growthPct": pct}
+        for rank, (_, _, repo, gain, before, pct) in enumerate(ranked[:BOARD_LIMIT], 1)
+    ]
+    return trending_envelope("movers", items, now, now - WINDOW, source="github-snapshots",
+                             window_days=gain_window_days(now, baseline))
+
+
+def build_milestone(now, repos, failed):
+    ranked = []
+    for repo in repos.values():
+        target = next_threshold(repo["stargazers_count"])
+        if target is None:
+            continue
+        ranked.append((target - repo["stargazers_count"], repo["full_name"].lower(), repo, target))
+    ranked.sort(key=lambda row: row[:2])
+    items = [
+        {**repo_card(repo, rank), "milestoneTarget": target, "starsToTarget": remaining}
+        for rank, (remaining, _, repo, target) in enumerate(ranked[:BOARD_LIMIT], 1)
+    ]
+    return trending_envelope("milestone", items, now, now - timedelta(days=MILESTONE_ACTIVE_DAYS),
+                             source="github-search", degraded=bool(failed))
+
+
+def publish_trending(root, now, feeds):
+    """Trending boards carry no rank-movement fields on purpose.
+
+    snapshot_ranks only accepts editions of 20 items or fewer, so routing a 100-item board
+    through mark_movement would stamp a fake streakDays of 1 on every row.
+    """
+    base = root / "v1"
+    day = now.astimezone(timezone.utc).date()
+    published = []
+    for board, feed in feeds.items():
+        # An empty board must never overwrite a good one.
+        if feed is None or not feed["items"]:
+            continue
+        write_json(base / "archive" / day.isoformat() / f"{board}.json", feed)
+        write_json(base / f"{board}.json", feed)
+        published.append(board)
+    return published
+
+
+def write_trending_history(root, now, pools):
+    stars = {}
+    for pool in pools:
+        for repo in pool or ():
+            if public_repo(repo):
+                stars[str(repo["id"])] = repo["stargazers_count"]
+    if stars:
+        write_json(root / f"trending-history/{now.date().isoformat()}.json",
+                   {"observedAt": stamp(now), "stars": stars})
+
+
+def collect_trending(root, now, since, token):
+    """Collect and publish the trending boards; never blocks the daily boards."""
+    history, baseline = read_history(root / f"trending-history/{since.date().isoformat()}.json", since)
+    surge_pool = attempt("trending-surge-pool", lambda: pool_repositories(SURGE_QUERY, token))
+    movers_pool = attempt("trending-movers-pool", lambda: pool_repositories(MOVERS_QUERY, token))
+    milestone_repos, milestone_failed = None, []
+    try:
+        milestone_repos, milestone_failed = milestone_repositories(now, token)
+        if len(milestone_failed) == len(MILESTONE_THRESHOLDS):
+            raise ValueError("every milestone tier failed")
+    except (OSError, ValueError, KeyError, TypeError, HTTPError) as error:
+        print(f"trending-milestone: {error}", file=sys.stderr)
+        milestone_repos = None
+    feeds = {}
+    if surge_pool is not None:
+        feeds["surge"] = build_surge(now, surge_pool, history, baseline)
+    if movers_pool is not None:
+        feeds["movers"] = build_movers(now, movers_pool, history, baseline)
+    if milestone_repos is not None:
+        feeds["milestone"] = build_milestone(now, milestone_repos, milestone_failed)
+    published = publish_trending(root, now, feeds)
+    write_trending_history(root, now, (surge_pool, movers_pool))
+    return published
+
+
 def publish(root, now, fresh, discussed, tracked, *, enhanced=None, monthly_at=None):
     new_ready = fresh["sources"]["github-search"] == "ok"
     community_ready = ready_community(discussed, LEGACY_COMMUNITIES)
@@ -682,6 +1024,7 @@ def main():
     elif not weekly:
         enhanced_coverage[metadata] = old
     _, enhanced = build_feeds(now, new or [], all_repos, enhanced_posts, history, radar, enhanced_coverage)
+    backfill_topics([fresh, discussed, enhanced], token, args.output / "topics-cache.json", now)
     community_observed = datetime.now(timezone.utc)
     for feed in (discussed, enhanced):
         for item in feed["items"]:
@@ -694,6 +1037,11 @@ def main():
     search_observed = datetime.now(timezone.utc)
     record_month_inputs(args.output, now, search_observed, monthly, enhanced_posts, all_repos, monthly_coverage,
                         community_observed)
+    try:
+        trending_published = collect_trending(args.output, now, since, token)
+        print(f"trending: published {trending_published or 'nothing'}")
+    except (OSError, ValueError, KeyError, TypeError, HTTPError) as error:
+        print(f"::warning::trending boards skipped: {error}")
     fresh_ready, community_ready = publish(args.output, now, fresh, discussed, all_repos.values(),
                                            enhanced=enhanced, monthly_at=search_observed)
     for feed, ready in ((fresh, fresh_ready), (discussed, community_ready)):
