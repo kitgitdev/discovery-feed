@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "new-stars",
-  "generatedAt": "2026-12-09T15:09:02Z",
+  "generatedAt": "2026-12-09T15:20:17Z",
   "window": {
     "start": "2026-12-01T00:00:00Z",
     "end": "2027-01-01T00:00:00Z"
@@ -15,7 +15,7 @@
       "fullName": "wrong-nebula/sculta",
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "language": "Rust",
-      "stars": 15020,
+      "stars": 15036,
       "createdAt": "2026-12-02T18:09:07Z",
       "topics": [
         "3d",
@@ -35,7 +35,7 @@
       "fullName": "larpcity/larp",
       "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
       "language": "HLSL",
-      "stars": 13475,
+      "stars": 13492,
       "createdAt": "2026-12-05T11:09:19Z",
       "topics": [],
       "url": "https://github.com/larpcity/larp",
@@ -46,7 +46,7 @@
       "fullName": "mxhm11cr/WSM",
       "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
       "language": "C++",
-      "stars": 6296,
+      "stars": 6313,
       "createdAt": "2026-12-02T08:36:55Z",
       "topics": [],
       "url": "https://github.com/mxhm11cr/WSM",
@@ -57,7 +57,7 @@
       "fullName": "HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
       "language": "JavaScript",
-      "stars": 4215,
+      "stars": 4224,
       "createdAt": "2026-12-06T05:12:35Z",
       "topics": [
         "agentic-ai",
@@ -79,7 +79,7 @@
       "fullName": "openai/mcpfs",
       "description": "MCP Filesystem Tools",
       "language": "Rust",
-      "stars": 3515,
+      "stars": 3517,
       "createdAt": "2026-12-01T22:52:12Z",
       "topics": [],
       "url": "https://github.com/openai/mcpfs",
@@ -90,7 +90,7 @@
       "fullName": "RitOnchain/awesome-claude-trading",
       "description": "Curated list of awesome Claude trading resources.",
       "language": "Python",
-      "stars": 2807,
+      "stars": 2840,
       "createdAt": "2026-12-08T10:52:45Z",
       "topics": [
         "algorithmic-trading",
@@ -104,7 +104,7 @@
       "fullName": "MiniMax-AI/MFlashKV",
       "description": null,
       "language": "C++",
-      "stars": 2579,
+      "stars": 2580,
       "createdAt": "2026-12-05T06:13:39Z",
       "topics": [],
       "url": "https://github.com/MiniMax-AI/MFlashKV",
@@ -115,7 +115,7 @@
       "fullName": "xikhar/pixelcore",
       "description": "An Agent Skill for making pixel art games and animations",
       "language": "JavaScript",
-      "stars": 2194,
+      "stars": 2196,
       "createdAt": "2026-12-04T00:52:37Z",
       "topics": [],
       "url": "https://github.com/xikhar/pixelcore",
@@ -137,7 +137,7 @@
       "fullName": "sai2fast/zword",
       "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
       "language": "Rust",
-      "stars": 1697,
+      "stars": 1699,
       "createdAt": "2026-12-07T06:58:03Z",
       "topics": [],
       "url": "https://github.com/sai2fast/zword",
@@ -159,7 +159,7 @@
       "fullName": "atomsprout/vphone-windows",
       "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
       "language": "PowerShell",
-      "stars": 1481,
+      "stars": 1483,
       "createdAt": "2026-12-06T02:37:02Z",
       "topics": [
         "arm64",
@@ -183,7 +183,7 @@
       "fullName": "google-deepmind/formal-papers",
       "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
       "language": "Lean",
-      "stars": 1437,
+      "stars": 1439,
       "createdAt": "2026-12-04T17:14:54Z",
       "topics": [],
       "url": "https://github.com/google-deepmind/formal-papers",
@@ -233,15 +233,37 @@
       "rank": 15
     },
     {
+      "id": 1484743156,
+      "fullName": "Covex-Code/covex-neuron",
+      "description": null,
+      "language": "Python",
+      "stars": 1327,
+      "createdAt": "2026-12-05T14:06:06Z",
+      "topics": [],
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "rank": 16
+    },
+    {
       "id": 1483386487,
       "fullName": "datawhalechina/how-agentic",
       "description": "📚 《从零开始设计智能体》",
       "language": "Python",
-      "stars": 1322,
+      "stars": 1323,
       "createdAt": "2026-12-04T11:00:47Z",
       "topics": [],
       "url": "https://github.com/datawhalechina/how-agentic",
-      "rank": 16
+      "rank": 17
+    },
+    {
+      "id": 1485631459,
+      "fullName": "QwinkleTee/fastsh",
+      "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+      "language": "Rust",
+      "stars": 1298,
+      "createdAt": "2026-12-06T10:15:16Z",
+      "topics": [],
+      "url": "https://github.com/QwinkleTee/fastsh",
+      "rank": 18
     },
     {
       "id": 1483645702,
@@ -252,28 +274,6 @@
       "createdAt": "2026-12-04T15:01:52Z",
       "topics": [],
       "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
-      "rank": 17
-    },
-    {
-      "id": 1485631459,
-      "fullName": "QwinkleTee/fastsh",
-      "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
-      "language": "Rust",
-      "stars": 1287,
-      "createdAt": "2026-12-06T10:15:16Z",
-      "topics": [],
-      "url": "https://github.com/QwinkleTee/fastsh",
-      "rank": 18
-    },
-    {
-      "id": 1484743156,
-      "fullName": "Covex-Code/covex-neuron",
-      "description": null,
-      "language": "Python",
-      "stars": 1260,
-      "createdAt": "2026-12-05T14:06:06Z",
-      "topics": [],
-      "url": "https://github.com/Covex-Code/covex-neuron",
       "rank": 19
     },
     {
@@ -291,7 +291,7 @@
   "monthly": {
     "status": "collecting",
     "coveredFrom": "2026-12-04T12:33:15Z",
-    "asOf": "2026-12-09T15:09:02Z",
+    "asOf": "2026-12-09T15:20:17Z",
     "observedDays": 6,
     "sourceDays": {
       "monthly-github-search": 6

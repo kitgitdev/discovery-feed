@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "community",
-  "generatedAt": "2026-12-09T15:09:02Z",
+  "generatedAt": "2026-12-09T15:20:17Z",
   "window": {
     "start": "2026-12-01T00:00:00Z",
     "end": "2027-01-01T00:00:00Z"
@@ -541,7 +541,7 @@
   "monthly": {
     "status": "collecting",
     "coveredFrom": "2026-12-06T00:59:38Z",
-    "asOf": "2026-12-09T15:09:01Z",
+    "asOf": "2026-12-09T15:20:16Z",
     "observedDays": 4,
     "sourceDays": {
       "hacker-news": 4,

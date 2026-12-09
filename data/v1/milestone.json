@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "milestone",
-  "generatedAt": "2026-12-09T15:08:39Z",
+  "generatedAt": "2026-12-09T15:19:52Z",
   "window": {
-    "start": "2026-11-09T15:08:39Z",
-    "end": "2026-12-09T15:08:39Z"
+    "start": "2026-11-09T15:19:52Z",
+    "end": "2026-12-09T15:19:52Z"
   },
   "sources": {
     "github-search": "ok"
@@ -488,6 +488,40 @@
     },
     {
       "rank": 24,
+      "id": 1470949993,
+      "fullName": "xuliang2024/video-watermark-remover",
+      "url": "https://github.com/xuliang2024/video-watermark-remover",
+      "description": "开源视频去水印工具：AI 无痕去水印、批量去水印、视频水印去除、抖音去水印，支持视频去字幕、去硬字幕与视频擦除，面向短剧出海 | AI Video Watermark Remover & Hardcoded Subtitle Remover: remove watermark from video, erase logos & embedded subtitles by video inpainting. Batch cleanup for TikTok, Douyin, Sora, Veo, Kling, Seedance & YouTube. Open-source self-hosted studio: 31-language video translation & dubbing.",
+      "language": "TypeScript",
+      "stars": 998,
+      "createdAt": "2026-11-24T22:48:47Z",
+      "topics": [
+        "ai-watermark-remover",
+        "hardsub",
+        "inpainting",
+        "logo-remover",
+        "remove-watermark-from-video",
+        "short-drama",
+        "sora-watermark-remover",
+        "subtitle-removal",
+        "subtitle-remover",
+        "tiktok-watermark-remover",
+        "video-dubbing",
+        "video-inpainting",
+        "video-localization",
+        "video-subtitle-remover",
+        "video-translation",
+        "video-watermark-remover",
+        "voice-cloning",
+        "watermark",
+        "watermark-removal",
+        "watermark-remover"
+      ],
+      "milestoneTarget": 1000,
+      "starsToTarget": 2
+    },
+    {
+      "rank": 25,
       "id": 697643480,
       "fullName": "a1393323447/aseprite-builder",
       "url": "https://github.com/a1393323447/aseprite-builder",
@@ -503,7 +537,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 25,
+      "rank": 26,
       "id": 71088706,
       "fullName": "AgOpenGPS-Official/AgOpenGPS",
       "url": "https://github.com/AgOpenGPS-Official/AgOpenGPS",
@@ -516,7 +550,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 26,
+      "rank": 27,
       "id": 31207344,
       "fullName": "canonical/vanilla-framework",
       "url": "https://github.com/canonical/vanilla-framework",
@@ -541,7 +575,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 27,
+      "rank": 28,
       "id": 169323643,
       "fullName": "eliboa/NxNandManager",
       "url": "https://github.com/eliboa/NxNandManager",
@@ -558,7 +592,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 28,
+      "rank": 29,
       "id": 18507661,
       "fullName": "jeaye/stdman",
       "url": "https://github.com/jeaye/stdman",
@@ -571,7 +605,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 29,
+      "rank": 30,
       "id": 623495686,
       "fullName": "ki-editor/ki-editor",
       "url": "https://github.com/ki-editor/ki-editor",
@@ -584,7 +618,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 30,
+      "rank": 31,
       "id": 4246391,
       "fullName": "matsumotory/ngx_mruby",
       "url": "https://github.com/matsumotory/ngx_mruby",
@@ -601,7 +635,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 31,
+      "rank": 32,
       "id": 225087307,
       "fullName": "melange-re/melange",
       "url": "https://github.com/melange-re/melange",
@@ -614,7 +648,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 32,
+      "rank": 33,
       "id": 556993170,
       "fullName": "neil-morrison44/pocket-sync",
       "url": "https://github.com/neil-morrison44/pocket-sync",
@@ -629,7 +663,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 33,
+      "rank": 34,
       "id": 168435609,
       "fullName": "reactjs/zh-hans.react.dev",
       "url": "https://github.com/reactjs/zh-hans.react.dev",
@@ -642,7 +676,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 34,
+      "rank": 35,
       "id": 1163850095,
       "fullName": "runesleo/x-reader",
       "url": "https://github.com/runesleo/x-reader",
@@ -664,7 +698,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 35,
+      "rank": 36,
       "id": 40749402,
       "fullName": "salesforce/design-system-react",
       "url": "https://github.com/salesforce/design-system-react",
@@ -688,7 +722,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 36,
+      "rank": 37,
       "id": 80711933,
       "fullName": "secureCodeBox/secureCodeBox",
       "url": "https://github.com/secureCodeBox/secureCodeBox",
@@ -713,7 +747,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 37,
+      "rank": 38,
       "id": 273129304,
       "fullName": "ViewFaceCore/ViewFaceCore",
       "url": "https://github.com/ViewFaceCore/ViewFaceCore",
@@ -732,7 +766,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 38,
+      "rank": 39,
       "id": 1450992633,
       "fullName": "xiaoerofficial021-collab/FlowHMR-Windows",
       "url": "https://github.com/xiaoerofficial021-collab/FlowHMR-Windows",
@@ -741,40 +775,6 @@
       "stars": 997,
       "createdAt": "2026-11-09T06:00:11Z",
       "topics": [],
-      "milestoneTarget": 1000,
-      "starsToTarget": 3
-    },
-    {
-      "rank": 39,
-      "id": 1470949993,
-      "fullName": "xuliang2024/video-watermark-remover",
-      "url": "https://github.com/xuliang2024/video-watermark-remover",
-      "description": "开源视频去水印工具：AI 无痕去水印、批量去水印、视频水印去除、抖音去水印，支持视频去字幕、去硬字幕与视频擦除，面向短剧出海 | AI Video Watermark Remover & Hardcoded Subtitle Remover: remove watermark from video, erase logos & embedded subtitles by video inpainting. Batch cleanup for TikTok, Douyin, Sora, Veo, Kling, Seedance & YouTube. Open-source self-hosted studio: 31-language video translation & dubbing.",
-      "language": "TypeScript",
-      "stars": 997,
-      "createdAt": "2026-11-24T22:48:47Z",
-      "topics": [
-        "ai-watermark-remover",
-        "hardsub",
-        "inpainting",
-        "logo-remover",
-        "remove-watermark-from-video",
-        "short-drama",
-        "sora-watermark-remover",
-        "subtitle-removal",
-        "subtitle-remover",
-        "tiktok-watermark-remover",
-        "video-dubbing",
-        "video-inpainting",
-        "video-localization",
-        "video-subtitle-remover",
-        "video-translation",
-        "video-watermark-remover",
-        "voice-cloning",
-        "watermark",
-        "watermark-removal",
-        "watermark-remover"
-      ],
       "milestoneTarget": 1000,
       "starsToTarget": 3
     },
@@ -1006,25 +1006,12 @@
     },
     {
       "rank": 53,
-      "id": 94593596,
-      "fullName": "etcd-io/bbolt",
-      "url": "https://github.com/etcd-io/bbolt",
-      "description": "An embedded key/value database for Go.",
-      "language": "Go",
-      "stars": 9987,
-      "createdAt": "2017-06-17T01:42:09Z",
-      "topics": [],
-      "milestoneTarget": 10000,
-      "starsToTarget": 13
-    },
-    {
-      "rank": 54,
       "id": 1092104931,
       "fullName": "CarterPerez-dev/Cybersecurity-Projects",
       "url": "https://github.com/CarterPerez-dev/Cybersecurity-Projects",
       "description": "Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇",
       "language": "Go",
-      "stars": 9986,
+      "stars": 9987,
       "createdAt": "2025-11-08T02:16:49Z",
       "topics": [
         "ai",
@@ -1049,7 +1036,20 @@
         "python"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 14
+      "starsToTarget": 13
+    },
+    {
+      "rank": 54,
+      "id": 94593596,
+      "fullName": "etcd-io/bbolt",
+      "url": "https://github.com/etcd-io/bbolt",
+      "description": "An embedded key/value database for Go.",
+      "language": "Go",
+      "stars": 9987,
+      "createdAt": "2017-06-17T01:42:09Z",
+      "topics": [],
+      "milestoneTarget": 10000,
+      "starsToTarget": 13
     },
     {
       "rank": 55,
@@ -1299,7 +1299,7 @@
       "url": "https://github.com/boto/boto3",
       "description": "AWS SDK for Python (Boto3)",
       "language": "Python",
-      "stars": 9953,
+      "stars": 9952,
       "createdAt": "2014-10-03T21:38:03Z",
       "topics": [
         "aws",
@@ -1309,7 +1309,7 @@
         "python"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 47
+      "starsToTarget": 48
     },
     {
       "rank": 68,
