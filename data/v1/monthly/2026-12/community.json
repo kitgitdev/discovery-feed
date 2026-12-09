@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "community",
-  "generatedAt": "2026-12-09T02:36:24Z",
+  "generatedAt": "2026-12-09T15:09:02Z",
   "window": {
     "start": "2026-12-01T00:00:00Z",
     "end": "2027-01-01T00:00:00Z"
@@ -214,7 +214,7 @@
       "fullName": "2DGD-F0TH/2DGD_F0TH",
       "description": "[CC BY-NC-SA] A compendium of the community knowledge on game design and development",
       "language": "Rust",
-      "stars": 617,
+      "stars": 622,
       "createdAt": "2019-06-07T18:10:51Z",
       "topics": [
         "algorithms",
@@ -250,6 +250,32 @@
       "rank": 8
     },
     {
+      "id": 1364572610,
+      "fullName": "Aagam-Bothara/rigtune",
+      "description": "Auto-selects the best LLM serving engine, quantization, and speculative decoding for your GPU, model, and prompts behind one OpenAI API.",
+      "language": "Python",
+      "stars": 17,
+      "createdAt": "2026-09-10T16:45:37Z",
+      "topics": [
+        "gpu",
+        "inference",
+        "llm-serving",
+        "quantization",
+        "sglang"
+      ],
+      "url": "https://github.com/Aagam-Bothara/rigtune",
+      "communitySourceCount": 1,
+      "mentionCount": 1,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50823237",
+          "title": "Show HN: Rigtune – Measure your GPU instead of guessing vLLM/SGLang flags"
+        }
+      ],
+      "rank": 9
+    },
+    {
       "id": 1486168944,
       "fullName": "aalquwayfili/camera-ready-skills",
       "description": "A last check for your camera-ready submission.",
@@ -267,7 +293,7 @@
           "title": "Show HN: A Claude skill for a last check on your camera-ready submission"
         }
       ],
-      "rank": 9
+      "rank": 10
     },
     {
       "id": 1487256198,
@@ -308,7 +334,7 @@
           "title": "Show HN: SyTrafficMonitor (MikroTik RouterOS Web Proxy)"
         }
       ],
-      "rank": 10
+      "rank": 11
     },
     {
       "id": 1169168953,
@@ -328,7 +354,7 @@
           "title": "Portable Retro Games"
         }
       ],
-      "rank": 11
+      "rank": 12
     },
     {
       "id": 1421689981,
@@ -348,7 +374,7 @@
           "title": "Show HN: Emoji Cheat Sheet"
         }
       ],
-      "rank": 12
+      "rank": 13
     },
     {
       "id": 1474103113,
@@ -389,7 +415,27 @@
           "title": "Show HN: MyXterm – free,open-source SSH/RDP/SFTP workstation Mac, Windows, Linux"
         }
       ],
-      "rank": 13
+      "rank": 14
+    },
+    {
+      "id": 1081348400,
+      "fullName": "aeimer/terraform-azure-ip-ranges",
+      "description": "Provides Azure IP Ranges as OpenTofu module - updated nightly",
+      "language": "Go",
+      "stars": 3,
+      "createdAt": "2025-10-22T16:51:37Z",
+      "topics": [],
+      "url": "https://github.com/aeimer/terraform-azure-ip-ranges",
+      "communitySourceCount": 1,
+      "mentionCount": 1,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50820436",
+          "title": "Show HN: Nightly Updated Azure IP Ranges for OpenTofu"
+        }
+      ],
+      "rank": 15
     },
     {
       "id": 1485704508,
@@ -409,7 +455,7 @@
           "title": "GitVault"
         }
       ],
-      "rank": 14
+      "rank": 16
     },
     {
       "id": 1478622616,
@@ -429,7 +475,7 @@
           "title": "Show HN: Agent Capsule – Commit interoperable context, migrate across harnesses"
         }
       ],
-      "rank": 15
+      "rank": 17
     },
     {
       "id": 1421786736,
@@ -449,7 +495,7 @@
           "title": "Show HN: Weft – A Harness for Creating"
         }
       ],
-      "rank": 16
+      "rank": 18
     },
     {
       "id": 1001969741,
@@ -469,7 +515,7 @@
           "title": "QNET Blockchain: An open-source post-quantum Layer 1 project"
         }
       ],
-      "rank": 17
+      "rank": 19
     },
     {
       "id": 1458858795,
@@ -489,68 +535,13 @@
           "title": "Title: Show HN: Werkbank – 57 tool-using tasks to compare self-hosted LLM setups"
         }
       ],
-      "rank": 18
-    },
-    {
-      "id": 1481847358,
-      "fullName": "aithos-ecommerce/acr-scanner",
-      "description": "Independent, open-source engine of Agent Commerce Ratings: scores an online store's readiness for AI shopping agents (UCP, MCP, A2A, llms.txt, product data, AI user agents) with one public grid for every platform.",
-      "language": "Python",
-      "stars": 1,
-      "createdAt": "2026-12-03T08:21:40Z",
-      "topics": [
-        "a2a",
-        "acp",
-        "agent-readiness",
-        "agentic-commerce",
-        "agentic-web",
-        "ai-agents",
-        "audit",
-        "ecommerce",
-        "llms-txt",
-        "mcp",
-        "python",
-        "schema-org",
-        "ucp",
-        "webmcp"
-      ],
-      "url": "https://github.com/aithos-ecommerce/acr-scanner",
-      "communitySourceCount": 1,
-      "mentionCount": 1,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50814124",
-          "title": "Show HN: Agent Commerce Ratings"
-        }
-      ],
-      "rank": 19
-    },
-    {
-      "id": 1485432939,
-      "fullName": "aivideosuz46-creator/telepulse",
-      "description": "Zero-dependency anti-flood rate limiter and generation-guarded scoped async timer toolkit for Python Telegram bots.",
-      "language": "Python",
-      "stars": 0,
-      "createdAt": "2026-12-06T05:43:36Z",
-      "topics": [],
-      "url": "https://github.com/aivideosuz46-creator/telepulse",
-      "communitySourceCount": 1,
-      "mentionCount": 1,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50782359",
-          "title": "TelePulse"
-        }
-      ],
       "rank": 20
     }
   ],
   "monthly": {
     "status": "collecting",
     "coveredFrom": "2026-12-06T00:59:38Z",
-    "asOf": "2026-12-09T02:36:23Z",
+    "asOf": "2026-12-09T15:09:01Z",
     "observedDays": 4,
     "sourceDays": {
       "hacker-news": 4,
