@@ -1,0 +1,649 @@
+{
+  "schemaVersion": 1,
+  "kind": "community",
+  "generatedAt": "2026-12-09T02:36:01Z",
+  "window": {
+    "start": "2026-12-02T02:36:01Z",
+    "end": "2026-12-09T02:36:01Z"
+  },
+  "sources": {
+    "github-search": "ok",
+    "hacker-news": "ok",
+    "hello-github": "ok",
+    "linux-do": "unavailable",
+    "oss-radar": "ok",
+    "github-repository-metadata": "partial"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "id": 1339892025,
+      "fullName": "1broseidon/hotline",
+      "url": "https://github.com/1broseidon/hotline",
+      "description": "Open-source, self-hosted room for AI agent teams. Any model, Claude Code & Codex over ACP, its own computer in a container. Desktop + phone.",
+      "language": "Rust",
+      "stars": 27,
+      "createdAt": "2026-08-19T18:13:42Z",
+      "topics": [
+        "acp",
+        "ai-agents",
+        "claude-code",
+        "llm",
+        "self-hosted",
+        "tauri"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50813415",
+          "title": "Show HN: Hotline – Text or call local Claude Code and Codex from your phone"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 2,
+      "id": 1487256198,
+      "fullName": "abdulkader-alrezej0/sy-traffic-monitor",
+      "url": "https://github.com/abdulkader-alrezej0/sy-traffic-monitor",
+      "description": "SyTrafficMonitor For MikroTik",
+      "language": "RouterOS Script",
+      "stars": 2,
+      "createdAt": "2026-12-07T15:44:43Z",
+      "topics": [
+        "mikrotik",
+        "mikrotik-api",
+        "mikrotik-backup-script",
+        "mikrotik-hotspot",
+        "mikrotik-router",
+        "mikrotik-routerboards",
+        "mikrotik-routeros",
+        "mikrotik-routeros-api",
+        "mikrotik-routeros-script",
+        "mikrotik-script",
+        "network",
+        "network-analysis",
+        "network-monitoring",
+        "network-programming",
+        "network-tools",
+        "networking",
+        "networkx",
+        "proxy-server",
+        "web-proxy",
+        "web-proxy-server"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50814599",
+          "title": "Show HN: SyTrafficMonitor (MikroTik RouterOS Web Proxy)"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 3,
+      "id": 1474103113,
+      "fullName": "adramelech/MyXterm",
+      "url": "https://github.com/adramelech/MyXterm",
+      "description": "Free, open-source SSH client and connection manager for macOS, Windows and Linux: tabbed SSH, Telnet and serial, SFTP panel and commander, tunnels, X11, built-in RDP tab, VNC via your viewer. Rust + GPUI.",
+      "language": "Rust",
+      "stars": 85,
+      "createdAt": "2026-11-27T07:14:18Z",
+      "topics": [
+        "cross-platform",
+        "devops",
+        "gpui",
+        "mobaxterm-alternative",
+        "network-engineering",
+        "open-source",
+        "putty-alternative",
+        "rdp-client",
+        "rust",
+        "serial-console",
+        "sftp",
+        "sftp-client",
+        "ssh",
+        "ssh-client",
+        "ssh-tunnel",
+        "sysadmin",
+        "telnet",
+        "terminal",
+        "terminal-emulator",
+        "termius-alternative"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50811324",
+          "title": "Show HN: MyXterm – free,open-source SSH/RDP/SFTP workstation Mac, Windows, Linux"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 4,
+      "id": 1481847358,
+      "fullName": "aithos-ecommerce/acr-scanner",
+      "url": "https://github.com/aithos-ecommerce/acr-scanner",
+      "description": "Independent, open-source engine of Agent Commerce Ratings: scores an online store's readiness for AI shopping agents (UCP, MCP, A2A, llms.txt, product data, AI user agents) with one public grid for every platform.",
+      "language": "Python",
+      "stars": 1,
+      "createdAt": "2026-12-03T08:21:40Z",
+      "topics": [
+        "a2a",
+        "acp",
+        "agent-readiness",
+        "agentic-commerce",
+        "agentic-web",
+        "ai-agents",
+        "audit",
+        "ecommerce",
+        "llms-txt",
+        "mcp",
+        "python",
+        "schema-org",
+        "ucp",
+        "webmcp"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50814124",
+          "title": "Show HN: Agent Commerce Ratings"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 5,
+      "id": 1487587776,
+      "fullName": "ancker1/agentcop",
+      "url": "https://github.com/ancker1/agentcop",
+      "description": "Lint your AI agent instructions. Finds broken skills, frontmatter typos, stale paths and scripts, contradictions and context bloat in CLAUDE.md, AGENTS.md, skills, subagents and Cursor rules. Offline, zero config, with --fix.",
+      "language": "TypeScript",
+      "stars": 1,
+      "createdAt": "2026-12-07T20:44:03Z",
+      "topics": [
+        "agent-skills",
+        "agents-md",
+        "ai-agents",
+        "claude-code",
+        "claude-md",
+        "context-engineering",
+        "cursor",
+        "github-action",
+        "linter",
+        "mcp",
+        "pre-commit",
+        "vscode-extension"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50814058",
+          "title": "Agentcop – a linter for Claude.md, AGENTS.md, agent skills and MCP config"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 6,
+      "id": 1488238988,
+      "fullName": "AndryRoby/trayhawk",
+      "url": "https://github.com/AndryRoby/trayhawk",
+      "description": "A tiny native Windows app that watches all your Claude Code sessions and accounts live.",
+      "language": "Rust",
+      "stars": 1,
+      "createdAt": "2026-12-08T09:31:28Z",
+      "topics": [
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "rust",
+        "system-tray",
+        "win32",
+        "windows"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50808444",
+          "title": "Show HN: TrayHawk – a tiny Windows app that watches your Claude Code sessions"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 7,
+      "id": 1488953391,
+      "fullName": "AstrowareAI/taskreceipt",
+      "url": "https://github.com/AstrowareAI/taskreceipt",
+      "description": "What your Claude Code tasks cost at API list price, from your own local logs.",
+      "language": "Python",
+      "stars": 2,
+      "createdAt": "2026-12-08T19:43:59Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50813902",
+          "title": "Show HN: Taskreceipt shows what your Claude Code tasks cost at API list price"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 8,
+      "id": 1387254428,
+      "fullName": "BESSER-PEARL/llm-agora",
+      "url": "https://github.com/BESSER-PEARL/llm-agora",
+      "description": "LLM Agora: A web app for selecting among independent LLM answers using blinded reviews and executable governance policies.",
+      "language": "Python",
+      "stars": 8,
+      "createdAt": "2026-09-25T10:15:43Z",
+      "topics": [
+        "decision-making",
+        "domain-specific-language",
+        "governance",
+        "llm",
+        "multi-agent",
+        "policy-enforcement",
+        "policy-engine"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50816072",
+          "title": "Show HN: LLM Agora"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 9,
+      "id": 1124809458,
+      "fullName": "BetterDB-inc/monitor",
+      "url": "https://github.com/BetterDB-inc/monitor",
+      "description": "Real-time monitoring, slowlog analysis, and audit trails for Valkey and Redis",
+      "language": "TypeScript",
+      "stars": 2013,
+      "createdAt": "2025-12-29T16:47:38Z",
+      "topics": [
+        "dragonfly",
+        "mcp",
+        "mcp-server",
+        "metrics",
+        "monitoring",
+        "observability",
+        "opentelemetry",
+        "prometheus",
+        "redis",
+        "valkey"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50808712",
+          "title": "Show HN: BetterDB – a Valkey/Redis monitor that fixes what it finds"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 10,
+      "id": 1468616300,
+      "fullName": "Blivius/dispach",
+      "url": "https://github.com/Blivius/dispach",
+      "description": "An open-source, self-hosted agent runtime your product calls over HTTP.",
+      "language": "TypeScript",
+      "stars": 2,
+      "createdAt": "2026-11-23T10:33:34Z",
+      "topics": [
+        "acp",
+        "agent-runtime",
+        "ai-agents",
+        "llm",
+        "mcp",
+        "openai-compatible",
+        "research-project",
+        "self-hosted",
+        "typescript"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50810942",
+          "title": "Show HN: Self-hosted agent runtime for products without infrastructure overhead"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 11,
+      "id": 1488997102,
+      "fullName": "Brahmastra-Labs/formal-math",
+      "url": "https://github.com/Brahmastra-Labs/formal-math",
+      "description": "Machine-checked Lean 4 formalizations published by DatacenterDotDev",
+      "language": "Lean",
+      "stars": 0,
+      "createdAt": "2026-12-08T20:28:24Z",
+      "topics": [
+        "formal-verification",
+        "lean4",
+        "proof-complexity"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50814463",
+          "title": "Lower Bounds for Substitution Redundancy and Equivalence with In-Place ER [pdf]"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 12,
+      "id": 1167433476,
+      "fullName": "bureaucatorg/bureaucat",
+      "url": "https://github.com/bureaucatorg/bureaucat",
+      "description": "🔥️📝️⏰ Open-source Jira, Linear, Monday, ClickUp, Plane alternative. BureauCat is a modern AI native project management platform that ships as a single binary. Run it on a laptop, a server or a fully air-gapped network. Kanban boards, approval workflows, a tamper-evident audit log, an AI assistant and an MCP server, all free under AGPL-3.0.",
+      "language": "Go",
+      "stars": 104,
+      "createdAt": "2026-02-26T09:38:16Z",
+      "topics": [
+        "approval-workflow",
+        "boards",
+        "bug-tracker",
+        "golang",
+        "jira",
+        "kanban",
+        "postgresql",
+        "project-management",
+        "project-management-system",
+        "project-planning",
+        "self-hosted",
+        "task",
+        "task-management",
+        "task-manager",
+        "task-manager-app",
+        "todo"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50813588",
+          "title": "Show HN: BureauCat – Self hosted task manager with workflows, audit logs and MCP"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 13,
+      "id": 1482219857,
+      "fullName": "CesareDavidePace/launch-kit",
+      "url": "https://github.com/CesareDavidePace/launch-kit",
+      "description": "Free tool stack, setup guides and a Claude skill to launch a website, SaaS or app without paying for tools",
+      "language": "Python",
+      "stars": 1,
+      "createdAt": "2026-12-03T14:04:50Z",
+      "topics": [
+        "checklist",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "free-tier",
+        "gdpr",
+        "indie-hackers",
+        "launch",
+        "mcp",
+        "saas",
+        "self-hosted",
+        "side-project",
+        "startup"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50809285",
+          "title": "Show HN: Launch-kit, free tools to launch a site, with verified limits and costs"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 14,
+      "id": 1469605380,
+      "fullName": "cfelicio/Backdit",
+      "url": "https://github.com/cfelicio/Backdit",
+      "description": "Encrypted, peer-to-peer offsite backup storage in Rust.",
+      "language": "Rust",
+      "stars": 3,
+      "createdAt": "2026-11-24T03:33:55Z",
+      "topics": [
+        "agplv3",
+        "backup",
+        "encryption",
+        "erasure-coding",
+        "libp2p",
+        "nas",
+        "offsite-backup",
+        "p2p",
+        "rust",
+        "self-hosted"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50810555",
+          "title": "P2P Backups – Looking for Brave Volunteers to help me test it"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 15,
+      "id": 1487319215,
+      "fullName": "cfjedimaster/Nuke-War-Desktop",
+      "url": "https://github.com/cfjedimaster/Nuke-War-Desktop",
+      "description": "Ambient 1983 WarGames-inspired NORAD/WOPR nuclear war simulation desktop app",
+      "language": "JavaScript",
+      "stars": 1,
+      "createdAt": "2026-12-07T16:35:13Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50809679",
+          "title": "Ambient 1983 WarGames-inspired NORAD/WOPR nuclear war simulation desktop app"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 16,
+      "id": 1478056663,
+      "fullName": "cheapestinference/silos",
+      "url": "https://github.com/cheapestinference/silos",
+      "description": "The open framework for running Claude Code and OpenCode agents your way: create and manage agents for any job, and shape how they work with installable silos. Your machine, your subscription.",
+      "language": "TypeScript",
+      "stars": 1,
+      "createdAt": "2026-11-30T15:35:14Z",
+      "topics": [
+        "agent-orchestration",
+        "agents",
+        "ai-agents",
+        "anthropic",
+        "automation",
+        "claude",
+        "claude-code",
+        "coding-agents",
+        "console",
+        "dashboard",
+        "developer-tools",
+        "llm",
+        "multi-agent",
+        "opencode",
+        "self-hosted",
+        "tmux",
+        "typescript"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50815931",
+          "title": "Show HN: Silos – run Claude Code agents as a team in the browser, self-hosted"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 17,
+      "id": 1489151365,
+      "fullName": "Chleba/glm5.3-flash-sm80",
+      "url": "https://github.com/Chleba/glm5.3-flash-sm80",
+      "description": "Custom inference engine written in Rust for 4xCMP170HX and GLM5.3-flash",
+      "language": "HTML",
+      "stars": 0,
+      "createdAt": "2026-12-08T23:32:12Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50816669",
+          "title": "Custom inference engine for unlocked CMP170hx (Rust)"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 18,
+      "id": 1483955169,
+      "fullName": "chuanqisun/papershop",
+      "url": "https://github.com/chuanqisun/papershop",
+      "description": null,
+      "language": "TypeScript",
+      "stars": 0,
+      "createdAt": "2026-12-04T19:59:58Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50816749",
+          "title": "Paper based pixel art sandbox"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 19,
+      "id": 1333374129,
+      "fullName": "claude42/tangsible",
+      "url": "https://github.com/claude42/tangsible",
+      "description": "An interactive TUI workbench for Ansible.",
+      "language": "Go",
+      "stars": 26,
+      "createdAt": "2026-08-13T17:29:18Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50810969",
+          "title": "Show HN: Tangsible – An Interactive Debugger for Ansible"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 20,
+      "id": 1461021964,
+      "fullName": "Cliping2077/somnia",
+      "url": "https://github.com/Cliping2077/somnia",
+      "description": "Somnia - sleep-stage memory for AI agents. Let your AI dream.",
+      "language": "JavaScript",
+      "stars": 2,
+      "createdAt": "2026-11-17T06:44:39Z",
+      "topics": [
+        "agent-memory",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "deepseek-harness",
+        "dsh-plugin",
+        "gemini-cli-extension",
+        "long-term-memory",
+        "mcp",
+        "memory-consolidation"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50808366",
+          "title": "Show HN: Somnia, local-first memory for AI coding agents"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    }
+  ]
+}

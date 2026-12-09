@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "kind": "community",
-  "generatedAt": "2026-12-08T13:28:11Z",
+  "generatedAt": "2026-12-09T02:36:01Z",
   "window": {
-    "start": "2026-12-01T13:28:11Z",
-    "end": "2026-12-08T13:28:11Z"
+    "start": "2026-12-02T02:36:01Z",
+    "end": "2026-12-09T02:36:01Z"
   },
   "sources": {
     "github-search": "ok",
@@ -18,25 +18,28 @@
   "items": [
     {
       "rank": 1,
-      "id": 1460814476,
-      "fullName": "openartifactsai/open-artifacts",
-      "url": "https://github.com/openartifactsai/open-artifacts",
-      "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
-      "language": "TypeScript",
-      "stars": 1310,
-      "createdAt": "2026-11-17T02:25:25Z",
+      "id": 1339892025,
+      "fullName": "1broseidon/hotline",
+      "url": "https://github.com/1broseidon/hotline",
+      "description": "Open-source, self-hosted room for AI agent teams. Any model, Claude Code & Codex over ACP, its own computer in a container. Desktop + phone.",
+      "language": "Rust",
+      "stars": 27,
+      "createdAt": "2026-08-19T18:13:42Z",
+      "topics": [
+        "acp",
+        "ai-agents",
+        "claude-code",
+        "llm",
+        "self-hosted",
+        "tauri"
+      ],
       "communitySourceCount": 1,
-      "starsGained7d": {
-        "value": 443,
-        "estimated": true,
-        "source": "oss-radar",
-        "url": "https://ossradar.net/repo/openartifactsai/open-artifacts"
-      },
+      "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50804171",
-          "title": "Open-Artifacts"
+          "url": "https://news.ycombinator.com/item?id=50813415",
+          "title": "Show HN: Hotline – Text or call local Claude Code and Codex from your phone"
         }
       ],
       "streakDays": 1,
@@ -49,8 +52,29 @@
       "url": "https://github.com/2DGD-F0TH/2DGD_F0TH",
       "description": "[CC BY-NC-SA] A compendium of the community knowledge on game design and development",
       "language": "Rust",
-      "stars": 615,
+      "stars": 617,
       "createdAt": "2019-06-07T18:10:51Z",
+      "topics": [
+        "algorithms",
+        "cpp",
+        "development",
+        "ebook",
+        "game",
+        "game-2d",
+        "game-design",
+        "game-dev",
+        "game-development",
+        "game-programming",
+        "gamedev",
+        "games",
+        "javascript",
+        "knowledge",
+        "programming",
+        "programming-languages",
+        "python",
+        "resources",
+        "teaching"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
@@ -60,24 +84,46 @@
           "title": "Anthropic 员工怎么看待 AI"
         }
       ],
-      "streakDays": 3
+      "streakDays": 4
     },
     {
       "rank": 3,
-      "id": 1478622616,
-      "fullName": "agentcapsule/agent-capsule",
-      "url": "https://github.com/agentcapsule/agent-capsule",
-      "description": "Capsule is your dynamic agent skill that be extracted from sessions in any harness and resumed in any harness.",
-      "language": "JavaScript",
-      "stars": 41,
-      "createdAt": "2026-12-01T00:45:12Z",
+      "id": 1487256198,
+      "fullName": "abdulkader-alrezej0/sy-traffic-monitor",
+      "url": "https://github.com/abdulkader-alrezej0/sy-traffic-monitor",
+      "description": "SyTrafficMonitor For MikroTik",
+      "language": "RouterOS Script",
+      "stars": 2,
+      "createdAt": "2026-12-07T15:44:43Z",
+      "topics": [
+        "mikrotik",
+        "mikrotik-api",
+        "mikrotik-backup-script",
+        "mikrotik-hotspot",
+        "mikrotik-router",
+        "mikrotik-routerboards",
+        "mikrotik-routeros",
+        "mikrotik-routeros-api",
+        "mikrotik-routeros-script",
+        "mikrotik-script",
+        "network",
+        "network-analysis",
+        "network-monitoring",
+        "network-programming",
+        "network-tools",
+        "networking",
+        "networkx",
+        "proxy-server",
+        "web-proxy",
+        "web-proxy-server"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50803649",
-          "title": "Show HN: Agent Capsule – Commit interoperable context, migrate across harnesses"
+          "url": "https://news.ycombinator.com/item?id=50814599",
+          "title": "Show HN: SyTrafficMonitor (MikroTik RouterOS Web Proxy)"
         }
       ],
       "streakDays": 1,
@@ -85,20 +131,42 @@
     },
     {
       "rank": 4,
-      "id": 1487506690,
-      "fullName": "AlbertCodex/meb-e8-kv",
-      "url": "https://github.com/AlbertCodex/meb-e8-kv",
-      "description": "Data-free E8 lattice KV-cache quantization with zero-bit unbiased radial key scaling and certified Badoiu-Clarkson MEB block skipping (CUDA sm_75-sm_90, Apache 2.0).",
-      "language": "Python",
-      "stars": 3,
-      "createdAt": "2026-12-07T19:21:16Z",
+      "id": 1474103113,
+      "fullName": "adramelech/MyXterm",
+      "url": "https://github.com/adramelech/MyXterm",
+      "description": "Free, open-source SSH client and connection manager for macOS, Windows and Linux: tabbed SSH, Telnet and serial, SFTP panel and commander, tunnels, X11, built-in RDP tab, VNC via your viewer. Rust + GPUI.",
+      "language": "Rust",
+      "stars": 85,
+      "createdAt": "2026-11-27T07:14:18Z",
+      "topics": [
+        "cross-platform",
+        "devops",
+        "gpui",
+        "mobaxterm-alternative",
+        "network-engineering",
+        "open-source",
+        "putty-alternative",
+        "rdp-client",
+        "rust",
+        "serial-console",
+        "sftp",
+        "sftp-client",
+        "ssh",
+        "ssh-client",
+        "ssh-tunnel",
+        "sysadmin",
+        "telnet",
+        "terminal",
+        "terminal-emulator",
+        "termius-alternative"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50799962",
-          "title": "MEB-E8-KV – Data-free E8 lattice KV-cache compression in CUDA"
+          "url": "https://news.ycombinator.com/item?id=50811324",
+          "title": "Show HN: MyXterm – free,open-source SSH/RDP/SFTP workstation Mac, Windows, Linux"
         }
       ],
       "streakDays": 1,
@@ -106,20 +174,36 @@
     },
     {
       "rank": 5,
-      "id": 1484071894,
-      "fullName": "ANG-Ventures/hue-bridge-ui",
-      "url": "https://github.com/ANG-Ventures/hue-bridge-ui",
-      "description": "Self-hosted web UI for Philips Hue bridges",
+      "id": 1481847358,
+      "fullName": "aithos-ecommerce/acr-scanner",
+      "url": "https://github.com/aithos-ecommerce/acr-scanner",
+      "description": "Independent, open-source engine of Agent Commerce Ratings: scores an online store's readiness for AI shopping agents (UCP, MCP, A2A, llms.txt, product data, AI user agents) with one public grid for every platform.",
       "language": "Python",
-      "stars": 3,
-      "createdAt": "2026-12-04T22:25:11Z",
+      "stars": 1,
+      "createdAt": "2026-12-03T08:21:40Z",
+      "topics": [
+        "a2a",
+        "acp",
+        "agent-readiness",
+        "agentic-commerce",
+        "agentic-web",
+        "ai-agents",
+        "audit",
+        "ecommerce",
+        "llms-txt",
+        "mcp",
+        "python",
+        "schema-org",
+        "ucp",
+        "webmcp"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50802978",
-          "title": "Show HN: Hue Bridge UI – I reverse engineered Hue so guests can run my lights"
+          "url": "https://news.ycombinator.com/item?id=50814124",
+          "title": "Show HN: Agent Commerce Ratings"
         }
       ],
       "streakDays": 1,
@@ -127,20 +211,34 @@
     },
     {
       "rank": 6,
-      "id": 1061953414,
-      "fullName": "anthropics/skills",
-      "url": "https://github.com/anthropics/skills",
-      "description": "Public repository for Agent Skills",
-      "language": "Python",
-      "stars": 205763,
-      "createdAt": "2025-09-22T15:53:31Z",
+      "id": 1487587776,
+      "fullName": "ancker1/agentcop",
+      "url": "https://github.com/ancker1/agentcop",
+      "description": "Lint your AI agent instructions. Finds broken skills, frontmatter typos, stale paths and scripts, contradictions and context bloat in CLAUDE.md, AGENTS.md, skills, subagents and Cursor rules. Offline, zero config, with --fix.",
+      "language": "TypeScript",
+      "stars": 1,
+      "createdAt": "2026-12-07T20:44:03Z",
+      "topics": [
+        "agent-skills",
+        "agents-md",
+        "ai-agents",
+        "claude-code",
+        "claude-md",
+        "context-engineering",
+        "cursor",
+        "github-action",
+        "linter",
+        "mcp",
+        "pre-commit",
+        "vscode-extension"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50807566",
-          "title": "Anthropic front end design skill rules on colour choices"
+          "url": "https://news.ycombinator.com/item?id=50814058",
+          "title": "Agentcop – a linter for Claude.md, AGENTS.md, agent skills and MCP config"
         }
       ],
       "streakDays": 1,
@@ -148,20 +246,30 @@
     },
     {
       "rank": 7,
-      "id": 1482520579,
-      "fullName": "antonpictures/TempleRust",
-      "url": "https://github.com/antonpictures/TempleRust",
-      "description": "Ring-0 OS Graphics Choreography",
+      "id": 1488238988,
+      "fullName": "AndryRoby/trayhawk",
+      "url": "https://github.com/AndryRoby/trayhawk",
+      "description": "A tiny native Windows app that watches all your Claude Code sessions and accounts live.",
       "language": "Rust",
       "stars": 1,
-      "createdAt": "2026-12-03T18:19:19Z",
+      "createdAt": "2026-12-08T09:31:28Z",
+      "topics": [
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "rust",
+        "system-tray",
+        "win32",
+        "windows"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50804364",
-          "title": "TempleRust or Tower of Babel OS"
+          "url": "https://news.ycombinator.com/item?id=50808444",
+          "title": "Show HN: TrayHawk – a tiny Windows app that watches your Claude Code sessions"
         }
       ],
       "streakDays": 1,
@@ -169,20 +277,21 @@
     },
     {
       "rank": 8,
-      "id": 1486931366,
-      "fullName": "arnaudsm/Relecture",
-      "url": "https://github.com/arnaudsm/Relecture",
-      "description": "Multilingual proofreader in Rust",
-      "language": "Rust",
-      "stars": 5,
-      "createdAt": "2026-12-07T11:11:43Z",
+      "id": 1488953391,
+      "fullName": "AstrowareAI/taskreceipt",
+      "url": "https://github.com/AstrowareAI/taskreceipt",
+      "description": "What your Claude Code tasks cost at API list price, from your own local logs.",
+      "language": "Python",
+      "stars": 2,
+      "createdAt": "2026-12-08T19:43:59Z",
+      "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50807740",
-          "title": "Show HN: Trained a 2B LLM for multilingual grammar checking"
+          "url": "https://news.ycombinator.com/item?id=50813902",
+          "title": "Show HN: Taskreceipt shows what your Claude Code tasks cost at API list price"
         }
       ],
       "streakDays": 1,
@@ -190,20 +299,29 @@
     },
     {
       "rank": 9,
-      "id": 1255078718,
-      "fullName": "bethropolis/podbox",
-      "url": "https://github.com/bethropolis/podbox",
-      "description": "Basically Distrobox but as podman quadlets and declarative from one toml file [WIP]",
-      "language": "Rust",
-      "stars": 12,
-      "createdAt": "2026-05-31T11:29:58Z",
+      "id": 1387254428,
+      "fullName": "BESSER-PEARL/llm-agora",
+      "url": "https://github.com/BESSER-PEARL/llm-agora",
+      "description": "LLM Agora: A web app for selecting among independent LLM answers using blinded reviews and executable governance policies.",
+      "language": "Python",
+      "stars": 8,
+      "createdAt": "2026-09-25T10:15:43Z",
+      "topics": [
+        "decision-making",
+        "domain-specific-language",
+        "governance",
+        "llm",
+        "multi-agent",
+        "policy-enforcement",
+        "policy-engine"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50804985",
-          "title": "Show HN: Podbox – Distrobox-like environments you can commit to Git"
+          "url": "https://news.ycombinator.com/item?id=50816072",
+          "title": "Show HN: LLM Agora"
         }
       ],
       "streakDays": 1,
@@ -211,20 +329,32 @@
     },
     {
       "rank": 10,
-      "id": 1476072217,
-      "fullName": "blinding-pixels/facets-client",
-      "url": "https://github.com/blinding-pixels/facets-client",
-      "description": "Source-available client code for Facets (macOS & iPhone) — published for security review and inspection.",
-      "language": "Rust",
-      "stars": 0,
-      "createdAt": "2026-11-28T22:56:46Z",
+      "id": 1124809458,
+      "fullName": "BetterDB-inc/monitor",
+      "url": "https://github.com/BetterDB-inc/monitor",
+      "description": "Real-time monitoring, slowlog analysis, and audit trails for Valkey and Redis",
+      "language": "TypeScript",
+      "stars": 2013,
+      "createdAt": "2025-12-29T16:47:38Z",
+      "topics": [
+        "dragonfly",
+        "mcp",
+        "mcp-server",
+        "metrics",
+        "monitoring",
+        "observability",
+        "opentelemetry",
+        "prometheus",
+        "redis",
+        "valkey"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50801015",
-          "title": "Show HN: Facets – Local-first project management with end-to-end encrypted sync"
+          "url": "https://news.ycombinator.com/item?id=50808712",
+          "title": "Show HN: BetterDB – a Valkey/Redis monitor that fixes what it finds"
         }
       ],
       "streakDays": 1,
@@ -232,20 +362,31 @@
     },
     {
       "rank": 11,
-      "id": 1289691322,
-      "fullName": "blinding-pixels/kalandar",
-      "url": "https://github.com/blinding-pixels/kalandar",
-      "description": "Natural-language capture parser for tasks, reminders, calendar events, and thoughts.",
+      "id": 1468616300,
+      "fullName": "Blivius/dispach",
+      "url": "https://github.com/Blivius/dispach",
+      "description": "An open-source, self-hosted agent runtime your product calls over HTTP.",
       "language": "TypeScript",
-      "stars": 0,
-      "createdAt": "2026-07-05T04:38:42Z",
+      "stars": 2,
+      "createdAt": "2026-11-23T10:33:34Z",
+      "topics": [
+        "acp",
+        "agent-runtime",
+        "ai-agents",
+        "llm",
+        "mcp",
+        "openai-compatible",
+        "research-project",
+        "self-hosted",
+        "typescript"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50801015",
-          "title": "Show HN: Facets – Local-first project management with end-to-end encrypted sync"
+          "url": "https://news.ycombinator.com/item?id=50810942",
+          "title": "Show HN: Self-hosted agent runtime for products without infrastructure overhead"
         }
       ],
       "streakDays": 1,
@@ -253,20 +394,25 @@
     },
     {
       "rank": 12,
-      "id": 1437291621,
-      "fullName": "bochum-crypto/subexponential-ecdl",
-      "url": "https://github.com/bochum-crypto/subexponential-ecdl",
-      "description": null,
+      "id": 1488997102,
+      "fullName": "Brahmastra-Labs/formal-math",
+      "url": "https://github.com/Brahmastra-Labs/formal-math",
+      "description": "Machine-checked Lean 4 formalizations published by DatacenterDotDev",
       "language": "Lean",
-      "stars": 33,
-      "createdAt": "2026-10-28T15:43:39Z",
+      "stars": 0,
+      "createdAt": "2026-12-08T20:28:24Z",
+      "topics": [
+        "formal-verification",
+        "lean4",
+        "proof-complexity"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50800665",
-          "title": "A Subexponential Time Algorithm for Elliptic Curve Discrete Logarithm"
+          "url": "https://news.ycombinator.com/item?id=50814463",
+          "title": "Lower Bounds for Substitution Redundancy and Equivalence with In-Place ER [pdf]"
         }
       ],
       "streakDays": 1,
@@ -274,20 +420,38 @@
     },
     {
       "rank": 13,
-      "id": 1487923677,
-      "fullName": "bubzillabutts-tech/steelscript",
-      "url": "https://github.com/bubzillabutts-tech/steelscript",
-      "description": "This is another coding language, I can only describe as 'an easier Rust', it is based off Rust but not really like a 1:1 copycat.",
-      "language": "Shell",
-      "stars": 0,
-      "createdAt": "2026-12-08T03:52:17Z",
+      "id": 1167433476,
+      "fullName": "bureaucatorg/bureaucat",
+      "url": "https://github.com/bureaucatorg/bureaucat",
+      "description": "🔥️📝️⏰ Open-source Jira, Linear, Monday, ClickUp, Plane alternative. BureauCat is a modern AI native project management platform that ships as a single binary. Run it on a laptop, a server or a fully air-gapped network. Kanban boards, approval workflows, a tamper-evident audit log, an AI assistant and an MCP server, all free under AGPL-3.0.",
+      "language": "Go",
+      "stars": 104,
+      "createdAt": "2026-02-26T09:38:16Z",
+      "topics": [
+        "approval-workflow",
+        "boards",
+        "bug-tracker",
+        "golang",
+        "jira",
+        "kanban",
+        "postgresql",
+        "project-management",
+        "project-management-system",
+        "project-planning",
+        "self-hosted",
+        "task",
+        "task-management",
+        "task-manager",
+        "task-manager-app",
+        "todo"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50804445",
-          "title": "SteelScript – a Rust-inspired compiled language for Arch Linux"
+          "url": "https://news.ycombinator.com/item?id=50813588",
+          "title": "Show HN: BureauCat – Self hosted task manager with workflows, audit logs and MCP"
         }
       ],
       "streakDays": 1,
@@ -295,20 +459,35 @@
     },
     {
       "rank": 14,
-      "id": 112024290,
-      "fullName": "caronc/apprise",
-      "url": "https://github.com/caronc/apprise",
-      "description": "Apprise - Push Notifications that work with just about every platform!",
+      "id": 1482219857,
+      "fullName": "CesareDavidePace/launch-kit",
+      "url": "https://github.com/CesareDavidePace/launch-kit",
+      "description": "Free tool stack, setup guides and a Claude skill to launch a website, SaaS or app without paying for tools",
       "language": "Python",
-      "stars": 18000,
-      "createdAt": "2017-11-25T18:06:38Z",
+      "stars": 1,
+      "createdAt": "2026-12-03T14:04:50Z",
+      "topics": [
+        "checklist",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "free-tier",
+        "gdpr",
+        "indie-hackers",
+        "launch",
+        "mcp",
+        "saas",
+        "self-hosted",
+        "side-project",
+        "startup"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50800891",
-          "title": "Show HN: Apprise v2.4.0 – 200M+ Downloads, 200 Services – A WUPHF reality"
+          "url": "https://news.ycombinator.com/item?id=50809285",
+          "title": "Show HN: Launch-kit, free tools to launch a site, with verified limits and costs"
         }
       ],
       "streakDays": 1,
@@ -316,20 +495,32 @@
     },
     {
       "rank": 15,
-      "id": 1487769699,
-      "fullName": "casco-hq/callhome",
-      "url": "https://github.com/casco-hq/callhome",
-      "description": "Unauthenticated, MCP-first out-of-band (OOB) callback and webhook testing service (HTTP/HTTPS + authoritative DNS)",
-      "language": "Go",
+      "id": 1469605380,
+      "fullName": "cfelicio/Backdit",
+      "url": "https://github.com/cfelicio/Backdit",
+      "description": "Encrypted, peer-to-peer offsite backup storage in Rust.",
+      "language": "Rust",
       "stars": 3,
-      "createdAt": "2026-12-08T00:36:32Z",
+      "createdAt": "2026-11-24T03:33:55Z",
+      "topics": [
+        "agplv3",
+        "backup",
+        "encryption",
+        "erasure-coding",
+        "libp2p",
+        "nas",
+        "offsite-backup",
+        "p2p",
+        "rust",
+        "self-hosted"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50807727",
-          "title": "Show HN: Callhome – Open-source, zero-auth MCP callback server in Go"
+          "url": "https://news.ycombinator.com/item?id=50810555",
+          "title": "P2P Backups – Looking for Brave Volunteers to help me test it"
         }
       ],
       "streakDays": 1,
@@ -337,20 +528,21 @@
     },
     {
       "rank": 16,
-      "id": 1483487027,
-      "fullName": "chaosprint/podwire",
-      "url": "https://github.com/chaosprint/podwire",
-      "description": "python script to help local agents connect colab/pod easier with e2ee",
-      "language": "Python",
-      "stars": 4,
-      "createdAt": "2026-12-04T12:39:37Z",
+      "id": 1487319215,
+      "fullName": "cfjedimaster/Nuke-War-Desktop",
+      "url": "https://github.com/cfjedimaster/Nuke-War-Desktop",
+      "description": "Ambient 1983 WarGames-inspired NORAD/WOPR nuclear war simulation desktop app",
+      "language": "JavaScript",
+      "stars": 1,
+      "createdAt": "2026-12-07T16:35:13Z",
+      "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50799666",
-          "title": "Show HN: Podwire – help local agents connect Colab/pod easier with E2EE"
+          "url": "https://news.ycombinator.com/item?id=50809679",
+          "title": "Ambient 1983 WarGames-inspired NORAD/WOPR nuclear war simulation desktop app"
         }
       ],
       "streakDays": 1,
@@ -358,20 +550,39 @@
     },
     {
       "rank": 17,
-      "id": 1410960439,
-      "fullName": "ComputerUseAgent/AutoCua",
-      "url": "https://github.com/ComputerUseAgent/AutoCua",
-      "description": "Automate with computer use agent (ComputerUse / CUA) for macOS, Windows, Linux, Browser, iOS & Android. It sees the screen, clicks, types, browses and writes the code too. One agent, every computer.",
-      "language": "Rust",
-      "stars": 1637,
-      "createdAt": "2026-10-08T21:12:54Z",
+      "id": 1478056663,
+      "fullName": "cheapestinference/silos",
+      "url": "https://github.com/cheapestinference/silos",
+      "description": "The open framework for running Claude Code and OpenCode agents your way: create and manage agents for any job, and shape how they work with installable silos. Your machine, your subscription.",
+      "language": "TypeScript",
+      "stars": 1,
+      "createdAt": "2026-11-30T15:35:14Z",
+      "topics": [
+        "agent-orchestration",
+        "agents",
+        "ai-agents",
+        "anthropic",
+        "automation",
+        "claude",
+        "claude-code",
+        "coding-agents",
+        "console",
+        "dashboard",
+        "developer-tools",
+        "llm",
+        "multi-agent",
+        "opencode",
+        "self-hosted",
+        "tmux",
+        "typescript"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50801818",
-          "title": "99.84% browser agent accuracy on WebVoyager (highest to date)"
+          "url": "https://news.ycombinator.com/item?id=50815931",
+          "title": "Show HN: Silos – run Claude Code agents as a team in the browser, self-hosted"
         }
       ],
       "streakDays": 1,
@@ -379,20 +590,21 @@
     },
     {
       "rank": 18,
-      "id": 1478563655,
-      "fullName": "ComputerUseAgent/Benchmark",
-      "url": "https://github.com/ComputerUseAgent/Benchmark",
-      "description": "AutoCua benchmark results, one folder per benchmark, every per-task verdict public. Online-Mind2Web: WebJudge (official) and the Browser Use judge prompt (self-judged). WebVoyager: the Alumnium vanilla judge on GPT-5.5, 99.84%.",
-      "language": null,
+      "id": 1489151365,
+      "fullName": "Chleba/glm5.3-flash-sm80",
+      "url": "https://github.com/Chleba/glm5.3-flash-sm80",
+      "description": "Custom inference engine written in Rust for 4xCMP170HX and GLM5.3-flash",
+      "language": "HTML",
       "stars": 0,
-      "createdAt": "2026-11-30T23:21:49Z",
+      "createdAt": "2026-12-08T23:32:12Z",
+      "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50801818",
-          "title": "99.84% browser agent accuracy on WebVoyager (highest to date)"
+          "url": "https://news.ycombinator.com/item?id=50816669",
+          "title": "Custom inference engine for unlocked CMP170hx (Rust)"
         }
       ],
       "streakDays": 1,
@@ -400,20 +612,21 @@
     },
     {
       "rank": 19,
-      "id": 1479794565,
-      "fullName": "davidnichols-ops/vulcan-egpu",
-      "url": "https://github.com/davidnichols-ops/vulcan-egpu",
-      "description": "Bare-metal AMD Polaris (RX 470/570/580, GCN3) eGPU DriverKit runtime & 22+ tok/s local LLM engine for Apple Silicon over Thunderbolt — zero kexts, zero macOS GPU drivers.",
-      "language": "C",
-      "stars": 2,
-      "createdAt": "2026-12-01T19:37:40Z",
+      "id": 1483955169,
+      "fullName": "chuanqisun/papershop",
+      "url": "https://github.com/chuanqisun/papershop",
+      "description": null,
+      "language": "TypeScript",
+      "stars": 0,
+      "createdAt": "2026-12-04T19:59:58Z",
+      "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50801166",
-          "title": "Running 7B/8B LLMs on a $50 AMD RX 470 EGPU over Thunderbolt on Apple Silicon"
+          "url": "https://news.ycombinator.com/item?id=50816749",
+          "title": "Paper based pixel art sandbox"
         }
       ],
       "streakDays": 1,
@@ -421,20 +634,21 @@
     },
     {
       "rank": 20,
-      "id": 1352552738,
-      "fullName": "dellarb/tiller-router",
-      "url": "https://github.com/dellarb/tiller-router",
-      "description": "One endpoint. One key per client. Steer the models behind it.  Tiller Router is a self-hosted LLM proxy that lets you switch models without reconfiguring clients. Route requests to real or virtual models, manage provider credentials centrally, and configure automatic fallback chains from a web UI.",
+      "id": 1333374129,
+      "fullName": "claude42/tangsible",
+      "url": "https://github.com/claude42/tangsible",
+      "description": "An interactive TUI workbench for Ansible.",
       "language": "Go",
-      "stars": 5,
-      "createdAt": "2026-08-31T15:11:06Z",
+      "stars": 26,
+      "createdAt": "2026-08-13T17:29:18Z",
+      "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50807203",
-          "title": "Show HN: Tiller – Switch LLM providers without reconfiguring your apps"
+          "url": "https://news.ycombinator.com/item?id=50810969",
+          "title": "Show HN: Tangsible – An Interactive Debugger for Ansible"
         }
       ],
       "streakDays": 1,

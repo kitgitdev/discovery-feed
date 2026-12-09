@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "new-stars",
-  "generatedAt": "2026-12-08T13:28:29Z",
+  "generatedAt": "2026-12-09T02:36:24Z",
   "window": {
     "start": "2026-12-01T00:00:00Z",
     "end": "2027-01-01T00:00:00Z"
@@ -13,10 +13,20 @@
     {
       "id": 1481116531,
       "fullName": "wrong-nebula/sculta",
-      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "language": "Rust",
-      "stars": 13484,
+      "stars": 14073,
       "createdAt": "2026-12-02T18:09:07Z",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
       "url": "https://github.com/wrong-nebula/sculta",
       "rank": 1
     },
@@ -25,8 +35,9 @@
       "fullName": "larpcity/larp",
       "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
       "language": "HLSL",
-      "stars": 10809,
+      "stars": 12232,
       "createdAt": "2026-12-05T11:09:19Z",
+      "topics": [],
       "url": "https://github.com/larpcity/larp",
       "rank": 2
     },
@@ -35,8 +46,9 @@
       "fullName": "mxhm11cr/WSM",
       "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
       "language": "C++",
-      "stars": 5518,
+      "stars": 5817,
       "createdAt": "2026-12-02T08:36:55Z",
+      "topics": [],
       "url": "https://github.com/mxhm11cr/WSM",
       "rank": 3
     },
@@ -45,8 +57,20 @@
       "fullName": "HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
       "language": "JavaScript",
-      "stars": 3264,
+      "stars": 3614,
       "createdAt": "2026-12-06T05:12:35Z",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "game-based-learning",
+        "game-development",
+        "game-generation",
+        "llm",
+        "reinforcement-learning",
+        "rl-environment"
+      ],
       "url": "https://github.com/HKUDS/Game-Anything",
       "rank": 4
     },
@@ -55,8 +79,9 @@
       "fullName": "openai/mcpfs",
       "description": "MCP Filesystem Tools",
       "language": "Rust",
-      "stars": 3102,
+      "stars": 3338,
       "createdAt": "2026-12-01T22:52:12Z",
+      "topics": [],
       "url": "https://github.com/openai/mcpfs",
       "rank": 5
     },
@@ -65,29 +90,32 @@
       "fullName": "MiniMax-AI/MFlashKV",
       "description": null,
       "language": "C++",
-      "stars": 2165,
+      "stars": 2408,
       "createdAt": "2026-12-05T06:13:39Z",
+      "topics": [],
       "url": "https://github.com/MiniMax-AI/MFlashKV",
       "rank": 6
-    },
-    {
-      "id": 1481287807,
-      "fullName": "luka0x12/Lyra",
-      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-      "language": "Python",
-      "stars": 1856,
-      "createdAt": "2026-12-02T20:52:39Z",
-      "url": "https://github.com/luka0x12/Lyra",
-      "rank": 7
     },
     {
       "id": 1482853152,
       "fullName": "xikhar/pixelcore",
       "description": "An Agent Skill for making pixel art games and animations",
       "language": "JavaScript",
-      "stars": 1787,
+      "stars": 1982,
       "createdAt": "2026-12-04T00:52:37Z",
+      "topics": [],
       "url": "https://github.com/xikhar/pixelcore",
+      "rank": 7
+    },
+    {
+      "id": 1481287807,
+      "fullName": "luka0x12/Lyra",
+      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "language": "Python",
+      "stars": 1877,
+      "createdAt": "2026-12-02T20:52:39Z",
+      "topics": [],
+      "url": "https://github.com/luka0x12/Lyra",
       "rank": 8
     },
     {
@@ -97,27 +125,30 @@
       "language": null,
       "stars": 1581,
       "createdAt": "2026-12-04T15:18:15Z",
+      "topics": [],
       "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
       "rank": 9
-    },
-    {
-      "id": 1479234983,
-      "fullName": "paipiange/uncensored-nsfw-ai-zh",
-      "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-      "language": "HTML",
-      "stars": 1400,
-      "createdAt": "2026-12-01T11:45:03Z",
-      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-      "rank": 10
     },
     {
       "id": 1483794163,
       "fullName": "google-deepmind/formal-papers",
       "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
       "language": "Lean",
-      "stars": 1365,
+      "stars": 1416,
       "createdAt": "2026-12-04T17:14:54Z",
+      "topics": [],
       "url": "https://github.com/google-deepmind/formal-papers",
+      "rank": 10
+    },
+    {
+      "id": 1479234983,
+      "fullName": "paipiange/uncensored-nsfw-ai-zh",
+      "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "language": "HTML",
+      "stars": 1416,
+      "createdAt": "2026-12-01T11:45:03Z",
+      "topics": [],
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
       "rank": 11
     },
     {
@@ -125,10 +156,67 @@
       "fullName": "seeARMS/keystone",
       "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.",
       "language": "Python",
-      "stars": 1352,
+      "stars": 1378,
       "createdAt": "2026-12-01T19:40:17Z",
+      "topics": [
+        "ai-key",
+        "ai-port",
+        "computer-vision",
+        "face-recognition",
+        "home-assistant",
+        "homelab",
+        "license-plate-recognition",
+        "local-ai",
+        "nvr",
+        "ollama",
+        "onvif",
+        "pgvector",
+        "proxmox",
+        "security-camera",
+        "self-hosted",
+        "semantic-search",
+        "ubiquiti",
+        "unifi",
+        "unifi-protect",
+        "unraid"
+      ],
       "url": "https://github.com/seeARMS/keystone",
       "rank": 12
+    },
+    {
+      "id": 1486665636,
+      "fullName": "sai2fast/zword",
+      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "language": "Rust",
+      "stars": 1339,
+      "createdAt": "2026-12-07T06:58:03Z",
+      "topics": [],
+      "url": "https://github.com/sai2fast/zword",
+      "rank": 13
+    },
+    {
+      "id": 1485318130,
+      "fullName": "atomsprout/vphone-windows",
+      "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+      "language": "PowerShell",
+      "stars": 1300,
+      "createdAt": "2026-12-06T02:37:02Z",
+      "topics": [
+        "arm64",
+        "emulator",
+        "ios",
+        "iphone",
+        "metal",
+        "qemu",
+        "reverse-engineering",
+        "tcg",
+        "virtualization",
+        "vphone",
+        "vulkan",
+        "windows"
+      ],
+      "url": "https://github.com/atomsprout/vphone-windows",
+      "rank": 14
     },
     {
       "id": 1483645702,
@@ -137,87 +225,89 @@
       "language": null,
       "stars": 1297,
       "createdAt": "2026-12-04T15:01:52Z",
+      "topics": [],
       "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
-      "rank": 13
+      "rank": 15
+    },
+    {
+      "id": 1484743156,
+      "fullName": "Covex-Code/covex-neuron",
+      "description": null,
+      "language": "Python",
+      "stars": 1259,
+      "createdAt": "2026-12-05T14:06:06Z",
+      "topics": [],
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "rank": 16
     },
     {
       "id": 1481773725,
       "fullName": "MiniMax-AI/MiniMax-M4",
       "description": null,
       "language": null,
-      "stars": 1218,
+      "stars": 1230,
       "createdAt": "2026-12-03T07:05:26Z",
+      "topics": [],
       "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "rank": 14
-    },
-    {
-      "id": 1485318130,
-      "fullName": "atomsprout/vphone-windows",
-      "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
-      "language": "PowerShell",
-      "stars": 1198,
-      "createdAt": "2026-12-06T02:37:02Z",
-      "url": "https://github.com/atomsprout/vphone-windows",
-      "rank": 15
-    },
-    {
-      "id": 1482299968,
-      "fullName": "RX-003/g1-multiline-research",
-      "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
-      "language": "Python",
-      "stars": 1153,
-      "createdAt": "2026-12-03T15:07:52Z",
-      "url": "https://github.com/RX-003/g1-multiline-research",
-      "rank": 16
+      "rank": 17
     },
     {
       "id": 1483386487,
       "fullName": "datawhalechina/how-agentic",
       "description": "📚 《从零开始设计智能体》",
       "language": "Python",
-      "stars": 1120,
+      "stars": 1190,
       "createdAt": "2026-12-04T11:00:47Z",
+      "topics": [],
       "url": "https://github.com/datawhalechina/how-agentic",
-      "rank": 17
+      "rank": 18
+    },
+    {
+      "id": 1482299968,
+      "fullName": "RX-003/g1-multiline-research",
+      "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+      "language": "Python",
+      "stars": 1189,
+      "createdAt": "2026-12-03T15:07:52Z",
+      "topics": [],
+      "url": "https://github.com/RX-003/g1-multiline-research",
+      "rank": 19
     },
     {
       "id": 1482595583,
       "fullName": "EL4CTEO/rust-blender-mcp",
       "description": "Blender MCP, in Rust. 20x faster tool calls.",
       "language": "Rust",
-      "stars": 916,
+      "stars": 1020,
       "createdAt": "2026-12-03T19:33:16Z",
+      "topics": [
+        "3d",
+        "3d-modeling",
+        "ai-agents",
+        "blender",
+        "blender-addon",
+        "claude",
+        "claude-code",
+        "gamedev",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "pyo3",
+        "rendering",
+        "rust"
+      ],
       "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-      "rank": 18
-    },
-    {
-      "id": 1483184272,
-      "fullName": "DimitriFourny/vibeOS",
-      "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
-      "language": "Rust",
-      "stars": 889,
-      "createdAt": "2026-12-04T07:40:42Z",
-      "url": "https://github.com/DimitriFourny/vibeOS",
-      "rank": 19
-    },
-    {
-      "id": 1486665636,
-      "fullName": "sai2fast/zword",
-      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-      "language": "Rust",
-      "stars": 878,
-      "createdAt": "2026-12-07T06:58:03Z",
-      "url": "https://github.com/sai2fast/zword",
       "rank": 20
     }
   ],
   "monthly": {
     "status": "collecting",
     "coveredFrom": "2026-12-04T12:33:15Z",
-    "asOf": "2026-12-08T13:28:29Z",
-    "observedDays": 5,
+    "asOf": "2026-12-09T02:36:24Z",
+    "observedDays": 6,
     "sourceDays": {
-      "monthly-github-search": 5
+      "monthly-github-search": 6
     }
   }
 }
