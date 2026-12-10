@@ -1,98 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "larpcity/larp": {
-      "topics": [],
-      "fetchedAt": "2026-12-09T02:36:01Z"
-    },
-    "mxhm11cr/wsm": {
-      "topics": [],
-      "fetchedAt": "2026-12-09T02:36:01Z"
-    },
-    "minimax-ai/mflashkv": {
-      "topics": [],
-      "fetchedAt": "2026-12-09T02:36:01Z"
-    },
-    "xikhar/pixelcore": {
-      "topics": [],
-      "fetchedAt": "2026-12-09T02:36:01Z"
-    },
-    "luka0x12/lyra": {
-      "topics": [],
-      "fetchedAt": "2026-12-09T02:36:01Z"
-    },
-    "google-deepmind/formal-papers": {
-      "topics": [],
-      "fetchedAt": "2026-12-09T02:36:01Z"
-    },
-    "sai2fast/zword": {
-      "topics": [],
-      "fetchedAt": "2026-12-09T02:36:01Z"
-    },
-    "covex-code/covex-neuron": {
-      "topics": [],
-      "fetchedAt": "2026-12-09T02:36:01Z"
-    },
-    "minimax-ai/minimax-m4": {
-      "topics": [],
-      "fetchedAt": "2026-12-09T02:36:01Z"
-    },
-    "datawhalechina/how-agentic": {
-      "topics": [],
-      "fetchedAt": "2026-12-09T02:36:01Z"
-    },
-    "rx-003/g1-multiline-research": {
-      "topics": [],
-      "fetchedAt": "2026-12-09T02:36:01Z"
-    },
-    "dimitrifourny/vibeos": {
-      "topics": [],
-      "fetchedAt": "2026-12-09T02:36:01Z"
-    },
-    "shengshu-ai/vidu-s3": {
-      "topics": [],
-      "fetchedAt": "2026-12-09T02:36:01Z"
-    },
-    "qwinkletee/fastsh": {
-      "topics": [],
-      "fetchedAt": "2026-12-09T02:36:01Z"
-    },
-    "astrowareai/taskreceipt": {
-      "topics": [],
-      "fetchedAt": "2026-12-09T02:36:01Z"
-    },
-    "cfjedimaster/nuke-war-desktop": {
-      "topics": [],
-      "fetchedAt": "2026-12-09T02:36:01Z"
-    },
-    "chleba/glm5.3-flash-sm80": {
-      "topics": [],
-      "fetchedAt": "2026-12-09T02:36:01Z"
-    },
-    "chuanqisun/papershop": {
-      "topics": [],
-      "fetchedAt": "2026-12-09T02:36:01Z"
-    },
-    "claude42/tangsible": {
-      "topics": [],
-      "fetchedAt": "2026-12-09T02:36:01Z"
-    },
-    "aeimer/terraform-azure-ip-ranges": {
-      "topics": [],
-      "fetchedAt": "2026-12-09T15:08:39Z"
-    },
-    "amazedsaint/runl": {
-      "topics": [],
-      "fetchedAt": "2026-12-09T15:08:39Z"
-    },
-    "apress/c-programming-for-system-network-and-cloud-engineers": {
-      "topics": [],
-      "fetchedAt": "2026-12-09T15:08:39Z"
-    },
-    "bradwestness/redstart": {
-      "topics": [],
-      "fetchedAt": "2026-12-09T15:19:52Z"
-    },
     "tiann/idroid": {
       "topics": [],
       "fetchedAt": "2026-12-10T01:16:19Z"
@@ -128,6 +36,50 @@
     "craftfortress/pixelfps": {
       "topics": [],
       "fetchedAt": "2026-12-10T01:16:19Z"
+    },
+    "larpcity/larp": {
+      "topics": [],
+      "fetchedAt": "2026-12-10T17:00:51Z"
+    },
+    "covex-code/covex-neuron": {
+      "topics": [],
+      "fetchedAt": "2026-12-10T17:00:51Z"
+    },
+    "minimax-ai/mflashkv": {
+      "topics": [],
+      "fetchedAt": "2026-12-10T17:00:51Z"
+    },
+    "xikhar/pixelcore": {
+      "topics": [],
+      "fetchedAt": "2026-12-10T17:00:51Z"
+    },
+    "sai2fast/zword": {
+      "topics": [],
+      "fetchedAt": "2026-12-10T17:00:51Z"
+    },
+    "qwinkletee/fastsh": {
+      "topics": [],
+      "fetchedAt": "2026-12-10T17:00:51Z"
+    },
+    "google-deepmind/formal-papers": {
+      "topics": [],
+      "fetchedAt": "2026-12-10T17:00:51Z"
+    },
+    "datawhalechina/how-agentic": {
+      "topics": [],
+      "fetchedAt": "2026-12-10T17:00:51Z"
+    },
+    "shengshu-ai/vidu-s3": {
+      "topics": [],
+      "fetchedAt": "2026-12-10T17:00:51Z"
+    },
+    "facebookresearch/universal-brain": {
+      "topics": [],
+      "fetchedAt": "2026-12-10T17:00:51Z"
+    },
+    "lingyichen-ai/huiyi": {
+      "topics": [],
+      "fetchedAt": "2026-12-10T17:00:51Z"
     }
   }
 }

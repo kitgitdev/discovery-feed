@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "community",
-  "generatedAt": "2026-12-10T01:16:41Z",
+  "generatedAt": "2026-12-10T17:01:29Z",
   "window": {
     "start": "2026-12-01T00:00:00Z",
     "end": "2027-01-01T00:00:00Z"
@@ -239,7 +239,7 @@
       "fullName": "2DGD-F0TH/2DGD_F0TH",
       "description": "[CC BY-NC-SA] A compendium of the community knowledge on game design and development",
       "language": "Rust",
-      "stars": 622,
+      "stars": 627,
       "createdAt": "2019-06-07T18:10:51Z",
       "topics": [
         "algorithms",
@@ -546,14 +546,14 @@
   "monthly": {
     "status": "collecting",
     "coveredFrom": "2026-12-06T00:59:38Z",
-    "asOf": "2026-12-10T01:16:40Z",
+    "asOf": "2026-12-10T17:01:27Z",
     "observedDays": 5,
     "sourceDays": {
       "hacker-news": 5,
       "hello-github": 5,
       "linux-do": 0,
       "ruanyf-weekly": 5,
-      "github-repository-metadata": 0
+      "github-repository-metadata": 1
     }
   }
 }

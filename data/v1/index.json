@@ -37,11 +37,15 @@
       ]
     },
     "surge": {
-      "days": [],
+      "days": [
+        "2026-12-10"
+      ],
       "months": []
     },
     "movers": {
-      "days": [],
+      "days": [
+        "2026-12-10"
+      ],
       "months": []
     },
     "milestone": {
