@@ -382,10 +382,11 @@ class TrendingTest(unittest.TestCase):
             stars, baseline = collect.read_trending_baseline(Path(root), self.now, since)
             self.assertEqual(stars, {"1": 1100})
             self.assertEqual(baseline, "2026-12-08T02:23:00Z")
-            # 客户端只接受 1–14 天的窗口：回退后窗口天数必须照实写。
-            feed = build_surge(self.now, [repo(1, "A/Known", 1200)], stars, baseline)
-            self.assertEqual(feed["gainWindowDays"], 1)
-            self.assertEqual(feed["items"][0]["starsGained7d"]["baselineAt"], baseline)
+            for board in (build_surge, build_movers):
+                feed = board(self.now, [repo(1, "A/Known", 1200)], stars, baseline)
+                self.assertEqual(feed["gainWindowDays"], 1)
+                self.assertEqual(feed["window"]["start"], baseline)
+                self.assertEqual(feed["items"][0]["starsGained7d"]["baselineAt"], baseline)
 
     def test_trending_baseline_ignores_snapshots_older_than_two_weeks_or_too_fresh(self):
         with TemporaryDirectory() as root:

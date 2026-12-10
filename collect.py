@@ -895,7 +895,7 @@ def build_surge(now, pool, history, baseline):
                            "baselineAt": baseline}}
         for rank, (_, _, repo, gain) in enumerate(ranked[:BOARD_LIMIT], 1)
     ]
-    return trending_envelope("surge", items, now, now - WINDOW, source="github-snapshots",
+    return trending_envelope("surge", items, now, date_of(baseline) if baseline else now - WINDOW, source="github-snapshots",
                              window_days=gain_window_days(now, baseline))
 
 
@@ -917,7 +917,7 @@ def build_movers(now, pool, history, baseline):
          "growthPct": pct}
         for rank, (_, _, repo, gain, before, pct) in enumerate(ranked[:BOARD_LIMIT], 1)
     ]
-    return trending_envelope("movers", items, now, now - WINDOW, source="github-snapshots",
+    return trending_envelope("movers", items, now, date_of(baseline) if baseline else now - WINDOW, source="github-snapshots",
                              window_days=gain_window_days(now, baseline))
 
 
