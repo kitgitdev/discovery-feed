@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "milestone",
-  "generatedAt": "2026-12-09T15:19:52Z",
+  "generatedAt": "2026-12-10T01:16:19Z",
   "window": {
-    "start": "2026-11-09T15:19:52Z",
-    "end": "2026-12-09T15:19:52Z"
+    "start": "2026-11-10T01:16:19Z",
+    "end": "2026-12-10T01:16:19Z"
   },
   "sources": {
     "github-search": "ok"
@@ -39,19 +39,6 @@
     },
     {
       "rank": 3,
-      "id": 1215068800,
-      "fullName": "itsPLK/ps5-payload-manager",
-      "url": "https://github.com/itsPLK/ps5-payload-manager",
-      "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
-      "language": "C",
-      "stars": 999,
-      "createdAt": "2026-04-19T12:45:11Z",
-      "topics": [],
-      "milestoneTarget": 1000,
-      "starsToTarget": 1
-    },
-    {
-      "rank": 4,
       "id": 267715375,
       "fullName": "keras-team/keras-hub",
       "url": "https://github.com/keras-team/keras-hub",
@@ -76,7 +63,7 @@
       "starsToTarget": 1
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": 67069756,
       "fullName": "OpenFAST/openfast",
       "url": "https://github.com/OpenFAST/openfast",
@@ -96,7 +83,7 @@
       "starsToTarget": 1
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": 81565159,
       "fullName": "otto-torino/django-baton",
       "url": "https://github.com/otto-torino/django-baton",
@@ -109,7 +96,7 @@
       "starsToTarget": 1
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": 465951193,
       "fullName": "pacak/cargo-show-asm",
       "url": "https://github.com/pacak/cargo-show-asm",
@@ -130,7 +117,7 @@
       "starsToTarget": 1
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": 15762693,
       "fullName": "rism-digital/verovio",
       "url": "https://github.com/rism-digital/verovio",
@@ -154,7 +141,7 @@
       "starsToTarget": 1
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": 641292359,
       "fullName": "samber/oops",
       "url": "https://github.com/samber/oops",
@@ -184,7 +171,58 @@
       "starsToTarget": 1
     },
     {
+      "rank": 9,
+      "id": 1468939449,
+      "fullName": "scrolltide/ai-studio-skill",
+      "url": "https://github.com/scrolltide/ai-studio-skill",
+      "description": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone.",
+      "language": "JavaScript",
+      "stars": 999,
+      "createdAt": "2026-11-23T15:23:25Z",
+      "topics": [
+        "agent-skills",
+        "ai-website-builder",
+        "anthropic",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skills",
+        "frame-sequence",
+        "frontend",
+        "landing-page",
+        "lenis",
+        "parallax",
+        "react",
+        "scroll-animation",
+        "scrollytelling",
+        "tailwindcss",
+        "vibe-coding",
+        "vite",
+        "web-design"
+      ],
+      "milestoneTarget": 1000,
+      "starsToTarget": 1
+    },
+    {
       "rank": 10,
+      "id": 1198207465,
+      "fullName": "umputun/revdiff",
+      "url": "https://github.com/umputun/revdiff",
+      "description": "TUI for reviewing diffs, files, and documents with inline annotations",
+      "language": "Go",
+      "stars": 999,
+      "createdAt": "2026-04-01T07:59:06Z",
+      "topics": [
+        "agentic-workflow",
+        "claude-code",
+        "code-review",
+        "diff",
+        "tui"
+      ],
+      "milestoneTarget": 1000,
+      "starsToTarget": 1
+    },
+    {
+      "rank": 11,
       "id": 178066495,
       "fullName": "world-class/REPL",
       "url": "https://github.com/world-class/REPL",
@@ -218,7 +256,23 @@
       "starsToTarget": 1
     },
     {
-      "rank": 11,
+      "rank": 12,
+      "id": 697643480,
+      "fullName": "a1393323447/aseprite-builder",
+      "url": "https://github.com/a1393323447/aseprite-builder",
+      "description": "Build Aseprite with translation support using GitHub Actions on Windows, macOS, and Ubuntu in 10 minutes.",
+      "language": "Python",
+      "stars": 998,
+      "createdAt": "2023-09-28T07:14:58Z",
+      "topics": [
+        "aseprite",
+        "github-actions"
+      ],
+      "milestoneTarget": 1000,
+      "starsToTarget": 2
+    },
+    {
+      "rank": 13,
       "id": 277407719,
       "fullName": "dflook/terraform-github-actions",
       "url": "https://github.com/dflook/terraform-github-actions",
@@ -237,7 +291,7 @@
       "starsToTarget": 2
     },
     {
-      "rank": 12,
+      "rank": 14,
       "id": 94996777,
       "fullName": "douglasjunior/react-native-keyboard-manager",
       "url": "https://github.com/douglasjunior/react-native-keyboard-manager",
@@ -256,7 +310,7 @@
       "starsToTarget": 2
     },
     {
-      "rank": 13,
+      "rank": 15,
       "id": 374544800,
       "fullName": "duckdb/duckdb-rs",
       "url": "https://github.com/duckdb/duckdb-rs",
@@ -277,7 +331,7 @@
       "starsToTarget": 2
     },
     {
-      "rank": 14,
+      "rank": 16,
       "id": 240173596,
       "fullName": "estuary/flow",
       "url": "https://github.com/estuary/flow",
@@ -299,7 +353,7 @@
       "starsToTarget": 2
     },
     {
-      "rank": 15,
+      "rank": 17,
       "id": 486434004,
       "fullName": "guopenghui/obsidian-language-learner",
       "url": "https://github.com/guopenghui/obsidian-language-learner",
@@ -312,7 +366,36 @@
       "starsToTarget": 2
     },
     {
-      "rank": 16,
+      "rank": 18,
+      "id": 1475519636,
+      "fullName": "Henglie/Evihcra",
+      "url": "https://github.com/Henglie/Evihcra",
+      "description": "不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。",
+      "language": "C++",
+      "stars": 998,
+      "createdAt": "2026-11-28T11:45:22Z",
+      "topics": [
+        "7z",
+        "anti-compression",
+        "archiver",
+        "cli",
+        "compression",
+        "cpp",
+        "deflate",
+        "educational",
+        "encryption",
+        "gdi-plus",
+        "huffman-coding",
+        "lzma2",
+        "win32",
+        "zip",
+        "zip64"
+      ],
+      "milestoneTarget": 1000,
+      "starsToTarget": 2
+    },
+    {
+      "rank": 19,
       "id": 445477700,
       "fullName": "joBr99/nspanel-lovelace-ui",
       "url": "https://github.com/joBr99/nspanel-lovelace-ui",
@@ -337,7 +420,7 @@
       "starsToTarget": 2
     },
     {
-      "rank": 17,
+      "rank": 20,
       "id": 220247931,
       "fullName": "mtrudel/thousand_island",
       "url": "https://github.com/mtrudel/thousand_island",
@@ -356,7 +439,7 @@
       "starsToTarget": 2
     },
     {
-      "rank": 18,
+      "rank": 21,
       "id": 715131551,
       "fullName": "PierreBeucher/cloudypad",
       "url": "https://github.com/PierreBeucher/cloudypad",
@@ -382,7 +465,7 @@
       "starsToTarget": 2
     },
     {
-      "rank": 19,
+      "rank": 22,
       "id": 9062260,
       "fullName": "piotrnar/gocoin",
       "url": "https://github.com/piotrnar/gocoin",
@@ -416,7 +499,7 @@
       "starsToTarget": 2
     },
     {
-      "rank": 20,
+      "rank": 23,
       "id": 40032948,
       "fullName": "riperiperi/FreeSO",
       "url": "https://github.com/riperiperi/FreeSO",
@@ -435,7 +518,7 @@
       "starsToTarget": 2
     },
     {
-      "rank": 21,
+      "rank": 24,
       "id": 141435447,
       "fullName": "rootless-containers/usernetes",
       "url": "https://github.com/rootless-containers/usernetes",
@@ -454,7 +537,7 @@
       "starsToTarget": 2
     },
     {
-      "rank": 22,
+      "rank": 25,
       "id": 5172439,
       "fullName": "simpleai-team/simpleai",
       "url": "https://github.com/simpleai-team/simpleai",
@@ -467,7 +550,7 @@
       "starsToTarget": 2
     },
     {
-      "rank": 23,
+      "rank": 26,
       "id": 84738742,
       "fullName": "soto-project/soto",
       "url": "https://github.com/soto-project/soto",
@@ -487,57 +570,46 @@
       "starsToTarget": 2
     },
     {
-      "rank": 24,
-      "id": 1470949993,
-      "fullName": "xuliang2024/video-watermark-remover",
-      "url": "https://github.com/xuliang2024/video-watermark-remover",
-      "description": "开源视频去水印工具：AI 无痕去水印、批量去水印、视频水印去除、抖音去水印，支持视频去字幕、去硬字幕与视频擦除，面向短剧出海 | AI Video Watermark Remover & Hardcoded Subtitle Remover: remove watermark from video, erase logos & embedded subtitles by video inpainting. Batch cleanup for TikTok, Douyin, Sora, Veo, Kling, Seedance & YouTube. Open-source self-hosted studio: 31-language video translation & dubbing.",
-      "language": "TypeScript",
+      "rank": 27,
+      "id": 1427489759,
+      "fullName": "torrentplayer/torrentplayer",
+      "url": "https://github.com/torrentplayer/torrentplayer",
+      "description": "Stream any torrent, video or audio, and skip to any moment in about a second. Free, open-source desktop app for Windows, macOS and Linux. No servers, no accounts, no telemetry.",
+      "language": "Rust",
       "stars": 998,
-      "createdAt": "2026-11-24T22:48:47Z",
+      "createdAt": "2026-10-20T19:44:10Z",
       "topics": [
-        "ai-watermark-remover",
-        "hardsub",
-        "inpainting",
-        "logo-remover",
-        "remove-watermark-from-video",
-        "short-drama",
-        "sora-watermark-remover",
-        "subtitle-removal",
-        "subtitle-remover",
-        "tiktok-watermark-remover",
-        "video-dubbing",
-        "video-inpainting",
-        "video-localization",
-        "video-subtitle-remover",
-        "video-translation",
-        "video-watermark-remover",
-        "voice-cloning",
-        "watermark",
-        "watermark-removal",
-        "watermark-remover"
+        "audio-player",
+        "bittorrent",
+        "cross-platform",
+        "desktop-app",
+        "media-player",
+        "p2p",
+        "rust",
+        "streaming",
+        "svelte",
+        "tauri",
+        "torrent",
+        "video-player"
       ],
       "milestoneTarget": 1000,
       "starsToTarget": 2
     },
     {
-      "rank": 25,
-      "id": 697643480,
-      "fullName": "a1393323447/aseprite-builder",
-      "url": "https://github.com/a1393323447/aseprite-builder",
-      "description": "Build Aseprite with translation support using GitHub Actions on Windows, macOS, and Ubuntu in 10 minutes.",
-      "language": "Python",
-      "stars": 997,
-      "createdAt": "2023-09-28T07:14:58Z",
-      "topics": [
-        "aseprite",
-        "github-actions"
-      ],
+      "rank": 28,
+      "id": 1140724419,
+      "fullName": "wszqkzqk/PvZ-Portable",
+      "url": "https://github.com/wszqkzqk/PvZ-Portable",
+      "description": "A cross-platform reimplementation of Plants vs. Zombies by the community. Aiming to bring 100% authentic experience of GOTY edition.",
+      "language": "C++",
+      "stars": 998,
+      "createdAt": "2026-01-23T17:10:54Z",
+      "topics": [],
       "milestoneTarget": 1000,
-      "starsToTarget": 3
+      "starsToTarget": 2
     },
     {
-      "rank": 26,
+      "rank": 29,
       "id": 71088706,
       "fullName": "AgOpenGPS-Official/AgOpenGPS",
       "url": "https://github.com/AgOpenGPS-Official/AgOpenGPS",
@@ -550,7 +622,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 27,
+      "rank": 30,
       "id": 31207344,
       "fullName": "canonical/vanilla-framework",
       "url": "https://github.com/canonical/vanilla-framework",
@@ -575,7 +647,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 28,
+      "rank": 31,
       "id": 169323643,
       "fullName": "eliboa/NxNandManager",
       "url": "https://github.com/eliboa/NxNandManager",
@@ -592,7 +664,29 @@
       "starsToTarget": 3
     },
     {
-      "rank": 29,
+      "rank": 32,
+      "id": 825406551,
+      "fullName": "FluxGarage/RoboEyes",
+      "url": "https://github.com/FluxGarage/RoboEyes",
+      "description": "The FluxGarage RoboEyes library draws smoothly animated robot eyes on OLED displays, using the Adafruit GFX library.",
+      "language": "C++",
+      "stars": 997,
+      "createdAt": "2024-07-07T17:19:05Z",
+      "topics": [
+        "arduino-library",
+        "arduino-nano",
+        "arduino-uno",
+        "oled",
+        "oled-display",
+        "oled-display-ssd1306",
+        "robot",
+        "robots"
+      ],
+      "milestoneTarget": 1000,
+      "starsToTarget": 3
+    },
+    {
+      "rank": 33,
       "id": 18507661,
       "fullName": "jeaye/stdman",
       "url": "https://github.com/jeaye/stdman",
@@ -605,7 +699,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 30,
+      "rank": 34,
       "id": 623495686,
       "fullName": "ki-editor/ki-editor",
       "url": "https://github.com/ki-editor/ki-editor",
@@ -618,7 +712,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 31,
+      "rank": 35,
       "id": 4246391,
       "fullName": "matsumotory/ngx_mruby",
       "url": "https://github.com/matsumotory/ngx_mruby",
@@ -635,7 +729,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 32,
+      "rank": 36,
       "id": 225087307,
       "fullName": "melange-re/melange",
       "url": "https://github.com/melange-re/melange",
@@ -648,22 +742,24 @@
       "starsToTarget": 3
     },
     {
-      "rank": 33,
-      "id": 556993170,
-      "fullName": "neil-morrison44/pocket-sync",
-      "url": "https://github.com/neil-morrison44/pocket-sync",
-      "description": "A GUI tool (Mac, Windows, Linux) for doing stuff with the Analogue Pocket",
-      "language": "TypeScript",
+      "rank": 37,
+      "id": 4419011,
+      "fullName": "PactInteractive/image-downloader",
+      "url": "https://github.com/PactInteractive/image-downloader",
+      "description": "⬇️ Download images from the web with ease. A browser extension for Google Chrome, Microsoft Edge, and Brave.",
+      "language": "JavaScript",
       "stars": 997,
-      "createdAt": "2022-10-24T22:35:44Z",
+      "createdAt": "2012-05-23T11:00:57Z",
       "topics": [
-        "analogue-pocket"
+        "brave-extension",
+        "google-chrome-extension",
+        "microsoft-edge-extension"
       ],
       "milestoneTarget": 1000,
       "starsToTarget": 3
     },
     {
-      "rank": 34,
+      "rank": 38,
       "id": 168435609,
       "fullName": "reactjs/zh-hans.react.dev",
       "url": "https://github.com/reactjs/zh-hans.react.dev",
@@ -676,7 +772,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 35,
+      "rank": 39,
       "id": 1163850095,
       "fullName": "runesleo/x-reader",
       "url": "https://github.com/runesleo/x-reader",
@@ -698,7 +794,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 36,
+      "rank": 40,
       "id": 40749402,
       "fullName": "salesforce/design-system-react",
       "url": "https://github.com/salesforce/design-system-react",
@@ -722,7 +818,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 37,
+      "rank": 41,
       "id": 80711933,
       "fullName": "secureCodeBox/secureCodeBox",
       "url": "https://github.com/secureCodeBox/secureCodeBox",
@@ -747,7 +843,28 @@
       "starsToTarget": 3
     },
     {
-      "rank": 38,
+      "rank": 42,
+      "id": 65829809,
+      "fullName": "spring-projects/spring-tools",
+      "url": "https://github.com/spring-projects/spring-tools",
+      "description": "The next generation of tooling for Spring Boot, including support for Cloud Foundry manifest files, Concourse CI pipeline definitions, BOSH deployment manifests, and more... - Available for Visual Studio Code, Cursor, Eclipse, and Theia",
+      "language": "Java",
+      "stars": 997,
+      "createdAt": "2016-08-16T15:04:50Z",
+      "topics": [
+        "eclipse",
+        "spring",
+        "spring-boot",
+        "sts4",
+        "theia",
+        "visual-studio-code",
+        "vscode-extension"
+      ],
+      "milestoneTarget": 1000,
+      "starsToTarget": 3
+    },
+    {
+      "rank": 43,
       "id": 273129304,
       "fullName": "ViewFaceCore/ViewFaceCore",
       "url": "https://github.com/ViewFaceCore/ViewFaceCore",
@@ -766,20 +883,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 39,
-      "id": 1450992633,
-      "fullName": "xiaoerofficial021-collab/FlowHMR-Windows",
-      "url": "https://github.com/xiaoerofficial021-collab/FlowHMR-Windows",
-      "description": "FlowHMR for Windows: video-based motion capture, 3D preview, and motion export.",
-      "language": "Python",
-      "stars": 997,
-      "createdAt": "2026-11-09T06:00:11Z",
-      "topics": [],
-      "milestoneTarget": 1000,
-      "starsToTarget": 3
-    },
-    {
-      "rank": 40,
+      "rank": 44,
       "id": 60656871,
       "fullName": "zulip/zulip-desktop",
       "url": "https://github.com/zulip/zulip-desktop",
@@ -803,7 +907,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 41,
+      "rank": 45,
       "id": 760228505,
       "fullName": "devtodollars/mvp-boilerplate",
       "url": "https://github.com/devtodollars/mvp-boilerplate",
@@ -832,7 +936,7 @@
       "starsToTarget": 4
     },
     {
-      "rank": 42,
+      "rank": 46,
       "id": 1228169468,
       "fullName": "facebookresearch/ProgramBench",
       "url": "https://github.com/facebookresearch/ProgramBench",
@@ -845,27 +949,7 @@
       "starsToTarget": 4
     },
     {
-      "rank": 43,
-      "id": 102110352,
-      "fullName": "feaser/openblt",
-      "url": "https://github.com/feaser/openblt",
-      "description": "Official read-only mirror of the SVN OpenBLT bootloader repository. Updated daily.",
-      "language": "C",
-      "stars": 996,
-      "createdAt": "2017-09-01T12:26:08Z",
-      "topics": [
-        "bootloader",
-        "c",
-        "embedded",
-        "firmware",
-        "microcontroller",
-        "stm32"
-      ],
-      "milestoneTarget": 1000,
-      "starsToTarget": 4
-    },
-    {
-      "rank": 44,
+      "rank": 47,
       "id": 256735045,
       "fullName": "githubdulong/Script",
       "url": "https://github.com/githubdulong/Script",
@@ -878,20 +962,7 @@
       "starsToTarget": 4
     },
     {
-      "rank": 45,
-      "id": 258325401,
-      "fullName": "google/nearby",
-      "url": "https://github.com/google/nearby",
-      "description": "🐿️ A collection of projects focused on connectivity that enable building cross-device experiences.",
-      "language": "C++",
-      "stars": 996,
-      "createdAt": "2020-04-23T20:41:37Z",
-      "topics": [],
-      "milestoneTarget": 1000,
-      "starsToTarget": 4
-    },
-    {
-      "rank": 46,
+      "rank": 48,
       "id": 10597809,
       "fullName": "nuxsmin/sysPass",
       "url": "https://github.com/nuxsmin/sysPass",
@@ -911,31 +982,7 @@
       "starsToTarget": 4
     },
     {
-      "rank": 47,
-      "id": 1438330757,
-      "fullName": "phuryn/product-engineering",
-      "url": "https://github.com/phuryn/product-engineering",
-      "description": "38 agent skills from shipping four live products: decide what to build, build it with Claude Code or Codex, have a second model review it, release it.",
-      "language": "Python",
-      "stars": 996,
-      "createdAt": "2026-10-29T11:32:54Z",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "claude-code-marketplace",
-        "claude-code-plugins",
-        "claude-skills",
-        "codex",
-        "cursor",
-        "product-engineering",
-        "product-management"
-      ],
-      "milestoneTarget": 1000,
-      "starsToTarget": 4
-    },
-    {
-      "rank": 48,
+      "rank": 49,
       "id": 11772159,
       "fullName": "spring-guides/gs-spring-boot",
       "url": "https://github.com/spring-guides/gs-spring-boot",
@@ -948,7 +995,7 @@
       "starsToTarget": 4
     },
     {
-      "rank": 49,
+      "rank": 50,
       "id": 9735707,
       "fullName": "stripe-ruby-mock/stripe-ruby-mock",
       "url": "https://github.com/stripe-ruby-mock/stripe-ruby-mock",
@@ -956,19 +1003,6 @@
       "language": "Ruby",
       "stars": 996,
       "createdAt": "2013-04-28T20:24:25Z",
-      "topics": [],
-      "milestoneTarget": 1000,
-      "starsToTarget": 4
-    },
-    {
-      "rank": 50,
-      "id": 1140724419,
-      "fullName": "wszqkzqk/PvZ-Portable",
-      "url": "https://github.com/wszqkzqk/PvZ-Portable",
-      "description": "A cross-platform reimplementation of Plants vs. Zombies by the community. Aiming to bring 100% authentic experience of GOTY edition.",
-      "language": "C++",
-      "stars": 996,
-      "createdAt": "2026-01-23T17:10:54Z",
       "topics": [],
       "milestoneTarget": 1000,
       "starsToTarget": 4
@@ -1006,59 +1040,12 @@
     },
     {
       "rank": 53,
-      "id": 1092104931,
-      "fullName": "CarterPerez-dev/Cybersecurity-Projects",
-      "url": "https://github.com/CarterPerez-dev/Cybersecurity-Projects",
-      "description": "Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇",
-      "language": "Go",
-      "stars": 9987,
-      "createdAt": "2025-11-08T02:16:49Z",
-      "topics": [
-        "ai",
-        "certification",
-        "cloud-engineering",
-        "cyber",
-        "cybersecurity",
-        "cybersecurity-analyst",
-        "cybersecurity-certification",
-        "cybersecurity-certifications",
-        "cybersecurity-education",
-        "cybersecurity-jobs",
-        "cybersecurity-portfolio",
-        "cybersecurity-projects",
-        "cybersecurity-tools",
-        "grc",
-        "hacking",
-        "learning",
-        "pentesting",
-        "project-repository",
-        "projetcs",
-        "python"
-      ],
-      "milestoneTarget": 10000,
-      "starsToTarget": 13
-    },
-    {
-      "rank": 54,
-      "id": 94593596,
-      "fullName": "etcd-io/bbolt",
-      "url": "https://github.com/etcd-io/bbolt",
-      "description": "An embedded key/value database for Go.",
-      "language": "Go",
-      "stars": 9987,
-      "createdAt": "2017-06-17T01:42:09Z",
-      "topics": [],
-      "milestoneTarget": 10000,
-      "starsToTarget": 13
-    },
-    {
-      "rank": 55,
       "id": 156768326,
       "fullName": "ThreeDotsLabs/watermill",
       "url": "https://github.com/ThreeDotsLabs/watermill",
       "description": "Building event-driven applications the easy way in Go.",
       "language": "Go",
-      "stars": 9985,
+      "stars": 9988,
       "createdAt": "2018-11-08T21:01:09Z",
       "topics": [
         "cqrs",
@@ -1076,7 +1063,40 @@
         "watermill"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 15
+      "starsToTarget": 12
+    },
+    {
+      "rank": 54,
+      "id": 94593596,
+      "fullName": "etcd-io/bbolt",
+      "url": "https://github.com/etcd-io/bbolt",
+      "description": "An embedded key/value database for Go.",
+      "language": "Go",
+      "stars": 9987,
+      "createdAt": "2017-06-17T01:42:09Z",
+      "topics": [],
+      "milestoneTarget": 10000,
+      "starsToTarget": 13
+    },
+    {
+      "rank": 55,
+      "id": 354743391,
+      "fullName": "o3de/o3de",
+      "url": "https://github.com/o3de/o3de",
+      "description": "Open 3D Engine (O3DE) is an Apache 2.0-licensed multi-platform 3D engine that enables developers and content creators to build AAA games, cinema-quality 3D worlds, and high-fidelity simulations without any fees or commercial obligations.",
+      "language": "C++",
+      "stars": 9984,
+      "createdAt": "2021-04-05T06:38:18Z",
+      "topics": [
+        "3d-graphics",
+        "3d-graphics-engine",
+        "animation",
+        "game-development",
+        "game-engine",
+        "gamedev"
+      ],
+      "milestoneTarget": 10000,
+      "starsToTarget": 16
     },
     {
       "rank": 56,
@@ -1085,7 +1105,7 @@
       "url": "https://github.com/modem-dev/hunk",
       "description": "Review-first terminal diff viewer for agentic coders",
       "language": "TypeScript",
-      "stars": 9982,
+      "stars": 9983,
       "createdAt": "2026-03-17T19:16:15Z",
       "topics": [
         "agents",
@@ -1100,36 +1120,16 @@
         "tui"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 18
+      "starsToTarget": 17
     },
     {
       "rank": 57,
-      "id": 354743391,
-      "fullName": "o3de/o3de",
-      "url": "https://github.com/o3de/o3de",
-      "description": "Open 3D Engine (O3DE) is an Apache 2.0-licensed multi-platform 3D engine that enables developers and content creators to build AAA games, cinema-quality 3D worlds, and high-fidelity simulations without any fees or commercial obligations.",
-      "language": "C++",
-      "stars": 9981,
-      "createdAt": "2021-04-05T06:38:18Z",
-      "topics": [
-        "3d-graphics",
-        "3d-graphics-engine",
-        "animation",
-        "game-development",
-        "game-engine",
-        "gamedev"
-      ],
-      "milestoneTarget": 10000,
-      "starsToTarget": 19
-    },
-    {
-      "rank": 58,
       "id": 47440536,
       "fullName": "cocos/cocos-engine",
       "url": "https://github.com/cocos/cocos-engine",
       "description": "Cocos simplifies game creation and distribution with Cocos Creator, a free, open-source, cross-platform game engine. Empowering millions of developers to create high-performance, engaging 2D/3D games and instant web entertainment.",
       "language": "C++",
-      "stars": 9980,
+      "stars": 9982,
       "createdAt": "2015-12-05T03:28:59Z",
       "topics": [
         "3d",
@@ -1148,29 +1148,16 @@
         "webgpu"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 20
+      "starsToTarget": 18
     },
     {
-      "rank": 59,
-      "id": 3698588,
-      "fullName": "lib/pq",
-      "url": "https://github.com/lib/pq",
-      "description": "Go PostgreSQL driver for database/sql",
-      "language": "Go",
-      "stars": 9977,
-      "createdAt": "2012-03-12T18:50:22Z",
-      "topics": [],
-      "milestoneTarget": 10000,
-      "starsToTarget": 23
-    },
-    {
-      "rank": 60,
+      "rank": 58,
       "id": 743436,
       "fullName": "egametang/ET",
       "url": "https://github.com/egametang/ET",
       "description": "Unity3D Client And C# Server Framework",
       "language": "C#",
-      "stars": 9976,
+      "stars": 9977,
       "createdAt": "2010-06-27T15:50:52Z",
       "topics": [
         "actor",
@@ -1188,10 +1175,23 @@
         "web3"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 24
+      "starsToTarget": 23
     },
     {
-      "rank": 61,
+      "rank": 59,
+      "id": 3698588,
+      "fullName": "lib/pq",
+      "url": "https://github.com/lib/pq",
+      "description": "Go PostgreSQL driver for database/sql",
+      "language": "Go",
+      "stars": 9977,
+      "createdAt": "2012-03-12T18:50:22Z",
+      "topics": [],
+      "milestoneTarget": 10000,
+      "starsToTarget": 23
+    },
+    {
+      "rank": 60,
       "id": 308638334,
       "fullName": "huggingface/accelerate",
       "url": "https://github.com/huggingface/accelerate",
@@ -1204,17 +1204,43 @@
       "starsToTarget": 27
     },
     {
+      "rank": 61,
+      "id": 997390194,
+      "fullName": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 9969,
+      "createdAt": "2025-06-06T12:55:02Z",
+      "topics": [
+        "agent",
+        "ai",
+        "ai-penetration-testing",
+        "autonomous-exploit-testing",
+        "cybersecurity",
+        "generative-ai",
+        "hacking",
+        "langchain",
+        "langgraph",
+        "llm",
+        "pentest",
+        "pentesting"
+      ],
+      "milestoneTarget": 10000,
+      "starsToTarget": 31
+    },
+    {
       "rank": 62,
       "id": 887914303,
       "fullName": "funstory-ai/BabelDOC",
       "url": "https://github.com/funstory-ai/BabelDOC",
       "description": "Yet Another Document Translator",
       "language": "Rust",
-      "stars": 9961,
+      "stars": 9964,
       "createdAt": "2024-11-13T13:57:29Z",
       "topics": [],
       "milestoneTarget": 10000,
-      "starsToTarget": 39
+      "starsToTarget": 36
     },
     {
       "rank": 63,
@@ -1223,11 +1249,11 @@
       "url": "https://github.com/PDFCraftTool/pdfcraft",
       "description": "PDFCraft is a free, privacy-focused PDF toolkit that runs entirely in your browser. With 90+ professional tools, you can edit, convert, merge, split, and secure your PDF files without ever uploading them to a server.",
       "language": "TypeScript",
-      "stars": 9961,
+      "stars": 9962,
       "createdAt": "2026-01-03T01:14:49Z",
       "topics": [],
       "milestoneTarget": 10000,
-      "starsToTarget": 39
+      "starsToTarget": 38
     },
     {
       "rank": 64,
@@ -1236,7 +1262,7 @@
       "url": "https://github.com/Meloong-Git/PCL",
       "description": "Minecraft 启动器 Plain Craft Launcher（PCL）。",
       "language": "Visual Basic .NET",
-      "stars": 9958,
+      "stars": 9961,
       "createdAt": "2022-07-26T15:43:26Z",
       "topics": [
         "launcher",
@@ -1244,7 +1270,7 @@
         "minecraft-launcher"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 42
+      "starsToTarget": 39
     },
     {
       "rank": 65,
@@ -1253,7 +1279,7 @@
       "url": "https://github.com/francescopace/espectre",
       "description": "Wi-Fi motion sensing platform for ESP32. C++ SDK, ESPHome, Native, and Matter frontends, browser tools, and a CLI for the full device lifecycle. GPLv3 and commercial licensing.",
       "language": "Python",
-      "stars": 9956,
+      "stars": 9957,
       "createdAt": "2025-10-26T10:41:51Z",
       "topics": [
         "arduino-library",
@@ -1270,7 +1296,7 @@
         "wifi-sensing"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 44
+      "starsToTarget": 43
     },
     {
       "rank": 66,
@@ -1318,7 +1344,7 @@
       "url": "https://github.com/gorse-io/gorse",
       "description": "AI powered open source recommender system engine supports classical/LLM rankers and multimodal content via embedding",
       "language": "Go",
-      "stars": 9950,
+      "stars": 9952,
       "createdAt": "2018-08-14T11:01:09Z",
       "topics": [
         "collaborative-filtering",
@@ -1328,7 +1354,7 @@
         "recommender-system"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 50
+      "starsToTarget": 48
     },
     {
       "rank": 69,
@@ -1337,7 +1363,7 @@
       "url": "https://github.com/wealthfolio/wealthfolio",
       "description": "A beautiful, private, local-first personal finance tracker. Investments, net worth, spending, and simulations.",
       "language": "Rust",
-      "stars": 9944,
+      "stars": 9948,
       "createdAt": "2024-05-27T14:44:18Z",
       "topics": [
         "macos-app",
@@ -1346,10 +1372,29 @@
         "tauri-app"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 56
+      "starsToTarget": 52
     },
     {
       "rank": 70,
+      "id": 558188628,
+      "fullName": "higress-group/higress",
+      "url": "https://github.com/higress-group/higress",
+      "description": "🤖 AI Gateway | AI Native API Gateway",
+      "language": "Go",
+      "stars": 9941,
+      "createdAt": "2022-10-27T03:53:00Z",
+      "topics": [
+        "ai-gateway",
+        "ai-native",
+        "api-gateway",
+        "cloud-native",
+        "envoy"
+      ],
+      "milestoneTarget": 10000,
+      "starsToTarget": 59
+    },
+    {
+      "rank": 71,
       "id": 430183021,
       "fullName": "pkgxdev/pkgx",
       "url": "https://github.com/pkgxdev/pkgx",
@@ -1366,7 +1411,7 @@
       "starsToTarget": 59
     },
     {
-      "rank": 71,
+      "rank": 72,
       "id": 20989983,
       "fullName": "evolus/pencil",
       "url": "https://github.com/evolus/pencil",
@@ -1385,25 +1430,6 @@
         "sketching",
         "ui-design",
         "wireframe"
-      ],
-      "milestoneTarget": 10000,
-      "starsToTarget": 61
-    },
-    {
-      "rank": 72,
-      "id": 558188628,
-      "fullName": "higress-group/higress",
-      "url": "https://github.com/higress-group/higress",
-      "description": "🤖 AI Gateway | AI Native API Gateway",
-      "language": "Go",
-      "stars": 9939,
-      "createdAt": "2022-10-27T03:53:00Z",
-      "topics": [
-        "ai-gateway",
-        "ai-native",
-        "api-gateway",
-        "cloud-native",
-        "envoy"
       ],
       "milestoneTarget": 10000,
       "starsToTarget": 61
@@ -1434,12 +1460,25 @@
     },
     {
       "rank": 74,
+      "id": 119609,
+      "fullName": "paramiko/paramiko",
+      "url": "https://github.com/paramiko/paramiko",
+      "description": "The leading native Python SSHv2 protocol library.",
+      "language": "Python",
+      "stars": 9929,
+      "createdAt": "2009-02-02T03:41:08Z",
+      "topics": [],
+      "milestoneTarget": 10000,
+      "starsToTarget": 71
+    },
+    {
+      "rank": 75,
       "id": 949646929,
       "fullName": "GetBindu/Bindu",
       "url": "https://github.com/GetBindu/Bindu",
       "description": "Bindu: The identity, communication, and payments layer for AI agents.",
       "language": "Python",
-      "stars": 9929,
+      "stars": 9927,
       "createdAt": "2025-03-16T22:37:03Z",
       "topics": [
         "a2a",
@@ -1451,20 +1490,7 @@
         "machine-learning"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 71
-    },
-    {
-      "rank": 75,
-      "id": 119609,
-      "fullName": "paramiko/paramiko",
-      "url": "https://github.com/paramiko/paramiko",
-      "description": "The leading native Python SSHv2 protocol library.",
-      "language": "Python",
-      "stars": 9929,
-      "createdAt": "2009-02-02T03:41:08Z",
-      "topics": [],
-      "milestoneTarget": 10000,
-      "starsToTarget": 71
+      "starsToTarget": 73
     },
     {
       "rank": 76,
@@ -1488,7 +1514,7 @@
       "url": "https://github.com/vercel/serve",
       "description": "Static file serving and directory listing",
       "language": "TypeScript",
-      "stars": 9921,
+      "stars": 9922,
       "createdAt": "2016-04-27T03:58:25Z",
       "topics": [
         "cli",
@@ -1497,7 +1523,7 @@
         "node"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 79
+      "starsToTarget": 78
     }
   ]
 }

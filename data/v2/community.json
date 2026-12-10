@@ -1,71 +1,23 @@
 {
   "schemaVersion": 2,
   "kind": "community",
-  "generatedAt": "2026-12-09T15:19:52Z",
+  "generatedAt": "2026-12-10T01:16:19Z",
   "window": {
-    "start": "2026-12-02T15:19:52Z",
-    "end": "2026-12-09T15:19:52Z"
+    "start": "2026-12-03T01:16:19Z",
+    "end": "2026-12-10T01:16:19Z"
   },
   "sources": {
     "github-search": "ok",
     "hacker-news": "ok",
     "hello-github": "ok",
     "linux-do": "unavailable",
-    "oss-radar": "ok",
+    "oss-radar": "unavailable",
     "github-repository-metadata": "partial",
     "ruanyf-weekly": "ok"
   },
   "items": [
     {
       "rank": 1,
-      "id": 1185590488,
-      "fullName": "rohitg00/ai-engineering-from-scratch",
-      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
-      "language": "Python",
-      "stars": 82786,
-      "createdAt": "2026-03-18T18:38:02Z",
-      "topics": [
-        "agents",
-        "ai",
-        "ai-agents",
-        "ai-engineering",
-        "computer-vision",
-        "course",
-        "deep-learning",
-        "dsh",
-        "from-scratch",
-        "generative-ai",
-        "llm",
-        "machine-learning",
-        "mcp",
-        "python",
-        "rea",
-        "reinforcement-learning",
-        "rust",
-        "transformers",
-        "tutorial",
-        "typescript"
-      ],
-      "communitySourceCount": 1,
-      "starsGained7d": {
-        "value": 1352,
-        "estimated": false,
-        "source": "oss-radar",
-        "url": "https://ossradar.net/repo/rohitg00/ai-engineering-from-scratch"
-      },
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50818915",
-          "title": "AI Engineering Learning Resources"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 2,
       "id": 190788736,
       "fullName": "2DGD-F0TH/2DGD_F0TH",
       "url": "https://github.com/2DGD-F0TH/2DGD_F0TH",
@@ -103,10 +55,11 @@
           "title": "Anthropic 员工怎么看待 AI"
         }
       ],
-      "streakDays": 4
+      "streakDays": 5,
+      "rankChange": 1
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": 1364572610,
       "fullName": "Aagam-Bothara/rigtune",
       "url": "https://github.com/Aagam-Bothara/rigtune",
@@ -130,26 +83,63 @@
           "title": "Show HN: Rigtune – Measure your GPU instead of guessing vLLM/SGLang flags"
         }
       ],
-      "streakDays": 1,
-      "rankChange": "new"
+      "streakDays": 2,
+      "rankChange": 1
     },
     {
-      "rank": 4,
-      "id": 1081348400,
-      "fullName": "aeimer/terraform-azure-ip-ranges",
-      "url": "https://github.com/aeimer/terraform-azure-ip-ranges",
-      "description": "Provides Azure IP Ranges as OpenTofu module - updated nightly",
-      "language": "Go",
-      "stars": 3,
-      "createdAt": "2025-10-22T16:51:37Z",
+      "rank": 3,
+      "id": 1490546703,
+      "fullName": "adriantips/boltkernel",
+      "url": "https://github.com/adriantips/boltkernel",
+      "description": "The BoltOS kernel on its own: boot chain, memory, a preemptive scheduler, ring 3, Plan 9 namespaces and a shell, in 181 KB",
+      "language": "C",
+      "stars": 0,
+      "createdAt": "2026-12-09T23:00:57Z",
       "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50820436",
-          "title": "Show HN: Nightly Updated Azure IP Ranges for OpenTofu"
+          "url": "https://news.ycombinator.com/item?id=50830791",
+          "title": "Show HN: BoltOS kernel: an x86-64 hobby kernel"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 4,
+      "id": 1471422729,
+      "fullName": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+      "language": "Assembly",
+      "stars": 6872,
+      "createdAt": "2026-11-25T07:28:51Z",
+      "topics": [
+        "assembly",
+        "avx2",
+        "bare-metal",
+        "gpu",
+        "llm",
+        "machine-learning",
+        "nasm",
+        "nvidia",
+        "osdev",
+        "qwen",
+        "rtx3090",
+        "sass",
+        "transformer",
+        "x86-64"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50831640",
+          "title": "Boot straight to RTX3090 with zero Linux, zero CUDA, zero Nvidia driver"
         }
       ],
       "streakDays": 1,
@@ -157,12 +147,34 @@
     },
     {
       "rank": 5,
+      "id": 1433139598,
+      "fullName": "alessio-perugini/dejadiff",
+      "url": "https://github.com/alessio-perugini/dejadiff",
+      "description": "patchset diff",
+      "language": "Go",
+      "stars": 6,
+      "createdAt": "2026-10-25T11:48:14Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50826218",
+          "title": "Dejadiff – Gerrity-style per-push backed by GitHub"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 6,
       "id": 1440266773,
       "fullName": "algoprog/hydor",
       "url": "https://github.com/algoprog/hydor",
       "description": "The everything app for AI agents: Claude Code, Codex or any model with unified memory",
       "language": "TypeScript",
-      "stars": 3,
+      "stars": 8,
       "createdAt": "2026-10-30T21:55:09Z",
       "topics": [
         "agent-client-protocol",
@@ -175,6 +187,7 @@
         "coding-agents",
         "developer-tools",
         "generative-ui",
+        "harness",
         "llm",
         "local-llm",
         "mcp",
@@ -183,7 +196,6 @@
         "pwa",
         "remote-development",
         "self-hosted",
-        "terminal",
         "web-ui"
       ],
       "communitySourceCount": 1,
@@ -195,58 +207,45 @@
           "title": "Show HN: Hydor, keep your agents' memory when you switch models"
         }
       ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 6,
-      "id": 1489602857,
-      "fullName": "amazadfar/delusional",
-      "url": "https://github.com/amazadfar/delusional",
-      "description": "Agent skill: breakthrough mode for hard problems in any domain. Your agent assumes a radically better answer exists, attacks from angles nobody tried, and tests the crazy ideas for real.",
-      "language": null,
-      "stars": 4,
-      "createdAt": "2026-12-09T08:30:32Z",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "cursor",
-        "first-principles",
-        "moonshot",
-        "prompt-engineering",
-        "skills"
-      ],
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50820428",
-          "title": "Delusional, a skill that makes AI agents chase the impossible answer"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
+      "streakDays": 2,
+      "rankChange": -1
     },
     {
       "rank": 7,
-      "id": 1487637163,
-      "fullName": "amazedsaint/runl",
-      "url": "https://github.com/amazedsaint/runl",
-      "description": "Formally verified Safe Online Router & Canary Firewall for any LLM fleet (",
-      "language": "Python",
-      "stars": 0,
-      "createdAt": "2026-12-07T21:39:39Z",
-      "topics": [],
+      "id": 1168055015,
+      "fullName": "AltimateAI/altimate-code",
+      "url": "https://github.com/AltimateAI/altimate-code",
+      "description": "Open-source agentic data engineering harness for dbt, SQL, and cloud warehouses. 100+ tools, 10 warehouses, AI-powered.",
+      "language": "TypeScript",
+      "stars": 824,
+      "createdAt": "2026-02-27T00:57:01Z",
+      "topics": [
+        "agent",
+        "agentic-data-engineering",
+        "ai",
+        "analytics-engineering",
+        "bigquery",
+        "cli",
+        "data-engineering",
+        "databricks",
+        "dbt",
+        "finops",
+        "harness-engineering",
+        "lineage",
+        "llm",
+        "opencode",
+        "postgresql",
+        "snowflake",
+        "sql",
+        "workflow-automation-ai"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50818600",
-          "title": "Formally Verified Safe Online Router and Canary Firewall for Any LLM Fleet"
+          "url": "https://news.ycombinator.com/item?id=50824218",
+          "title": "Altimate: Open-source agentic data engineering harness"
         }
       ],
       "streakDays": 1,
@@ -254,42 +253,21 @@
     },
     {
       "rank": 8,
-      "id": 1272268407,
-      "fullName": "andypitcher/ponytail-sec",
-      "url": "https://github.com/andypitcher/ponytail-sec",
-      "description": "Security review for AI coding agents (Claude Code, Cursor, Codex, Gemini, Copilot). The smallest change that ruins an attacker's day.",
+      "id": 1277485008,
+      "fullName": "alurm/relocatable-shebangs",
+      "url": "https://github.com/alurm/relocatable-shebangs",
+      "description": "Relocatable script shebangs via `${ORIGIN}/`: Linux kernel patch, Nix tooling, etc.",
       "language": "Shell",
-      "stars": 65,
-      "createdAt": "2026-06-17T12:55:14Z",
-      "topics": [
-        "agent-skills",
-        "ai-security",
-        "antigravity-cli",
-        "appsec",
-        "claude-code",
-        "claude-code-plugin",
-        "code-review",
-        "codex",
-        "cursor",
-        "dependencies",
-        "devsecops",
-        "gemini-cli",
-        "github-copilot",
-        "hardening",
-        "kubernetes",
-        "multi-agent",
-        "prompt-engineering",
-        "security-tools",
-        "supply-chain-security",
-        "vulnerabilities"
-      ],
+      "stars": 1,
+      "createdAt": "2026-06-23T00:01:19Z",
+      "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50819355",
-          "title": "Show HN: ponytail-sec – security review skills for AI coding agents"
+          "url": "https://news.ycombinator.com/item?id=50829955",
+          "title": "Relocatable ${Origin}/ Shebangs"
         }
       ],
       "streakDays": 1,
@@ -297,6 +275,50 @@
     },
     {
       "rank": 9,
+      "id": 937253475,
+      "fullName": "anthropics/claude-code",
+      "url": "https://github.com/anthropics/claude-code",
+      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+      "language": "TypeScript",
+      "stars": 158697,
+      "createdAt": "2025-02-22T17:41:21Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50826493",
+          "title": "Claude can't open Amazon, and Amazon's robots.txt disallows Claude agents"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 10,
+      "id": 1483745185,
+      "fullName": "anthropics/multi-agent-political-economy",
+      "url": "https://github.com/anthropics/multi-agent-political-economy",
+      "description": "Prompts and harness for five simulated multi-agent experiments.",
+      "language": "Python",
+      "stars": 12,
+      "createdAt": "2026-12-04T16:29:31Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50826656",
+          "title": "Anthropic studies what happens when AI agents form societies"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 11,
       "id": 1489922676,
       "fullName": "anton-shuravin/sm100check",
       "url": "https://github.com/anton-shuravin/sm100check",
@@ -323,91 +345,32 @@
           "title": "Lean 4 Blackwell PTX protocol model and 7 PRs to CUTLASS, Triton, FA4"
         }
       ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 10,
-      "id": 1192801114,
-      "fullName": "Apress/C-Programming-for-System-Network-and-Cloud-Engineers",
-      "url": "https://github.com/Apress/C-Programming-for-System-Network-and-Cloud-Engineers",
-      "description": "C Programming for System, Network, and Cloud Engineers by Dr. Anil Kumar Rangisetti",
-      "language": "C",
-      "stars": 2,
-      "createdAt": "2026-03-26T15:18:01Z",
-      "topics": [],
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50819839",
-          "title": "C Programming for System Network and Cloud Engineers"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 11,
-      "id": 1485318130,
-      "fullName": "atomsprout/vphone-windows",
-      "url": "https://github.com/atomsprout/vphone-windows",
-      "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
-      "language": "PowerShell",
-      "stars": 1483,
-      "createdAt": "2026-12-06T02:37:02Z",
-      "topics": [
-        "arm64",
-        "emulator",
-        "ios",
-        "iphone",
-        "metal",
-        "qemu",
-        "reverse-engineering",
-        "tcg",
-        "virtualization",
-        "vphone",
-        "vulkan",
-        "windows"
-      ],
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50821725",
-          "title": "Running iOS 27 on x86-64 Windows with QEMU and Vulkan"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
+      "streakDays": 2,
+      "rankChange": -2
     },
     {
       "rank": 12,
-      "id": 1387254428,
-      "fullName": "BESSER-PEARL/llm-agora",
-      "url": "https://github.com/BESSER-PEARL/llm-agora",
-      "description": "LLM Agora: A web app for selecting among independent LLM answers using blinded reviews and executable governance policies.",
+      "id": 1490441840,
+      "fullName": "begoon/doom2-angel",
+      "url": "https://github.com/begoon/doom2-angel",
+      "description": "Reverse engineering of ANGEL.EXE, a 1997 DoomKIT patch for Doom II 1.666 that adds an opponent view window and demo tools",
       "language": "Python",
-      "stars": 8,
-      "createdAt": "2026-09-25T10:15:43Z",
+      "stars": 0,
+      "createdAt": "2026-12-09T20:55:42Z",
       "topics": [
-        "decision-making",
-        "domain-specific-language",
-        "governance",
-        "llm",
-        "multi-agent",
-        "policy-enforcement",
-        "policy-engine"
+        "doom",
+        "doom2",
+        "dos",
+        "reverse-engineering",
+        "x86-assembly"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50816072",
-          "title": "Show HN: LLM Agora"
+          "url": "https://news.ycombinator.com/item?id=50829216",
+          "title": "Reverse engineering of ANGEL Doom 2 patch for deathmatch opponent's view"
         }
       ],
       "streakDays": 1,
@@ -415,40 +378,33 @@
     },
     {
       "rank": 13,
-      "id": 1481168471,
-      "fullName": "boraiks/circuitplan.com",
-      "url": "https://github.com/boraiks/circuitplan.com",
-      "description": "Snap your schematic. Build it on a breadboard, step by step.",
-      "language": "TypeScript",
-      "stars": 138,
-      "createdAt": "2026-12-02T18:56:07Z",
+      "id": 1489825766,
+      "fullName": "bizbooks-pro/bizbooks-pro-mcp",
+      "url": "https://github.com/bizbooks-pro/bizbooks-pro-mcp",
+      "description": "Official BizBooks Pro plugin for Claude: ask about yur books (P&L, balance sheet, aging, invoices, bills in plain English. Read-only MCP server, no dependenies.",
+      "language": "JavaScript",
+      "stars": 0,
+      "createdAt": "2026-12-09T11:54:57Z",
       "topics": [
-        "arduino",
-        "breadboard",
-        "circuit",
-        "circuit-diagram",
-        "edtech",
-        "education",
-        "electrical-engineering-student",
-        "electronics",
-        "electronics-education",
-        "esp32",
-        "kicad",
-        "ltspice",
+        "accounting",
+        "bookkeeping",
+        "claude",
+        "claude-plugin",
+        "financial-reports",
+        "gaap",
         "mcp",
-        "pinout",
-        "react",
-        "schematic",
-        "threejs",
-        "typescript"
+        "mcp-server",
+        "model-context-protocol",
+        "quickbooks-alternative",
+        "small-business"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50821298",
-          "title": "Show HN: CircuitPlan – Schematic photo in, step-by-step breadboard build out"
+          "url": "https://news.ycombinator.com/item?id=50831799",
+          "title": "Show HN: Let Claude read your small-business books (read-only MCP and OAuth)"
         }
       ],
       "streakDays": 1,
@@ -461,7 +417,7 @@
       "url": "https://github.com/bradwestness/redstart",
       "description": "Tailscale-native ACP host bridge and Android Jetpack Compose client powered by Rust and UniFFI",
       "language": "Rust",
-      "stars": 0,
+      "stars": 1,
       "createdAt": "2026-12-02T22:04:19Z",
       "topics": [],
       "communitySourceCount": 1,
@@ -473,44 +429,25 @@
           "title": "Show HN: Redstart – Android and web client for local ACP agents over Tailscale"
         }
       ],
-      "streakDays": 1,
-      "rankChange": "new"
+      "streakDays": 2
     },
     {
       "rank": 15,
-      "id": 1478056663,
-      "fullName": "cheapestinference/silos",
-      "url": "https://github.com/cheapestinference/silos",
-      "description": "The open framework for running Claude Code and OpenCode agents your way: create and manage agents for any job, and shape how they work with installable silos. Your machine, your subscription.",
-      "language": "TypeScript",
+      "id": 1490169885,
+      "fullName": "bringa41/MeowSec",
+      "url": "https://github.com/bringa41/MeowSec",
+      "description": "my retro-98 Windows forensics desktop app for checking sketchy files, live RAM, strings, and entropy without breaking anything.",
+      "language": "C++",
       "stars": 2,
-      "createdAt": "2026-11-30T15:35:14Z",
-      "topics": [
-        "agent-orchestration",
-        "agents",
-        "ai-agents",
-        "anthropic",
-        "automation",
-        "claude",
-        "claude-code",
-        "coding-agents",
-        "console",
-        "dashboard",
-        "developer-tools",
-        "llm",
-        "multi-agent",
-        "opencode",
-        "self-hosted",
-        "tmux",
-        "typescript"
-      ],
+      "createdAt": "2026-12-09T16:37:04Z",
+      "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50815931",
-          "title": "Show HN: Silos – run Claude Code agents as a team in the browser, self-hosted"
+          "url": "https://news.ycombinator.com/item?id=50826475",
+          "title": "MeowSec 98"
         }
       ],
       "streakDays": 1,
@@ -518,21 +455,29 @@
     },
     {
       "rank": 16,
-      "id": 1489151365,
-      "fullName": "Chleba/glm5.3-flash-sm80",
-      "url": "https://github.com/Chleba/glm5.3-flash-sm80",
-      "description": "Custom inference engine written in Rust for 4xCMP170HX and GLM5.3-flash",
-      "language": "HTML",
-      "stars": 0,
-      "createdAt": "2026-12-08T23:32:12Z",
-      "topics": [],
+      "id": 1478724004,
+      "fullName": "buntatoes/h-lang",
+      "url": "https://github.com/buntatoes/h-lang",
+      "description": "A hybrid high-level and low-level language for x86_64 and ARM. Built to scale up or down as you need it. **Early",
+      "language": "Ruby",
+      "stars": 1,
+      "createdAt": "2026-12-01T02:56:35Z",
+      "topics": [
+        "compiler",
+        "linux",
+        "llvm",
+        "programming-language",
+        "self-hosted",
+        "systems-programming",
+        "windows"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50816669",
-          "title": "Custom inference engine for unlocked CMP170hx (Rust)"
+          "url": "https://news.ycombinator.com/item?id=50827342",
+          "title": "H Programming Language"
         }
       ],
       "streakDays": 1,
@@ -540,28 +485,6 @@
     },
     {
       "rank": 17,
-      "id": 1483955169,
-      "fullName": "chuanqisun/papershop",
-      "url": "https://github.com/chuanqisun/papershop",
-      "description": null,
-      "language": "TypeScript",
-      "stars": 1,
-      "createdAt": "2026-12-04T19:59:58Z",
-      "topics": [],
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50816749",
-          "title": "Paper based pixel art sandbox"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 18,
       "id": 1388295746,
       "fullName": "CmfH009/Orbit-Security",
       "url": "https://github.com/CmfH009/Orbit-Security",
@@ -600,33 +523,79 @@
           "title": "Show HN: Orbit Security – Read-only DNS/takeover auditor with open benchmark"
         }
       ],
-      "streakDays": 1,
-      "rankChange": "new"
+      "streakDays": 2,
+      "rankChange": 1
     },
     {
-      "rank": 19,
-      "id": 1362324107,
-      "fullName": "CoMemor/CoMemor",
-      "url": "https://github.com/CoMemor/CoMemor",
-      "description": "Stop debugging the same errors twice. CoMemor equips your AI coding agents with repository-scoped persistent memory, turning past command failures and fixes into instant solutions. Whether you're building a personal side project or scaling complex enterprise codebases, give CoMemor a try today and experience seamless, self-learning AI workflows!",
+      "rank": 18,
+      "id": 1481422047,
+      "fullName": "commonplace-technologies/kernel",
+      "url": "https://github.com/commonplace-technologies/kernel",
+      "description": "A modeling kernel for architecture based on paper surfaces: flat, ruled and developable faces you can cut from sheet and lay flat exactly. TypeScript, runs in a browser or Node.",
       "language": "TypeScript",
-      "stars": 85,
-      "createdAt": "2026-09-09T07:00:16Z",
+      "stars": 21,
+      "createdAt": "2026-12-02T23:37:39Z",
       "topics": [
-        "ai-agents",
-        "ai-governance",
-        "autonomous-agents",
-        "contributions-welcome",
-        "help-wanted",
-        "mcp"
+        "architecture",
+        "bim",
+        "cad",
+        "cadd",
+        "computational-design",
+        "computational-geometry",
+        "computational-geometry-3d",
+        "design",
+        "design-tool",
+        "design-tools",
+        "developable-surface",
+        "digital-fabrication",
+        "geometry-kernel",
+        "ruled-surface",
+        "sketch",
+        "sketch-app",
+        "sketching",
+        "typescript"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50818566",
-          "title": "Show HN: CoMemor- Stop coding agents from re-debugging the same repo errors"
+          "url": "https://news.ycombinator.com/item?id=50822260",
+          "title": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 19,
+      "id": 1485194994,
+      "fullName": "conxlgtm/latchmap",
+      "url": "https://github.com/conxlgtm/latchmap",
+      "description": "Offline CLI for rehearsing passkey migrations. See how many accounts could lose sign-in access or need recovery before changing production policy.",
+      "language": "TypeScript",
+      "stars": 0,
+      "createdAt": "2026-12-05T23:04:14Z",
+      "topics": [
+        "account-recovery",
+        "authentication",
+        "cli",
+        "crypto-agility",
+        "fido2",
+        "offline",
+        "passkey-migration",
+        "passkeys",
+        "passwordless",
+        "risk-assessment",
+        "webauthn"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50828590",
+          "title": "Show HN: Latchmap – rehearse P-256 passkey migrations before changing production"
         }
       ],
       "streakDays": 1,
@@ -634,28 +603,21 @@
     },
     {
       "rank": 20,
-      "id": 1485844844,
-      "fullName": "CristianPogan/prelaunch-check",
-      "url": "https://github.com/CristianPogan/prelaunch-check",
-      "description": "Check your Lovable, Bolt or Replit app's code for the Supabase and secret-key mistakes that leak data, locally, before launch.",
-      "language": "JavaScript",
-      "stars": 1,
-      "createdAt": "2026-12-06T14:14:25Z",
-      "topics": [
-        "cli",
-        "lovable",
-        "post-quantum",
-        "row-level-security",
-        "security",
-        "supabase"
-      ],
+      "id": 1490353047,
+      "fullName": "craftfortress/pixelfps",
+      "url": "https://github.com/craftfortress/pixelfps",
+      "description": "Minimalist three.js library for automatic per-client LOD. Bigger pixels when a device is slow, sharp pixels when it is fast.",
+      "language": "HTML",
+      "stars": 0,
+      "createdAt": "2026-12-09T19:23:14Z",
+      "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50822064",
-          "title": "Show HN: Prelaunch-check – find Supabase data leaks in your app's code, locally"
+          "url": "https://news.ycombinator.com/item?id=50828938",
+          "title": "Show HN: Pixelfps,small NPM library for Three.js that trades pixel size for FPS"
         }
       ],
       "streakDays": 1,

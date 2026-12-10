@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "community",
-  "generatedAt": "2026-12-09T15:20:17Z",
+  "generatedAt": "2026-12-10T01:16:41Z",
   "window": {
     "start": "2026-12-01T00:00:00Z",
     "end": "2027-01-01T00:00:00Z"
@@ -100,6 +100,31 @@
       "rank": 3
     },
     {
+      "id": 937253475,
+      "fullName": "anthropics/claude-code",
+      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+      "language": "TypeScript",
+      "stars": 158697,
+      "createdAt": "2025-02-22T17:41:21Z",
+      "topics": [],
+      "url": "https://github.com/anthropics/claude-code",
+      "communitySourceCount": 1,
+      "mentionCount": 2,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50790257",
+          "title": "Claude in Chrome blocks all of amazon.com"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50826493",
+          "title": "Claude can't open Amazon, and Amazon's robots.txt disallows Claude agents"
+        }
+      ],
+      "rank": 4
+    },
+    {
       "id": 1427964461,
       "fullName": "Dev-qvinfor/BloatTokenizer32K",
       "description": "BloatTokenizer32k is a high-performance, 32K-vocabulary tokenizer for language models, built with C++/Rust and designed for efficient tokenization of natural language, code, and mathematics.",
@@ -122,7 +147,7 @@
           "title": "• Matching GPT-4's 100k tokenizer compression with a 32k vocabulary"
         }
       ],
-      "rank": 4
+      "rank": 5
     },
     {
       "id": 1431972756,
@@ -160,7 +185,7 @@
           "title": "Show HN: AI Development Environments as Code"
         }
       ],
-      "rank": 5
+      "rank": 6
     },
     {
       "id": 830523531,
@@ -180,7 +205,7 @@
           "title": "wBlock 4.0.0 – New custom Rust filter engine built around uBlock Origin syntax"
         }
       ],
-      "rank": 6
+      "rank": 7
     },
     {
       "id": 1339892025,
@@ -207,7 +232,7 @@
           "title": "Show HN: Hotline – Text or call local Claude Code and Codex from your phone"
         }
       ],
-      "rank": 7
+      "rank": 8
     },
     {
       "id": 190788736,
@@ -247,7 +272,7 @@
           "title": "Anthropic 员工怎么看待 AI"
         }
       ],
-      "rank": 8
+      "rank": 9
     },
     {
       "id": 1364572610,
@@ -273,7 +298,7 @@
           "title": "Show HN: Rigtune – Measure your GPU instead of guessing vLLM/SGLang flags"
         }
       ],
-      "rank": 9
+      "rank": 10
     },
     {
       "id": 1486168944,
@@ -293,7 +318,7 @@
           "title": "Show HN: A Claude skill for a last check on your camera-ready submission"
         }
       ],
-      "rank": 10
+      "rank": 11
     },
     {
       "id": 1487256198,
@@ -334,7 +359,7 @@
           "title": "Show HN: SyTrafficMonitor (MikroTik RouterOS Web Proxy)"
         }
       ],
-      "rank": 11
+      "rank": 12
     },
     {
       "id": 1169168953,
@@ -354,7 +379,7 @@
           "title": "Portable Retro Games"
         }
       ],
-      "rank": 12
+      "rank": 13
     },
     {
       "id": 1421689981,
@@ -374,7 +399,7 @@
           "title": "Show HN: Emoji Cheat Sheet"
         }
       ],
-      "rank": 13
+      "rank": 14
     },
     {
       "id": 1474103113,
@@ -415,7 +440,27 @@
           "title": "Show HN: MyXterm – free,open-source SSH/RDP/SFTP workstation Mac, Windows, Linux"
         }
       ],
-      "rank": 14
+      "rank": 15
+    },
+    {
+      "id": 1490546703,
+      "fullName": "adriantips/boltkernel",
+      "description": "The BoltOS kernel on its own: boot chain, memory, a preemptive scheduler, ring 3, Plan 9 namespaces and a shell, in 181 KB",
+      "language": "C",
+      "stars": 0,
+      "createdAt": "2026-12-09T23:00:57Z",
+      "topics": [],
+      "url": "https://github.com/adriantips/boltkernel",
+      "communitySourceCount": 1,
+      "mentionCount": 1,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50830791",
+          "title": "Show HN: BoltOS kernel: an x86-64 hobby kernel"
+        }
+      ],
+      "rank": 16
     },
     {
       "id": 1081348400,
@@ -435,7 +480,7 @@
           "title": "Show HN: Nightly Updated Azure IP Ranges for OpenTofu"
         }
       ],
-      "rank": 15
+      "rank": 17
     },
     {
       "id": 1485704508,
@@ -455,7 +500,7 @@
           "title": "GitVault"
         }
       ],
-      "rank": 16
+      "rank": 18
     },
     {
       "id": 1478622616,
@@ -475,7 +520,7 @@
           "title": "Show HN: Agent Capsule – Commit interoperable context, migrate across harnesses"
         }
       ],
-      "rank": 17
+      "rank": 19
     },
     {
       "id": 1421786736,
@@ -495,59 +540,19 @@
           "title": "Show HN: Weft – A Harness for Creating"
         }
       ],
-      "rank": 18
-    },
-    {
-      "id": 1001969741,
-      "fullName": "AIQnetLab/QNet-Blockchain",
-      "description": "Post-Quantum Decentralized Network",
-      "language": "Rust",
-      "stars": 13,
-      "createdAt": "2025-06-14T12:37:25Z",
-      "topics": [],
-      "url": "https://github.com/AIQnetLab/QNet-Blockchain",
-      "communitySourceCount": 1,
-      "mentionCount": 1,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50775670",
-          "title": "QNET Blockchain: An open-source post-quantum Layer 1 project"
-        }
-      ],
-      "rank": 19
-    },
-    {
-      "id": 1458858795,
-      "fullName": "aisyndicate-ch/victors-werkbank",
-      "description": "Autonomy benchmark for self-hosted LLM. Verifiable task completion, stateful workflows, coding, and efficiency.",
-      "language": "Python",
-      "stars": 15,
-      "createdAt": "2026-11-15T13:59:28Z",
-      "topics": [],
-      "url": "https://github.com/aisyndicate-ch/victors-werkbank",
-      "communitySourceCount": 1,
-      "mentionCount": 1,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50784916",
-          "title": "Title: Show HN: Werkbank – 57 tool-using tasks to compare self-hosted LLM setups"
-        }
-      ],
       "rank": 20
     }
   ],
   "monthly": {
     "status": "collecting",
     "coveredFrom": "2026-12-06T00:59:38Z",
-    "asOf": "2026-12-09T15:20:16Z",
-    "observedDays": 4,
+    "asOf": "2026-12-10T01:16:40Z",
+    "observedDays": 5,
     "sourceDays": {
-      "hacker-news": 4,
-      "hello-github": 4,
+      "hacker-news": 5,
+      "hello-github": 5,
       "linux-do": 0,
-      "ruanyf-weekly": 4,
+      "ruanyf-weekly": 5,
       "github-repository-metadata": 0
     }
   }
