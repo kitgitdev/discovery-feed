@@ -1,85 +1,65 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "tiann/idroid": {
-      "topics": [],
-      "fetchedAt": "2026-12-10T01:16:19Z"
-    },
-    "bilibilisponsorblock/plugin": {
-      "topics": [],
-      "fetchedAt": "2026-12-10T01:16:19Z"
-    },
-    "adriantips/boltkernel": {
-      "topics": [],
-      "fetchedAt": "2026-12-10T01:16:19Z"
-    },
-    "alessio-perugini/dejadiff": {
-      "topics": [],
-      "fetchedAt": "2026-12-10T01:16:19Z"
-    },
-    "alurm/relocatable-shebangs": {
-      "topics": [],
-      "fetchedAt": "2026-12-10T01:16:19Z"
-    },
-    "anthropics/claude-code": {
-      "topics": [],
-      "fetchedAt": "2026-12-10T01:16:19Z"
-    },
-    "anthropics/multi-agent-political-economy": {
-      "topics": [],
-      "fetchedAt": "2026-12-10T01:16:19Z"
-    },
-    "bringa41/meowsec": {
-      "topics": [],
-      "fetchedAt": "2026-12-10T01:16:19Z"
-    },
-    "craftfortress/pixelfps": {
-      "topics": [],
-      "fetchedAt": "2026-12-10T01:16:19Z"
-    },
     "larpcity/larp": {
       "topics": [],
-      "fetchedAt": "2026-12-10T17:00:51Z"
+      "fetchedAt": "2026-12-11T18:25:45Z"
     },
-    "covex-code/covex-neuron": {
+    "skuza-oss/vodka": {
       "topics": [],
-      "fetchedAt": "2026-12-10T17:00:51Z"
+      "fetchedAt": "2026-12-11T18:25:45Z"
     },
     "minimax-ai/mflashkv": {
       "topics": [],
-      "fetchedAt": "2026-12-10T17:00:51Z"
+      "fetchedAt": "2026-12-11T18:25:45Z"
     },
-    "xikhar/pixelcore": {
+    "qwenlm/qwen-svg": {
       "topics": [],
-      "fetchedAt": "2026-12-10T17:00:51Z"
+      "fetchedAt": "2026-12-11T18:25:45Z"
     },
     "sai2fast/zword": {
       "topics": [],
-      "fetchedAt": "2026-12-10T17:00:51Z"
+      "fetchedAt": "2026-12-11T18:25:45Z"
     },
     "qwinkletee/fastsh": {
       "topics": [],
-      "fetchedAt": "2026-12-10T17:00:51Z"
+      "fetchedAt": "2026-12-11T18:25:45Z"
     },
-    "google-deepmind/formal-papers": {
+    "anomalyco/tear": {
       "topics": [],
-      "fetchedAt": "2026-12-10T17:00:51Z"
-    },
-    "datawhalechina/how-agentic": {
-      "topics": [],
-      "fetchedAt": "2026-12-10T17:00:51Z"
+      "fetchedAt": "2026-12-11T18:25:45Z"
     },
     "shengshu-ai/vidu-s3": {
       "topics": [],
-      "fetchedAt": "2026-12-10T17:00:51Z"
+      "fetchedAt": "2026-12-11T18:25:45Z"
     },
     "facebookresearch/universal-brain": {
       "topics": [],
-      "fetchedAt": "2026-12-10T17:00:51Z"
+      "fetchedAt": "2026-12-11T18:25:45Z"
     },
-    "lingyichen-ai/huiyi": {
+    "aniket-ray/ccbuild": {
       "topics": [],
-      "fetchedAt": "2026-12-10T17:00:51Z"
+      "fetchedAt": "2026-12-11T18:25:45Z"
+    },
+    "0xsero/claude-exit": {
+      "topics": [],
+      "fetchedAt": "2026-12-11T18:25:45Z"
+    },
+    "antann/watchfaceskill": {
+      "topics": [],
+      "fetchedAt": "2026-12-11T18:25:45Z"
+    },
+    "atelierforall/atelier3d": {
+      "topics": [],
+      "fetchedAt": "2026-12-11T18:25:45Z"
+    },
+    "banksythequantlab/agent-coin": {
+      "topics": [],
+      "fetchedAt": "2026-12-11T18:25:45Z"
+    },
+    "blosmo/holodisc": {
+      "topics": [],
+      "fetchedAt": "2026-12-11T18:25:45Z"
     }
   }
 }

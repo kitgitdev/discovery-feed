@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "community",
-  "generatedAt": "2026-12-10T17:01:29Z",
+  "generatedAt": "2026-12-11T18:26:15Z",
   "window": {
     "start": "2026-12-01T00:00:00Z",
     "end": "2027-01-01T00:00:00Z"
@@ -14,6 +14,52 @@
     "github-repository-metadata": "partial"
   },
   "items": [
+    {
+      "id": 1451867290,
+      "fullName": "weavon/weavon",
+      "description": "Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.",
+      "language": "Rust",
+      "stars": 1140,
+      "createdAt": "2026-11-09T20:51:25Z",
+      "topics": [
+        "better-pandoc",
+        "citeproc",
+        "document-converter",
+        "docx",
+        "drop-in-replacement",
+        "epub",
+        "faster-pandoc",
+        "html",
+        "latex",
+        "llm",
+        "lua",
+        "markdown",
+        "pandoc",
+        "pandoc-alternative",
+        "pandoc-replacement",
+        "pdf",
+        "rag",
+        "rust",
+        "weavon",
+        "webassembly"
+      ],
+      "url": "https://github.com/weavon/weavon",
+      "communitySourceCount": 2,
+      "mentionCount": 2,
+      "mentions": [
+        {
+          "source": "ruanyf-weekly",
+          "url": "https://github.com/ruanyf/weekly/blob/master/docs/issue-423.md",
+          "title": "密码学发生了什么事"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50762625",
+          "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX"
+        }
+      ],
+      "rank": 1
+    },
     {
       "id": 1480450111,
       "fullName": "mxhm11cr/WSM",
@@ -47,7 +93,37 @@
           "title": "Xcode Running on Windows"
         }
       ],
-      "rank": 1
+      "rank": 2
+    },
+    {
+      "id": 1221369134,
+      "fullName": "aniket-ray/ccbuild",
+      "description": "A build system for C++ where your build scripts are C++",
+      "language": "C++",
+      "stars": 7,
+      "createdAt": "2026-04-26T05:28:29Z",
+      "topics": [],
+      "url": "https://github.com/aniket-ray/ccbuild",
+      "communitySourceCount": 1,
+      "mentionCount": 3,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50752628",
+          "title": "Show HN: [ccbuild] A C++ build system where your build scripts are C++"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50763727",
+          "title": "Show HN: [ccbuild] A C++ build system where your build scripts are C++"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50856041",
+          "title": "Show HN: [ccbuild] A C++ build system where your build scripts are C++"
+        }
+      ],
+      "rank": 3
     },
     {
       "id": 1453357079,
@@ -72,7 +148,7 @@
           "title": "Visualize: Agent Skill that turns a one-line request into a step-through visual"
         }
       ],
-      "rank": 2
+      "rank": 4
     },
     {
       "id": 1477088548,
@@ -97,7 +173,42 @@
           "title": "Linux 7.3 on a stock 4 MB Macintosh Plus"
         }
       ],
-      "rank": 3
+      "rank": 5
+    },
+    {
+      "id": 1489602857,
+      "fullName": "amazadfar/delusional",
+      "description": "Agent skill: breakthrough mode for hard problems in any domain. Your agent assumes a radically better answer exists, attacks from angles nobody tried, and tests the crazy ideas for real.",
+      "language": null,
+      "stars": 6,
+      "createdAt": "2026-12-09T08:30:32Z",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "cursor",
+        "first-principles",
+        "moonshot",
+        "prompt-engineering",
+        "skills"
+      ],
+      "url": "https://github.com/amazadfar/delusional",
+      "communitySourceCount": 1,
+      "mentionCount": 2,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50820428",
+          "title": "Delusional, a skill that makes AI agents chase the impossible answer"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50854576",
+          "title": "\"Delusional\" Skill"
+        }
+      ],
+      "rank": 6
     },
     {
       "id": 937253475,
@@ -122,7 +233,7 @@
           "title": "Claude can't open Amazon, and Amazon's robots.txt disallows Claude agents"
         }
       ],
-      "rank": 4
+      "rank": 7
     },
     {
       "id": 1427964461,
@@ -147,7 +258,7 @@
           "title": "• Matching GPT-4's 100k tokenizer compression with a 32k vocabulary"
         }
       ],
-      "rank": 5
+      "rank": 8
     },
     {
       "id": 1431972756,
@@ -185,7 +296,7 @@
           "title": "Show HN: AI Development Environments as Code"
         }
       ],
-      "rank": 6
+      "rank": 9
     },
     {
       "id": 830523531,
@@ -205,7 +316,27 @@
           "title": "wBlock 4.0.0 – New custom Rust filter engine built around uBlock Origin syntax"
         }
       ],
-      "rank": 7
+      "rank": 10
+    },
+    {
+      "id": 1491962058,
+      "fullName": "0xSero/claude-exit",
+      "description": "Salvage all Claude Code sessions and data, verify the backup, then completely remove every trace of Claude software",
+      "language": "Shell",
+      "stars": 170,
+      "createdAt": "2026-12-10T23:32:28Z",
+      "topics": [],
+      "url": "https://github.com/0xSero/claude-exit",
+      "communitySourceCount": 1,
+      "mentionCount": 1,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50847374",
+          "title": "GitHub -Claude-exit: Salvage all Claude Code sessions and data"
+        }
+      ],
+      "rank": 11
     },
     {
       "id": 1339892025,
@@ -232,7 +363,7 @@
           "title": "Show HN: Hotline – Text or call local Claude Code and Codex from your phone"
         }
       ],
-      "rank": 8
+      "rank": 12
     },
     {
       "id": 190788736,
@@ -272,7 +403,39 @@
           "title": "Anthropic 员工怎么看待 AI"
         }
       ],
-      "rank": 9
+      "rank": 13
+    },
+    {
+      "id": 1452988013,
+      "fullName": "A79-ai/ampup-memory",
+      "description": " Memory for AI agents that learns from successful runs ·  +28.9 pts root-cause accuracy on ORCA-bench ·  Facts that cite their source, with read permissions ·  Rust · MCP · Claude Code plugin · your laptop or your Iceberg bucket",
+      "language": "Rust",
+      "stars": 32,
+      "createdAt": "2026-11-10T17:37:16Z",
+      "topics": [
+        "agent-memory",
+        "ai-agents",
+        "ai-memory",
+        "apache-iceberg",
+        "claude-code",
+        "coding-agents",
+        "llm",
+        "llm-agents",
+        "mcp",
+        "mcp-server",
+        "rust"
+      ],
+      "url": "https://github.com/A79-ai/ampup-memory",
+      "communitySourceCount": 1,
+      "mentionCount": 1,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50856791",
+          "title": "Show HN: Local agent memory that learns from agent trajectories, in Rust"
+        }
+      ],
+      "rank": 14
     },
     {
       "id": 1364572610,
@@ -298,7 +461,7 @@
           "title": "Show HN: Rigtune – Measure your GPU instead of guessing vLLM/SGLang flags"
         }
       ],
-      "rank": 10
+      "rank": 15
     },
     {
       "id": 1486168944,
@@ -318,7 +481,7 @@
           "title": "Show HN: A Claude skill for a last check on your camera-ready submission"
         }
       ],
-      "rank": 11
+      "rank": 16
     },
     {
       "id": 1487256198,
@@ -359,7 +522,7 @@
           "title": "Show HN: SyTrafficMonitor (MikroTik RouterOS Web Proxy)"
         }
       ],
-      "rank": 12
+      "rank": 17
     },
     {
       "id": 1169168953,
@@ -379,7 +542,37 @@
           "title": "Portable Retro Games"
         }
       ],
-      "rank": 13
+      "rank": 18
+    },
+    {
+      "id": 1488058773,
+      "fullName": "actava-ai/lattice",
+      "description": "The agent harness for scientific discovery",
+      "language": "Go",
+      "stars": 13,
+      "createdAt": "2026-12-08T06:35:03Z",
+      "topics": [
+        "agents",
+        "ai-for-science",
+        "claude-code",
+        "codex",
+        "daytona",
+        "e2b",
+        "modal",
+        "research",
+        "tmux"
+      ],
+      "url": "https://github.com/actava-ai/lattice",
+      "communitySourceCount": 1,
+      "mentionCount": 1,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50845937",
+          "title": "Lattice: Open-Source Agent Harness for Scientific Discovery"
+        }
+      ],
+      "rank": 19
     },
     {
       "id": 1421689981,
@@ -399,160 +592,19 @@
           "title": "Show HN: Emoji Cheat Sheet"
         }
       ],
-      "rank": 14
-    },
-    {
-      "id": 1474103113,
-      "fullName": "adramelech/MyXterm",
-      "description": "Free, open-source SSH client and connection manager for macOS, Windows and Linux: tabbed SSH, Telnet and serial, SFTP panel and commander, tunnels, X11, built-in RDP tab, VNC via your viewer. Rust + GPUI.",
-      "language": "Rust",
-      "stars": 85,
-      "createdAt": "2026-11-27T07:14:18Z",
-      "topics": [
-        "cross-platform",
-        "devops",
-        "gpui",
-        "mobaxterm-alternative",
-        "network-engineering",
-        "open-source",
-        "putty-alternative",
-        "rdp-client",
-        "rust",
-        "serial-console",
-        "sftp",
-        "sftp-client",
-        "ssh",
-        "ssh-client",
-        "ssh-tunnel",
-        "sysadmin",
-        "telnet",
-        "terminal",
-        "terminal-emulator",
-        "termius-alternative"
-      ],
-      "url": "https://github.com/adramelech/MyXterm",
-      "communitySourceCount": 1,
-      "mentionCount": 1,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50811324",
-          "title": "Show HN: MyXterm – free,open-source SSH/RDP/SFTP workstation Mac, Windows, Linux"
-        }
-      ],
-      "rank": 15
-    },
-    {
-      "id": 1490546703,
-      "fullName": "adriantips/boltkernel",
-      "description": "The BoltOS kernel on its own: boot chain, memory, a preemptive scheduler, ring 3, Plan 9 namespaces and a shell, in 181 KB",
-      "language": "C",
-      "stars": 0,
-      "createdAt": "2026-12-09T23:00:57Z",
-      "topics": [],
-      "url": "https://github.com/adriantips/boltkernel",
-      "communitySourceCount": 1,
-      "mentionCount": 1,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50830791",
-          "title": "Show HN: BoltOS kernel: an x86-64 hobby kernel"
-        }
-      ],
-      "rank": 16
-    },
-    {
-      "id": 1081348400,
-      "fullName": "aeimer/terraform-azure-ip-ranges",
-      "description": "Provides Azure IP Ranges as OpenTofu module - updated nightly",
-      "language": "Go",
-      "stars": 3,
-      "createdAt": "2025-10-22T16:51:37Z",
-      "topics": [],
-      "url": "https://github.com/aeimer/terraform-azure-ip-ranges",
-      "communitySourceCount": 1,
-      "mentionCount": 1,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50820436",
-          "title": "Show HN: Nightly Updated Azure IP Ranges for OpenTofu"
-        }
-      ],
-      "rank": 17
-    },
-    {
-      "id": 1485704508,
-      "fullName": "affinepoly/gitvault",
-      "description": "An alternative to GitLab, and GitHub",
-      "language": "Rust",
-      "stars": 1,
-      "createdAt": "2026-12-06T11:42:20Z",
-      "topics": [],
-      "url": "https://github.com/affinepoly/gitvault",
-      "communitySourceCount": 1,
-      "mentionCount": 1,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50793762",
-          "title": "GitVault"
-        }
-      ],
-      "rank": 18
-    },
-    {
-      "id": 1478622616,
-      "fullName": "agentcapsule/agent-capsule",
-      "description": "Capsule is your dynamic agent skill that be extracted from sessions in any harness and resumed in any harness.",
-      "language": "JavaScript",
-      "stars": 41,
-      "createdAt": "2026-12-01T00:45:12Z",
-      "topics": [],
-      "url": "https://github.com/agentcapsule/agent-capsule",
-      "communitySourceCount": 1,
-      "mentionCount": 1,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50803649",
-          "title": "Show HN: Agent Capsule – Commit interoperable context, migrate across harnesses"
-        }
-      ],
-      "rank": 19
-    },
-    {
-      "id": 1421786736,
-      "fullName": "aimhuge/weft",
-      "description": "The ultimate tool for AI Creators",
-      "language": "TypeScript",
-      "stars": 2,
-      "createdAt": "2026-10-16T07:08:46Z",
-      "topics": [],
-      "url": "https://github.com/aimhuge/weft",
-      "communitySourceCount": 1,
-      "mentionCount": 1,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50770406",
-          "title": "Show HN: Weft – A Harness for Creating"
-        }
-      ],
       "rank": 20
     }
   ],
   "monthly": {
     "status": "collecting",
     "coveredFrom": "2026-12-06T00:59:38Z",
-    "asOf": "2026-12-10T17:01:27Z",
-    "observedDays": 5,
+    "asOf": "2026-12-11T18:26:14Z",
+    "observedDays": 6,
     "sourceDays": {
-      "hacker-news": 5,
-      "hello-github": 5,
+      "hacker-news": 6,
+      "hello-github": 6,
       "linux-do": 0,
-      "ruanyf-weekly": 5,
+      "ruanyf-weekly": 6,
       "github-repository-metadata": 1
     }
   }
