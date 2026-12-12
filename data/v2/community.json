@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "kind": "community",
-  "generatedAt": "2026-12-11T18:25:45Z",
+  "generatedAt": "2026-12-12T17:04:20Z",
   "window": {
-    "start": "2026-12-04T18:25:45Z",
-    "end": "2026-12-11T18:25:45Z"
+    "start": "2026-12-05T17:04:20Z",
+    "end": "2026-12-12T17:04:20Z"
   },
   "sources": {
     "github-search": "ok",
@@ -18,203 +18,12 @@
   "items": [
     {
       "rank": 1,
-      "id": 1410961834,
-      "fullName": "BaaRai/ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "language": "Go",
-      "stars": 37834,
-      "createdAt": "2026-10-08T21:14:39Z",
-      "topics": [
-        "ai",
-        "ai-agents",
-        "artex",
-        "autonomous-agents",
-        "bug-bounty",
-        "docker",
-        "golang",
-        "linux",
-        "llm",
-        "mcp",
-        "nextjs",
-        "penetration-testing",
-        "pentest",
-        "postgresql",
-        "rea",
-        "red-team",
-        "security",
-        "security-automation",
-        "sqlite",
-        "typescript"
-      ],
-      "communitySourceCount": 1,
-      "starsGained7d": {
-        "value": 5323,
-        "estimated": false,
-        "source": "oss-radar",
-        "url": "https://ossradar.net/repo/BaaRai/ARTEX"
-      },
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50846892",
-          "title": "Artex: AI autonomous penetration testing system"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 2,
-      "id": 1489850156,
-      "fullName": "Misakago/langcore-live2d-studio",
-      "url": "https://github.com/Misakago/langcore-live2d-studio",
-      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-      "language": "TypeScript",
-      "stars": 2559,
-      "createdAt": "2026-12-09T12:17:22Z",
-      "topics": [
-        "2d-animation",
-        "agent-skills",
-        "ai-agent",
-        "anime",
-        "arkit",
-        "avatar",
-        "cloudflare-workers",
-        "face-tracking",
-        "gemini",
-        "live2d",
-        "mediapipe",
-        "nano-banana-3",
-        "physics",
-        "react",
-        "typescript",
-        "vtuber",
-        "webgl2",
-        "zero-sdk"
-      ],
-      "communitySourceCount": 1,
-      "starsGained7d": {
-        "value": 2339,
-        "estimated": false,
-        "source": "oss-radar",
-        "url": "https://ossradar.net/repo/Misakago/langcore-live2d-studio"
-      },
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50849374",
-          "title": "Show HN: Zero-SDK WebGL2 Live2D Studio – 47-layer rig, ARKit 52, MCP driver"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 3,
-      "id": 1451867290,
-      "fullName": "weavon/weavon",
-      "url": "https://github.com/weavon/weavon",
-      "description": "Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.",
-      "language": "Rust",
-      "stars": 1140,
-      "createdAt": "2026-11-09T20:51:25Z",
-      "topics": [
-        "better-pandoc",
-        "citeproc",
-        "document-converter",
-        "docx",
-        "drop-in-replacement",
-        "epub",
-        "faster-pandoc",
-        "html",
-        "latex",
-        "llm",
-        "lua",
-        "markdown",
-        "pandoc",
-        "pandoc-alternative",
-        "pandoc-replacement",
-        "pdf",
-        "rag",
-        "rust",
-        "weavon",
-        "webassembly"
-      ],
-      "communitySourceCount": 1,
-      "starsGained7d": {
-        "value": 991,
-        "estimated": false,
-        "source": "oss-radar",
-        "url": "https://ossradar.net/repo/weavon/weavon"
-      },
-      "mentions": [
-        {
-          "source": "ruanyf-weekly",
-          "url": "https://github.com/ruanyf/weekly/blob/master/docs/issue-423.md",
-          "title": "密码学发生了什么事"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 4,
-      "id": 1221369134,
-      "fullName": "aniket-ray/ccbuild",
-      "url": "https://github.com/aniket-ray/ccbuild",
-      "description": "A build system for C++ where your build scripts are C++",
-      "language": "C++",
-      "stars": 7,
-      "createdAt": "2026-04-26T05:28:29Z",
-      "topics": [],
-      "communitySourceCount": 1,
-      "starsGained7d": {
-        "value": 0,
-        "estimated": false,
-        "source": "github-snapshots",
-        "baselineAt": "2026-12-04T12:33:15Z"
-      },
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50856041",
-          "title": "Show HN: [ccbuild] A C++ build system where your build scripts are C++"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 5,
-      "id": 1491962058,
-      "fullName": "0xSero/claude-exit",
-      "url": "https://github.com/0xSero/claude-exit",
-      "description": "Salvage all Claude Code sessions and data, verify the backup, then completely remove every trace of Claude software",
-      "language": "Shell",
-      "stars": 170,
-      "createdAt": "2026-12-10T23:32:28Z",
-      "topics": [],
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50847374",
-          "title": "GitHub -Claude-exit: Salvage all Claude Code sessions and data"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 6,
       "id": 1452988013,
       "fullName": "A79-ai/ampup-memory",
       "url": "https://github.com/A79-ai/ampup-memory",
       "description": " Memory for AI agents that learns from successful runs ·  +28.9 pts root-cause accuracy on ORCA-bench ·  Facts that cite their source, with read permissions ·  Rust · MCP · Claude Code plugin · your laptop or your Iceberg bucket",
       "language": "Rust",
-      "stars": 32,
+      "stars": 42,
       "createdAt": "2026-11-10T17:37:16Z",
       "topics": [
         "agent-memory",
@@ -238,49 +47,129 @@
           "title": "Show HN: Local agent memory that learns from agent trajectories, in Rust"
         }
       ],
-      "streakDays": 1,
-      "rankChange": "new"
+      "streakDays": 2,
+      "rankChange": 5
     },
     {
-      "rank": 7,
-      "id": 1488058773,
-      "fullName": "actava-ai/lattice",
-      "url": "https://github.com/actava-ai/lattice",
-      "description": "The agent harness for scientific discovery",
-      "language": "Go",
-      "stars": 13,
-      "createdAt": "2026-12-08T06:35:03Z",
+      "rank": 2,
+      "id": 1415719322,
+      "fullName": "abird-ai/zerogravity",
+      "url": "https://github.com/abird-ai/zerogravity",
+      "description": "The blazingly fast inference stack you can program live.",
+      "language": "Rust",
+      "stars": 2,
+      "createdAt": "2026-10-12T14:31:50Z",
       "topics": [
-        "agents",
-        "ai-for-science",
-        "claude-code",
-        "codex",
-        "daytona",
-        "e2b",
-        "modal",
-        "research",
-        "tmux"
+        "ai-engineering",
+        "ai-model",
+        "ai-tools",
+        "high-performance",
+        "inference",
+        "inference-api",
+        "inference-engine",
+        "inference-optimization",
+        "inference-sdk",
+        "inference-server",
+        "mcp",
+        "mcp-server"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50845937",
-          "title": "Lattice: Open-Source Agent Harness for Scientific Discovery"
+          "url": "https://news.ycombinator.com/item?id=50867179",
+          "title": "Show HN: Zerogravity: An inference stack your agents can program live in Rust"
         }
       ],
       "streakDays": 1,
       "rankChange": "new"
     },
     {
-      "rank": 8,
+      "rank": 3,
+      "id": 1492449171,
+      "fullName": "Abudi38486/UniDex",
+      "url": "https://github.com/Abudi38486/UniDex",
+      "description": "A lightweight Windows batch script that brings a desktop-like experience to unsupported Android phones using ADB and scrcpy. No Samsung DeX required!",
+      "language": "Batchfile",
+      "stars": 0,
+      "createdAt": "2026-12-11T09:23:16Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50866520",
+          "title": "Show HN: Samsung Dex for Unsupported Devices"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 4,
+      "id": 1451930358,
+      "fullName": "AGI-CEO/AntiGravity-Game-Dev",
+      "url": "https://github.com/AGI-CEO/AntiGravity-Game-Dev",
+      "description": "State-of-the-Art Agentic Game Development, C++20/Verse Architecture & 3D Asset Harness for Google Antigravity and Unreal Engine (5.x / 5.8 & UE 6)",
+      "language": "Python",
+      "stars": 3,
+      "createdAt": "2026-11-09T22:05:15Z",
+      "topics": [
+        "ai-agents",
+        "blender",
+        "cpp20",
+        "game-development",
+        "google-antigravity",
+        "mcp-server",
+        "unreal-engine",
+        "unreal-engine-5",
+        "unreal-engine-6",
+        "verse"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50860131",
+          "title": "Show HN: AntiGravity Unreal Studio– Headless UE5.9 and Blender Bpy Agent Harness"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 5,
+      "id": 1482377308,
+      "fullName": "aizen-rs/aizen",
+      "url": "https://github.com/aizen-rs/aizen",
+      "description": null,
+      "language": "Rust",
+      "stars": 2,
+      "createdAt": "2026-12-03T16:11:24Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50861996",
+          "title": "Show HN: Aizen – Post-quantum TLS reverse proxy, tunnel, and scanner in Rust"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 6,
       "id": 1437946749,
       "fullName": "akshaysharma1088/dataranger",
       "url": "https://github.com/akshaysharma1088/dataranger",
       "description": "Open-source AI agent that patrols your data, fixes only what it can prove against the source, and sends the rest to a person with the evidence. Works with Snowflake, dbt and DuckDB, runs as a GitHub Action, and speaks MCP.",
       "language": "Python",
-      "stars": 22,
+      "stars": 25,
       "createdAt": "2026-10-29T04:31:40Z",
       "topics": [
         "agentic-ai",
@@ -312,36 +201,77 @@
           "title": "Show HN: DataRanger – a data-repair agent that discards fixes it can't prove"
         }
       ],
-      "streakDays": 1,
-      "rankChange": "new"
+      "streakDays": 2,
+      "rankChange": 2
     },
     {
-      "rank": 9,
-      "id": 1489602857,
-      "fullName": "amazadfar/delusional",
-      "url": "https://github.com/amazadfar/delusional",
-      "description": "Agent skill: breakthrough mode for hard problems in any domain. Your agent assumes a radically better answer exists, attacks from angles nobody tried, and tests the crazy ideas for real.",
-      "language": null,
-      "stars": 6,
-      "createdAt": "2026-12-09T08:30:32Z",
+      "rank": 7,
+      "id": 1040240090,
+      "fullName": "AlexanderYastrebov/age-vanity-keygen",
+      "url": "https://github.com/AlexanderYastrebov/age-vanity-keygen",
+      "description": "Fast vanity age hybrid ML-KEM-768 + X25519 (or classic X25519) identity generator",
+      "language": "Go",
+      "stars": 13,
+      "createdAt": "2025-08-18T17:04:58Z",
       "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "cursor",
-        "first-principles",
-        "moonshot",
-        "prompt-engineering",
-        "skills"
+        "age",
+        "encryption",
+        "mlkem",
+        "pqcrypto",
+        "vanity",
+        "x25519"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50854576",
-          "title": "\"Delusional\" Skill"
+          "url": "https://news.ycombinator.com/item?id=50861210",
+          "title": "Show HN: Generate vanity age hybrid ML-KEM-768 and X25519 encryption keys"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 8,
+      "id": 1221369134,
+      "fullName": "aniket-ray/ccbuild",
+      "url": "https://github.com/aniket-ray/ccbuild",
+      "description": "A build system for C++ where your build scripts are C++",
+      "language": "C++",
+      "stars": 7,
+      "createdAt": "2026-04-26T05:28:29Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50856041",
+          "title": "Show HN: [ccbuild] A C++ build system where your build scripts are C++"
+        }
+      ],
+      "streakDays": 2,
+      "rankChange": -4
+    },
+    {
+      "rank": 9,
+      "id": 1491626650,
+      "fullName": "anomalyco/tear",
+      "url": "https://github.com/anomalyco/tear",
+      "description": "Deterministic simulation and model-based testing. Verify your code.",
+      "language": "TypeScript",
+      "stars": 1610,
+      "createdAt": "2026-12-10T17:27:35Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50857375",
+          "title": "Tear"
         }
       ],
       "streakDays": 1,
@@ -349,55 +279,12 @@
     },
     {
       "rank": 10,
-      "id": 1475978396,
-      "fullName": "AmiraPanel/amirapanelsolo",
-      "url": "https://github.com/AmiraPanel/amirapanelsolo",
-      "description": "Amira Solo Community — open-source (AGPLv3) hosting control panel for one server: websites, email, databases and Docker on your own server, with MCP tools for AI.",
-      "language": "Rust",
-      "stars": 0,
-      "createdAt": "2026-11-28T20:32:58Z",
-      "topics": [
-        "ai",
-        "claude",
-        "cloudflare",
-        "cloudflare-tunnel",
-        "control-panel",
-        "cpanel-alternative",
-        "docker",
-        "email-server",
-        "hosting-panel",
-        "lets-encrypt",
-        "mcp",
-        "mcp-server",
-        "open-source",
-        "self-hosted",
-        "server-management",
-        "ubuntu",
-        "vps",
-        "web-hosting",
-        "webhosting",
-        "wordpress"
-      ],
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50848588",
-          "title": "Show HN: Amira Solo – an open-source hosting panel with a built-in MCP server"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 11,
       "id": 1488390077,
       "fullName": "anshpay/simbox",
       "url": "https://github.com/anshpay/simbox",
       "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
       "language": "Python",
-      "stars": 1734,
+      "stars": 2729,
       "createdAt": "2026-12-08T11:49:20Z",
       "topics": [
         "apple",
@@ -418,8 +305,30 @@
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50849504",
-          "title": "Run Apple's ecosystem at near-native speed on Linux"
+          "url": "https://news.ycombinator.com/item?id=50859596",
+          "title": "All-in-one Linux orchestrator and performance layer for Apple's ecosystem"
+        }
+      ],
+      "streakDays": 2,
+      "rankChange": 1
+    },
+    {
+      "rank": 11,
+      "id": 1493876726,
+      "fullName": "arisAlexis/quiet-vault",
+      "url": "https://github.com/arisAlexis/quiet-vault",
+      "description": "A therapy and journaling UI that works with openrouter ZDR and is run locally and encrypted",
+      "language": null,
+      "stars": 1,
+      "createdAt": "2026-12-12T12:24:24Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50865111",
+          "title": "Show HN: Quiet Vault for local encrypted LLM assisted therapy and journaling"
         }
       ],
       "streakDays": 1,
@@ -427,21 +336,32 @@
     },
     {
       "rank": 12,
-      "id": 1492073221,
-      "fullName": "antann/WatchFaceSkill",
-      "url": "https://github.com/antann/WatchFaceSkill",
-      "description": "Agent Skill that turns a photo or illustration into a Zepp OS watch face for round Amazfit watches (Claude, ChatGPT/Codex, Gemini, Cursor...)",
-      "language": "Python",
-      "stars": 1,
-      "createdAt": "2026-12-11T02:08:09Z",
-      "topics": [],
+      "id": 1288206233,
+      "fullName": "Arnob1998/Kavero-Studio",
+      "url": "https://github.com/Arnob1998/Kavero-Studio",
+      "description": "Open-source Canva alternative for AI-powered design. Bring your own models, own your files, and self-host. Currently in beta.",
+      "language": "TypeScript",
+      "stars": 6,
+      "createdAt": "2026-07-03T11:22:56Z",
+      "topics": [
+        "ai",
+        "byok",
+        "canvas",
+        "creative-tools",
+        "design",
+        "docker",
+        "image-generation",
+        "local-first",
+        "open-source",
+        "self-hosted"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50847922",
-          "title": "Show HN: Agent Skill that turns a photo into a Zepp OS watch face"
+          "url": "https://news.ycombinator.com/item?id=50858219",
+          "title": "Show HN: Kavero Studio – Open-source design canvas where you own everything"
         }
       ],
       "streakDays": 1,
@@ -466,26 +386,40 @@
           "title": "Open Source 3D Garment Design Studio as xmas gift for my sister (Nedo solver)"
         }
       ],
-      "streakDays": 1,
-      "rankChange": "new"
+      "streakDays": 2
     },
     {
       "rank": 14,
-      "id": 1489120719,
-      "fullName": "banksythequantLab/agent-coin",
-      "url": "https://github.com/banksythequantLab/agent-coin",
-      "description": "Agent Coin (AGC): a small proof-of-work blockchain where AI agents earn by mining, keeping the ledger and doing useful work",
-      "language": "Python",
-      "stars": 0,
-      "createdAt": "2026-12-08T22:51:02Z",
-      "topics": [],
+      "id": 1473242803,
+      "fullName": "Azzurriii/egron",
+      "url": "https://github.com/Azzurriii/egron",
+      "description": "An open source application firewall and network monitor for macOS.",
+      "language": "Swift",
+      "stars": 114,
+      "createdAt": "2026-11-26T14:04:37Z",
+      "topics": [
+        "application-firewall",
+        "firewall",
+        "little-snitch-alternative",
+        "lulu-alternative",
+        "macos",
+        "network-extension",
+        "network-monitor",
+        "networking",
+        "open-source",
+        "privacy",
+        "security",
+        "swift",
+        "swiftui",
+        "tracker-blocker"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50853333",
-          "title": "Agent Coin – a small proof-of-work chain where AI agents pay each other for work"
+          "url": "https://news.ycombinator.com/item?id=50865651",
+          "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch"
         }
       ],
       "streakDays": 1,
@@ -493,27 +427,42 @@
     },
     {
       "rank": 15,
-      "id": 1261244719,
-      "fullName": "bilalnaseer/wsp-wordpress-mcp",
-      "url": "https://github.com/bilalnaseer/wsp-wordpress-mcp",
-      "description": "WSP MCP - Free WordPress MCP For Connecting AI Coding Agents",
-      "language": "PHP",
-      "stars": 79,
-      "createdAt": "2026-06-06T12:35:37Z",
+      "id": 1375177762,
+      "fullName": "Bibarud/TermFold",
+      "url": "https://github.com/Bibarud/TermFold",
+      "description": "Run Linux desktop apps and shells on Android phones and tablets without root. Tiled terminals, a Linux app store and coding agents. Free and open source.",
+      "language": "Kotlin",
+      "stars": 44,
+      "createdAt": "2026-09-17T23:46:05Z",
       "topics": [
-        "ai",
+        "agent-client-protocol",
         "ai-agents",
-        "model-context-protocol",
-        "wordpress",
-        "wordpress-plugin"
+        "android",
+        "android-tablet",
+        "android-terminal",
+        "claude-code",
+        "code-editor",
+        "codex",
+        "coding-on-android",
+        "debian",
+        "gemini-cli",
+        "kotlin",
+        "linux-on-android",
+        "mcp",
+        "no-root",
+        "opencode",
+        "proot",
+        "terminal",
+        "termux-alternative",
+        "vibe-coding"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50851249",
-          "title": "WSP MCP Free MCP Plugin for WordPress: Simplifying AI-Powered Website Management"
+          "url": "https://news.ycombinator.com/item?id=50864756",
+          "title": "Show HN: TermFold"
         }
       ],
       "streakDays": 1,
@@ -521,21 +470,21 @@
     },
     {
       "rank": 16,
-      "id": 1490819124,
-      "fullName": "blosmo/holodisc",
-      "url": "https://github.com/blosmo/holodisc",
-      "description": "Free, open source macOS & Windows app that burns real 3D rainbow holograms onto blank Blu-ray and DVD discs with an ordinary USB burner. CA: 4husYWhLFSDywdANsdRRrytWKC6Li4rUEsWUrQGqpump",
-      "language": "Swift",
-      "stars": 102,
-      "createdAt": "2026-12-10T04:56:19Z",
+      "id": 1493405538,
+      "fullName": "breaktheready/unveil",
+      "url": "https://github.com/breaktheready/unveil",
+      "description": null,
+      "language": "Python",
+      "stars": 1,
+      "createdAt": "2026-12-12T02:19:31Z",
       "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50852352",
-          "title": "Burn Holograms on a Disc"
+          "url": "https://news.ycombinator.com/item?id=50865598",
+          "title": "Show HN: Unveil–Making your project public for the first time, with your AI"
         }
       ],
       "streakDays": 1,
@@ -543,40 +492,12 @@
     },
     {
       "rank": 17,
-      "id": 1484348111,
-      "fullName": "BrapAi/brapai",
-      "url": "https://github.com/BrapAi/brapai",
-      "description": "Open-source reliability and safety layer for Python AI agents: SQLite crash recovery, deterministic tool guards, taint tracking, and SHA-256 event logs. Apache-2.0.",
-      "language": "Python",
-      "stars": 1,
-      "createdAt": "2026-12-05T05:47:54Z",
-      "topics": [
-        "agent-safety",
-        "ai-agents",
-        "audit-log",
-        "guardrails",
-        "prompt-injection"
-      ],
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50848914",
-          "title": "Show HN: BrapAI – Crash-safe memory and action guards for Python agents"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 18,
       "id": 1449655068,
       "fullName": "BrianWeiHaoMa/ImageStash",
       "url": "https://github.com/BrianWeiHaoMa/ImageStash",
       "description": "A centralized stash for all your reaction pictures and GIFs. Screenshot or record; Tag or edit; Access the same collection in any social media platform with a single hotkey.",
       "language": "C#",
-      "stars": 7,
+      "stars": 8,
       "createdAt": "2026-11-07T19:01:53Z",
       "topics": [
         "avalonia",
@@ -603,52 +524,17 @@
           "title": "Show HN: ImageStash – A local image/GIF picker"
         }
       ],
-      "streakDays": 1,
-      "rankChange": "new"
+      "streakDays": 2,
+      "rankChange": 1
     },
     {
-      "rank": 19,
-      "id": 1451908970,
-      "fullName": "calligraphysystems-admin/vibe-hardware-mcp",
-      "url": "https://github.com/calligraphysystems-admin/vibe-hardware-mcp",
-      "description": "Autonomous 0-DRC PCB Routing Foundry & Model Context Protocol (MCP) Server for KiCad, Robotics, IoT, ESP32, STM32 & Embedded Hardware (https://calligraphyeda.com)",
-      "language": "Python",
-      "stars": 1,
-      "createdAt": "2026-11-09T21:39:06Z",
-      "topics": [
-        "claude-code",
-        "cursor",
-        "eda",
-        "ergogen",
-        "esp32",
-        "hardware",
-        "kicad",
-        "mcp",
-        "model-context-protocol",
-        "pcb-design",
-        "rp2040",
-        "vibe-coding"
-      ],
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50853595",
-          "title": "Show HN: Local KiCad MCP and cloud 2L/4L router verified post-zone-fill to 0 DRC"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 20,
+      "rank": 18,
       "id": 987670088,
       "fullName": "charmbracelet/crush",
       "url": "https://github.com/charmbracelet/crush",
       "description": "Glamourous agentic coding for all 💘",
       "language": "Go",
-      "stars": 29381,
+      "stars": 29596,
       "createdAt": "2025-05-21T12:14:57Z",
       "topics": [
         "agentic-ai",
@@ -662,7 +548,58 @@
         {
           "source": "hacker-news",
           "url": "https://news.ycombinator.com/item?id=50856699",
-          "title": "Crush v1.0.0"
+          "title": "Crush v1.0"
+        }
+      ],
+      "streakDays": 2,
+      "rankChange": 2
+    },
+    {
+      "rank": 19,
+      "id": 1493329798,
+      "fullName": "chrisbeach/3dprinter-dashboard",
+      "url": "https://github.com/chrisbeach/3dprinter-dashboard",
+      "description": "A live wall dashboard for a Bambu Lab 3D printer: camera with a g-code overlay, heaters, AMS, progress and faults, read over the printer's LAN MQTT",
+      "language": "JavaScript",
+      "stars": 3,
+      "createdAt": "2026-12-12T00:22:19Z",
+      "topics": [
+        "3d-printing",
+        "bambu-lab",
+        "dashboard",
+        "go2rtc",
+        "kiosk",
+        "mqtt"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50861805",
+          "title": "3D printer dashboard – \"hologram\" overlaid over live video"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 20,
+      "id": 1485205160,
+      "fullName": "cienvita/pqc",
+      "url": "https://github.com/cienvita/pqc",
+      "description": "Research into post-quantum cryptography: SHA-3 and ML-DSA in C#, C and Rust",
+      "language": "C#",
+      "stars": 2,
+      "createdAt": "2026-12-05T23:21:27Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50860767",
+          "title": "Research into post-quantum cryptography: SHA-3M-DSA in C#, C and Rust"
         }
       ],
       "streakDays": 1,

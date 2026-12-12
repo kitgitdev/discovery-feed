@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "community",
-  "generatedAt": "2026-12-11T18:26:15Z",
+  "generatedAt": "2026-12-12T17:04:43Z",
   "window": {
     "start": "2026-12-01T00:00:00Z",
     "end": "2027-01-01T00:00:00Z"
@@ -19,7 +19,7 @@
       "fullName": "weavon/weavon",
       "description": "Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.",
       "language": "Rust",
-      "stars": 1140,
+      "stars": 1182,
       "createdAt": "2026-11-09T20:51:25Z",
       "topics": [
         "better-pandoc",
@@ -211,6 +211,44 @@
       "rank": 6
     },
     {
+      "id": 1488390077,
+      "fullName": "anshpay/simbox",
+      "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+      "language": "Python",
+      "stars": 2729,
+      "createdAt": "2026-12-08T11:49:20Z",
+      "topics": [
+        "apple",
+        "devtools",
+        "ios-simulator",
+        "kvm",
+        "linux",
+        "macos",
+        "qemu",
+        "swift",
+        "swiftui",
+        "vulkan",
+        "x86sim",
+        "xcode"
+      ],
+      "url": "https://github.com/anshpay/simbox",
+      "communitySourceCount": 1,
+      "mentionCount": 2,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50849504",
+          "title": "Run Apple's ecosystem at near-native speed on Linux"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50859596",
+          "title": "All-in-one Linux orchestrator and performance layer for Apple's ecosystem"
+        }
+      ],
+      "rank": 7
+    },
+    {
       "id": 937253475,
       "fullName": "anthropics/claude-code",
       "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
@@ -233,7 +271,7 @@
           "title": "Claude can't open Amazon, and Amazon's robots.txt disallows Claude agents"
         }
       ],
-      "rank": 7
+      "rank": 8
     },
     {
       "id": 1427964461,
@@ -258,7 +296,7 @@
           "title": "• Matching GPT-4's 100k tokenizer compression with a 32k vocabulary"
         }
       ],
-      "rank": 8
+      "rank": 9
     },
     {
       "id": 1431972756,
@@ -296,7 +334,7 @@
           "title": "Show HN: AI Development Environments as Code"
         }
       ],
-      "rank": 9
+      "rank": 10
     },
     {
       "id": 830523531,
@@ -316,7 +354,7 @@
           "title": "wBlock 4.0.0 – New custom Rust filter engine built around uBlock Origin syntax"
         }
       ],
-      "rank": 10
+      "rank": 11
     },
     {
       "id": 1491962058,
@@ -336,7 +374,7 @@
           "title": "GitHub -Claude-exit: Salvage all Claude Code sessions and data"
         }
       ],
-      "rank": 11
+      "rank": 12
     },
     {
       "id": 1339892025,
@@ -363,7 +401,7 @@
           "title": "Show HN: Hotline – Text or call local Claude Code and Codex from your phone"
         }
       ],
-      "rank": 12
+      "rank": 13
     },
     {
       "id": 190788736,
@@ -403,14 +441,14 @@
           "title": "Anthropic 员工怎么看待 AI"
         }
       ],
-      "rank": 13
+      "rank": 14
     },
     {
       "id": 1452988013,
       "fullName": "A79-ai/ampup-memory",
       "description": " Memory for AI agents that learns from successful runs ·  +28.9 pts root-cause accuracy on ORCA-bench ·  Facts that cite their source, with read permissions ·  Rust · MCP · Claude Code plugin · your laptop or your Iceberg bucket",
       "language": "Rust",
-      "stars": 32,
+      "stars": 42,
       "createdAt": "2026-11-10T17:37:16Z",
       "topics": [
         "agent-memory",
@@ -435,7 +473,7 @@
           "title": "Show HN: Local agent memory that learns from agent trajectories, in Rust"
         }
       ],
-      "rank": 14
+      "rank": 15
     },
     {
       "id": 1364572610,
@@ -461,7 +499,7 @@
           "title": "Show HN: Rigtune – Measure your GPU instead of guessing vLLM/SGLang flags"
         }
       ],
-      "rank": 15
+      "rank": 16
     },
     {
       "id": 1486168944,
@@ -481,7 +519,7 @@
           "title": "Show HN: A Claude skill for a last check on your camera-ready submission"
         }
       ],
-      "rank": 16
+      "rank": 17
     },
     {
       "id": 1487256198,
@@ -522,74 +560,57 @@
           "title": "Show HN: SyTrafficMonitor (MikroTik RouterOS Web Proxy)"
         }
       ],
-      "rank": 17
-    },
-    {
-      "id": 1169168953,
-      "fullName": "aciderix/portable-retro-games",
-      "description": "Play retro games instantly — each game is a single standalone HTML file, no install, no server, works offline in any browser forever",
-      "language": "Python",
-      "stars": 28,
-      "createdAt": "2026-02-28T09:24:37Z",
-      "topics": [],
-      "url": "https://github.com/aciderix/portable-retro-games",
-      "communitySourceCount": 1,
-      "mentionCount": 1,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50786780",
-          "title": "Portable Retro Games"
-        }
-      ],
       "rank": 18
     },
     {
-      "id": 1488058773,
-      "fullName": "actava-ai/lattice",
-      "description": "The agent harness for scientific discovery",
-      "language": "Go",
-      "stars": 13,
-      "createdAt": "2026-12-08T06:35:03Z",
+      "id": 1415719322,
+      "fullName": "abird-ai/zerogravity",
+      "description": "The blazingly fast inference stack you can program live.",
+      "language": "Rust",
+      "stars": 2,
+      "createdAt": "2026-10-12T14:31:50Z",
       "topics": [
-        "agents",
-        "ai-for-science",
-        "claude-code",
-        "codex",
-        "daytona",
-        "e2b",
-        "modal",
-        "research",
-        "tmux"
+        "ai-engineering",
+        "ai-model",
+        "ai-tools",
+        "high-performance",
+        "inference",
+        "inference-api",
+        "inference-engine",
+        "inference-optimization",
+        "inference-sdk",
+        "inference-server",
+        "mcp",
+        "mcp-server"
       ],
-      "url": "https://github.com/actava-ai/lattice",
+      "url": "https://github.com/abird-ai/zerogravity",
       "communitySourceCount": 1,
       "mentionCount": 1,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50845937",
-          "title": "Lattice: Open-Source Agent Harness for Scientific Discovery"
+          "url": "https://news.ycombinator.com/item?id=50867179",
+          "title": "Show HN: Zerogravity: An inference stack your agents can program live in Rust"
         }
       ],
       "rank": 19
     },
     {
-      "id": 1421689981,
-      "fullName": "AdityaGavit/emoji-cheat-sheet",
-      "description": "An offline-ready emoji cheat sheet. ",
-      "language": null,
-      "stars": 1,
-      "createdAt": "2026-10-16T05:28:46Z",
+      "id": 1492449171,
+      "fullName": "Abudi38486/UniDex",
+      "description": "A lightweight Windows batch script that brings a desktop-like experience to unsupported Android phones using ADB and scrcpy. No Samsung DeX required!",
+      "language": "Batchfile",
+      "stars": 0,
+      "createdAt": "2026-12-11T09:23:16Z",
       "topics": [],
-      "url": "https://github.com/AdityaGavit/emoji-cheat-sheet",
+      "url": "https://github.com/Abudi38486/UniDex",
       "communitySourceCount": 1,
       "mentionCount": 1,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50793252",
-          "title": "Show HN: Emoji Cheat Sheet"
+          "url": "https://news.ycombinator.com/item?id=50866520",
+          "title": "Show HN: Samsung Dex for Unsupported Devices"
         }
       ],
       "rank": 20
@@ -598,13 +619,13 @@
   "monthly": {
     "status": "collecting",
     "coveredFrom": "2026-12-06T00:59:38Z",
-    "asOf": "2026-12-11T18:26:14Z",
-    "observedDays": 6,
+    "asOf": "2026-12-12T17:04:42Z",
+    "observedDays": 7,
     "sourceDays": {
-      "hacker-news": 6,
-      "hello-github": 6,
+      "hacker-news": 7,
+      "hello-github": 7,
       "linux-do": 0,
-      "ruanyf-weekly": 6,
+      "ruanyf-weekly": 7,
       "github-repository-metadata": 1
     }
   }
