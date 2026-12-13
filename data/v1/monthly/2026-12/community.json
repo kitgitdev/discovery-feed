@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "community",
-  "generatedAt": "2026-12-12T17:04:43Z",
+  "generatedAt": "2026-12-13T16:17:41Z",
   "window": {
     "start": "2026-12-01T00:00:00Z",
     "end": "2027-01-01T00:00:00Z"
@@ -19,7 +19,7 @@
       "fullName": "weavon/weavon",
       "description": "Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.",
       "language": "Rust",
-      "stars": 1182,
+      "stars": 1251,
       "createdAt": "2026-11-09T20:51:25Z",
       "topics": [
         "better-pandoc",
@@ -215,7 +215,7 @@
       "fullName": "anshpay/simbox",
       "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
       "language": "Python",
-      "stars": 2729,
+      "stars": 3081,
       "createdAt": "2026-12-08T11:49:20Z",
       "topics": [
         "apple",
@@ -444,6 +444,40 @@
       "rank": 14
     },
     {
+      "id": 1491559010,
+      "fullName": "51bodila/all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "language": "Python",
+      "stars": 6106,
+      "createdAt": "2026-12-10T16:25:28Z",
+      "topics": [
+        "abliterated",
+        "cli",
+        "gguf",
+        "llm",
+        "local-ai",
+        "local-llm",
+        "offline-ai",
+        "ollama",
+        "privacy",
+        "python",
+        "self-hosted",
+        "uncensored",
+        "uncensored-ai"
+      ],
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "communitySourceCount": 1,
+      "mentionCount": 1,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50874821",
+          "title": "All-uncensored-AI: Your own uncensored AI on your computer or phone. One"
+        }
+      ],
+      "rank": 15
+    },
+    {
       "id": 1452988013,
       "fullName": "A79-ai/ampup-memory",
       "description": " Memory for AI agents that learns from successful runs ·  +28.9 pts root-cause accuracy on ORCA-bench ·  Facts that cite their source, with read permissions ·  Rust · MCP · Claude Code plugin · your laptop or your Iceberg bucket",
@@ -473,7 +507,7 @@
           "title": "Show HN: Local agent memory that learns from agent trajectories, in Rust"
         }
       ],
-      "rank": 15
+      "rank": 16
     },
     {
       "id": 1364572610,
@@ -499,7 +533,7 @@
           "title": "Show HN: Rigtune – Measure your GPU instead of guessing vLLM/SGLang flags"
         }
       ],
-      "rank": 16
+      "rank": 17
     },
     {
       "id": 1486168944,
@@ -519,7 +553,7 @@
           "title": "Show HN: A Claude skill for a last check on your camera-ready submission"
         }
       ],
-      "rank": 17
+      "rank": 18
     },
     {
       "id": 1487256198,
@@ -560,57 +594,32 @@
           "title": "Show HN: SyTrafficMonitor (MikroTik RouterOS Web Proxy)"
         }
       ],
-      "rank": 18
-    },
-    {
-      "id": 1415719322,
-      "fullName": "abird-ai/zerogravity",
-      "description": "The blazingly fast inference stack you can program live.",
-      "language": "Rust",
-      "stars": 2,
-      "createdAt": "2026-10-12T14:31:50Z",
-      "topics": [
-        "ai-engineering",
-        "ai-model",
-        "ai-tools",
-        "high-performance",
-        "inference",
-        "inference-api",
-        "inference-engine",
-        "inference-optimization",
-        "inference-sdk",
-        "inference-server",
-        "mcp",
-        "mcp-server"
-      ],
-      "url": "https://github.com/abird-ai/zerogravity",
-      "communitySourceCount": 1,
-      "mentionCount": 1,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50867179",
-          "title": "Show HN: Zerogravity: An inference stack your agents can program live in Rust"
-        }
-      ],
       "rank": 19
     },
     {
-      "id": 1492449171,
-      "fullName": "Abudi38486/UniDex",
-      "description": "A lightweight Windows batch script that brings a desktop-like experience to unsupported Android phones using ADB and scrcpy. No Samsung DeX required!",
-      "language": "Batchfile",
-      "stars": 0,
-      "createdAt": "2026-12-11T09:23:16Z",
-      "topics": [],
-      "url": "https://github.com/Abudi38486/UniDex",
+      "id": 1494269801,
+      "fullName": "abdullaabdullazade/openping",
+      "description": "Self-hosted Slack alternative that refuses to paywall SSO, LDAP sync, compliance export, SIEM logging, antivirus and huddles. 100% open source, AGPL-3.0.",
+      "language": "Rust",
+      "stars": 6,
+      "createdAt": "2026-12-12T19:09:25Z",
+      "topics": [
+        "chat",
+        "compliance",
+        "nextjs",
+        "rust",
+        "self-hosted",
+        "slack-alternative",
+        "sso"
+      ],
+      "url": "https://github.com/abdullaabdullazade/openping",
       "communitySourceCount": 1,
       "mentionCount": 1,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50866520",
-          "title": "Show HN: Samsung Dex for Unsupported Devices"
+          "url": "https://news.ycombinator.com/item?id=50869044",
+          "title": "OpenPing – self-hosted Slack alternative, SSO/SIEM/compliance included free"
         }
       ],
       "rank": 20
@@ -619,13 +628,13 @@
   "monthly": {
     "status": "collecting",
     "coveredFrom": "2026-12-06T00:59:38Z",
-    "asOf": "2026-12-12T17:04:42Z",
-    "observedDays": 7,
+    "asOf": "2026-12-13T16:17:40Z",
+    "observedDays": 8,
     "sourceDays": {
-      "hacker-news": 7,
-      "hello-github": 7,
+      "hacker-news": 8,
+      "hello-github": 8,
       "linux-do": 0,
-      "ruanyf-weekly": 7,
+      "ruanyf-weekly": 8,
       "github-repository-metadata": 1
     }
   }

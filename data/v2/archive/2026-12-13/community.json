@@ -1,0 +1,599 @@
+{
+  "schemaVersion": 2,
+  "kind": "community",
+  "generatedAt": "2026-12-13T16:17:19Z",
+  "window": {
+    "start": "2026-12-06T16:17:19Z",
+    "end": "2026-12-13T16:17:19Z"
+  },
+  "sources": {
+    "github-search": "ok",
+    "hacker-news": "ok",
+    "hello-github": "ok",
+    "linux-do": "unavailable",
+    "oss-radar": "ok",
+    "github-repository-metadata": "partial",
+    "ruanyf-weekly": "ok"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "id": 1491559010,
+      "fullName": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "language": "Python",
+      "stars": 6106,
+      "createdAt": "2026-12-10T16:25:28Z",
+      "topics": [
+        "abliterated",
+        "cli",
+        "gguf",
+        "llm",
+        "local-ai",
+        "local-llm",
+        "offline-ai",
+        "ollama",
+        "privacy",
+        "python",
+        "self-hosted",
+        "uncensored",
+        "uncensored-ai"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": {
+        "value": 5991,
+        "estimated": false,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/51bodila/all-uncensored-ai"
+      },
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50874821",
+          "title": "All-uncensored-AI: Your own uncensored AI on your computer or phone. One"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 2,
+      "id": 1130564872,
+      "fullName": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars": 93934,
+      "createdAt": "2026-01-08T17:26:06Z",
+      "topics": [
+        "agent",
+        "ai",
+        "dashboard",
+        "gemini-cli-extension",
+        "geopolitics",
+        "mcp",
+        "mcp-server",
+        "monitoring",
+        "news",
+        "opensource",
+        "osint",
+        "palantir",
+        "situation"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": {
+        "value": 2190,
+        "estimated": false,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/koala73/worldmonitor"
+      },
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50873193",
+          "title": "Koala73/worldmonitor: Open-source real-time global intelligence dashboard"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 3,
+      "id": 1494269801,
+      "fullName": "abdullaabdullazade/openping",
+      "url": "https://github.com/abdullaabdullazade/openping",
+      "description": "Self-hosted Slack alternative that refuses to paywall SSO, LDAP sync, compliance export, SIEM logging, antivirus and huddles. 100% open source, AGPL-3.0.",
+      "language": "Rust",
+      "stars": 6,
+      "createdAt": "2026-12-12T19:09:25Z",
+      "topics": [
+        "chat",
+        "compliance",
+        "nextjs",
+        "rust",
+        "self-hosted",
+        "slack-alternative",
+        "sso"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50869044",
+          "title": "OpenPing – self-hosted Slack alternative, SSO/SIEM/compliance included free"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 4,
+      "id": 1443172927,
+      "fullName": "abhijeeth12/igotchu",
+      "url": "https://github.com/abhijeeth12/igotchu",
+      "description": "Proactive engineering partner and evidence-gated production-readiness auditor for AI coding agents (Agent Skill + Claude Code plugin)",
+      "language": "Python",
+      "stars": 1,
+      "createdAt": "2026-11-02T15:59:17Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50873600",
+          "title": "Show HN: Igotchu – Catch auth, payment, and DB bugs in AI-built apps before prod"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 5,
+      "id": 1492178819,
+      "fullName": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "language": "Python",
+      "stars": 1802,
+      "createdAt": "2026-12-11T04:21:45Z",
+      "topics": [
+        "llama-cpp",
+        "local-ai",
+        "looped-transformer",
+        "mlx",
+        "music-generation",
+        "song-generation",
+        "text-to-audio",
+        "text-to-music",
+        "vllm"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50874344",
+          "title": "Ace Music V1 Flash: Local open weight text to song"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 6,
+      "id": 1308726743,
+      "fullName": "Acorn221/linkedin-custom-profile-images",
+      "url": "https://github.com/Acorn221/linkedin-custom-profile-images",
+      "description": "Animate your linkedin profile picture",
+      "language": "TypeScript",
+      "stars": 9,
+      "createdAt": "2026-07-22T11:16:37Z",
+      "topics": [
+        "gif",
+        "hdr",
+        "linkedin",
+        "linkedin-profile"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50875630",
+          "title": "Show HN: Animate your LinkedIn profile picture"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 7,
+      "id": 1412163073,
+      "fullName": "adammiribyan/superfind",
+      "url": "https://github.com/adammiribyan/superfind",
+      "description": "Ctrl-R for your coding agents: find past sessions by what you remember.",
+      "language": "Go",
+      "stars": 3,
+      "createdAt": "2026-10-09T16:45:24Z",
+      "topics": [
+        "ai-coding",
+        "bash",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "golang",
+        "grok",
+        "linux",
+        "macos",
+        "terminal",
+        "tui",
+        "zsh"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50869669",
+          "title": "Show HN: Find That Agent Session"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 8,
+      "id": 1492364152,
+      "fullName": "ai-council-io/ai-council",
+      "url": "https://github.com/ai-council-io/ai-council",
+      "description": "AI Council",
+      "language": "Python",
+      "stars": 3,
+      "createdAt": "2026-12-11T07:57:06Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50874379",
+          "title": "Show HN: AI Council – Code graph and file-anchored knowledge for coding agents"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 9,
+      "id": 1438896520,
+      "fullName": "alexrel/macamp",
+      "url": "https://github.com/alexrel/macamp",
+      "description": "Winamp 2.95 for the Mac: the classic skinned player, pixel for pixel, in Swift with AppKit and SwiftUI.",
+      "language": "Swift",
+      "stars": 173,
+      "createdAt": "2026-10-29T19:56:58Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50871076",
+          "title": "Winamp 2.95 for the Mac"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 10,
+      "id": 1079560616,
+      "fullName": "anthropics/sandbox-runtime",
+      "url": "https://github.com/anthropics/sandbox-runtime",
+      "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+      "language": "TypeScript",
+      "stars": 7507,
+      "createdAt": "2025-10-20T02:52:10Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50870618",
+          "title": "Why did Anthropic loose touch?"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 11,
+      "id": 1489608185,
+      "fullName": "apoorvdarshan/compilm",
+      "url": "https://github.com/apoorvdarshan/compilm",
+      "description": "Compilm: a film studio making short films entirely in code. The films are in films/, the website in site/.",
+      "language": "JavaScript",
+      "stars": 3,
+      "createdAt": "2026-12-09T08:35:46Z",
+      "topics": [
+        "3d-animation",
+        "ai",
+        "animation",
+        "blender",
+        "blender-python",
+        "claude",
+        "cloudflare-workers",
+        "compilm",
+        "cycles",
+        "elevenlabs",
+        "film-studio",
+        "javascript",
+        "procedural-animation",
+        "short-film",
+        "threejs",
+        "webgl",
+        "website"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50873131",
+          "title": "Show HN: Four – a 60s anime horror short, every frame made by Python in Blender"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 12,
+      "id": 1494500137,
+      "fullName": "ARelaxedScholar/jericho-falls",
+      "url": "https://github.com/ARelaxedScholar/jericho-falls",
+      "description": "Unofficial lightweight, open-source companion & Parametric EQ for Moondrop wireless earbuds",
+      "language": "Rust",
+      "stars": 0,
+      "createdAt": "2026-12-13T00:45:15Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50873145",
+          "title": "Jericho Falls – 2.76 MB formally verified Rust companion app for Moondrop iems"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 13,
+      "id": 1489845571,
+      "fullName": "arsentev-ai/finbert-alternative-financial-sentiment",
+      "url": "https://github.com/arsentev-ai/finbert-alternative-financial-sentiment",
+      "description": "Financial Sentiment by Evgenii Arsentev: open MIT-licensed alternative to FinBERT for financial sentiment analysis (positive / negative / neutral). Smaller, faster, free for commercial use.",
+      "language": "Python",
+      "stars": 0,
+      "createdAt": "2026-12-09T12:13:12Z",
+      "topics": [
+        "deberta-v3",
+        "finance",
+        "financial-sentiment-analysis",
+        "finbert",
+        "finbert-alternative",
+        "fintech",
+        "huggingface",
+        "knowledge-distillation",
+        "nlp",
+        "sentiment-analysis",
+        "text-classification",
+        "transformers"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50875388",
+          "title": "Show HN: Financial Sentiment – small MIT-licensed model for financial text tone"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 14,
+      "id": 46130068,
+      "fullName": "Artelnics/opennn",
+      "url": "https://github.com/Artelnics/opennn",
+      "description": "OpenNN - Open Neural Networks Library",
+      "language": "C++",
+      "stars": 1209,
+      "createdAt": "2015-11-13T15:30:27Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50874601",
+          "title": "Show HN: OpenNN – a C++ neural network library benchmarked against PyTorch"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 15,
+      "id": 1477730542,
+      "fullName": "baalimago/kennelbench",
+      "url": "https://github.com/baalimago/kennelbench",
+      "description": "An agentic testsuite designed to test the capabilities of agents against a \"real\" product story, as defined in every-changing opanapi specs + benchmarks.",
+      "language": "Go",
+      "stars": 1,
+      "createdAt": "2026-11-30T10:58:48Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50868825",
+          "title": "Show HN: Kennelbench – Which language is the most token-efficient for CRUD apps?"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 16,
+      "id": 1494347469,
+      "fullName": "backnotprop/scrapmcp",
+      "url": "https://github.com/backnotprop/scrapmcp",
+      "description": "Give your agents good taste. Turn your X bookmarks into a visual catalog your AI agents can search over MCP.",
+      "language": "TypeScript",
+      "stars": 9,
+      "createdAt": "2026-12-12T20:47:39Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50869745",
+          "title": "Show HN: ScrapMCP – curate your bookmarks with agents"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 17,
+      "id": 1495098169,
+      "fullName": "beartell/ahtml-stack",
+      "url": "https://github.com/beartell/ahtml-stack",
+      "description": "Agentic HTML (A-HTML) & Cognitive Web Stack — Zero-Dependency RFC-0001 Reference Implementation",
+      "language": "JavaScript",
+      "stars": 3,
+      "createdAt": "2026-12-13T14:07:30Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50877041",
+          "title": "Agentic HTML Stack"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 18,
+      "id": 1492740998,
+      "fullName": "Bibarud/uddicode-ott-architecture",
+      "url": "https://github.com/Bibarud/uddicode-ott-architecture",
+      "description": "6-platform white-label IPTV/OTT media player architecture (Android TV, Tizen, webOS, Roku, Windows MSIX, MSX) + self-hosted Go/PostgreSQL portal",
+      "language": null,
+      "stars": 0,
+      "createdAt": "2026-12-11T14:02:07Z",
+      "topics": [
+        "android-tv",
+        "golang",
+        "iptv",
+        "media-player",
+        "ott",
+        "roku",
+        "smart-tv",
+        "tizen",
+        "webos",
+        "white-label"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50875040",
+          "title": "Show HN: UddiCode OTT – 6-platform white-label TV player stack and Go portal"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 19,
+      "id": 1482558985,
+      "fullName": "blackbox-protocol/blackbox-protocol",
+      "url": "https://github.com/blackbox-protocol/blackbox-protocol",
+      "description": "Black Box Protocol v1.0: signed, tamper-evident receipts; a test referee for European digital-identity software, independent of the implementations it tests.",
+      "language": "TypeScript",
+      "stars": 0,
+      "createdAt": "2026-12-03T18:56:48Z",
+      "topics": [
+        "conformance-testing",
+        "digital-identity",
+        "eidas",
+        "eudi",
+        "mdoc",
+        "receipts",
+        "sd-jwt",
+        "verifiable-credentials"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50871918",
+          "title": "Show HN: Test your SD-JWT verifier against signed, recheckable EU test cases"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 20,
+      "id": 1472784057,
+      "fullName": "Breaktroughf1/wardmap",
+      "url": "https://github.com/Breaktroughf1/wardmap",
+      "description": "Map what one compromised CI credential can reach: GitHub Actions secrets and AWS, Azure and GCP roles via GitHub OIDC. Query the reach graph, gate new reach in CI, hunt wfx-loot and GhostAction indicators. Read-only.",
+      "language": "Go",
+      "stars": 4,
+      "createdAt": "2026-11-26T06:54:57Z",
+      "topics": [
+        "aws",
+        "azure",
+        "ci-cd",
+        "cli",
+        "cloud-security",
+        "devsecops",
+        "gcp",
+        "github-actions",
+        "golang",
+        "incident-response",
+        "oidc",
+        "supply-chain-security"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50870048",
+          "title": "Show HN: Wardmap – see which cloud roles one stolen GitHub credential can reach"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    }
+  ]
+}
