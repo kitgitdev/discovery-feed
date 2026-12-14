@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "new-stars",
-  "generatedAt": "2026-12-13T16:17:41Z",
+  "generatedAt": "2026-12-14T17:44:38Z",
   "window": {
     "start": "2026-12-01T00:00:00Z",
     "end": "2027-01-01T00:00:00Z"
@@ -15,7 +15,7 @@
       "fullName": "wrong-nebula/sculta",
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "language": "Rust",
-      "stars": 22673,
+      "stars": 25835,
       "createdAt": "2026-12-02T18:09:07Z",
       "topics": [
         "3d",
@@ -35,7 +35,7 @@
       "fullName": "larpcity/larp",
       "description": "LarpCity main repository.",
       "language": "HLSL",
-      "stars": 16659,
+      "stars": 16924,
       "createdAt": "2026-12-05T11:09:19Z",
       "topics": [],
       "url": "https://github.com/larpcity/larp",
@@ -46,7 +46,7 @@
       "fullName": "tiann/iDroid",
       "description": "Open an app. You're in iOS.",
       "language": "C++",
-      "stars": 11182,
+      "stars": 12787,
       "createdAt": "2026-12-09T12:52:57Z",
       "topics": [
         "android",
@@ -61,7 +61,7 @@
       "fullName": "skuza-oss/vodka",
       "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
       "language": "HLSL",
-      "stars": 7402,
+      "stars": 9531,
       "createdAt": "2026-12-06T21:12:44Z",
       "topics": [],
       "url": "https://github.com/skuza-oss/vodka",
@@ -70,9 +70,9 @@
     {
       "id": 1480450111,
       "fullName": "mxhm11cr/WSM",
-      "description": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
+      "description": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
       "language": "C++",
-      "stars": 7290,
+      "stars": 7425,
       "createdAt": "2026-12-02T08:36:55Z",
       "topics": [],
       "url": "https://github.com/mxhm11cr/WSM",
@@ -83,7 +83,7 @@
       "fullName": "HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
       "language": "JavaScript",
-      "stars": 6921,
+      "stars": 7324,
       "createdAt": "2026-12-06T05:12:35Z",
       "topics": [
         "agentic-ai",
@@ -105,7 +105,7 @@
       "fullName": "51bodila/all-uncensored-ai",
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "language": "Python",
-      "stars": 6106,
+      "stars": 6599,
       "createdAt": "2026-12-10T16:25:28Z",
       "topics": [
         "abliterated",
@@ -130,7 +130,7 @@
       "fullName": "RitOnchain/awesome-claude-trading",
       "description": "Curated list of awesome Claude trading resources.",
       "language": "Python",
-      "stars": 4499,
+      "stars": 4559,
       "createdAt": "2026-12-08T10:52:45Z",
       "topics": [
         "algorithmic-trading",
@@ -140,22 +140,47 @@
       "rank": 8
     },
     {
+      "id": 1480643791,
+      "fullName": "LewisOrton/tailremote",
+      "description": "0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.",
+      "language": "C",
+      "stars": 4393,
+      "createdAt": "2026-12-02T11:33:28Z",
+      "topics": [
+        "hevc",
+        "hyprland",
+        "linux",
+        "low-latency",
+        "macos",
+        "omarchy",
+        "remote-desktop",
+        "screen-sharing",
+        "self-hosted",
+        "tailscale",
+        "virtual-display",
+        "webrtc",
+        "windows"
+      ],
+      "url": "https://github.com/LewisOrton/tailremote",
+      "rank": 9
+    },
+    {
       "id": 1479971891,
       "fullName": "openai/mcpfs",
       "description": "MCP Filesystem Tools",
       "language": "Rust",
-      "stars": 3891,
+      "stars": 3949,
       "createdAt": "2026-12-01T22:52:12Z",
       "topics": [],
       "url": "https://github.com/openai/mcpfs",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": 1490501084,
       "fullName": "51bodila/quant-trading-math",
       "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
       "language": "Python",
-      "stars": 3737,
+      "stars": 3879,
       "createdAt": "2026-12-09T22:03:13Z",
       "topics": [
         "algorithmic-trading",
@@ -166,14 +191,14 @@
         "quantitative-finance"
       ],
       "url": "https://github.com/51bodila/quant-trading-math",
-      "rank": 10
+      "rank": 11
     },
     {
       "id": 1484743156,
       "fullName": "Covex-Code/covex-neuron",
       "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
       "language": "Python",
-      "stars": 3473,
+      "stars": 3468,
       "createdAt": "2026-12-05T14:06:06Z",
       "topics": [
         "aws-trainium",
@@ -185,17 +210,6 @@
         "vllm"
       ],
       "url": "https://github.com/Covex-Code/covex-neuron",
-      "rank": 11
-    },
-    {
-      "id": 1484365786,
-      "fullName": "MiniMax-AI/MFlashKV",
-      "description": null,
-      "language": "C++",
-      "stars": 3125,
-      "createdAt": "2026-12-05T06:13:39Z",
-      "topics": [],
-      "url": "https://github.com/MiniMax-AI/MFlashKV",
       "rank": 12
     },
     {
@@ -203,7 +217,7 @@
       "fullName": "anshpay/simbox",
       "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
       "language": "Python",
-      "stars": 3081,
+      "stars": 3313,
       "createdAt": "2026-12-08T11:49:20Z",
       "topics": [
         "apple",
@@ -223,22 +237,11 @@
       "rank": 13
     },
     {
-      "id": 1488556006,
-      "fullName": "QwenLM/Qwen-SVG",
-      "description": null,
-      "language": null,
-      "stars": 3056,
-      "createdAt": "2026-12-08T14:10:15Z",
-      "topics": [],
-      "url": "https://github.com/QwenLM/Qwen-SVG",
-      "rank": 14
-    },
-    {
       "id": 1489850156,
       "fullName": "Misakago/langcore-live2d-studio",
-      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
       "language": "TypeScript",
-      "stars": 3052,
+      "stars": 3276,
       "createdAt": "2026-12-09T12:17:22Z",
       "topics": [
         "2d-animation",
@@ -261,17 +264,28 @@
         "zero-sdk"
       ],
       "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "rank": 14
+    },
+    {
+      "id": 1488556006,
+      "fullName": "QwenLM/Qwen-SVG",
+      "description": null,
+      "language": null,
+      "stars": 3227,
+      "createdAt": "2026-12-08T14:10:15Z",
+      "topics": [],
+      "url": "https://github.com/QwenLM/Qwen-SVG",
       "rank": 15
     },
     {
-      "id": 1482853152,
-      "fullName": "xikhar/pixelcore",
-      "description": "An Agent Skill for making pixel art games and animations",
-      "language": "JavaScript",
-      "stars": 2790,
-      "createdAt": "2026-12-04T00:52:37Z",
+      "id": 1484365786,
+      "fullName": "MiniMax-AI/MFlashKV",
+      "description": null,
+      "language": "C++",
+      "stars": 3196,
+      "createdAt": "2026-12-05T06:13:39Z",
       "topics": [],
-      "url": "https://github.com/xikhar/pixelcore",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
       "rank": 16
     },
     {
@@ -279,18 +293,29 @@
       "fullName": "sai2fast/zword",
       "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
       "language": "Rust",
-      "stars": 2747,
+      "stars": 2944,
       "createdAt": "2026-12-07T06:58:03Z",
       "topics": [],
       "url": "https://github.com/sai2fast/zword",
       "rank": 17
     },
     {
+      "id": 1482853152,
+      "fullName": "xikhar/pixelcore",
+      "description": "An Agent Skill for making pixel art games and animations",
+      "language": "JavaScript",
+      "stars": 2936,
+      "createdAt": "2026-12-04T00:52:37Z",
+      "topics": [],
+      "url": "https://github.com/xikhar/pixelcore",
+      "rank": 18
+    },
+    {
       "id": 1480724426,
       "fullName": "mrnote-ai/MRNote",
       "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
       "language": "TypeScript",
-      "stars": 2701,
+      "stars": 2911,
       "createdAt": "2026-12-02T12:46:30Z",
       "topics": [
         "ai",
@@ -315,54 +340,30 @@
         "xlsx"
       ],
       "url": "https://github.com/mrnote-ai/MRNote",
-      "rank": 18
+      "rank": 19
     },
     {
       "id": 1491482026,
       "fullName": "RitOnchain/awesome-free-ai-apis",
       "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
       "language": "Python",
-      "stars": 2689,
+      "stars": 2819,
       "createdAt": "2026-12-10T15:21:20Z",
       "topics": [
         "awesome-list",
         "free-llm-api"
       ],
       "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-      "rank": 19
-    },
-    {
-      "id": 1485318130,
-      "fullName": "atomsprout/vphone-windows",
-      "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
-      "language": "Swift",
-      "stars": 2113,
-      "createdAt": "2026-12-06T02:37:02Z",
-      "topics": [
-        "arm64",
-        "emulator",
-        "ios",
-        "iphone",
-        "metal",
-        "qemu",
-        "reverse-engineering",
-        "tcg",
-        "virtualization",
-        "vphone",
-        "vulkan",
-        "windows"
-      ],
-      "url": "https://github.com/atomsprout/vphone-windows",
       "rank": 20
     }
   ],
   "monthly": {
     "status": "collecting",
     "coveredFrom": "2026-12-04T12:33:15Z",
-    "asOf": "2026-12-13T16:17:41Z",
-    "observedDays": 10,
+    "asOf": "2026-12-14T17:44:38Z",
+    "observedDays": 11,
     "sourceDays": {
-      "monthly-github-search": 10
+      "monthly-github-search": 11
     }
   }
 }

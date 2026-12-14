@@ -1,89 +1,45 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "abudi38486/unidex": {
-      "topics": [],
-      "fetchedAt": "2026-12-12T17:04:20Z"
-    },
-    "aizen-rs/aizen": {
-      "topics": [],
-      "fetchedAt": "2026-12-12T17:04:20Z"
-    },
-    "arisalexis/quiet-vault": {
-      "topics": [],
-      "fetchedAt": "2026-12-12T17:04:20Z"
-    },
-    "breaktheready/unveil": {
-      "topics": [],
-      "fetchedAt": "2026-12-12T17:04:20Z"
-    },
-    "cienvita/pqc": {
-      "topics": [],
-      "fetchedAt": "2026-12-12T17:04:20Z"
-    },
-    "skuza-oss/vodka": {
-      "topics": [],
-      "fetchedAt": "2026-12-13T16:17:19Z"
-    },
     "qwenlm/qwen-svg": {
       "topics": [],
-      "fetchedAt": "2026-12-13T16:17:19Z"
-    },
-    "sai2fast/zword": {
-      "topics": [],
-      "fetchedAt": "2026-12-13T16:17:19Z"
+      "fetchedAt": "2026-12-14T17:44:06Z"
     },
     "anomalyco/tear": {
       "topics": [],
-      "fetchedAt": "2026-12-13T16:17:19Z"
-    },
-    "shengshu-ai/vidu-s3": {
-      "topics": [],
-      "fetchedAt": "2026-12-13T16:17:19Z"
+      "fetchedAt": "2026-12-14T17:44:06Z"
     },
     "facebookresearch/universal-brain": {
       "topics": [],
-      "fetchedAt": "2026-12-13T16:17:19Z"
+      "fetchedAt": "2026-12-14T17:44:06Z"
     },
     "petergpt/cpp-3d-styles": {
       "topics": [],
-      "fetchedAt": "2026-12-13T16:17:19Z"
+      "fetchedAt": "2026-12-14T17:44:06Z"
     },
-    "abhijeeth12/igotchu": {
+    "philschmidd/veyra-wallet": {
       "topics": [],
-      "fetchedAt": "2026-12-13T16:17:19Z"
+      "fetchedAt": "2026-12-14T17:44:06Z"
     },
-    "ai-council-io/ai-council": {
+    "0xnikter/apogee": {
       "topics": [],
-      "fetchedAt": "2026-12-13T16:17:19Z"
+      "fetchedAt": "2026-12-14T17:44:06Z"
     },
-    "alexrel/macamp": {
+    "394group/masonrat-rce-exploit": {
       "topics": [],
-      "fetchedAt": "2026-12-13T16:17:19Z"
+      "fetchedAt": "2026-12-14T17:44:06Z"
     },
-    "anthropics/sandbox-runtime": {
+    "5um-4n/llm-bench-diff": {
       "topics": [],
-      "fetchedAt": "2026-12-13T16:17:19Z"
+      "fetchedAt": "2026-12-14T17:44:06Z"
     },
-    "arelaxedscholar/jericho-falls": {
+    "alexrlocke/neorex": {
       "topics": [],
-      "fetchedAt": "2026-12-13T16:17:19Z"
+      "fetchedAt": "2026-12-14T17:44:06Z"
     },
-    "artelnics/opennn": {
+    "astrovpk/paranoia": {
       "topics": [],
-      "fetchedAt": "2026-12-13T16:17:19Z"
-    },
-    "baalimago/kennelbench": {
-      "topics": [],
-      "fetchedAt": "2026-12-13T16:17:19Z"
-    },
-    "backnotprop/scrapmcp": {
-      "topics": [],
-      "fetchedAt": "2026-12-13T16:17:19Z"
-    },
-    "beartell/ahtml-stack": {
-      "topics": [],
-      "fetchedAt": "2026-12-13T16:17:19Z"
+      "fetchedAt": "2026-12-14T17:44:06Z"
     }
   }
 }

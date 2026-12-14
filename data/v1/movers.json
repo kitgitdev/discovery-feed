@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "movers",
-  "generatedAt": "2026-12-13T16:17:19Z",
+  "generatedAt": "2026-12-14T17:44:06Z",
   "window": {
     "start": "2026-12-09T15:19:52Z",
-    "end": "2026-12-13T16:17:19Z"
+    "end": "2026-12-14T17:44:06Z"
   },
   "sources": {
     "github-search": "ok"
@@ -18,9 +18,33 @@
       "url": "https://github.com/romanitlogia/lesson2",
       "description": null,
       "language": null,
-      "stars": 998,
+      "stars": 999,
       "createdAt": "2026-02-18T12:36:13Z",
       "topics": [],
+      "starsGained7d": {
+        "value": 7,
+        "estimated": false,
+        "source": "github-snapshots",
+        "baselineAt": "2026-12-09T15:19:52Z"
+      },
+      "baselineStars": 992,
+      "growthPct": 0.7
+    },
+    {
+      "rank": 2,
+      "id": 326453917,
+      "fullName": "qarmin/szyszka",
+      "url": "https://github.com/qarmin/szyszka",
+      "description": "Szyszka is fast and powerful file renamer",
+      "language": "Rust",
+      "stars": 998,
+      "createdAt": "2021-01-03T16:44:14Z",
+      "topics": [
+        "gtk",
+        "linux",
+        "rename-files",
+        "rust"
+      ],
       "starsGained7d": {
         "value": 6,
         "estimated": false,
@@ -31,34 +55,22 @@
       "growthPct": 0.6
     },
     {
-      "rank": 2,
-      "id": 1201942857,
-      "fullName": "alchaincyf/steve-jobs-skill",
-      "url": "https://github.com/alchaincyf/steve-jobs-skill",
-      "description": "乔布斯.skill — Steve Jobs的认知操作系统。6个心智模型 + 8条决策启发式 + 完整表达DNA。由女娲.skill生成。",
-      "language": null,
-      "stars": 999,
-      "createdAt": "2026-04-05T11:28:48Z",
+      "rank": 3,
+      "id": 382176257,
+      "fullName": "f0e/blur",
+      "url": "https://github.com/f0e/blur",
+      "description": "Add motion blur to videos",
+      "language": "C++",
+      "stars": 998,
+      "createdAt": "2021-07-01T23:05:31Z",
       "topics": [
-        "agent-skills",
-        "claude-code",
-        "claude-code-skills",
-        "claude-skills",
-        "codex",
-        "cursor",
-        "decision-making",
-        "gemini-cli",
-        "hermes-agent",
-        "huashu-skills",
-        "mental-models",
-        "nuwa-skill",
-        "openclaw",
-        "opencode",
-        "persona",
-        "product-design",
-        "prompt-engineering",
-        "skills",
-        "steve-jobs"
+        "ffmpeg",
+        "motion-blur",
+        "teknos-blur",
+        "vapoursynth",
+        "video",
+        "video-processing",
+        "video-rendering"
       ],
       "starsGained7d": {
         "value": 5,
@@ -66,53 +78,11 @@
         "source": "github-snapshots",
         "baselineAt": "2026-12-09T15:19:52Z"
       },
-      "baselineStars": 994,
-      "growthPct": 0.5
-    },
-    {
-      "rank": 3,
-      "id": 1343146307,
-      "fullName": "localai-org/kimodo.cpp",
-      "url": "https://github.com/localai-org/kimodo.cpp",
-      "description": "Animate skeletons with natural language; NVIDIA's Kimodo ported to C++/GGML",
-      "language": "C++",
-      "stars": 1000,
-      "createdAt": "2026-08-22T20:26:58Z",
-      "topics": [],
-      "starsGained7d": {
-        "value": 5,
-        "estimated": false,
-        "source": "github-snapshots",
-        "baselineAt": "2026-12-09T15:19:52Z"
-      },
-      "baselineStars": 995,
+      "baselineStars": 993,
       "growthPct": 0.5
     },
     {
       "rank": 4,
-      "id": 4419011,
-      "fullName": "PactInteractive/image-downloader",
-      "url": "https://github.com/PactInteractive/image-downloader",
-      "description": "⬇️ Download images from the web with ease. A browser extension for Google Chrome, Microsoft Edge, and Brave.",
-      "language": "JavaScript",
-      "stars": 1000,
-      "createdAt": "2012-05-23T11:00:57Z",
-      "topics": [
-        "brave-extension",
-        "google-chrome-extension",
-        "microsoft-edge-extension"
-      ],
-      "starsGained7d": {
-        "value": 5,
-        "estimated": false,
-        "source": "github-snapshots",
-        "baselineAt": "2026-12-09T15:19:52Z"
-      },
-      "baselineStars": 995,
-      "growthPct": 0.5
-    },
-    {
-      "rank": 5,
       "id": 1241273478,
       "fullName": "phuryn/pm-brain",
       "url": "https://github.com/phuryn/pm-brain",
@@ -134,77 +104,37 @@
       "growthPct": 0.5
     },
     {
-      "rank": 6,
-      "id": 326453917,
-      "fullName": "qarmin/szyszka",
-      "url": "https://github.com/qarmin/szyszka",
-      "description": "Szyszka is fast and powerful file renamer",
-      "language": "Rust",
-      "stars": 997,
-      "createdAt": "2021-01-03T16:44:14Z",
+      "rank": 5,
+      "id": 61892189,
+      "fullName": "MiKTeX/miktex",
+      "url": "https://github.com/MiKTeX/miktex",
+      "description": "the MiKTeX source code",
+      "language": "C",
+      "stars": 996,
+      "createdAt": "2016-06-24T15:00:19Z",
       "topics": [
-        "gtk",
+        "latex",
         "linux",
-        "rename-files",
-        "rust"
+        "luatex",
+        "macos",
+        "miktex",
+        "miktex-source",
+        "pdftex",
+        "tex",
+        "tex-distribution",
+        "xetex"
       ],
       "starsGained7d": {
-        "value": 5,
+        "value": 4,
         "estimated": false,
         "source": "github-snapshots",
         "baselineAt": "2026-12-09T15:19:52Z"
       },
       "baselineStars": 992,
-      "growthPct": 0.5
-    },
-    {
-      "rank": 7,
-      "id": 382176257,
-      "fullName": "f0e/blur",
-      "url": "https://github.com/f0e/blur",
-      "description": "Add motion blur to videos",
-      "language": "C++",
-      "stars": 997,
-      "createdAt": "2021-07-01T23:05:31Z",
-      "topics": [
-        "ffmpeg",
-        "motion-blur",
-        "teknos-blur",
-        "vapoursynth",
-        "video",
-        "video-processing",
-        "video-rendering"
-      ],
-      "starsGained7d": {
-        "value": 4,
-        "estimated": false,
-        "source": "github-snapshots",
-        "baselineAt": "2026-12-09T15:19:52Z"
-      },
-      "baselineStars": 993,
       "growthPct": 0.4
     },
     {
-      "rank": 8,
-      "id": 1349010501,
-      "fullName": "huawei-bayerlab/marigold-v2",
-      "url": "https://github.com/huawei-bayerlab/marigold-v2",
-      "description": "Marigold V2: Revisiting Diffusion Transformers for Monocular Depth Estimation",
-      "language": "Python",
-      "stars": 997,
-      "createdAt": "2026-08-27T22:52:06Z",
-      "topics": [],
-      "starsGained7d": {
-        "value": 4,
-        "estimated": false,
-        "source": "github-snapshots",
-        "baselineAt": "2026-12-09T15:19:52Z"
-      },
-      "baselineStars": 993,
-      "growthPct": 0.4
-    },
-    {
-      "rank": 9,
+      "rank": 6,
       "id": 80988227,
       "fullName": "msys2/msys2-installer",
       "url": "https://github.com/msys2/msys2-installer",
@@ -223,7 +153,7 @@
       "growthPct": 0.4
     },
     {
-      "rank": 10,
+      "rank": 7,
       "id": 329737290,
       "fullName": "assetnote/blind-ssrf-chains",
       "url": "https://github.com/assetnote/blind-ssrf-chains",
@@ -242,14 +172,14 @@
       "growthPct": 0.3
     },
     {
-      "rank": 11,
-      "id": 258325401,
-      "fullName": "google/nearby",
-      "url": "https://github.com/google/nearby",
-      "description": "🐿️ A collection of projects focused on connectivity that enable building cross-device experiences.",
-      "language": "C++",
-      "stars": 999,
-      "createdAt": "2020-04-23T20:41:37Z",
+      "rank": 8,
+      "id": 730384901,
+      "fullName": "fal-ai/fal",
+      "url": "https://github.com/fal-ai/fal",
+      "description": "⚡ Fastest way to serve open source ML models to millions",
+      "language": "Python",
+      "stars": 996,
+      "createdAt": "2023-12-11T20:09:02Z",
       "topics": [],
       "starsGained7d": {
         "value": 3,
@@ -257,11 +187,56 @@
         "source": "github-snapshots",
         "baselineAt": "2026-12-09T15:19:52Z"
       },
-      "baselineStars": 996,
+      "baselineStars": 993,
       "growthPct": 0.3
     },
     {
-      "rank": 12,
+      "rank": 9,
+      "id": 184327208,
+      "fullName": "godot-extended-libraries/godot-realistic-water",
+      "url": "https://github.com/godot-extended-libraries/godot-realistic-water",
+      "description": "Godot - Realistic Water Shader",
+      "language": "GDShader",
+      "stars": 996,
+      "createdAt": "2019-04-30T20:28:16Z",
+      "topics": [
+        "godot",
+        "godot-demo",
+        "godot-engine",
+        "godot-shader",
+        "godotengine",
+        "shader"
+      ],
+      "starsGained7d": {
+        "value": 3,
+        "estimated": false,
+        "source": "github-snapshots",
+        "baselineAt": "2026-12-09T15:19:52Z"
+      },
+      "baselineStars": 993,
+      "growthPct": 0.3
+    },
+    {
+      "rank": 10,
+      "id": 1349010501,
+      "fullName": "huawei-bayerlab/marigold-v2",
+      "url": "https://github.com/huawei-bayerlab/marigold-v2",
+      "description": "Marigold V2: Revisiting Diffusion Transformers for Monocular Depth Estimation",
+      "language": "Python",
+      "stars": 996,
+      "createdAt": "2026-08-27T22:52:06Z",
+      "topics": [],
+      "starsGained7d": {
+        "value": 3,
+        "estimated": false,
+        "source": "github-snapshots",
+        "baselineAt": "2026-12-09T15:19:52Z"
+      },
+      "baselineStars": 993,
+      "growthPct": 0.3
+    },
+    {
+      "rank": 11,
       "id": 1124536408,
       "fullName": "Kuaishou-OneRec/OpenOneRec",
       "url": "https://github.com/Kuaishou-OneRec/OpenOneRec",
@@ -280,25 +255,16 @@
       "growthPct": 0.3
     },
     {
-      "rank": 13,
-      "id": 61892189,
-      "fullName": "MiKTeX/miktex",
-      "url": "https://github.com/MiKTeX/miktex",
-      "description": "the MiKTeX source code",
-      "language": "C",
-      "stars": 995,
-      "createdAt": "2016-06-24T15:00:19Z",
+      "rank": 12,
+      "id": 556993170,
+      "fullName": "neil-morrison44/pocket-sync",
+      "url": "https://github.com/neil-morrison44/pocket-sync",
+      "description": "A GUI tool (Mac, Windows, Linux) for doing stuff with the Analogue Pocket",
+      "language": "TypeScript",
+      "stars": 1000,
+      "createdAt": "2022-10-24T22:35:44Z",
       "topics": [
-        "latex",
-        "linux",
-        "luatex",
-        "macos",
-        "miktex",
-        "miktex-source",
-        "pdftex",
-        "tex",
-        "tex-distribution",
-        "xetex"
+        "analogue-pocket"
       ],
       "starsGained7d": {
         "value": 3,
@@ -306,11 +272,11 @@
         "source": "github-snapshots",
         "baselineAt": "2026-12-09T15:19:52Z"
       },
-      "baselineStars": 992,
+      "baselineStars": 997,
       "growthPct": 0.3
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": 1163850095,
       "fullName": "runesleo/x-reader",
       "url": "https://github.com/runesleo/x-reader",
@@ -338,7 +304,7 @@
       "growthPct": 0.3
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": 969399025,
       "fullName": "SandAI-org/MagiAttention",
       "url": "https://github.com/SandAI-org/MagiAttention",
@@ -357,7 +323,70 @@
       "growthPct": 0.3
     },
     {
+      "rank": 15,
+      "id": 202413762,
+      "fullName": "scikit-hep/awkward",
+      "url": "https://github.com/scikit-hep/awkward",
+      "description": "Manipulate JSON-like data with NumPy-like idioms.",
+      "language": "Python",
+      "stars": 995,
+      "createdAt": "2019-08-14T19:32:12Z",
+      "topics": [
+        "apache-arrow",
+        "cern-root",
+        "columnar-format",
+        "data-analysis",
+        "jagged-array",
+        "json",
+        "numba",
+        "numpy",
+        "pandas",
+        "python",
+        "ragged-array",
+        "rdataframe",
+        "scikit-hep"
+      ],
+      "starsGained7d": {
+        "value": 3,
+        "estimated": false,
+        "source": "github-snapshots",
+        "baselineAt": "2026-12-09T15:19:52Z"
+      },
+      "baselineStars": 992,
+      "growthPct": 0.3
+    },
+    {
       "rank": 16,
+      "id": 281846679,
+      "fullName": "v2fly/geoip",
+      "url": "https://github.com/v2fly/geoip",
+      "description": "GeoIP for V2Ray. Generate and release GeoIP files such as geoip.dat and geoip-only-cn-private.dat for V2Ray automatically monthly.",
+      "language": "Go",
+      "stars": 997,
+      "createdAt": "2020-07-23T04:04:03Z",
+      "topics": [
+        "geoip",
+        "geolite2",
+        "geolite2-country",
+        "ipv4",
+        "ipv6",
+        "maxmind",
+        "routing",
+        "v2fly",
+        "v2ray",
+        "v2ray-core"
+      ],
+      "starsGained7d": {
+        "value": 3,
+        "estimated": false,
+        "source": "github-snapshots",
+        "baselineAt": "2026-12-09T15:19:52Z"
+      },
+      "baselineStars": 994,
+      "growthPct": 0.3
+    },
+    {
+      "rank": 17,
       "id": 275910128,
       "fullName": "14islands/r3f-scroll-rig",
       "url": "https://github.com/14islands/r3f-scroll-rig",
@@ -380,7 +409,26 @@
       "growthPct": 0.2
     },
     {
-      "rank": 17,
+      "rank": 18,
+      "id": 1000257674,
+      "fullName": "bqlpfy/flux-panel",
+      "url": "https://github.com/bqlpfy/flux-panel",
+      "description": "哆啦A梦转发面板",
+      "language": "Go",
+      "stars": 997,
+      "createdAt": "2025-06-11T13:56:28Z",
+      "topics": [],
+      "starsGained7d": {
+        "value": 2,
+        "estimated": false,
+        "source": "github-snapshots",
+        "baselineAt": "2026-12-09T15:19:52Z"
+      },
+      "baselineStars": 995,
+      "growthPct": 0.2
+    },
+    {
+      "rank": 19,
       "id": 170575352,
       "fullName": "CoffeeBeforeArch/cuda_programming",
       "url": "https://github.com/CoffeeBeforeArch/cuda_programming",
@@ -399,39 +447,14 @@
       "growthPct": 0.2
     },
     {
-      "rank": 18,
-      "id": 277407719,
-      "fullName": "dflook/terraform-github-actions",
-      "url": "https://github.com/dflook/terraform-github-actions",
-      "description": "GitHub actions for Terraform and OpenTofu",
-      "language": "Python",
-      "stars": 1000,
-      "createdAt": "2020-07-06T00:36:00Z",
-      "topics": [
-        "github-action",
-        "github-actions",
-        "hacktoberfest",
-        "opentofu",
-        "terraform"
-      ],
-      "starsGained7d": {
-        "value": 2,
-        "estimated": false,
-        "source": "github-snapshots",
-        "baselineAt": "2026-12-09T15:19:52Z"
-      },
-      "baselineStars": 998,
-      "growthPct": 0.2
-    },
-    {
-      "rank": 19,
-      "id": 730384901,
-      "fullName": "fal-ai/fal",
-      "url": "https://github.com/fal-ai/fal",
-      "description": "⚡ Fastest way to serve open source ML models to millions",
-      "language": "Python",
-      "stars": 995,
-      "createdAt": "2023-12-11T20:09:02Z",
+      "rank": 20,
+      "id": 33020174,
+      "fullName": "coreos/ignition",
+      "url": "https://github.com/coreos/ignition",
+      "description": "First boot installer and configuration tool",
+      "language": "Go",
+      "stars": 997,
+      "createdAt": "2015-03-28T03:52:33Z",
       "topics": [],
       "starsGained7d": {
         "value": 2,
@@ -439,49 +462,22 @@
         "source": "github-snapshots",
         "baselineAt": "2026-12-09T15:19:52Z"
       },
-      "baselineStars": 993,
-      "growthPct": 0.2
-    },
-    {
-      "rank": 20,
-      "id": 189752537,
-      "fullName": "MarcoFazioRandom/Virtual-Joystick-Godot",
-      "url": "https://github.com/MarcoFazioRandom/Virtual-Joystick-Godot",
-      "description": "A simple virtual joystick for touchscreens, for both 2D and 3D games, with useful options.",
-      "language": "GDScript",
-      "stars": 1000,
-      "createdAt": "2019-06-01T16:07:06Z",
-      "topics": [
-        "gdscript",
-        "godot",
-        "joystick",
-        "touchscreen"
-      ],
-      "starsGained7d": {
-        "value": 2,
-        "estimated": false,
-        "source": "github-snapshots",
-        "baselineAt": "2026-12-09T15:19:52Z"
-      },
-      "baselineStars": 998,
+      "baselineStars": 995,
       "growthPct": 0.2
     },
     {
       "rank": 21,
-      "id": 70842621,
-      "fullName": "microsoft/mfcmapi",
-      "url": "https://github.com/microsoft/mfcmapi",
-      "description": "MFCMAPI",
-      "language": "C++",
+      "id": 378445599,
+      "fullName": "Eleven-Trading/TradeNote",
+      "url": "https://github.com/Eleven-Trading/TradeNote",
+      "description": "TradeNote is an open source trading journal that helps traders store, discover and recollect all their trades so they can become and remain consistent and profitable traders",
+      "language": "JavaScript",
       "stars": 995,
-      "createdAt": "2016-10-13T19:52:05Z",
+      "createdAt": "2021-06-19T15:33:20Z",
       "topics": [
-        "email",
-        "exchange",
-        "mail",
-        "mapi",
-        "microsoft",
-        "outlook"
+        "dashboard",
+        "journal",
+        "trading"
       ],
       "starsGained7d": {
         "value": 2,
@@ -494,6 +490,139 @@
     },
     {
       "rank": 22,
+      "id": 100660001,
+      "fullName": "fportantier/habu",
+      "url": "https://github.com/fportantier/habu",
+      "description": "Hacking Toolkit",
+      "language": "Python",
+      "stars": 999,
+      "createdAt": "2017-08-18T01:27:38Z",
+      "topics": [
+        "hacking",
+        "linux",
+        "network-analysis",
+        "networking",
+        "penetration-testing",
+        "pentest",
+        "pentest-tool",
+        "pentesting",
+        "pentesting-networks",
+        "python3",
+        "scapy",
+        "security-audit",
+        "security-testing",
+        "security-tools",
+        "windows"
+      ],
+      "starsGained7d": {
+        "value": 2,
+        "estimated": false,
+        "source": "github-snapshots",
+        "baselineAt": "2026-12-09T15:19:52Z"
+      },
+      "baselineStars": 997,
+      "growthPct": 0.2
+    },
+    {
+      "rank": 23,
+      "id": 258325401,
+      "fullName": "google/nearby",
+      "url": "https://github.com/google/nearby",
+      "description": "🐿️ A collection of projects focused on connectivity that enable building cross-device experiences.",
+      "language": "C++",
+      "stars": 998,
+      "createdAt": "2020-04-23T20:41:37Z",
+      "topics": [],
+      "starsGained7d": {
+        "value": 2,
+        "estimated": false,
+        "source": "github-snapshots",
+        "baselineAt": "2026-12-09T15:19:52Z"
+      },
+      "baselineStars": 996,
+      "growthPct": 0.2
+    },
+    {
+      "rank": 24,
+      "id": 646225892,
+      "fullName": "greyhatguy007/Mathematics-for-Machine-Learning-and-Data-Science-Specialization-Coursera",
+      "url": "https://github.com/greyhatguy007/Mathematics-for-Machine-Learning-and-Data-Science-Specialization-Coursera",
+      "description": "Mathematics for Machine Learning and Data Science Specialization - Coursera - deeplearning.ai - solutions and notes ",
+      "language": "Jupyter Notebook",
+      "stars": 997,
+      "createdAt": "2023-05-27T17:33:20Z",
+      "topics": [
+        "calculus",
+        "coursera",
+        "coursera-assignment",
+        "coursera-data-science",
+        "coursera-machine-learning",
+        "coursera-mathematics",
+        "coursera-specialization",
+        "deep-learning",
+        "deeplearning-ai",
+        "gradient",
+        "linear-algebra",
+        "machine-learning",
+        "math4ml",
+        "matrices",
+        "probability",
+        "python",
+        "statistics"
+      ],
+      "starsGained7d": {
+        "value": 2,
+        "estimated": false,
+        "source": "github-snapshots",
+        "baselineAt": "2026-12-09T15:19:52Z"
+      },
+      "baselineStars": 995,
+      "growthPct": 0.2
+    },
+    {
+      "rank": 25,
+      "id": 1070177613,
+      "fullName": "huggingface/AnyLanguageModel",
+      "url": "https://github.com/huggingface/AnyLanguageModel",
+      "description": "An API-compatible, drop-in replacement for Apple's Foundation Models framework with support for custom language model providers.",
+      "language": "Swift",
+      "stars": 997,
+      "createdAt": "2025-10-05T12:32:00Z",
+      "topics": [],
+      "starsGained7d": {
+        "value": 2,
+        "estimated": false,
+        "source": "github-snapshots",
+        "baselineAt": "2026-12-09T15:19:52Z"
+      },
+      "baselineStars": 995,
+      "growthPct": 0.2
+    },
+    {
+      "rank": 26,
+      "id": 142222440,
+      "fullName": "maxmind/geoipupdate",
+      "url": "https://github.com/maxmind/geoipupdate",
+      "description": "GeoIP update client code",
+      "language": "Go",
+      "stars": 995,
+      "createdAt": "2018-07-24T23:21:34Z",
+      "topics": [
+        "geoip",
+        "geolite",
+        "maxmind"
+      ],
+      "starsGained7d": {
+        "value": 2,
+        "estimated": false,
+        "source": "github-snapshots",
+        "baselineAt": "2026-12-09T15:19:52Z"
+      },
+      "baselineStars": 993,
+      "growthPct": 0.2
+    },
+    {
+      "rank": 27,
       "id": 608766990,
       "fullName": "Nonary/ResolutionAutomation",
       "url": "https://github.com/Nonary/ResolutionAutomation",
@@ -512,62 +641,7 @@
       "growthPct": 0.2
     },
     {
-      "rank": 23,
-      "id": 640158809,
-      "fullName": "OrangeX4/Chinese-Resume-in-Typst",
-      "url": "https://github.com/OrangeX4/Chinese-Resume-in-Typst",
-      "description": "使用 Typst 编写的中文简历, 语法简洁, 样式美观, 开箱即用, 可选是否显示照片",
-      "language": "Typst",
-      "stars": 1000,
-      "createdAt": "2023-05-13T07:10:18Z",
-      "topics": [
-        "resume",
-        "typst",
-        "typst-template"
-      ],
-      "starsGained7d": {
-        "value": 2,
-        "estimated": false,
-        "source": "github-snapshots",
-        "baselineAt": "2026-12-09T15:19:52Z"
-      },
-      "baselineStars": 998,
-      "growthPct": 0.2
-    },
-    {
-      "rank": 24,
-      "id": 715131551,
-      "fullName": "PierreBeucher/cloudypad",
-      "url": "https://github.com/PierreBeucher/cloudypad",
-      "description": "Free, Open Source alternative to GeForce Now, Blacknut and similar Cloud Gaming platforms. Deploy your own gaming gear in the Cloud ! 🎮 ⛅",
-      "language": "TypeScript",
-      "stars": 1000,
-      "createdAt": "2023-11-06T14:40:05Z",
-      "topics": [
-        "aws",
-        "cloud",
-        "cloud-gaming",
-        "game-stream",
-        "game-streaming",
-        "game-streaming-server",
-        "gaming",
-        "geforce",
-        "geforce-now",
-        "geforcenow",
-        "moonlight",
-        "remote-desktop"
-      ],
-      "starsGained7d": {
-        "value": 2,
-        "estimated": false,
-        "source": "github-snapshots",
-        "baselineAt": "2026-12-09T15:19:52Z"
-      },
-      "baselineStars": 998,
-      "growthPct": 0.2
-    },
-    {
-      "rank": 25,
+      "rank": 28,
       "id": 718049703,
       "fullName": "pixegami/langchain-rag-tutorial",
       "url": "https://github.com/pixegami/langchain-rag-tutorial",
@@ -586,7 +660,50 @@
       "growthPct": 0.2
     },
     {
-      "rank": 26,
+      "rank": 29,
+      "id": 65418458,
+      "fullName": "ropnop/windapsearch",
+      "url": "https://github.com/ropnop/windapsearch",
+      "description": "Python script to enumerate users, groups and computers from a Windows domain through LDAP queries",
+      "language": "Python",
+      "stars": 998,
+      "createdAt": "2016-08-10T21:43:30Z",
+      "topics": [],
+      "starsGained7d": {
+        "value": 2,
+        "estimated": false,
+        "source": "github-snapshots",
+        "baselineAt": "2026-12-09T15:19:52Z"
+      },
+      "baselineStars": 996,
+      "growthPct": 0.2
+    },
+    {
+      "rank": 30,
+      "id": 293316066,
+      "fullName": "sijms/go-ora",
+      "url": "https://github.com/sijms/go-ora",
+      "description": "Pure go oracle client",
+      "language": "Go",
+      "stars": 995,
+      "createdAt": "2020-09-06T16:24:49Z",
+      "topics": [
+        "client",
+        "go",
+        "golang",
+        "oracle"
+      ],
+      "starsGained7d": {
+        "value": 2,
+        "estimated": false,
+        "source": "github-snapshots",
+        "baselineAt": "2026-12-09T15:19:52Z"
+      },
+      "baselineStars": 993,
+      "growthPct": 0.2
+    },
+    {
+      "rank": 31,
       "id": 86076568,
       "fullName": "sobolevn/dotfiles",
       "url": "https://github.com/sobolevn/dotfiles",
@@ -616,7 +733,7 @@
       "growthPct": 0.2
     },
     {
-      "rank": 27,
+      "rank": 32,
       "id": 88066841,
       "fullName": "SpacehuhnTech/DeauthDetector",
       "url": "https://github.com/SpacehuhnTech/DeauthDetector",
@@ -648,7 +765,7 @@
       "growthPct": 0.2
     },
     {
-      "rank": 28,
+      "rank": 33,
       "id": 65829809,
       "fullName": "spring-projects/spring-tools",
       "url": "https://github.com/spring-projects/spring-tools",
@@ -675,7 +792,7 @@
       "growthPct": 0.2
     },
     {
-      "rank": 29,
+      "rank": 34,
       "id": 76163822,
       "fullName": "SteamTracking/GameTracking-CS2",
       "url": "https://github.com/SteamTracking/GameTracking-CS2",
@@ -699,7 +816,7 @@
       "growthPct": 0.2
     },
     {
-      "rank": 30,
+      "rank": 35,
       "id": 876247238,
       "fullName": "Theyka/Turnstile-Solver",
       "url": "https://github.com/Theyka/Turnstile-Solver",
@@ -733,7 +850,26 @@
       "growthPct": 0.2
     },
     {
-      "rank": 31,
+      "rank": 36,
+      "id": 1136397132,
+      "fullName": "toonight/get-shit-done-for-antigravity",
+      "url": "https://github.com/toonight/get-shit-done-for-antigravity",
+      "description": null,
+      "language": "PowerShell",
+      "stars": 997,
+      "createdAt": "2026-01-17T16:09:35Z",
+      "topics": [],
+      "starsGained7d": {
+        "value": 2,
+        "estimated": false,
+        "source": "github-snapshots",
+        "baselineAt": "2026-12-09T15:19:52Z"
+      },
+      "baselineStars": 995,
+      "growthPct": 0.2
+    },
+    {
+      "rank": 37,
       "id": 306452903,
       "fullName": "tzarc/keyboards",
       "url": "https://github.com/tzarc/keyboards",
@@ -764,25 +900,19 @@
       "growthPct": 0.2
     },
     {
-      "rank": 32,
-      "id": 281846679,
-      "fullName": "v2fly/geoip",
-      "url": "https://github.com/v2fly/geoip",
-      "description": "GeoIP for V2Ray. Generate and release GeoIP files such as geoip.dat and geoip-only-cn-private.dat for V2Ray automatically monthly.",
-      "language": "Go",
-      "stars": 996,
-      "createdAt": "2020-07-23T04:04:03Z",
+      "rank": 38,
+      "id": 348452470,
+      "fullName": "V-Sekai/unidot_importer",
+      "url": "https://github.com/V-Sekai/unidot_importer",
+      "description": "Import .unitypackage and other assets designed for Unity Engine as a GDScript addon for vanilla Godot 4.x",
+      "language": "GDScript",
+      "stars": 999,
+      "createdAt": "2021-03-16T18:28:56Z",
       "topics": [
-        "geoip",
-        "geolite2",
-        "geolite2-country",
-        "ipv4",
-        "ipv6",
-        "maxmind",
-        "routing",
-        "v2fly",
-        "v2ray",
-        "v2ray-core"
+        "game-development",
+        "godot",
+        "godot-engine",
+        "unity"
       ],
       "starsGained7d": {
         "value": 2,
@@ -790,35 +920,29 @@
         "source": "github-snapshots",
         "baselineAt": "2026-12-09T15:19:52Z"
       },
-      "baselineStars": 994,
+      "baselineStars": 997,
       "growthPct": 0.2
     },
     {
-      "rank": 33,
-      "id": 837947388,
-      "fullName": "x86byte/RE-MA-Roadmap",
-      "url": "https://github.com/x86byte/RE-MA-Roadmap",
-      "description": "Reverse Engineering and Malware Analysis Roadmap",
-      "language": null,
-      "stars": 996,
-      "createdAt": "2024-08-04T14:14:58Z",
+      "rank": 39,
+      "id": 60656871,
+      "fullName": "zulip/zulip-desktop",
+      "url": "https://github.com/zulip/zulip-desktop",
+      "description": "Zulip Desktop client for Mac, Windows and Linux.",
+      "language": "TypeScript",
+      "stars": 999,
+      "createdAt": "2016-06-08T00:48:28Z",
       "topics": [
-        "assembly",
-        "binary-exploitation",
-        "binary-reversing",
-        "compiler",
-        "exploit-development",
-        "malware",
-        "malware-analysis",
-        "malware-analyzer",
-        "malware-detection",
-        "malware-development",
-        "malware-research",
-        "malware-reverse",
-        "obfuscation",
-        "reverse",
-        "reverse-engineering",
-        "virtualization"
+        "chat",
+        "communication",
+        "desktop",
+        "electron",
+        "javascript",
+        "linux",
+        "macos",
+        "windows",
+        "zulip",
+        "zulip-desktop"
       ],
       "starsGained7d": {
         "value": 2,
@@ -826,11 +950,11 @@
         "source": "github-snapshots",
         "baselineAt": "2026-12-09T15:19:52Z"
       },
-      "baselineStars": 994,
+      "baselineStars": 997,
       "growthPct": 0.2
     },
     {
-      "rank": 34,
+      "rank": 40,
       "id": 220951503,
       "fullName": "abey79/vpype",
       "url": "https://github.com/abey79/vpype",
@@ -863,7 +987,7 @@
       "growthPct": 0.1
     },
     {
-      "rank": 35,
+      "rank": 41,
       "id": 267619299,
       "fullName": "activej/activej",
       "url": "https://github.com/activej/activej",
@@ -895,7 +1019,7 @@
       "growthPct": 0.1
     },
     {
-      "rank": 36,
+      "rank": 42,
       "id": 496879065,
       "fullName": "ADLab-AutoDrive/BEVFusion",
       "url": "https://github.com/ADLab-AutoDrive/BEVFusion",
@@ -914,7 +1038,7 @@
       "growthPct": 0.1
     },
     {
-      "rank": 37,
+      "rank": 43,
       "id": 644001706,
       "fullName": "aiwaves-cn/RecurrentGPT",
       "url": "https://github.com/aiwaves-cn/RecurrentGPT",
@@ -933,7 +1057,7 @@
       "growthPct": 0.1
     },
     {
-      "rank": 38,
+      "rank": 44,
       "id": 744230513,
       "fullName": "amwatson/CitraVR",
       "url": "https://github.com/amwatson/CitraVR",
@@ -952,14 +1076,14 @@
       "growthPct": 0.1
     },
     {
-      "rank": 39,
-      "id": 293543820,
-      "fullName": "anxdpanic/plugin.video.youtube",
-      "url": "https://github.com/anxdpanic/plugin.video.youtube",
-      "description": "Watch your favorite YouTube content on Kodi",
-      "language": "Python",
-      "stars": 1000,
-      "createdAt": "2020-09-07T14:01:06Z",
+      "rank": 45,
+      "id": 289733610,
+      "fullName": "Annex-Engineering/Sherpa_Mini-Extruder",
+      "url": "https://github.com/Annex-Engineering/Sherpa_Mini-Extruder",
+      "description": "A smaller version of the sherpa extruder, direct and bowden supported",
+      "language": null,
+      "stars": 995,
+      "createdAt": "2020-08-23T17:23:11Z",
       "topics": [],
       "starsGained7d": {
         "value": 1,
@@ -967,11 +1091,11 @@
         "source": "github-snapshots",
         "baselineAt": "2026-12-09T15:19:52Z"
       },
-      "baselineStars": 999,
+      "baselineStars": 994,
       "growthPct": 0.1
     },
     {
-      "rank": 40,
+      "rank": 46,
       "id": 116227369,
       "fullName": "arunboy/love",
       "url": "https://github.com/arunboy/love",
@@ -990,7 +1114,7 @@
       "growthPct": 0.1
     },
     {
-      "rank": 41,
+      "rank": 47,
       "id": 25205317,
       "fullName": "axelor/axelor-open-suite",
       "url": "https://github.com/axelor/axelor-open-suite",
@@ -1009,7 +1133,7 @@
       "growthPct": 0.1
     },
     {
-      "rank": 42,
+      "rank": 48,
       "id": 23360415,
       "fullName": "bahamas10/bash-style-guide",
       "url": "https://github.com/bahamas10/bash-style-guide",
@@ -1032,7 +1156,7 @@
       "growthPct": 0.1
     },
     {
-      "rank": 43,
+      "rank": 49,
       "id": 284605403,
       "fullName": "baidu/DDParser",
       "url": "https://github.com/baidu/DDParser",
@@ -1058,7 +1182,7 @@
       "growthPct": 0.1
     },
     {
-      "rank": 44,
+      "rank": 50,
       "id": 129519978,
       "fullName": "bbqsrc/cargo-ndk",
       "url": "https://github.com/bbqsrc/cargo-ndk",
@@ -1083,7 +1207,7 @@
       "growthPct": 0.1
     },
     {
-      "rank": 45,
+      "rank": 51,
       "id": 40202688,
       "fullName": "bevacqua/react-dragula",
       "url": "https://github.com/bevacqua/react-dragula",
@@ -1102,45 +1226,7 @@
       "growthPct": 0.1
     },
     {
-      "rank": 46,
-      "id": 1000257674,
-      "fullName": "bqlpfy/flux-panel",
-      "url": "https://github.com/bqlpfy/flux-panel",
-      "description": "哆啦A梦转发面板",
-      "language": "Go",
-      "stars": 996,
-      "createdAt": "2025-06-11T13:56:28Z",
-      "topics": [],
-      "starsGained7d": {
-        "value": 1,
-        "estimated": false,
-        "source": "github-snapshots",
-        "baselineAt": "2026-12-09T15:19:52Z"
-      },
-      "baselineStars": 995,
-      "growthPct": 0.1
-    },
-    {
-      "rank": 47,
-      "id": 33020174,
-      "fullName": "coreos/ignition",
-      "url": "https://github.com/coreos/ignition",
-      "description": "First boot installer and configuration tool",
-      "language": "Go",
-      "stars": 996,
-      "createdAt": "2015-03-28T03:52:33Z",
-      "topics": [],
-      "starsGained7d": {
-        "value": 1,
-        "estimated": false,
-        "source": "github-snapshots",
-        "baselineAt": "2026-12-09T15:19:52Z"
-      },
-      "baselineStars": 995,
-      "growthPct": 0.1
-    },
-    {
-      "rank": 48,
+      "rank": 52,
       "id": 9283196,
       "fullName": "cpldcpu/light_ws2812",
       "url": "https://github.com/cpldcpu/light_ws2812",
@@ -1159,7 +1245,7 @@
       "growthPct": 0.1
     },
     {
-      "rank": 49,
+      "rank": 53,
       "id": 293137567,
       "fullName": "crystal-bit/godot-game-template",
       "url": "https://github.com/crystal-bit/godot-game-template",
@@ -1183,47 +1269,7 @@
       "growthPct": 0.1
     },
     {
-      "rank": 50,
-      "id": 587311303,
-      "fullName": "Cyber-Buddy/APKHunt",
-      "url": "https://github.com/Cyber-Buddy/APKHunt",
-      "description": "APKHunt is a comprehensive static code analysis tool for Android apps that is based on the OWASP MASVS framework. Although APKHunt is intended primarily for mobile app developers and security testers, it can be used by anyone to identify and address potential security vulnerabilities in their code.",
-      "language": "Python",
-      "stars": 999,
-      "createdAt": "2023-01-10T13:10:57Z",
-      "topics": [
-        "android-security",
-        "apkhunt",
-        "code-review",
-        "information-security",
-        "infosec",
-        "masvs",
-        "mobile-sec-android",
-        "mstg",
-        "owasp",
-        "owasp-mobile-top",
-        "penetration-testing",
-        "pentest",
-        "pentesting",
-        "pentesting-tools",
-        "sast",
-        "secure-coding",
-        "security",
-        "security-tools",
-        "static-analysis",
-        "static-analyzer"
-      ],
-      "starsGained7d": {
-        "value": 1,
-        "estimated": false,
-        "source": "github-snapshots",
-        "baselineAt": "2026-12-09T15:19:52Z"
-      },
-      "baselineStars": 998,
-      "growthPct": 0.1
-    },
-    {
-      "rank": 51,
+      "rank": 54,
       "id": 79297914,
       "fullName": "dawnlabs/alchemy",
       "url": "https://github.com/dawnlabs/alchemy",
@@ -1250,7 +1296,30 @@
       "growthPct": 0.1
     },
     {
-      "rank": 52,
+      "rank": 55,
+      "id": 280342203,
+      "fullName": "ddd-crew/eventstorming-glossary-cheat-sheet",
+      "url": "https://github.com/ddd-crew/eventstorming-glossary-cheat-sheet",
+      "description": null,
+      "language": "HTML",
+      "stars": 999,
+      "createdAt": "2020-07-17T06:12:09Z",
+      "topics": [
+        "collaboration",
+        "domain-driven-design",
+        "modeling"
+      ],
+      "starsGained7d": {
+        "value": 1,
+        "estimated": false,
+        "source": "github-snapshots",
+        "baselineAt": "2026-12-09T15:19:52Z"
+      },
+      "baselineStars": 998,
+      "growthPct": 0.1
+    },
+    {
+      "rank": 56,
       "id": 387024088,
       "fullName": "DenverCoder1/custom-icon-badges",
       "url": "https://github.com/DenverCoder1/custom-icon-badges",
@@ -1279,7 +1348,7 @@
       "growthPct": 0.1
     },
     {
-      "rank": 53,
+      "rank": 57,
       "id": 485919963,
       "fullName": "DestinationFAANG/Destination-FAANG-Java-Solution",
       "url": "https://github.com/DestinationFAANG/Destination-FAANG-Java-Solution",
@@ -1298,7 +1367,7 @@
       "growthPct": 0.1
     },
     {
-      "rank": 54,
+      "rank": 58,
       "id": 94996777,
       "fullName": "douglasjunior/react-native-keyboard-manager",
       "url": "https://github.com/douglasjunior/react-native-keyboard-manager",
@@ -1323,30 +1392,7 @@
       "growthPct": 0.1
     },
     {
-      "rank": 55,
-      "id": 378445599,
-      "fullName": "Eleven-Trading/TradeNote",
-      "url": "https://github.com/Eleven-Trading/TradeNote",
-      "description": "TradeNote is an open source trading journal that helps traders store, discover and recollect all their trades so they can become and remain consistent and profitable traders",
-      "language": "JavaScript",
-      "stars": 994,
-      "createdAt": "2021-06-19T15:33:20Z",
-      "topics": [
-        "dashboard",
-        "journal",
-        "trading"
-      ],
-      "starsGained7d": {
-        "value": 1,
-        "estimated": false,
-        "source": "github-snapshots",
-        "baselineAt": "2026-12-09T15:19:52Z"
-      },
-      "baselineStars": 993,
-      "growthPct": 0.1
-    },
-    {
-      "rank": 56,
+      "rank": 59,
       "id": 169323643,
       "fullName": "eliboa/NxNandManager",
       "url": "https://github.com/eliboa/NxNandManager",
@@ -1369,7 +1415,7 @@
       "growthPct": 0.1
     },
     {
-      "rank": 57,
+      "rank": 60,
       "id": 240173596,
       "fullName": "estuary/flow",
       "url": "https://github.com/estuary/flow",
@@ -1397,7 +1443,7 @@
       "growthPct": 0.1
     },
     {
-      "rank": 58,
+      "rank": 61,
       "id": 1228169468,
       "fullName": "facebookresearch/ProgramBench",
       "url": "https://github.com/facebookresearch/ProgramBench",
@@ -1416,7 +1462,7 @@
       "growthPct": 0.1
     },
     {
-      "rank": 59,
+      "rank": 62,
       "id": 102110352,
       "fullName": "feaser/openblt",
       "url": "https://github.com/feaser/openblt",
@@ -1442,42 +1488,7 @@
       "growthPct": 0.1
     },
     {
-      "rank": 60,
-      "id": 100660001,
-      "fullName": "fportantier/habu",
-      "url": "https://github.com/fportantier/habu",
-      "description": "Hacking Toolkit",
-      "language": "Python",
-      "stars": 998,
-      "createdAt": "2017-08-18T01:27:38Z",
-      "topics": [
-        "hacking",
-        "linux",
-        "network-analysis",
-        "networking",
-        "penetration-testing",
-        "pentest",
-        "pentest-tool",
-        "pentesting",
-        "pentesting-networks",
-        "python3",
-        "scapy",
-        "security-audit",
-        "security-testing",
-        "security-tools",
-        "windows"
-      ],
-      "starsGained7d": {
-        "value": 1,
-        "estimated": false,
-        "source": "github-snapshots",
-        "baselineAt": "2026-12-09T15:19:52Z"
-      },
-      "baselineStars": 997,
-      "growthPct": 0.1
-    },
-    {
-      "rank": 61,
+      "rank": 63,
       "id": 207988802,
       "fullName": "ghostdogpr/caliban",
       "url": "https://github.com/ghostdogpr/caliban",
@@ -1502,7 +1513,7 @@
       "growthPct": 0.1
     },
     {
-      "rank": 62,
+      "rank": 64,
       "id": 225509579,
       "fullName": "giswqs/qgis-earthengine-examples",
       "url": "https://github.com/giswqs/qgis-earthengine-examples",
@@ -1531,89 +1542,7 @@
       "growthPct": 0.1
     },
     {
-      "rank": 63,
-      "id": 184327208,
-      "fullName": "godot-extended-libraries/godot-realistic-water",
-      "url": "https://github.com/godot-extended-libraries/godot-realistic-water",
-      "description": "Godot - Realistic Water Shader",
-      "language": "GDShader",
-      "stars": 994,
-      "createdAt": "2019-04-30T20:28:16Z",
-      "topics": [
-        "godot",
-        "godot-demo",
-        "godot-engine",
-        "godot-shader",
-        "godotengine",
-        "shader"
-      ],
-      "starsGained7d": {
-        "value": 1,
-        "estimated": false,
-        "source": "github-snapshots",
-        "baselineAt": "2026-12-09T15:19:52Z"
-      },
-      "baselineStars": 993,
-      "growthPct": 0.1
-    },
-    {
-      "rank": 64,
-      "id": 646225892,
-      "fullName": "greyhatguy007/Mathematics-for-Machine-Learning-and-Data-Science-Specialization-Coursera",
-      "url": "https://github.com/greyhatguy007/Mathematics-for-Machine-Learning-and-Data-Science-Specialization-Coursera",
-      "description": "Mathematics for Machine Learning and Data Science Specialization - Coursera - deeplearning.ai - solutions and notes ",
-      "language": "Jupyter Notebook",
-      "stars": 996,
-      "createdAt": "2023-05-27T17:33:20Z",
-      "topics": [
-        "calculus",
-        "coursera",
-        "coursera-assignment",
-        "coursera-data-science",
-        "coursera-machine-learning",
-        "coursera-mathematics",
-        "coursera-specialization",
-        "deep-learning",
-        "deeplearning-ai",
-        "gradient",
-        "linear-algebra",
-        "machine-learning",
-        "math4ml",
-        "matrices",
-        "probability",
-        "python",
-        "statistics"
-      ],
-      "starsGained7d": {
-        "value": 1,
-        "estimated": false,
-        "source": "github-snapshots",
-        "baselineAt": "2026-12-09T15:19:52Z"
-      },
-      "baselineStars": 995,
-      "growthPct": 0.1
-    },
-    {
       "rank": 65,
-      "id": 1070177613,
-      "fullName": "huggingface/AnyLanguageModel",
-      "url": "https://github.com/huggingface/AnyLanguageModel",
-      "description": "An API-compatible, drop-in replacement for Apple's Foundation Models framework with support for custom language model providers.",
-      "language": "Swift",
-      "stars": 996,
-      "createdAt": "2025-10-05T12:32:00Z",
-      "topics": [],
-      "starsGained7d": {
-        "value": 1,
-        "estimated": false,
-        "source": "github-snapshots",
-        "baselineAt": "2026-12-09T15:19:52Z"
-      },
-      "baselineStars": 995,
-      "growthPct": 0.1
-    },
-    {
-      "rank": 66,
       "id": 29077674,
       "fullName": "iamjoel/front-end-plugins",
       "url": "https://github.com/iamjoel/front-end-plugins",
@@ -1636,7 +1565,7 @@
       "growthPct": 0.1
     },
     {
-      "rank": 67,
+      "rank": 66,
       "id": 4207315,
       "fullName": "jgilfelt/android-actionbarstylegenerator",
       "url": "https://github.com/jgilfelt/android-actionbarstylegenerator",
@@ -1655,38 +1584,7 @@
       "growthPct": 0.1
     },
     {
-      "rank": 68,
-      "id": 445477700,
-      "fullName": "joBr99/nspanel-lovelace-ui",
-      "url": "https://github.com/joBr99/nspanel-lovelace-ui",
-      "description": "Custom Firmware for NsPanel with the design of HomeAssistant's lovelace UI in mind, works with Tasmota.",
-      "language": "TypeScript",
-      "stars": 999,
-      "createdAt": "2022-01-07T10:09:15Z",
-      "topics": [
-        "appdeamon",
-        "hacktoberfest",
-        "home-assistant",
-        "home-automation",
-        "homeassistant",
-        "iobroker",
-        "lovelace",
-        "mqtt",
-        "nspanel",
-        "sonoff",
-        "tasmota"
-      ],
-      "starsGained7d": {
-        "value": 1,
-        "estimated": false,
-        "source": "github-snapshots",
-        "baselineAt": "2026-12-09T15:19:52Z"
-      },
-      "baselineStars": 998,
-      "growthPct": 0.1
-    },
-    {
-      "rank": 69,
+      "rank": 67,
       "id": 625038402,
       "fullName": "joschan21/nextjs-realtime-chat",
       "url": "https://github.com/joschan21/nextjs-realtime-chat",
@@ -1705,7 +1603,7 @@
       "growthPct": 0.1
     },
     {
-      "rank": 70,
+      "rank": 68,
       "id": 121669629,
       "fullName": "jqlang/awesome-jq",
       "url": "https://github.com/jqlang/awesome-jq",
@@ -1727,7 +1625,7 @@
       "growthPct": 0.1
     },
     {
-      "rank": 71,
+      "rank": 69,
       "id": 161818242,
       "fullName": "kennbroorg/iKy",
       "url": "https://github.com/kennbroorg/iKy",
@@ -1767,7 +1665,38 @@
       "growthPct": 0.1
     },
     {
-      "rank": 72,
+      "rank": 70,
+      "id": 267715375,
+      "fullName": "keras-team/keras-hub",
+      "url": "https://github.com/keras-team/keras-hub",
+      "description": "Pretrained model hub for Keras 3.",
+      "language": "Python",
+      "stars": 1000,
+      "createdAt": "2020-05-28T23:03:54Z",
+      "topics": [
+        "cv",
+        "deep-learning",
+        "jax",
+        "keras",
+        "llm",
+        "machine-learning",
+        "natural-language-processing",
+        "nlp",
+        "python",
+        "pytorch",
+        "tensorflow"
+      ],
+      "starsGained7d": {
+        "value": 1,
+        "estimated": false,
+        "source": "github-snapshots",
+        "baselineAt": "2026-12-09T15:19:52Z"
+      },
+      "baselineStars": 999,
+      "growthPct": 0.1
+    },
+    {
+      "rank": 71,
       "id": 1230057134,
       "fullName": "kitft/natural_language_autoencoders",
       "url": "https://github.com/kitft/natural_language_autoencoders",
@@ -1786,7 +1715,7 @@
       "growthPct": 0.1
     },
     {
-      "rank": 73,
+      "rank": 72,
       "id": 29669711,
       "fullName": "libgd/libgd",
       "url": "https://github.com/libgd/libgd",
@@ -1826,7 +1755,7 @@
       "growthPct": 0.1
     },
     {
-      "rank": 74,
+      "rank": 73,
       "id": 147025952,
       "fullName": "ManlyMarco/KK-HF_Patch",
       "url": "https://github.com/ManlyMarco/KK-HF_Patch",
@@ -1854,6 +1783,30 @@
       "growthPct": 0.1
     },
     {
+      "rank": 74,
+      "id": 189752537,
+      "fullName": "MarcoFazioRandom/Virtual-Joystick-Godot",
+      "url": "https://github.com/MarcoFazioRandom/Virtual-Joystick-Godot",
+      "description": "A simple virtual joystick for touchscreens, for both 2D and 3D games, with useful options.",
+      "language": "GDScript",
+      "stars": 999,
+      "createdAt": "2019-06-01T16:07:06Z",
+      "topics": [
+        "gdscript",
+        "godot",
+        "joystick",
+        "touchscreen"
+      ],
+      "starsGained7d": {
+        "value": 1,
+        "estimated": false,
+        "source": "github-snapshots",
+        "baselineAt": "2026-12-09T15:19:52Z"
+      },
+      "baselineStars": 998,
+      "growthPct": 0.1
+    },
+    {
       "rank": 75,
       "id": 113244429,
       "fullName": "matthiaskrgr/cargo-cache",
@@ -1874,29 +1827,6 @@
     },
     {
       "rank": 76,
-      "id": 142222440,
-      "fullName": "maxmind/geoipupdate",
-      "url": "https://github.com/maxmind/geoipupdate",
-      "description": "GeoIP update client code",
-      "language": "Go",
-      "stars": 994,
-      "createdAt": "2018-07-24T23:21:34Z",
-      "topics": [
-        "geoip",
-        "geolite",
-        "maxmind"
-      ],
-      "starsGained7d": {
-        "value": 1,
-        "estimated": false,
-        "source": "github-snapshots",
-        "baselineAt": "2026-12-09T15:19:52Z"
-      },
-      "baselineStars": 993,
-      "growthPct": 0.1
-    },
-    {
-      "rank": 77,
       "id": 598748375,
       "fullName": "MichalGeyer/plug-and-play",
       "url": "https://github.com/MichalGeyer/plug-and-play",
@@ -1912,6 +1842,32 @@
         "baselineAt": "2026-12-09T15:19:52Z"
       },
       "baselineStars": 999,
+      "growthPct": 0.1
+    },
+    {
+      "rank": 77,
+      "id": 70842621,
+      "fullName": "microsoft/mfcmapi",
+      "url": "https://github.com/microsoft/mfcmapi",
+      "description": "MFCMAPI",
+      "language": "C++",
+      "stars": 994,
+      "createdAt": "2016-10-13T19:52:05Z",
+      "topics": [
+        "email",
+        "exchange",
+        "mail",
+        "mapi",
+        "microsoft",
+        "outlook"
+      ],
+      "starsGained7d": {
+        "value": 1,
+        "estimated": false,
+        "source": "github-snapshots",
+        "baselineAt": "2026-12-09T15:19:52Z"
+      },
+      "baselineStars": 993,
       "growthPct": 0.1
     },
     {
@@ -2053,15 +2009,19 @@
     },
     {
       "rank": 83,
-      "id": 556993170,
-      "fullName": "neil-morrison44/pocket-sync",
-      "url": "https://github.com/neil-morrison44/pocket-sync",
-      "description": "A GUI tool (Mac, Windows, Linux) for doing stuff with the Analogue Pocket",
-      "language": "TypeScript",
+      "id": 897992568,
+      "fullName": "neo4j-contrib/mcp-neo4j",
+      "url": "https://github.com/neo4j-contrib/mcp-neo4j",
+      "description": "Neo4j Labs Model Context Protocol servers",
+      "language": "Python",
       "stars": 998,
-      "createdAt": "2022-10-24T22:35:44Z",
+      "createdAt": "2024-12-03T15:44:25Z",
       "topics": [
-        "analogue-pocket"
+        "database",
+        "mcp",
+        "mcp-server",
+        "neo4j",
+        "stdio"
       ],
       "starsGained7d": {
         "value": 1,
@@ -2228,6 +2188,45 @@
     },
     {
       "rank": 90,
+      "id": 271156716,
+      "fullName": "proyecto26/awesome-jsgames",
+      "url": "https://github.com/proyecto26/awesome-jsgames",
+      "description": "A curated list of awesome JavaScript Games  🎮",
+      "language": null,
+      "stars": 997,
+      "createdAt": "2020-06-10T02:25:06Z",
+      "topics": [
+        "awesome-list",
+        "awesome-lists",
+        "game-development",
+        "game-engines",
+        "games",
+        "games-list",
+        "html5-game-development",
+        "html5-game-engine",
+        "html5-games",
+        "javascript-game",
+        "javascript-game-engine",
+        "javascript-games",
+        "js-games",
+        "js13k",
+        "js13kgames",
+        "js13kgames-starter",
+        "open-source",
+        "web-games",
+        "web-monetization"
+      ],
+      "starsGained7d": {
+        "value": 1,
+        "estimated": false,
+        "source": "github-snapshots",
+        "baselineAt": "2026-12-09T15:19:52Z"
+      },
+      "baselineStars": 996,
+      "growthPct": 0.1
+    },
+    {
+      "rank": 91,
       "id": 175003826,
       "fullName": "py2exe/py2exe",
       "url": "https://github.com/py2exe/py2exe",
@@ -2251,7 +2250,55 @@
       "growthPct": 0.1
     },
     {
-      "rank": 91,
+      "rank": 92,
+      "id": 459067422,
+      "fullName": "qinzheng93/GeoTransformer",
+      "url": "https://github.com/qinzheng93/GeoTransformer",
+      "description": "[CVPR2022] Geometric Transformer for Fast and Robust Point Cloud Registration",
+      "language": "Python",
+      "stars": 994,
+      "createdAt": "2022-02-14T08:01:39Z",
+      "topics": [
+        "attention-mechanism",
+        "computer-vision",
+        "deep-learning",
+        "neural-network",
+        "point-cloud",
+        "point-cloud-registration",
+        "pytorch",
+        "registration",
+        "transformer"
+      ],
+      "starsGained7d": {
+        "value": 1,
+        "estimated": false,
+        "source": "github-snapshots",
+        "baselineAt": "2026-12-09T15:19:52Z"
+      },
+      "baselineStars": 993,
+      "growthPct": 0.1
+    },
+    {
+      "rank": 93,
+      "id": 893028910,
+      "fullName": "RICwang/docker-wechat",
+      "url": "https://github.com/RICwang/docker-wechat",
+      "description": "在docker里运行wechat，可以通过web或者VNC访问wechat",
+      "language": "Dockerfile",
+      "stars": 1000,
+      "createdAt": "2024-11-23T10:51:18Z",
+      "topics": [],
+      "starsGained7d": {
+        "value": 1,
+        "estimated": false,
+        "source": "github-snapshots",
+        "baselineAt": "2026-12-09T15:19:52Z"
+      },
+      "baselineStars": 999,
+      "growthPct": 0.1
+    },
+    {
+      "rank": 94,
       "id": 15762693,
       "fullName": "rism-digital/verovio",
       "url": "https://github.com/rism-digital/verovio",
@@ -2281,7 +2328,7 @@
       "growthPct": 0.1
     },
     {
-      "rank": 92,
+      "rank": 95,
       "id": 188705941,
       "fullName": "rmunro/pytorch_active_learning",
       "url": "https://github.com/rmunro/pytorch_active_learning",
@@ -2300,26 +2347,32 @@
       "growthPct": 0.1
     },
     {
-      "rank": 93,
-      "id": 65418458,
-      "fullName": "ropnop/windapsearch",
-      "url": "https://github.com/ropnop/windapsearch",
-      "description": "Python script to enumerate users, groups and computers from a Windows domain through LDAP queries",
-      "language": "Python",
-      "stars": 997,
-      "createdAt": "2016-08-10T21:43:30Z",
-      "topics": [],
+      "rank": 96,
+      "id": 730764361,
+      "fullName": "RUB-NDS/Terrapin-Scanner",
+      "url": "https://github.com/RUB-NDS/Terrapin-Scanner",
+      "description": "This repository contains a simple vulnerability scanner for the Terrapin attack present in the paper \"Terrapin Attack: Breaking SSH Channel Integrity By Sequence Number Manipulation\".",
+      "language": "Go",
+      "stars": 998,
+      "createdAt": "2023-12-12T16:12:18Z",
+      "topics": [
+        "attack",
+        "cryptography",
+        "ssh",
+        "vulnerability",
+        "vulnerability-scanner"
+      ],
       "starsGained7d": {
         "value": 1,
         "estimated": false,
         "source": "github-snapshots",
         "baselineAt": "2026-12-09T15:19:52Z"
       },
-      "baselineStars": 996,
+      "baselineStars": 997,
       "growthPct": 0.1
     },
     {
-      "rank": 94,
+      "rank": 97,
       "id": 1414114267,
       "fullName": "Sam-Hui-dot/mcd-budget-meal",
       "url": "https://github.com/Sam-Hui-dot/mcd-budget-meal",
@@ -2344,7 +2397,7 @@
       "growthPct": 0.1
     },
     {
-      "rank": 95,
+      "rank": 98,
       "id": 80711933,
       "fullName": "secureCodeBox/secureCodeBox",
       "url": "https://github.com/secureCodeBox/secureCodeBox",
@@ -2375,31 +2428,7 @@
       "growthPct": 0.1
     },
     {
-      "rank": 96,
-      "id": 293316066,
-      "fullName": "sijms/go-ora",
-      "url": "https://github.com/sijms/go-ora",
-      "description": "Pure go oracle client",
-      "language": "Go",
-      "stars": 994,
-      "createdAt": "2020-09-06T16:24:49Z",
-      "topics": [
-        "client",
-        "go",
-        "golang",
-        "oracle"
-      ],
-      "starsGained7d": {
-        "value": 1,
-        "estimated": false,
-        "source": "github-snapshots",
-        "baselineAt": "2026-12-09T15:19:52Z"
-      },
-      "baselineStars": 993,
-      "growthPct": 0.1
-    },
-    {
-      "rank": 97,
+      "rank": 99,
       "id": 11772159,
       "fullName": "spring-guides/gs-spring-boot",
       "url": "https://github.com/spring-guides/gs-spring-boot",
@@ -2418,26 +2447,7 @@
       "growthPct": 0.1
     },
     {
-      "rank": 98,
-      "id": 1136397132,
-      "fullName": "toonight/get-shit-done-for-antigravity",
-      "url": "https://github.com/toonight/get-shit-done-for-antigravity",
-      "description": null,
-      "language": "PowerShell",
-      "stars": 996,
-      "createdAt": "2026-01-17T16:09:35Z",
-      "topics": [],
-      "starsGained7d": {
-        "value": 1,
-        "estimated": false,
-        "source": "github-snapshots",
-        "baselineAt": "2026-12-09T15:19:52Z"
-      },
-      "baselineStars": 995,
-      "growthPct": 0.1
-    },
-    {
-      "rank": 99,
+      "rank": 100,
       "id": 252827390,
       "fullName": "Unity-Technologies/com.unity.perception",
       "url": "https://github.com/Unity-Technologies/com.unity.perception",
@@ -2465,26 +2475,7 @@
       },
       "baselineStars": 998,
       "growthPct": 0.1
-    },
-    {
-      "rank": 100,
-      "id": 163812835,
-      "fullName": "Unity-Technologies/HLODSystem",
-      "url": "https://github.com/Unity-Technologies/HLODSystem",
-      "description": null,
-      "language": "C#",
-      "stars": 1000,
-      "createdAt": "2019-01-02T08:11:48Z",
-      "topics": [],
-      "starsGained7d": {
-        "value": 1,
-        "estimated": false,
-        "source": "github-snapshots",
-        "baselineAt": "2026-12-09T15:19:52Z"
-      },
-      "baselineStars": 999,
-      "growthPct": 0.1
     }
   ],
-  "gainWindowDays": 4
+  "gainWindowDays": 5
 }
