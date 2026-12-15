@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "community",
-  "generatedAt": "2026-12-14T17:44:38Z",
+  "generatedAt": "2026-12-15T21:54:48Z",
   "window": {
     "start": "2026-12-01T00:00:00Z",
     "end": "2027-01-01T00:00:00Z"
@@ -19,7 +19,7 @@
       "fullName": "weavon/weavon",
       "description": "Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.",
       "language": "Rust",
-      "stars": 1290,
+      "stars": 1314,
       "createdAt": "2026-11-09T20:51:25Z",
       "topics": [
         "better-pandoc",
@@ -314,6 +314,62 @@
       "rank": 9
     },
     {
+      "id": 46130068,
+      "fullName": "Artelnics/opennn",
+      "description": "OpenNN - Open Neural Networks Library",
+      "language": "C++",
+      "stars": 1210,
+      "createdAt": "2015-11-13T15:30:27Z",
+      "topics": [],
+      "url": "https://github.com/Artelnics/opennn",
+      "communitySourceCount": 1,
+      "mentionCount": 2,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50874601",
+          "title": "Show HN: OpenNN – a C++ neural network library benchmarked against PyTorch"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50907760",
+          "title": "Show HN: OpenNN – a C++ neural network library benchmarked against PyTorch"
+        }
+      ],
+      "rank": 10
+    },
+    {
+      "id": 1496065773,
+      "fullName": "deste04/fake-news-checker",
+      "description": "Paste a news link and Veritas tells you whether it reads like real reporting or fake news.",
+      "language": "TypeScript",
+      "stars": 1,
+      "createdAt": "2026-12-14T09:00:00Z",
+      "topics": [
+        "fake-news",
+        "misinformation",
+        "nlp",
+        "nlp-machine-learning",
+        "tensorflowjs"
+      ],
+      "url": "https://github.com/deste04/fake-news-checker",
+      "communitySourceCount": 1,
+      "mentionCount": 2,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50890710",
+          "title": "Fake News Checker Machine Learning"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50908521",
+          "title": "Fake News Checker with Machine Learning"
+        }
+      ],
+      "rank": 11
+    },
+    {
       "id": 1427964461,
       "fullName": "Dev-qvinfor/BloatTokenizer32K",
       "description": "BloatTokenizer32k is a high-performance, 32K-vocabulary tokenizer for language models, built with C++/Rust and designed for efficient tokenization of natural language, code, and mathematics.",
@@ -336,7 +392,7 @@
           "title": "• Matching GPT-4's 100k tokenizer compression with a 32k vocabulary"
         }
       ],
-      "rank": 10
+      "rank": 12
     },
     {
       "id": 1431972756,
@@ -374,7 +430,7 @@
           "title": "Show HN: AI Development Environments as Code"
         }
       ],
-      "rank": 11
+      "rank": 13
     },
     {
       "id": 1481116531,
@@ -408,7 +464,7 @@
           "title": "Pure-Rust 3D modeling engine for AI agents"
         }
       ],
-      "rank": 12
+      "rank": 14
     },
     {
       "id": 830523531,
@@ -428,7 +484,7 @@
           "title": "wBlock 4.0.0 – New custom Rust filter engine built around uBlock Origin syntax"
         }
       ],
-      "rank": 13
+      "rank": 15
     },
     {
       "id": 1495204097,
@@ -448,7 +504,7 @@
           "title": "Show HN: Apogee, Star Wars inspired game in 2 hours using Astra 6.3"
         }
       ],
-      "rank": 14
+      "rank": 16
     },
     {
       "id": 1491962058,
@@ -468,7 +524,7 @@
           "title": "GitHub -Claude-exit: Salvage all Claude Code sessions and data"
         }
       ],
-      "rank": 15
+      "rank": 17
     },
     {
       "id": 1494317338,
@@ -494,7 +550,7 @@
           "title": "Show HN: Open-source music studio built around Strudel and GPT 6.3 Astra"
         }
       ],
-      "rank": 16
+      "rank": 18
     },
     {
       "id": 1339892025,
@@ -521,7 +577,7 @@
           "title": "Show HN: Hotline – Text or call local Claude Code and Codex from your phone"
         }
       ],
-      "rank": 17
+      "rank": 19
     },
     {
       "id": 1491649252,
@@ -552,79 +608,19 @@
           "title": "Show HN: Forward Tree – a Forward button that remembers every branch"
         }
       ],
-      "rank": 18
-    },
-    {
-      "id": 190788736,
-      "fullName": "2DGD-F0TH/2DGD_F0TH",
-      "description": "[CC BY-NC-SA] A compendium of the community knowledge on game design and development",
-      "language": "Rust",
-      "stars": 627,
-      "createdAt": "2019-06-07T18:10:51Z",
-      "topics": [
-        "algorithms",
-        "cpp",
-        "development",
-        "ebook",
-        "game",
-        "game-2d",
-        "game-design",
-        "game-dev",
-        "game-development",
-        "game-programming",
-        "gamedev",
-        "games",
-        "javascript",
-        "knowledge",
-        "programming",
-        "programming-languages",
-        "python",
-        "resources",
-        "teaching"
-      ],
-      "url": "https://github.com/2DGD-F0TH/2DGD_F0TH",
-      "communitySourceCount": 1,
-      "mentionCount": 1,
-      "mentions": [
-        {
-          "source": "ruanyf-weekly",
-          "url": "https://github.com/ruanyf/weekly/blob/master/docs/issue-422.md",
-          "title": "Anthropic 员工怎么看待 AI"
-        }
-      ],
-      "rank": 19
-    },
-    {
-      "id": 1496377768,
-      "fullName": "394Group/MasonRat-rce-exploit",
-      "description": "MasonRat Remote Code Execution (RCE) Vulnerability  Researcher / Credit: ShayTan (Albaghdady Group)",
-      "language": null,
-      "stars": 1,
-      "createdAt": "2026-12-14T13:33:46Z",
-      "topics": [],
-      "url": "https://github.com/394Group/MasonRat-rce-exploit",
-      "communitySourceCount": 1,
-      "mentionCount": 1,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50890656",
-          "title": "RCE Vulnerability Found in MasonRat"
-        }
-      ],
       "rank": 20
     }
   ],
   "monthly": {
     "status": "collecting",
     "coveredFrom": "2026-12-06T00:59:38Z",
-    "asOf": "2026-12-14T17:44:37Z",
-    "observedDays": 9,
+    "asOf": "2026-12-15T21:54:47Z",
+    "observedDays": 10,
     "sourceDays": {
-      "hacker-news": 9,
-      "hello-github": 9,
+      "hacker-news": 10,
+      "hello-github": 10,
       "linux-do": 0,
-      "ruanyf-weekly": 9,
+      "ruanyf-weekly": 10,
       "github-repository-metadata": 1
     }
   }

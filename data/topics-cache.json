@@ -1,45 +1,53 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "qwenlm/qwen-svg": {
+    "petergpt/cpp-3d-styles": {
       "topics": [],
-      "fetchedAt": "2026-12-14T17:44:06Z"
+      "fetchedAt": "2026-12-15T21:54:25Z"
     },
     "anomalyco/tear": {
       "topics": [],
-      "fetchedAt": "2026-12-14T17:44:06Z"
+      "fetchedAt": "2026-12-15T21:54:25Z"
     },
     "facebookresearch/universal-brain": {
       "topics": [],
-      "fetchedAt": "2026-12-14T17:44:06Z"
+      "fetchedAt": "2026-12-15T21:54:25Z"
     },
-    "petergpt/cpp-3d-styles": {
+    "lostfnm/hotd0g": {
       "topics": [],
-      "fetchedAt": "2026-12-14T17:44:06Z"
+      "fetchedAt": "2026-12-15T21:54:25Z"
     },
-    "philschmidd/veyra-wallet": {
+    "huami1314/facet": {
       "topics": [],
-      "fetchedAt": "2026-12-14T17:44:06Z"
+      "fetchedAt": "2026-12-15T21:54:25Z"
     },
-    "0xnikter/apogee": {
+    "zhenbai123/gpt-code-video-skills": {
       "topics": [],
-      "fetchedAt": "2026-12-14T17:44:06Z"
+      "fetchedAt": "2026-12-15T21:54:25Z"
     },
-    "394group/masonrat-rce-exploit": {
+    "erick-hj010/vpngate-auto-sub": {
       "topics": [],
-      "fetchedAt": "2026-12-14T17:44:06Z"
+      "fetchedAt": "2026-12-15T21:54:25Z"
     },
-    "5um-4n/llm-bench-diff": {
+    "artelnics/opennn": {
       "topics": [],
-      "fetchedAt": "2026-12-14T17:44:06Z"
+      "fetchedAt": "2026-12-15T21:54:25Z"
     },
-    "alexrlocke/neorex": {
+    "axcovie/pokewatch": {
       "topics": [],
-      "fetchedAt": "2026-12-14T17:44:06Z"
+      "fetchedAt": "2026-12-15T21:54:25Z"
     },
-    "astrovpk/paranoia": {
+    "buildbias/headroom": {
       "topics": [],
-      "fetchedAt": "2026-12-14T17:44:06Z"
+      "fetchedAt": "2026-12-15T21:54:25Z"
+    },
+    "croondottv/live-dubbing-benchmark": {
+      "topics": [],
+      "fetchedAt": "2026-12-15T21:54:25Z"
+    },
+    "davidkivuyo/spike": {
+      "topics": [],
+      "fetchedAt": "2026-12-15T21:54:25Z"
     }
   }
 }

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "new-stars",
-  "generatedAt": "2026-12-14T17:44:06Z",
+  "generatedAt": "2026-12-15T21:54:25Z",
   "window": {
-    "start": "2026-12-07T17:44:06Z",
-    "end": "2026-12-14T17:44:06Z"
+    "start": "2026-12-08T21:54:25Z",
+    "end": "2026-12-15T21:54:25Z"
   },
   "sources": {
     "github-search": "ok"
@@ -17,14 +17,14 @@
       "url": "https://github.com/tiann/iDroid",
       "description": "Open an app. You're in iOS.",
       "language": "C++",
-      "stars": 12787,
+      "stars": 13909,
       "createdAt": "2026-12-09T12:52:57Z",
       "topics": [
         "android",
         "ios",
         "virtual-machine"
       ],
-      "streakDays": 5
+      "streakDays": 6
     },
     {
       "rank": 2,
@@ -33,7 +33,7 @@
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "language": "Python",
-      "stars": 6599,
+      "stars": 6987,
       "createdAt": "2026-12-10T16:25:28Z",
       "topics": [
         "abliterated",
@@ -50,24 +50,33 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "streakDays": 4,
-      "rankChange": 1
+      "streakDays": 5
     },
     {
       "rank": 3,
-      "id": 1488329923,
-      "fullName": "RitOnchain/awesome-claude-trading",
-      "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "description": "Curated list of awesome Claude trading resources.",
+      "id": 1497050842,
+      "fullName": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "language": "Python",
-      "stars": 4559,
-      "createdAt": "2026-12-08T10:52:45Z",
+      "stars": 5831,
+      "createdAt": "2026-12-15T00:03:35Z",
       "topics": [
-        "algorithmic-trading",
-        "claude"
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "gemini",
+        "llm",
+        "macos",
+        "mcp",
+        "open-source",
+        "openai",
+        "swift",
+        "swiftui",
+        "voice-assistant"
       ],
-      "streakDays": 6,
-      "rankChange": 1
+      "streakDays": 1,
+      "rankChange": "new"
     },
     {
       "rank": 4,
@@ -76,7 +85,7 @@
       "url": "https://github.com/51bodila/quant-trading-math",
       "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
       "language": "Python",
-      "stars": 3879,
+      "stars": 3982,
       "createdAt": "2026-12-09T22:03:13Z",
       "topics": [
         "algorithmic-trading",
@@ -86,43 +95,16 @@
         "quant-interview",
         "quantitative-finance"
       ],
-      "streakDays": 5,
-      "rankChange": 1
+      "streakDays": 6
     },
     {
       "rank": 5,
-      "id": 1488390077,
-      "fullName": "anshpay/simbox",
-      "url": "https://github.com/anshpay/simbox",
-      "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
-      "language": "Python",
-      "stars": 3313,
-      "createdAt": "2026-12-08T11:49:20Z",
-      "topics": [
-        "apple",
-        "devtools",
-        "ios-simulator",
-        "kvm",
-        "linux",
-        "macos",
-        "qemu",
-        "swift",
-        "swiftui",
-        "vulkan",
-        "x86sim",
-        "xcode"
-      ],
-      "streakDays": 4,
-      "rankChange": 1
-    },
-    {
-      "rank": 6,
       "id": 1489850156,
       "fullName": "Misakago/langcore-live2d-studio",
       "url": "https://github.com/Misakago/langcore-live2d-studio",
       "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
       "language": "TypeScript",
-      "stars": 3276,
+      "stars": 3430,
       "createdAt": "2026-12-09T12:17:22Z",
       "topics": [
         "2d-animation",
@@ -144,45 +126,33 @@
         "webgl2",
         "zero-sdk"
       ],
-      "streakDays": 5,
-      "rankChange": 2
+      "streakDays": 6,
+      "rankChange": 1
     },
     {
-      "rank": 7,
-      "id": 1488556006,
-      "fullName": "QwenLM/Qwen-SVG",
-      "url": "https://github.com/QwenLM/Qwen-SVG",
-      "description": null,
-      "language": null,
-      "stars": 3227,
-      "createdAt": "2026-12-08T14:10:15Z",
-      "topics": [],
-      "streakDays": 4
-    },
-    {
-      "rank": 8,
+      "rank": 6,
       "id": 1491482026,
       "fullName": "RitOnchain/awesome-free-ai-apis",
       "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
       "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
       "language": "Python",
-      "stars": 2819,
+      "stars": 2948,
       "createdAt": "2026-12-10T15:21:20Z",
       "topics": [
         "awesome-list",
         "free-llm-api"
       ],
-      "streakDays": 4,
+      "streakDays": 5,
       "rankChange": 2
     },
     {
-      "rank": 9,
+      "rank": 7,
       "id": 1492178819,
       "fullName": "ACE-Music/ACE-Music-V1-Flash",
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
       "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
       "language": "Python",
-      "stars": 2340,
+      "stars": 2680,
       "createdAt": "2026-12-11T04:21:45Z",
       "topics": [
         "llama-cpp",
@@ -195,17 +165,17 @@
         "text-to-music",
         "vllm"
       ],
-      "streakDays": 3,
+      "streakDays": 4,
       "rankChange": 2
     },
     {
-      "rank": 10,
+      "rank": 8,
       "id": 1493371032,
       "fullName": "anomalyco/blood",
       "url": "https://github.com/anomalyco/blood",
       "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
       "language": null,
-      "stars": 1789,
+      "stars": 2052,
       "createdAt": "2026-12-12T01:26:58Z",
       "topics": [
         "algebraic-effects",
@@ -216,84 +186,56 @@
         "refinement-types",
         "systems-programming"
       ],
-      "streakDays": 2,
-      "rankChange": 6
-    },
-    {
-      "rank": 11,
-      "id": 1491626650,
-      "fullName": "anomalyco/tear",
-      "url": "https://github.com/anomalyco/tear",
-      "description": "Deterministic simulation and model-based testing. Verify your code.",
-      "language": "TypeScript",
-      "stars": 1778,
-      "createdAt": "2026-12-10T17:27:35Z",
-      "topics": [],
-      "streakDays": 4,
-      "rankChange": 1
-    },
-    {
-      "rank": 12,
-      "id": 1489654190,
-      "fullName": "facebookresearch/universal-brain",
-      "url": "https://github.com/facebookresearch/universal-brain",
-      "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
-      "language": "Jupyter Notebook",
-      "stars": 1596,
-      "createdAt": "2026-12-09T09:17:43Z",
-      "topics": [],
-      "streakDays": 5,
+      "streakDays": 3,
       "rankChange": 2
     },
     {
-      "rank": 13,
+      "rank": 9,
       "id": 1492916537,
       "fullName": "petergpt/cpp-3d-styles",
       "url": "https://github.com/petergpt/cpp-3d-styles",
       "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
       "language": "C++",
-      "stars": 1593,
+      "stars": 1944,
       "createdAt": "2026-12-11T16:31:45Z",
       "topics": [],
-      "streakDays": 2,
-      "rankChange": 7
-    },
-    {
-      "rank": 14,
-      "id": 1488346047,
-      "fullName": "erkamyaman/sleepytoken",
-      "url": "https://github.com/erkamyaman/sleepytoken",
-      "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-      "language": "Rust",
-      "stars": 1510,
-      "createdAt": "2026-12-08T11:07:44Z",
-      "topics": [
-        "ai",
-        "ai-agents",
-        "automation",
-        "claude-code",
-        "cli",
-        "codex",
-        "coding-agents",
-        "gemini-cli",
-        "grok",
-        "llm",
-        "overnight",
-        "productivity",
-        "rust",
-        "tokens"
-      ],
       "streakDays": 3,
       "rankChange": 4
     },
     {
-      "rank": 15,
+      "rank": 10,
+      "id": 1491626650,
+      "fullName": "anomalyco/tear",
+      "url": "https://github.com/anomalyco/tear",
+      "description": "Deterministic simulation and model-based testing. Verify your code.",
+      "language": "TypeScript",
+      "stars": 1889,
+      "createdAt": "2026-12-10T17:27:35Z",
+      "topics": [],
+      "streakDays": 5,
+      "rankChange": 1
+    },
+    {
+      "rank": 11,
+      "id": 1489654190,
+      "fullName": "facebookresearch/universal-brain",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+      "language": "Jupyter Notebook",
+      "stars": 1673,
+      "createdAt": "2026-12-09T09:17:43Z",
+      "topics": [],
+      "streakDays": 6,
+      "rankChange": 1
+    },
+    {
+      "rank": 12,
       "id": 1490508481,
       "fullName": "warpdotdev/open-factory-spec",
       "url": "https://github.com/warpdotdev/open-factory-spec",
       "description": "Open Factory Spec is an open, declarative specification for building software factories.",
       "language": null,
-      "stars": 1307,
+      "stars": 1400,
       "createdAt": "2026-12-09T22:12:08Z",
       "topics": [
         "agentic-ai",
@@ -304,17 +246,17 @@
         "open-specification",
         "software-factory"
       ],
-      "streakDays": 2,
-      "rankChange": 2
+      "streakDays": 3,
+      "rankChange": 3
     },
     {
-      "rank": 16,
+      "rank": 13,
       "id": 1490162767,
       "fullName": "maobao-ai/banana3-25d-parallax",
       "url": "https://github.com/maobao-ai/banana3-25d-parallax",
-      "description": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+      "description": "Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers, Original Pixel Grafting (SSIM-verified), 6.3x multiprocess renderer & 5 camera presets.",
       "language": "Python",
-      "stars": 1140,
+      "stars": 1289,
       "createdAt": "2026-12-09T16:31:18Z",
       "topics": [
         "2-5d",
@@ -329,39 +271,17 @@
         "parallax",
         "rgba"
       ],
-      "streakDays": 2,
+      "streakDays": 3,
       "rankChange": 3
     },
     {
-      "rank": 17,
-      "id": 1488161652,
-      "fullName": "mikutyan4/P-Accept",
-      "url": "https://github.com/mikutyan4/P-Accept",
-      "description": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
-      "language": "Python",
-      "stars": 1068,
-      "createdAt": "2026-12-08T08:20:41Z",
-      "topics": [
-        "academic-writing",
-        "agent-skill",
-        "calibration",
-        "iclr",
-        "llm-evaluation",
-        "neurips",
-        "peer-review",
-        "research-tools"
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 18,
+      "rank": 14,
       "id": 1493205784,
       "fullName": "51bodila/awesome-chatgpt-trading",
       "url": "https://github.com/51bodila/awesome-chatgpt-trading",
       "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
       "language": "Python",
-      "stars": 1037,
+      "stars": 1116,
       "createdAt": "2026-12-11T21:31:11Z",
       "topics": [
         "ai-trading",
@@ -381,30 +301,43 @@
         "trading-agents",
         "trading-bot"
       ],
-      "streakDays": 1,
-      "rankChange": "new"
+      "streakDays": 2,
+      "rankChange": 4
     },
     {
-      "rank": 19,
-      "id": 1496333395,
-      "fullName": "philschmidd/veyra-wallet",
-      "url": "https://github.com/philschmidd/veyra-wallet",
-      "description": "Veyra — A cryptocurrency wallet prototype featuring post-quantum ML-DSA-65 signatures, AES-256 encryption, and a privacy-focused architecture.",
-      "language": "TypeScript",
-      "stars": 999,
-      "createdAt": "2026-12-14T12:56:57Z",
+      "rank": 15,
+      "id": 1493178280,
+      "fullName": "lostfnm/hotd0g",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "description": null,
+      "language": "Objective-C",
+      "stars": 1087,
+      "createdAt": "2026-12-11T20:58:48Z",
       "topics": [],
       "streakDays": 1,
       "rankChange": "new"
     },
     {
-      "rank": 20,
+      "rank": 16,
+      "id": 1493835409,
+      "fullName": "huami1314/Facet",
+      "url": "https://github.com/huami1314/Facet",
+      "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+      "language": "Swift",
+      "stars": 988,
+      "createdAt": "2026-12-12T11:38:12Z",
+      "topics": [],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 17,
       "id": 1493270971,
       "fullName": "ShintoKosei/Opusetta",
       "url": "https://github.com/ShintoKosei/Opusetta",
       "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
       "language": "Kotlin",
-      "stars": 881,
+      "stars": 983,
       "createdAt": "2026-12-11T22:53:47Z",
       "topics": [
         "android",
@@ -417,6 +350,53 @@
         "privacy",
         "region-spoofing",
         "xposed"
+      ],
+      "streakDays": 2,
+      "rankChange": 3
+    },
+    {
+      "rank": 18,
+      "id": 1493660300,
+      "fullName": "zhenbai123/GPT-code-video-skills",
+      "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+      "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+      "language": "Python",
+      "stars": 926,
+      "createdAt": "2026-12-12T08:03:30Z",
+      "topics": [],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 19,
+      "id": 1490085785,
+      "fullName": "erick-hj010/vpngate-auto-sub",
+      "url": "https://github.com/erick-hj010/vpngate-auto-sub",
+      "description": "把 VPN Gate 节点自动变成不断线的 Mihomo 订阅：定时刷新＋IP 排位＋自动换班",
+      "language": "Python",
+      "stars": 910,
+      "createdAt": "2026-12-09T15:29:28Z",
+      "topics": [],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 20,
+      "id": 1490551785,
+      "fullName": "Jaksenc/icon-design",
+      "url": "https://github.com/Jaksenc/icon-design",
+      "description": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
+      "language": "Python",
+      "stars": 872,
+      "createdAt": "2026-12-09T23:07:50Z",
+      "topics": [
+        "agent-skills",
+        "claude-code-plugin",
+        "codex-plugin",
+        "cursor-plugin",
+        "design-systems",
+        "icon-design",
+        "svg"
       ],
       "streakDays": 1,
       "rankChange": "new"

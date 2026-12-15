@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "community",
-  "generatedAt": "2026-12-14T17:44:06Z",
+  "generatedAt": "2026-12-15T21:54:25Z",
   "window": {
-    "start": "2026-12-07T17:44:06Z",
-    "end": "2026-12-14T17:44:06Z"
+    "start": "2026-12-08T21:54:25Z",
+    "end": "2026-12-15T21:54:25Z"
   },
   "sources": {
     "github-search": "ok",
@@ -17,35 +17,34 @@
   "items": [
     {
       "rank": 1,
-      "id": 1481116531,
-      "fullName": "wrong-nebula/sculta",
-      "url": "https://github.com/wrong-nebula/sculta",
-      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "id": 1491595204,
+      "fullName": "aamirabid-org/isolyn",
+      "url": "https://github.com/aamirabid-org/isolyn",
+      "description": "A lightweight, policy-driven execution engine for short-lived WebAssembly and isolated Linux workloads.",
       "language": "Rust",
-      "stars": 25835,
-      "createdAt": "2026-12-02T18:09:07Z",
+      "stars": 3,
+      "createdAt": "2026-12-10T16:55:54Z",
       "topics": [
-        "3d",
-        "3mf",
-        "ai-agents",
-        "cad",
-        "gltf",
-        "mcp",
+        "cli",
+        "execution-engine",
+        "gvisor",
+        "isolation",
         "rust",
-        "step"
+        "rust-library",
+        "sandbox",
+        "sandboxing",
+        "wasi",
+        "wasm",
+        "wasmtime",
+        "webassembly"
       ],
       "communitySourceCount": 1,
-      "starsGained7d": {
-        "value": 13762,
-        "estimated": false,
-        "source": "github-snapshots",
-        "baselineAt": "2026-12-07T11:49:37Z"
-      },
+      "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50884637",
-          "title": "Pure-Rust 3D modeling engine for AI agents"
+          "url": "https://news.ycombinator.com/item?id=50909334",
+          "title": "Show HN: Isolyn a policy-driven execution engine for Wasmtime and gVisor"
         }
       ],
       "streakDays": 1,
@@ -53,41 +52,30 @@
     },
     {
       "rank": 2,
-      "id": 1471422729,
-      "fullName": "alesha-pro/llm.asm",
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
-      "language": "Assembly",
-      "stars": 8037,
-      "createdAt": "2026-11-25T07:28:51Z",
+      "id": 1444960918,
+      "fullName": "agentivity-labs/awesome-ai-vibe-apps",
+      "url": "https://github.com/agentivity-labs/awesome-ai-vibe-apps",
+      "description": "Runnable AI apps, each with a team of AI agents behind it, built on Agentivity. MIT.",
+      "language": "TypeScript",
+      "stars": 1,
+      "createdAt": "2026-11-03T23:54:47Z",
       "topics": [
-        "assembly",
-        "avx2",
-        "bare-metal",
-        "gpu",
-        "llm",
-        "machine-learning",
-        "nasm",
-        "nvidia",
-        "osdev",
-        "qwen",
-        "rtx3090",
-        "sass",
-        "transformer",
-        "x86-64"
+        "agentivity",
+        "ai-agents",
+        "ai-apps",
+        "awesome",
+        "multi-agent",
+        "open-source",
+        "react",
+        "vibe-apps"
       ],
       "communitySourceCount": 1,
-      "starsGained7d": {
-        "value": 1049,
-        "estimated": false,
-        "source": "oss-radar",
-        "url": "https://ossradar.net/repo/alesha-pro/llm.asm"
-      },
+      "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50884232",
-          "title": "AI OS running Qwen4-35B-A3B on a bootable flash disk"
+          "url": "https://news.ycombinator.com/item?id=50910607",
+          "title": "Show HN: Momentum – a training app run by a team of five AI coaches (MIT)"
         }
       ],
       "streakDays": 1,
@@ -95,203 +83,30 @@
     },
     {
       "rank": 3,
-      "id": 1495204097,
-      "fullName": "0xnikter/apogee",
-      "url": "https://github.com/0xnikter/apogee",
-      "description": "Apogee · A 3D spaceflight simulator for the browser",
-      "language": "JavaScript",
-      "stars": 0,
-      "createdAt": "2026-12-13T15:48:44Z",
-      "topics": [],
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50887427",
-          "title": "Show HN: Apogee, Star Wars inspired game in 2 hours using Astra 6.3"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 4,
-      "id": 1494317338,
-      "fullName": "128-Computer/studio",
-      "url": "https://github.com/128-Computer/studio",
-      "description": "The 128.computer studio: write music as Strudel code with your agent. GPL-3.0.",
-      "language": "TypeScript",
-      "stars": 12,
-      "createdAt": "2026-12-12T20:08:09Z",
+      "id": 1412488559,
+      "fullName": "Aleksanderis/Gitunia",
+      "url": "https://github.com/Aleksanderis/Gitunia",
+      "description": "Keyboard-first terminal Git client: commit graph, branches, worktrees, vim-style keys",
+      "language": "C#",
+      "stars": 7,
+      "createdAt": "2026-10-09T21:55:16Z",
       "topics": [
-        "ai-agents",
-        "daw",
-        "live-coding",
-        "music",
-        "strudel"
-      ],
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50884859",
-          "title": "Show HN: Open-source music studio built around Strudel and GPT 6.3 Astra"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 5,
-      "id": 1491649252,
-      "fullName": "1vcian/ForwardTree",
-      "url": "https://github.com/1vcian/ForwardTree",
-      "description": "A Forward button for your browser that remembers every branch: go back, open another link, then choose which way to go forward. Chrome, Firefox, Safari.",
-      "language": "JavaScript",
-      "stars": 1,
-      "createdAt": "2026-12-10T17:47:22Z",
-      "topics": [
-        "browser-extension",
-        "browser-history",
-        "chrome-extension",
-        "firefox-addon",
-        "forward-button",
-        "manifest-v3",
-        "navigation",
-        "safari-extension",
-        "tabs",
-        "webextension"
-      ],
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50887248",
-          "title": "Show HN: Forward Tree – a Forward button that remembers every branch"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 6,
-      "id": 1496377768,
-      "fullName": "394Group/MasonRat-rce-exploit",
-      "url": "https://github.com/394Group/MasonRat-rce-exploit",
-      "description": "MasonRat Remote Code Execution (RCE) Vulnerability  Researcher / Credit: ShayTan (Albaghdady Group)",
-      "language": null,
-      "stars": 1,
-      "createdAt": "2026-12-14T13:33:46Z",
-      "topics": [],
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50890656",
-          "title": "RCE Vulnerability Found in MasonRat"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 7,
-      "id": 1495870369,
-      "fullName": "5UM-4N/llm-bench-diff",
-      "url": "https://github.com/5UM-4N/llm-bench-diff",
-      "description": "Zero-dependency Python CLI + HTML scorecard for side-by-side LLM prompt benchmarking, JSON schema validation, latency, and token-cost diffs.",
-      "language": "Python",
-      "stars": 0,
-      "createdAt": "2026-12-14T05:42:31Z",
-      "topics": [],
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50885823",
-          "title": "Show HN: LLM-bench-diff – Zero-dep Python CLI for LLM diffs and cost scorecards"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 8,
-      "id": 1484357999,
-      "fullName": "Aayush-683/yap-fc",
-      "url": "https://github.com/Aayush-683/yap-fc",
-      "description": "Claude Code phones you: a real two-way voice call. No API key, 100% local Whisper + Kokoro, free SIP, MCP server. Rust + Tauri.",
-      "language": "Rust",
-      "stars": 6,
-      "createdAt": "2026-12-05T06:02:31Z",
-      "topics": [
-        "ai-agents",
-        "claude",
-        "claude-code",
-        "kokoro",
-        "linphone",
-        "local-first",
-        "mcp",
-        "mcp-server",
-        "phone-calls",
-        "privacy",
-        "rust",
-        "self-hosted",
-        "sherpa-onnx",
-        "sip",
-        "speaker-recognition",
-        "speech-recognition",
-        "tauri",
-        "tts",
-        "voice-ai",
-        "whisper"
-      ],
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50888478",
-          "title": "Show HN: Claude Code that calls you, with local speech and no API key"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 9,
-      "id": 1496066168,
-      "fullName": "AlexOfTheForest/glazecode",
-      "url": "https://github.com/AlexOfTheForest/glazecode",
-      "description": "Free, open-source AI code editor for Windows. Bring your own model: run one on your PC with Ollama, or use your own API key. Agent mode, live preview and GitHub built in. No account, no subscription.",
-      "language": "JavaScript",
-      "stars": 2,
-      "createdAt": "2026-12-14T09:00:22Z",
-      "topics": [
-        "ai",
-        "ai-agent",
-        "ai-coding",
-        "byok",
-        "code-editor",
-        "coding-assistant",
-        "cursor-alternative",
-        "developer-tools",
-        "free",
-        "ide",
-        "llama",
-        "llm",
-        "local-llm",
-        "ollama",
-        "open-source",
-        "openrouter",
-        "qwen",
-        "vscode",
-        "vscodium",
+        "cli",
+        "commit-graph",
+        "csharp",
+        "dotnet",
+        "git",
+        "git-client",
+        "git-worktree",
+        "gitclient",
+        "linux",
+        "macos",
+        "native-oat",
+        "terminal",
+        "terminal-ui",
+        "tui",
+        "tui-app",
+        "vim-keybindings",
         "windows"
       ],
       "communitySourceCount": 1,
@@ -299,8 +114,174 @@
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50887436",
-          "title": "A free AI code editor that runs on your own models"
+          "url": "https://news.ycombinator.com/item?id=50905194",
+          "title": "Show HN: Gitunia – a keyboard-first terminal Git client with a real commit graph"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 4,
+      "id": 1279125861,
+      "fullName": "AnanyaP-WDW/DataEngUtils",
+      "url": "https://github.com/AnanyaP-WDW/DataEngUtils",
+      "description": "Open-source, 100% client-side Parquet, Avro & data engineering workbench powered by Rust + Apache Arrow WebAssembly. Zero files leave your device.",
+      "language": "TypeScript",
+      "stars": 0,
+      "createdAt": "2026-06-24T11:55:09Z",
+      "topics": [
+        "apache-arrow",
+        "avro",
+        "data-engineering",
+        "dbt",
+        "parquet",
+        "privacy",
+        "rust",
+        "self-hosted",
+        "sql",
+        "webassembly"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50905017",
+          "title": "Show HN: DataEngUtils – Open-Source Parquet/Avro Workbench (Rust and Arrow WASM)"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 5,
+      "id": 1124940837,
+      "fullName": "anxkhn/betterhacker",
+      "url": "https://github.com/anxkhn/betterhacker",
+      "description": "A better Hacker News frontend with live website previews, 500-story infinite scrolling, browser-free PDF previews, and blocker fallback cards.",
+      "language": "TypeScript",
+      "stars": 1,
+      "createdAt": "2025-12-29T22:12:36Z",
+      "topics": [
+        "cloudflare-workers",
+        "hacker-news",
+        "nextjs",
+        "playwright",
+        "screenshots"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50908294",
+          "title": "Show HN: BetterHacker"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 6,
+      "id": 1385087566,
+      "fullName": "arkorlab/upwind",
+      "url": "https://github.com/arkorlab/upwind",
+      "description": "Open-source Next.js Adapter for natively self-hosting Next.js on Cloudflare, with highest compatibility in the industry",
+      "language": "TypeScript",
+      "stars": 110,
+      "createdAt": "2026-09-24T08:43:39Z",
+      "topics": [
+        "cloudflare",
+        "cloudflare-workers",
+        "nextjs",
+        "vercel",
+        "vercel-alternative"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50906948",
+          "title": "Show HN: Upwind, an open-source adapter for running stock Next.js on Cloudflare"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 7,
+      "id": 46130068,
+      "fullName": "Artelnics/opennn",
+      "url": "https://github.com/Artelnics/opennn",
+      "description": "OpenNN - Open Neural Networks Library",
+      "language": "C++",
+      "stars": 1210,
+      "createdAt": "2015-11-13T15:30:27Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50907760",
+          "title": "Show HN: OpenNN – a C++ neural network library benchmarked against PyTorch"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 8,
+      "id": 1496415291,
+      "fullName": "Atom1cByte/keyfall",
+      "url": "https://github.com/Atom1cByte/keyfall",
+      "description": "What does your firmware trust, and can it ever go post-quantum? Offline firmware trust inventory + bootloader twin that proves which forged images boot.",
+      "language": "Python",
+      "stars": 1,
+      "createdAt": "2026-12-14T14:03:02Z",
+      "topics": [
+        "cbom",
+        "cryptography",
+        "esp32",
+        "firmware-analysis",
+        "iot-security",
+        "openwrt",
+        "post-quantum",
+        "pqc",
+        "secure-boot",
+        "u-boot"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50905225",
+          "title": "Show HN: Keyfall (what your firmware trusts, and if it can go post-quantum)"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 9,
+      "id": 1480341825,
+      "fullName": "axcovie/pokewatch",
+      "url": "https://github.com/axcovie/pokewatch",
+      "description": "Tracks Flowing Fists confirmed and leaked cards",
+      "language": "HTML",
+      "stars": 0,
+      "createdAt": "2026-12-02T06:46:15Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50908919",
+          "title": "Show HN: I built a tracker for Pokémon card leaks"
         }
       ],
       "streakDays": 1,
@@ -308,21 +289,38 @@
     },
     {
       "rank": 10,
-      "id": 1435996540,
-      "fullName": "alexrlocke/neorex",
-      "url": "https://github.com/alexrlocke/neorex",
-      "description": "A Rex-Native frontend for Neovim. ",
+      "id": 1468256435,
+      "fullName": "beetlebugorg/ztcl",
+      "url": "https://github.com/beetlebugorg/ztcl",
+      "description": "ztcl is a Tcl interpreter in Zig. One project, every platform: build for desktop, mobile, and the web, with a JIT, AOT, and WebAssembly, and modules for PDF, tensors, VMs, and more.",
       "language": "Zig",
-      "stars": 382,
-      "createdAt": "2026-10-27T16:32:41Z",
-      "topics": [],
+      "stars": 8,
+      "createdAt": "2026-11-23T03:50:24Z",
+      "topics": [
+        "ai",
+        "bytecode",
+        "embedded-scripting",
+        "garbage-collector",
+        "interpreter",
+        "jit",
+        "jit-compiler",
+        "sandbox",
+        "scripting-language",
+        "simd",
+        "static-binary",
+        "tcl",
+        "virtual-machine",
+        "wasi",
+        "webassembly",
+        "zig"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50883014",
-          "title": "A Rex-Native Neovim front end built in Zig"
+          "url": "https://news.ycombinator.com/item?id=50908119",
+          "title": "Ztcl: A Tcl Implementation in Zig"
         }
       ],
       "streakDays": 1,
@@ -330,32 +328,31 @@
     },
     {
       "rank": 11,
-      "id": 1488370808,
-      "fullName": "arunpd/quillpress",
-      "url": "https://github.com/arunpd/quillpress",
-      "description": "A calm, native macOS writing & AI publishing studio for WordPress (SwiftUI + WYSIWYG + Gutenberg)",
-      "language": "Swift",
-      "stars": 1,
-      "createdAt": "2026-12-08T11:31:25Z",
+      "id": 1187177016,
+      "fullName": "bloknayrb/tandem",
+      "url": "https://github.com/bloknayrb/tandem",
+      "description": "A Markdown editor for the files on your disk, with Claude Code or Claude Desktop working on them in place.",
+      "language": "TypeScript",
+      "stars": 33,
+      "createdAt": "2026-03-20T12:34:04Z",
       "topics": [
-        "blogging",
-        "gutenberg",
-        "macos",
-        "ollama",
-        "open-source",
-        "swift",
-        "swiftui",
-        "wordpress",
-        "wordpress-client",
-        "wysiwyg-editor"
+        "ai-tools",
+        "claude-code",
+        "collaborative-editing",
+        "document-review",
+        "markdown-editor",
+        "mcp",
+        "tauri",
+        "tiptap",
+        "yjs"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50887801",
-          "title": "Show HN: QuillPress – 3.7MB Swift macOS WordPress Editor (MIT, No Electron)"
+          "url": "https://news.ycombinator.com/item?id=50905358",
+          "title": "Show HN: Tandem, an editor where Claude Code edits your local files with you"
         }
       ],
       "streakDays": 1,
@@ -363,32 +360,21 @@
     },
     {
       "rank": 12,
-      "id": 1455682348,
-      "fullName": "asabadyr/gemini-mpm",
-      "url": "https://github.com/asabadyr/gemini-mpm",
-      "description": "Portable Multi-Agent Project Management (MPM) plugin for Google Antigravity (IDE, App & agy CLI): asymmetric Maker<Checker model routing, Promote-on-Review escalation, Clean Architecture/DRY/OOP, 12-stack polyglot packs, /kit-bootstrap, /kit-architecture & isolated code-critic (EN + RU).",
-      "language": "Python",
-      "stars": 2,
-      "createdAt": "2026-11-12T18:28:29Z",
-      "topics": [
-        "ai-coding-agents",
-        "bilingual",
-        "clean-architecture",
-        "code-review",
-        "design-patterns",
-        "developer-tools",
-        "gemini",
-        "google-antigravity",
-        "multi-agent",
-        "prompt-engineering"
-      ],
+      "id": 1496587046,
+      "fullName": "BuildBias/headroom",
+      "url": "https://github.com/BuildBias/headroom",
+      "description": "Run as much as your Mac can handle.",
+      "language": "Swift",
+      "stars": 3,
+      "createdAt": "2026-12-14T16:15:23Z",
+      "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50885608",
-          "title": "Show HN: AGY MPM Kit – Guardrails, hooks, and isolated review for coding agents"
+          "url": "https://news.ycombinator.com/item?id=50905385",
+          "title": "Show HN: Headroom – Run as much as your Mac can handle"
         }
       ],
       "streakDays": 1,
@@ -396,21 +382,30 @@
     },
     {
       "rank": 13,
-      "id": 75080069,
-      "fullName": "AstroVPK/paranoia",
-      "url": "https://github.com/AstroVPK/paranoia",
-      "description": "c version of William Kahan's `paranoia` program to check CPU floating-point math for correctness",
-      "language": "C",
-      "stars": 7,
-      "createdAt": "2016-11-29T12:37:31Z",
-      "topics": [],
+      "id": 1475509505,
+      "fullName": "buntec/castle",
+      "url": "https://github.com/buntec/castle",
+      "description": "A content-addressed store to archive all your personal files",
+      "language": "Rust",
+      "stars": 2,
+      "createdAt": "2026-11-28T11:32:56Z",
+      "topics": [
+        "archive",
+        "blake3",
+        "cli",
+        "content-addressed",
+        "filestorage",
+        "hashing",
+        "rust",
+        "web-app"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50888509",
-          "title": "C version of William Kahan's `paranoia` program"
+          "url": "https://news.ycombinator.com/item?id=50906611",
+          "title": "Show HN: Castle – a content-addressed store to archive your personal files"
         }
       ],
       "streakDays": 1,
@@ -418,42 +413,35 @@
     },
     {
       "rank": 14,
-      "id": 1493652286,
-      "fullName": "atul48kumar90/mutaprobe",
-      "url": "https://github.com/atul48kumar90/mutaprobe",
-      "description": "Diff-scoped mutation testing and test-theater detector for TypeScript, JavaScript, and Python",
-      "language": "TypeScript",
-      "stars": 1,
-      "createdAt": "2026-12-12T07:53:21Z",
+      "id": 1171978815,
+      "fullName": "caudal-labs/caudal",
+      "url": "https://github.com/caudal-labs/caudal",
+      "description": "Caudal is a temporal relevance memory for AI agents. It tells an agent what matters right now",
+      "language": "Python",
+      "stars": 8,
+      "createdAt": "2026-03-03T20:21:56Z",
       "topics": [
+        "agent-memory",
         "ai-agents",
-        "bun",
-        "claude-code",
-        "cli",
-        "codex",
-        "cursor",
-        "github-action",
-        "jest",
+        "attention",
+        "claude",
+        "context-engineering",
+        "java",
+        "llm",
+        "llm-agents",
         "mcp",
         "mcp-server",
-        "monorepo",
-        "mutation-testing",
-        "node-test",
-        "pytest",
-        "python",
-        "sarif",
-        "test-quality",
-        "testing",
-        "typescript",
-        "vitest"
+        "memory",
+        "rag",
+        "spring-boot"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50888124",
-          "title": "Show HN: Mutaprobe – Zero-LLM test-theater audit and diff mutation gate"
+          "url": "https://news.ycombinator.com/item?id=50906067",
+          "title": "Show HN: Caudal – attention memory that tells your agent what matters now"
         }
       ],
       "streakDays": 1,
@@ -461,27 +449,29 @@
     },
     {
       "rank": 15,
-      "id": 1193650587,
-      "fullName": "BenchGecko/awesome-llm-benchmarks",
-      "url": "https://github.com/BenchGecko/awesome-llm-benchmarks",
-      "description": "A curated list of LLM and AI model benchmarks, datasets, and leaderboards",
-      "language": null,
-      "stars": 7,
-      "createdAt": "2026-03-27T12:56:29Z",
+      "id": 1492663806,
+      "fullName": "chainsoftware/crypto-kat",
+      "url": "https://github.com/chainsoftware/crypto-kat",
+      "description": "Provider-agnostic Known Answer Test (KAT) startup self-tests in Rust with official NIST and RFC vectors – zero runtime dependencies, no_std.",
+      "language": "Rust",
+      "stars": 0,
+      "createdAt": "2026-12-11T12:55:00Z",
       "topics": [
-        "ai",
-        "awesome-list",
-        "benchmarks",
-        "llm",
-        "machine-learning"
+        "cryptography",
+        "fips-140-3",
+        "kat",
+        "no-std",
+        "post-quantum",
+        "post-quantum-cryptography",
+        "rust"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50892323",
-          "title": "List of LLM Coding (and other) Benchmarks"
+          "url": "https://news.ycombinator.com/item?id=50905523",
+          "title": "Show HN: Crypto-kat: Provider-agnostic KAT self-tests in Rust (no_std)"
         }
       ],
       "streakDays": 1,
@@ -489,32 +479,26 @@
     },
     {
       "rank": 16,
-      "id": 1495345082,
-      "fullName": "Bibarud/pitchseal",
-      "url": "https://github.com/Bibarud/pitchseal",
-      "description": "Open-source, self-hosted Rust alternative to PandaDoc, Qwilr & BetterProposals with interactive pricing, SHA-256 e-signatures, client onboarding, Kanban pipeline & native /mcp server.",
+      "id": 1465013787,
+      "fullName": "cleett/amda",
+      "url": "https://github.com/cleett/amda",
+      "description": "CUDA-compatible AMD GPU computing stack in pure Rust. Zero-ROCm, zero external dependencies",
       "language": "Rust",
-      "stars": 0,
-      "createdAt": "2026-12-13T18:08:37Z",
+      "stars": 21,
+      "createdAt": "2026-11-20T05:19:26Z",
       "topics": [
-        "axum",
-        "e-signature",
-        "mcp",
-        "open-source",
-        "pandadoc-alternative",
-        "proposals",
-        "qwilr-alternative",
-        "rust",
-        "self-hosted",
-        "sqlite"
+        "amd",
+        "cuda",
+        "rocm",
+        "rust"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50886850",
-          "title": "Show HN: PitchSeal: Open-source PandaDoc/Qwilr alternative in one Rust binary"
+          "url": "https://news.ycombinator.com/item?id=50906026",
+          "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)"
         }
       ],
       "streakDays": 1,
@@ -522,31 +506,21 @@
     },
     {
       "rank": 17,
-      "id": 1471579079,
-      "fullName": "Cinderella-Man/vramshare",
-      "url": "https://github.com/Cinderella-Man/vramshare",
-      "description": "Share video memory between NVIDIA/AMD GPUs: NVIDIA cards of different generations (Tesla V100, RTX 20/30, GTX 10), and an NVIDIA card with an AMD Radeon. An opt-in nvidia-drm option or a small amdgpu module, a dma-buf, Vulkan, and an experimental NCCL fork for CUDA programs. Drivers 580, 595, 615.",
-      "language": "C++",
-      "stars": 100,
-      "createdAt": "2026-11-25T09:55:47Z",
-      "topics": [
-        "amd",
-        "dma-buf",
-        "gpu",
-        "linux",
-        "llama-cpp",
-        "nvidia",
-        "radeon",
-        "tesla-v100",
-        "vulkan"
-      ],
+      "id": 1482061605,
+      "fullName": "croondottv/live-dubbing-benchmark",
+      "url": "https://github.com/croondottv/live-dubbing-benchmark",
+      "description": "Verifiable CC-BY / Public Domain multi-speaker live dubbing benchmark: CROON vs Gemini 4, GPT Realtime & Qwen 3.8 (9 clips, audio + scripts)",
+      "language": "JavaScript",
+      "stars": 0,
+      "createdAt": "2026-12-03T11:44:44Z",
+      "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50890089",
-          "title": "Cross-platform, cross-device vram sharing for LLMs"
+          "url": "https://news.ycombinator.com/item?id=50905740",
+          "title": "Show HN: Beating Gemini 4, GPT Realtime, Qwen 3.8 on multi-speaker live dubbing"
         }
       ],
       "streakDays": 1,
@@ -554,35 +528,26 @@
     },
     {
       "rank": 18,
-      "id": 1403860816,
-      "fullName": "couchmix/couchmix",
-      "url": "https://github.com/couchmix/couchmix",
-      "description": "A modern, open console for players and builders",
+      "id": 1497233693,
+      "fullName": "daedalus/biotla",
+      "url": "https://github.com/daedalus/biotla",
+      "description": "Formal verification of the SARS-CoV-2 vaccine in TLA+",
       "language": "Python",
-      "stars": 1,
-      "createdAt": "2026-10-04T03:52:03Z",
+      "stars": 0,
+      "createdAt": "2026-12-15T03:56:10Z",
       "topics": [
-        "couchmix",
-        "game-console",
-        "game-development",
-        "game-launcher",
-        "gamepad",
-        "handheld",
-        "indie-games",
-        "linux-distribution",
-        "linux-gaming",
-        "mini-pc",
-        "raspberry-pi",
-        "raspberry-pi-5",
-        "single-board-computer"
+        "bnt162b2",
+        "formal-verification",
+        "sars-cov-2",
+        "tla-plus"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50893172",
-          "title": "A modern, open console for players and builders"
+          "url": "https://news.ycombinator.com/item?id=50907556",
+          "title": "An attempt at formal verification of the SARS-CoV-2 vaccine in TLA+"
         }
       ],
       "streakDays": 1,
@@ -590,31 +555,29 @@
     },
     {
       "rank": 19,
-      "id": 1469520647,
-      "fullName": "Crux-xurC/forbidden",
-      "url": "https://github.com/Crux-xurC/forbidden",
-      "description": "A wall around a command or a shell: nothing inside reaches the network but through one door. Linux namespaces, no root; --strict for programs you do not trust.",
-      "language": "Shell",
-      "stars": 0,
-      "createdAt": "2026-11-24T01:43:04Z",
+      "id": 1403866393,
+      "fullName": "dangerousplay/passkey-tpm",
+      "url": "https://github.com/dangerousplay/passkey-tpm",
+      "description": "Passkeys (FIDO2/WebAuthn) for Linux, bound to the TPM 2.0 and unlocked with your fingerprint",
+      "language": "Rust",
+      "stars": 7,
+      "createdAt": "2026-10-04T03:59:33Z",
       "topics": [
-        "bash",
-        "bubblewrap",
+        "fido2",
+        "fingerprint",
         "linux",
-        "mict",
-        "network-namespace",
-        "nftables",
-        "sandbox",
-        "security",
-        "user-namespaces"
+        "passkeys",
+        "rust",
+        "tpm2",
+        "webauthn"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50884807",
-          "title": "Show HN: Mict – A Nix bundle of tools for code tracing and network control"
+          "url": "https://news.ycombinator.com/item?id=50905942",
+          "title": "TPM Based Passkeys(FIDO2/WebAuthn) for Linux"
         }
       ],
       "streakDays": 1,
@@ -622,38 +585,21 @@
     },
     {
       "rank": 20,
-      "id": 1490554535,
-      "fullName": "Crux-xurC/mict",
-      "url": "https://github.com/Crux-xurC/mict",
-      "description": "Observe. Compute. Compose. A modular, observable, local-first development environment distributed through Nix.",
-      "language": "Shell",
-      "stars": 2,
-      "createdAt": "2026-12-09T23:11:48Z",
-      "topics": [
-        "composable",
-        "developer-tools",
-        "development-environment",
-        "distribution",
-        "human-in-the-loop",
-        "ide",
-        "linux",
-        "local-first",
-        "mict",
-        "modular-architecture",
-        "nix",
-        "nix-flake",
-        "observability",
-        "reproducible-environments",
-        "system-integration",
-        "workflow"
-      ],
+      "id": 1488248744,
+      "fullName": "davidkivuyo/spike",
+      "url": "https://github.com/davidkivuyo/spike",
+      "description": "block trackers in android",
+      "language": "Kotlin",
+      "stars": 0,
+      "createdAt": "2026-12-08T09:40:21Z",
+      "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50884807",
-          "title": "Show HN: Mict – A Nix bundle of tools for code tracing and network control"
+          "url": "https://news.ycombinator.com/item?id=50906634",
+          "title": "Do you care about your privacy?"
         }
       ],
       "streakDays": 1,
