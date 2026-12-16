@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "community",
-  "generatedAt": "2026-12-15T21:54:25Z",
+  "generatedAt": "2026-12-16T13:37:05Z",
   "window": {
-    "start": "2026-12-08T21:54:25Z",
-    "end": "2026-12-15T21:54:25Z"
+    "start": "2026-12-09T13:37:05Z",
+    "end": "2026-12-16T13:37:05Z"
   },
   "sources": {
     "github-search": "ok",
@@ -22,7 +22,7 @@
       "url": "https://github.com/aamirabid-org/isolyn",
       "description": "A lightweight, policy-driven execution engine for short-lived WebAssembly and isolated Linux workloads.",
       "language": "Rust",
-      "stars": 3,
+      "stars": 5,
       "createdAt": "2026-12-10T16:55:54Z",
       "topics": [
         "cli",
@@ -47,17 +47,87 @@
           "title": "Show HN: Isolyn a policy-driven execution engine for Wasmtime and gVisor"
         }
       ],
+      "streakDays": 2
+    },
+    {
+      "rank": 2,
+      "id": 1497576490,
+      "fullName": "abuzar0013/spacedive",
+      "url": "https://github.com/abuzar0013/spacedive",
+      "description": "Open-source alternative to OpenAI Skydive: a real-time AI voice agent for macOS. Control your Mac by voice with computer use over the Gemini Live API. It sees the screen, clicks, types, scrolls and opens apps. Native Swift, bring your own API key.",
+      "language": "Swift",
+      "stars": 22,
+      "createdAt": "2026-12-15T09:50:14Z",
+      "topics": [
+        "ai-agents",
+        "computer-use-agent",
+        "desktop-automation",
+        "macos",
+        "macos-app",
+        "openai-alternative",
+        "openai-alternative-openai-compatible",
+        "skydive-alternative",
+        "swift",
+        "voice-agent",
+        "voice-assistant",
+        "voice-control"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50918944",
+          "title": "I Replicated OpenAI's Skydive in 6 Hours – Free Open-Source AI Mac Agent"
+        }
+      ],
       "streakDays": 1,
       "rankChange": "new"
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "id": 423842039,
+      "fullName": "AeneasVerif/aeneas",
+      "url": "https://github.com/AeneasVerif/aeneas",
+      "description": "A verification toolchain for Rust programs",
+      "language": "OCaml",
+      "stars": 1488,
+      "createdAt": "2021-11-02T12:51:26Z",
+      "topics": [
+        "compiler",
+        "coq",
+        "deductive-reasoning",
+        "formal-methods",
+        "formal-verification",
+        "fstar",
+        "hol4",
+        "lean",
+        "ocaml",
+        "program-verification",
+        "proofs",
+        "rust",
+        "rust-lang"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50917204",
+          "title": "aeneas A verification toolchain for Rust programs"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 4,
       "id": 1444960918,
       "fullName": "agentivity-labs/awesome-ai-vibe-apps",
       "url": "https://github.com/agentivity-labs/awesome-ai-vibe-apps",
       "description": "Runnable AI apps, each with a team of AI agents behind it, built on Agentivity. MIT.",
       "language": "TypeScript",
-      "stars": 1,
+      "stars": 3,
       "createdAt": "2026-11-03T23:54:47Z",
       "topics": [
         "agentivity",
@@ -78,90 +148,61 @@
           "title": "Show HN: Momentum – a training app run by a team of five AI coaches (MIT)"
         }
       ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 3,
-      "id": 1412488559,
-      "fullName": "Aleksanderis/Gitunia",
-      "url": "https://github.com/Aleksanderis/Gitunia",
-      "description": "Keyboard-first terminal Git client: commit graph, branches, worktrees, vim-style keys",
-      "language": "C#",
-      "stars": 7,
-      "createdAt": "2026-10-09T21:55:16Z",
-      "topics": [
-        "cli",
-        "commit-graph",
-        "csharp",
-        "dotnet",
-        "git",
-        "git-client",
-        "git-worktree",
-        "gitclient",
-        "linux",
-        "macos",
-        "native-oat",
-        "terminal",
-        "terminal-ui",
-        "tui",
-        "tui-app",
-        "vim-keybindings",
-        "windows"
-      ],
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50905194",
-          "title": "Show HN: Gitunia – a keyboard-first terminal Git client with a real commit graph"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 4,
-      "id": 1279125861,
-      "fullName": "AnanyaP-WDW/DataEngUtils",
-      "url": "https://github.com/AnanyaP-WDW/DataEngUtils",
-      "description": "Open-source, 100% client-side Parquet, Avro & data engineering workbench powered by Rust + Apache Arrow WebAssembly. Zero files leave your device.",
-      "language": "TypeScript",
-      "stars": 0,
-      "createdAt": "2026-06-24T11:55:09Z",
-      "topics": [
-        "apache-arrow",
-        "avro",
-        "data-engineering",
-        "dbt",
-        "parquet",
-        "privacy",
-        "rust",
-        "self-hosted",
-        "sql",
-        "webassembly"
-      ],
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50905017",
-          "title": "Show HN: DataEngUtils – Open-Source Parquet/Avro Workbench (Rust and Arrow WASM)"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
+      "streakDays": 2,
+      "rankChange": -2
     },
     {
       "rank": 5,
+      "id": 1499213667,
+      "fullName": "alighazal/linkedin-filter",
+      "url": "https://github.com/alighazal/linkedin-filter",
+      "description": "Chrome extension that hides the LinkedIn home feed",
+      "language": "JavaScript",
+      "stars": 0,
+      "createdAt": "2026-12-16T12:34:12Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50918849",
+          "title": "Show HN: Chrome extenstion to hide LinkedIn feed/slop"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 6,
+      "id": 937253475,
+      "fullName": "anthropics/claude-code",
+      "url": "https://github.com/anthropics/claude-code",
+      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+      "language": "TypeScript",
+      "stars": 159459,
+      "createdAt": "2025-02-22T17:41:21Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50917553",
+          "title": "Claude Code bug causing reduced usage limits"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 7,
       "id": 1124940837,
       "fullName": "anxkhn/betterhacker",
       "url": "https://github.com/anxkhn/betterhacker",
       "description": "A better Hacker News frontend with live website previews, 500-story infinite scrolling, browser-free PDF previews, and blocker fallback cards.",
       "language": "TypeScript",
-      "stars": 1,
+      "stars": 2,
       "createdAt": "2025-12-29T22:12:36Z",
       "topics": [
         "cloudflare-workers",
@@ -179,45 +220,17 @@
           "title": "Show HN: BetterHacker"
         }
       ],
-      "streakDays": 1,
-      "rankChange": "new"
+      "streakDays": 2,
+      "rankChange": -2
     },
     {
-      "rank": 6,
-      "id": 1385087566,
-      "fullName": "arkorlab/upwind",
-      "url": "https://github.com/arkorlab/upwind",
-      "description": "Open-source Next.js Adapter for natively self-hosting Next.js on Cloudflare, with highest compatibility in the industry",
-      "language": "TypeScript",
-      "stars": 110,
-      "createdAt": "2026-09-24T08:43:39Z",
-      "topics": [
-        "cloudflare",
-        "cloudflare-workers",
-        "nextjs",
-        "vercel",
-        "vercel-alternative"
-      ],
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50906948",
-          "title": "Show HN: Upwind, an open-source adapter for running stock Next.js on Cloudflare"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 7,
+      "rank": 8,
       "id": 46130068,
       "fullName": "Artelnics/opennn",
       "url": "https://github.com/Artelnics/opennn",
       "description": "OpenNN - Open Neural Networks Library",
       "language": "C++",
-      "stars": 1210,
+      "stars": 1211,
       "createdAt": "2015-11-13T15:30:27Z",
       "topics": [],
       "communitySourceCount": 1,
@@ -229,41 +242,8 @@
           "title": "Show HN: OpenNN – a C++ neural network library benchmarked against PyTorch"
         }
       ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 8,
-      "id": 1496415291,
-      "fullName": "Atom1cByte/keyfall",
-      "url": "https://github.com/Atom1cByte/keyfall",
-      "description": "What does your firmware trust, and can it ever go post-quantum? Offline firmware trust inventory + bootloader twin that proves which forged images boot.",
-      "language": "Python",
-      "stars": 1,
-      "createdAt": "2026-12-14T14:03:02Z",
-      "topics": [
-        "cbom",
-        "cryptography",
-        "esp32",
-        "firmware-analysis",
-        "iot-security",
-        "openwrt",
-        "post-quantum",
-        "pqc",
-        "secure-boot",
-        "u-boot"
-      ],
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50905225",
-          "title": "Show HN: Keyfall (what your firmware trusts, and if it can go post-quantum)"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
+      "streakDays": 2,
+      "rankChange": -1
     },
     {
       "rank": 9,
@@ -284,8 +264,7 @@
           "title": "Show HN: I built a tracker for Pokémon card leaks"
         }
       ],
-      "streakDays": 1,
-      "rankChange": "new"
+      "streakDays": 2
     },
     {
       "rank": 10,
@@ -294,7 +273,7 @@
       "url": "https://github.com/beetlebugorg/ztcl",
       "description": "ztcl is a Tcl interpreter in Zig. One project, every platform: build for desktop, mobile, and the web, with a JIT, AOT, and WebAssembly, and modules for PDF, tensors, VMs, and more.",
       "language": "Zig",
-      "stars": 8,
+      "stars": 9,
       "createdAt": "2026-11-23T03:50:24Z",
       "topics": [
         "ai",
@@ -323,36 +302,46 @@
           "title": "Ztcl: A Tcl Implementation in Zig"
         }
       ],
-      "streakDays": 1,
-      "rankChange": "new"
+      "streakDays": 2
     },
     {
       "rank": 11,
-      "id": 1187177016,
-      "fullName": "bloknayrb/tandem",
-      "url": "https://github.com/bloknayrb/tandem",
-      "description": "A Markdown editor for the files on your disk, with Claude Code or Claude Desktop working on them in place.",
-      "language": "TypeScript",
-      "stars": 33,
-      "createdAt": "2026-03-20T12:34:04Z",
+      "id": 1350719021,
+      "fullName": "bzdvdn/reactifact",
+      "url": "https://github.com/bzdvdn/reactifact",
+      "description": "Typed, reactive agents for Python: artifacts are the state, steps react to them, and runs are auditable, reproducible and replayable. Contracts, traces and evals built in. No StateGraph to wire.",
+      "language": "Python",
+      "stars": 68,
+      "createdAt": "2026-08-29T16:00:55Z",
       "topics": [
-        "ai-tools",
-        "claude-code",
-        "collaborative-editing",
-        "document-review",
-        "markdown-editor",
+        "agent-framework",
+        "agent-runtime",
+        "agentic-ai",
+        "agents",
+        "ai-agents",
+        "artifacts",
+        "crewai",
+        "crewai-alternative",
+        "langchain-alternative",
+        "langgraph",
+        "langgraph-alternative",
         "mcp",
-        "tauri",
-        "tiptap",
-        "yjs"
+        "observability",
+        "orchestration",
+        "provenance",
+        "python",
+        "python-agents",
+        "rag",
+        "reactive-agents",
+        "replay"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50905358",
-          "title": "Show HN: Tandem, an editor where Claude Code edits your local files with you"
+          "url": "https://news.ycombinator.com/item?id=50916921",
+          "title": "Show HN: Reactifact – typed artifacts and receipts for auditable AI agents"
         }
       ],
       "streakDays": 1,
@@ -360,21 +349,21 @@
     },
     {
       "rank": 12,
-      "id": 1496587046,
-      "fullName": "BuildBias/headroom",
-      "url": "https://github.com/BuildBias/headroom",
-      "description": "Run as much as your Mac can handle.",
+      "id": 1498097530,
+      "fullName": "castor639/airglide",
+      "url": "https://github.com/castor639/airglide",
+      "description": "Open Source Skydive",
       "language": "Swift",
-      "stars": 3,
-      "createdAt": "2026-12-14T16:15:23Z",
+      "stars": 99,
+      "createdAt": "2026-12-15T17:02:57Z",
       "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50905385",
-          "title": "Show HN: Headroom – Run as much as your Mac can handle"
+          "url": "https://news.ycombinator.com/item?id=50913424",
+          "title": "Open Source GPT Skydive"
         }
       ],
       "streakDays": 1,
@@ -382,30 +371,30 @@
     },
     {
       "rank": 13,
-      "id": 1475509505,
-      "fullName": "buntec/castle",
-      "url": "https://github.com/buntec/castle",
-      "description": "A content-addressed store to archive all your personal files",
-      "language": "Rust",
-      "stars": 2,
-      "createdAt": "2026-11-28T11:32:56Z",
+      "id": 1294800155,
+      "fullName": "certeu/vigilo",
+      "url": "https://github.com/certeu/vigilo",
+      "description": "AI-driven security assessment of your own applications. Agents review your code or test your running application, prove every finding with evidence, and tell you what to fix and how: white-box (with source, plus verified patches) and grey-box (no source needed). Built by CERT-EU.",
+      "language": "Python",
+      "stars": 115,
+      "createdAt": "2026-07-09T07:18:21Z",
       "topics": [
-        "archive",
-        "blake3",
-        "cli",
-        "content-addressed",
-        "filestorage",
-        "hashing",
-        "rust",
-        "web-app"
+        "ai-agents",
+        "ai-security",
+        "artificial-intelligence",
+        "cybersecurity",
+        "llm",
+        "penetration-testing",
+        "pentest",
+        "vulnerability-detection"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50906611",
-          "title": "Show HN: Castle – a content-addressed store to archive your personal files"
+          "url": "https://news.ycombinator.com/item?id=50916115",
+          "title": "Vigilo: Cert-EU's open-source AI penetration testing too"
         }
       ],
       "streakDays": 1,
@@ -413,35 +402,36 @@
     },
     {
       "rank": 14,
-      "id": 1171978815,
-      "fullName": "caudal-labs/caudal",
-      "url": "https://github.com/caudal-labs/caudal",
-      "description": "Caudal is a temporal relevance memory for AI agents. It tells an agent what matters right now",
-      "language": "Python",
-      "stars": 8,
-      "createdAt": "2026-03-03T20:21:56Z",
+      "id": 1490423878,
+      "fullName": "cetra-ai/shardc",
+      "url": "https://github.com/cetra-ai/shardc",
+      "description": "Distributed Rust compilation on up to 512 CPUs. Shared cloud cache, LLVM CGU sharding, ~90 MB ./target, and official rustc + LLVM.",
+      "language": "Rust",
+      "stars": 1,
+      "createdAt": "2026-12-09T20:36:22Z",
       "topics": [
-        "agent-memory",
-        "ai-agents",
-        "attention",
-        "claude",
-        "context-engineering",
-        "java",
-        "llm",
-        "llm-agents",
+        "build-cache",
+        "cargo",
+        "ci-cd",
+        "devtools",
+        "distributed-compilation",
+        "firecracker",
+        "github-actions",
+        "llvm",
         "mcp",
-        "mcp-server",
-        "memory",
-        "rag",
-        "spring-boot"
+        "microvm",
+        "remote-execution",
+        "rust",
+        "rustc",
+        "sccache"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50906067",
-          "title": "Show HN: Caudal – attention memory that tells your agent what matters now"
+          "url": "https://news.ycombinator.com/item?id=50919025",
+          "title": "Show HN: Shardc – Distributed Rust builds, shared cache, ~90 MB local ./target"
         }
       ],
       "streakDays": 1,
@@ -449,85 +439,6 @@
     },
     {
       "rank": 15,
-      "id": 1492663806,
-      "fullName": "chainsoftware/crypto-kat",
-      "url": "https://github.com/chainsoftware/crypto-kat",
-      "description": "Provider-agnostic Known Answer Test (KAT) startup self-tests in Rust with official NIST and RFC vectors – zero runtime dependencies, no_std.",
-      "language": "Rust",
-      "stars": 0,
-      "createdAt": "2026-12-11T12:55:00Z",
-      "topics": [
-        "cryptography",
-        "fips-140-3",
-        "kat",
-        "no-std",
-        "post-quantum",
-        "post-quantum-cryptography",
-        "rust"
-      ],
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50905523",
-          "title": "Show HN: Crypto-kat: Provider-agnostic KAT self-tests in Rust (no_std)"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 16,
-      "id": 1465013787,
-      "fullName": "cleett/amda",
-      "url": "https://github.com/cleett/amda",
-      "description": "CUDA-compatible AMD GPU computing stack in pure Rust. Zero-ROCm, zero external dependencies",
-      "language": "Rust",
-      "stars": 21,
-      "createdAt": "2026-11-20T05:19:26Z",
-      "topics": [
-        "amd",
-        "cuda",
-        "rocm",
-        "rust"
-      ],
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50906026",
-          "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 17,
-      "id": 1482061605,
-      "fullName": "croondottv/live-dubbing-benchmark",
-      "url": "https://github.com/croondottv/live-dubbing-benchmark",
-      "description": "Verifiable CC-BY / Public Domain multi-speaker live dubbing benchmark: CROON vs Gemini 4, GPT Realtime & Qwen 3.8 (9 clips, audio + scripts)",
-      "language": "JavaScript",
-      "stars": 0,
-      "createdAt": "2026-12-03T11:44:44Z",
-      "topics": [],
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50905740",
-          "title": "Show HN: Beating Gemini 4, GPT Realtime, Qwen 3.8 on multi-speaker live dubbing"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 18,
       "id": 1497233693,
       "fullName": "daedalus/biotla",
       "url": "https://github.com/daedalus/biotla",
@@ -550,34 +461,129 @@
           "title": "An attempt at formal verification of the SARS-CoV-2 vaccine in TLA+"
         }
       ],
-      "streakDays": 1,
-      "rankChange": "new"
+      "streakDays": 2,
+      "rankChange": 3
     },
     {
-      "rank": 19,
-      "id": 1403866393,
-      "fullName": "dangerousplay/passkey-tpm",
-      "url": "https://github.com/dangerousplay/passkey-tpm",
-      "description": "Passkeys (FIDO2/WebAuthn) for Linux, bound to the TPM 2.0 and unlocked with your fingerprint",
-      "language": "Rust",
-      "stars": 7,
-      "createdAt": "2026-10-04T03:59:33Z",
+      "rank": 16,
+      "id": 1497672003,
+      "fullName": "demartinogiuseppe/loopwise",
+      "url": "https://github.com/demartinogiuseppe/loopwise",
+      "description": "Turn open Hugging Face LLMs into looped transformers, and estimate the quality cost before you train.",
+      "language": "Python",
+      "stars": 0,
+      "createdAt": "2026-12-15T11:15:35Z",
       "topics": [
-        "fido2",
-        "fingerprint",
-        "linux",
-        "passkeys",
-        "rust",
-        "tpm2",
-        "webauthn"
+        "huggingface",
+        "llm",
+        "looped-transformers",
+        "lora",
+        "model-compression",
+        "parameter-sharing",
+        "pytorch",
+        "recursive-transformers",
+        "weight-sharing"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50905942",
-          "title": "TPM Based Passkeys(FIDO2/WebAuthn) for Linux"
+          "url": "https://news.ycombinator.com/item?id=50917837",
+          "title": "Show HN: Loopwise – predict if looping an LLM's layers pays off before training"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 17,
+      "id": 1496065773,
+      "fullName": "deste04/fake-news-checker",
+      "url": "https://github.com/deste04/fake-news-checker",
+      "description": "Paste a news link and Veritas tells you whether it reads like real reporting or fake news.",
+      "language": "TypeScript",
+      "stars": 1,
+      "createdAt": "2026-12-14T09:00:00Z",
+      "topics": [
+        "fake-news",
+        "misinformation",
+        "nlp",
+        "nlp-machine-learning",
+        "tensorflowjs"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50908521",
+          "title": "Fake News Checker with Machine Learning"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 18,
+      "id": 1475345113,
+      "fullName": "diffen/mash-harness",
+      "url": "https://github.com/diffen/mash-harness",
+      "description": "mash (Multi Agent Super Harness) enables pair programming for AI agents",
+      "language": "Python",
+      "stars": 11,
+      "createdAt": "2026-11-28T08:00:23Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50913093",
+          "title": "Mash – Multi Agent Super Harness"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 19,
+      "id": 1135468428,
+      "fullName": "eugenioenko/ttt",
+      "url": "https://github.com/eugenioenko/ttt",
+      "description": "TTT Editor (Terminal Text Tool): A real alternative to VS Code, Zed, and Sublime that runs in your terminal. A TUI that feels like GUI. Single binary, zero config.",
+      "language": "Go",
+      "stars": 1330,
+      "createdAt": "2026-01-16T06:21:11Z",
+      "topics": [
+        "cli",
+        "code-editor",
+        "developer-tools",
+        "diff",
+        "editor",
+        "git-integration",
+        "go",
+        "golang",
+        "herdr-plugin",
+        "ide",
+        "lsp",
+        "syntax-highlighting",
+        "tcell",
+        "terminal",
+        "terminal-emulator",
+        "text",
+        "text-editor",
+        "ttt",
+        "tui",
+        "vscode-alternative"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50912326",
+          "title": "Show HN: TTT – A terminal IDE in a single Go binary, now with a debugger"
         }
       ],
       "streakDays": 1,
@@ -585,21 +591,35 @@
     },
     {
       "rank": 20,
-      "id": 1488248744,
-      "fullName": "davidkivuyo/spike",
-      "url": "https://github.com/davidkivuyo/spike",
-      "description": "block trackers in android",
-      "language": "Kotlin",
+      "id": 1478775856,
+      "fullName": "ezbz/meshy",
+      "url": "https://github.com/ezbz/meshy",
+      "description": "Encrypted peer-to-peer messaging between Claude Code workspaces (Noise, Rust)",
+      "language": "Rust",
       "stars": 0,
-      "createdAt": "2026-12-08T09:40:21Z",
-      "topics": [],
+      "createdAt": "2026-12-01T04:01:32Z",
+      "topics": [
+        "agents",
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "cli",
+        "devcontainer",
+        "encryption",
+        "multi-agent",
+        "noise-protocol",
+        "p2p",
+        "peer-to-peer",
+        "rust"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50906634",
-          "title": "Do you care about your privacy?"
+          "url": "https://news.ycombinator.com/item?id=50915580",
+          "title": "Show HN: Meshy – Encrypted peer-to-peer messaging between Claude Code workspaces"
         }
       ],
       "streakDays": 1,

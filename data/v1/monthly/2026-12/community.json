@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "community",
-  "generatedAt": "2026-12-15T21:54:48Z",
+  "generatedAt": "2026-12-16T13:37:29Z",
   "window": {
     "start": "2026-12-01T00:00:00Z",
     "end": "2027-01-01T00:00:00Z"
@@ -19,7 +19,7 @@
       "fullName": "weavon/weavon",
       "description": "Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.",
       "language": "Rust",
-      "stars": 1314,
+      "stars": 1334,
       "createdAt": "2026-11-09T20:51:25Z",
       "topics": [
         "better-pandoc",
@@ -126,6 +126,36 @@
       "rank": 3
     },
     {
+      "id": 937253475,
+      "fullName": "anthropics/claude-code",
+      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+      "language": "TypeScript",
+      "stars": 159459,
+      "createdAt": "2025-02-22T17:41:21Z",
+      "topics": [],
+      "url": "https://github.com/anthropics/claude-code",
+      "communitySourceCount": 1,
+      "mentionCount": 3,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50790257",
+          "title": "Claude in Chrome blocks all of amazon.com"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50826493",
+          "title": "Claude can't open Amazon, and Amazon's robots.txt disallows Claude agents"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50917553",
+          "title": "Claude Code bug causing reduced usage limits"
+        }
+      ],
+      "rank": 4
+    },
+    {
       "id": 1453357079,
       "fullName": "Aaryan1524/Visualize",
       "description": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
@@ -148,7 +178,7 @@
           "title": "Visualize: Agent Skill that turns a one-line request into a step-through visual"
         }
       ],
-      "rank": 4
+      "rank": 5
     },
     {
       "id": 1477088548,
@@ -173,7 +203,7 @@
           "title": "Linux 7.3 on a stock 4 MB Macintosh Plus"
         }
       ],
-      "rank": 5
+      "rank": 6
     },
     {
       "id": 1471422729,
@@ -213,7 +243,7 @@
           "title": "AI OS running Qwen4-35B-A3B on a bootable flash disk"
         }
       ],
-      "rank": 6
+      "rank": 7
     },
     {
       "id": 1489602857,
@@ -248,7 +278,7 @@
           "title": "\"Delusional\" Skill"
         }
       ],
-      "rank": 7
+      "rank": 8
     },
     {
       "id": 1488390077,
@@ -286,31 +316,6 @@
           "title": "All-in-one Linux orchestrator and performance layer for Apple's ecosystem"
         }
       ],
-      "rank": 8
-    },
-    {
-      "id": 937253475,
-      "fullName": "anthropics/claude-code",
-      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
-      "language": "TypeScript",
-      "stars": 158697,
-      "createdAt": "2025-02-22T17:41:21Z",
-      "topics": [],
-      "url": "https://github.com/anthropics/claude-code",
-      "communitySourceCount": 1,
-      "mentionCount": 2,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50790257",
-          "title": "Claude in Chrome blocks all of amazon.com"
-        },
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50826493",
-          "title": "Claude can't open Amazon, and Amazon's robots.txt disallows Claude agents"
-        }
-      ],
       "rank": 9
     },
     {
@@ -318,7 +323,7 @@
       "fullName": "Artelnics/opennn",
       "description": "OpenNN - Open Neural Networks Library",
       "language": "C++",
-      "stars": 1210,
+      "stars": 1211,
       "createdAt": "2015-11-13T15:30:27Z",
       "topics": [],
       "url": "https://github.com/Artelnics/opennn",
@@ -614,13 +619,13 @@
   "monthly": {
     "status": "collecting",
     "coveredFrom": "2026-12-06T00:59:38Z",
-    "asOf": "2026-12-15T21:54:47Z",
-    "observedDays": 10,
+    "asOf": "2026-12-16T13:37:28Z",
+    "observedDays": 11,
     "sourceDays": {
-      "hacker-news": 10,
-      "hello-github": 10,
+      "hacker-news": 11,
+      "hello-github": 11,
       "linux-do": 0,
-      "ruanyf-weekly": 10,
+      "ruanyf-weekly": 11,
       "github-repository-metadata": 1
     }
   }

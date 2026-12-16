@@ -48,6 +48,22 @@
     "davidkivuyo/spike": {
       "topics": [],
       "fetchedAt": "2026-12-15T21:54:25Z"
+    },
+    "alighazal/linkedin-filter": {
+      "topics": [],
+      "fetchedAt": "2026-12-16T13:37:05Z"
+    },
+    "anthropics/claude-code": {
+      "topics": [],
+      "fetchedAt": "2026-12-16T13:37:05Z"
+    },
+    "castor639/airglide": {
+      "topics": [],
+      "fetchedAt": "2026-12-16T13:37:05Z"
+    },
+    "diffen/mash-harness": {
+      "topics": [],
+      "fetchedAt": "2026-12-16T13:37:05Z"
     }
   }
 }
