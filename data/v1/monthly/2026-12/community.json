@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "community",
-  "generatedAt": "2026-12-16T13:37:29Z",
+  "generatedAt": "2026-12-17T08:39:25Z",
   "window": {
     "start": "2026-12-01T00:00:00Z",
     "end": "2027-01-01T00:00:00Z"
@@ -19,7 +19,7 @@
       "fullName": "weavon/weavon",
       "description": "Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.",
       "language": "Rust",
-      "stars": 1334,
+      "stars": 1339,
       "createdAt": "2026-11-09T20:51:25Z",
       "topics": [
         "better-pandoc",
@@ -96,6 +96,51 @@
       "rank": 2
     },
     {
+      "id": 1471422729,
+      "fullName": "alesha-pro/llm.asm",
+      "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+      "language": "Assembly",
+      "stars": 8779,
+      "createdAt": "2026-11-25T07:28:51Z",
+      "topics": [
+        "assembly",
+        "avx2",
+        "bare-metal",
+        "gpu",
+        "llm",
+        "machine-learning",
+        "nasm",
+        "nvidia",
+        "osdev",
+        "qwen",
+        "rtx3090",
+        "sass",
+        "transformer",
+        "x86-64"
+      ],
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "communitySourceCount": 1,
+      "mentionCount": 3,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50831640",
+          "title": "Boot straight to RTX3090 with zero Linux, zero CUDA, zero Nvidia driver"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50884232",
+          "title": "AI OS running Qwen4-35B-A3B on a bootable flash disk"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50921741",
+          "title": "Beyond Linux. Beyond CUDA. Beyond the Operating System"
+        }
+      ],
+      "rank": 3
+    },
+    {
       "id": 1221369134,
       "fullName": "aniket-ray/ccbuild",
       "description": "A build system for C++ where your build scripts are C++",
@@ -123,7 +168,7 @@
           "title": "Show HN: [ccbuild] A C++ build system where your build scripts are C++"
         }
       ],
-      "rank": 3
+      "rank": 4
     },
     {
       "id": 937253475,
@@ -153,7 +198,7 @@
           "title": "Claude Code bug causing reduced usage limits"
         }
       ],
-      "rank": 4
+      "rank": 5
     },
     {
       "id": 1453357079,
@@ -178,7 +223,7 @@
           "title": "Visualize: Agent Skill that turns a one-line request into a step-through visual"
         }
       ],
-      "rank": 5
+      "rank": 6
     },
     {
       "id": 1477088548,
@@ -201,46 +246,6 @@
           "source": "hacker-news",
           "url": "https://news.ycombinator.com/item?id=50779630",
           "title": "Linux 7.3 on a stock 4 MB Macintosh Plus"
-        }
-      ],
-      "rank": 6
-    },
-    {
-      "id": 1471422729,
-      "fullName": "alesha-pro/llm.asm",
-      "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
-      "language": "Assembly",
-      "stars": 8037,
-      "createdAt": "2026-11-25T07:28:51Z",
-      "topics": [
-        "assembly",
-        "avx2",
-        "bare-metal",
-        "gpu",
-        "llm",
-        "machine-learning",
-        "nasm",
-        "nvidia",
-        "osdev",
-        "qwen",
-        "rtx3090",
-        "sass",
-        "transformer",
-        "x86-64"
-      ],
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "communitySourceCount": 1,
-      "mentionCount": 2,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50831640",
-          "title": "Boot straight to RTX3090 with zero Linux, zero CUDA, zero Nvidia driver"
-        },
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50884232",
-          "title": "AI OS running Qwen4-35B-A3B on a bootable flash disk"
         }
       ],
       "rank": 7
@@ -344,6 +349,52 @@
       "rank": 10
     },
     {
+      "id": 1410960439,
+      "fullName": "ComputerUseAgent/AutoCua",
+      "description": "CUA built for humans: a computer-use ecosystem for every OS to control your computer, phone, browser, write/debug code.",
+      "language": "Rust",
+      "stars": 2235,
+      "createdAt": "2026-10-08T21:12:54Z",
+      "topics": [
+        "browser-use",
+        "browser-use-agent",
+        "codex",
+        "computer-agent",
+        "computer-use",
+        "computer-use-agent",
+        "computer-use-agents",
+        "computer-use-linux",
+        "computer-use-preview",
+        "computer-use-windows",
+        "computeruse",
+        "computeruseagents",
+        "cua",
+        "cua-agent",
+        "ios-automation",
+        "linux-ai",
+        "linux-ai-automations",
+        "macos-use",
+        "web-use",
+        "windows-ai"
+      ],
+      "url": "https://github.com/ComputerUseAgent/AutoCua",
+      "communitySourceCount": 1,
+      "mentionCount": 2,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50801818",
+          "title": "99.84% browser agent accuracy on WebVoyager (highest to date)"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50928207",
+          "title": "Show HN: I made Computer use feature that doesn't hijack your control."
+        }
+      ],
+      "rank": 11
+    },
+    {
       "id": 1496065773,
       "fullName": "deste04/fake-news-checker",
       "description": "Paste a news link and Veritas tells you whether it reads like real reporting or fake news.",
@@ -372,7 +423,7 @@
           "title": "Fake News Checker with Machine Learning"
         }
       ],
-      "rank": 11
+      "rank": 12
     },
     {
       "id": 1427964461,
@@ -397,7 +448,7 @@
           "title": "• Matching GPT-4's 100k tokenizer compression with a 32k vocabulary"
         }
       ],
-      "rank": 12
+      "rank": 13
     },
     {
       "id": 1431972756,
@@ -435,7 +486,7 @@
           "title": "Show HN: AI Development Environments as Code"
         }
       ],
-      "rank": 13
+      "rank": 14
     },
     {
       "id": 1481116531,
@@ -469,7 +520,7 @@
           "title": "Pure-Rust 3D modeling engine for AI agents"
         }
       ],
-      "rank": 14
+      "rank": 15
     },
     {
       "id": 830523531,
@@ -489,7 +540,7 @@
           "title": "wBlock 4.0.0 – New custom Rust filter engine built around uBlock Origin syntax"
         }
       ],
-      "rank": 15
+      "rank": 16
     },
     {
       "id": 1495204097,
@@ -509,7 +560,7 @@
           "title": "Show HN: Apogee, Star Wars inspired game in 2 hours using Astra 6.3"
         }
       ],
-      "rank": 16
+      "rank": 17
     },
     {
       "id": 1491962058,
@@ -529,7 +580,7 @@
           "title": "GitHub -Claude-exit: Salvage all Claude Code sessions and data"
         }
       ],
-      "rank": 17
+      "rank": 18
     },
     {
       "id": 1494317338,
@@ -555,7 +606,7 @@
           "title": "Show HN: Open-source music studio built around Strudel and GPT 6.3 Astra"
         }
       ],
-      "rank": 18
+      "rank": 19
     },
     {
       "id": 1339892025,
@@ -582,50 +633,19 @@
           "title": "Show HN: Hotline – Text or call local Claude Code and Codex from your phone"
         }
       ],
-      "rank": 19
-    },
-    {
-      "id": 1491649252,
-      "fullName": "1vcian/ForwardTree",
-      "description": "A Forward button for your browser that remembers every branch: go back, open another link, then choose which way to go forward. Chrome, Firefox, Safari.",
-      "language": "JavaScript",
-      "stars": 1,
-      "createdAt": "2026-12-10T17:47:22Z",
-      "topics": [
-        "browser-extension",
-        "browser-history",
-        "chrome-extension",
-        "firefox-addon",
-        "forward-button",
-        "manifest-v3",
-        "navigation",
-        "safari-extension",
-        "tabs",
-        "webextension"
-      ],
-      "url": "https://github.com/1vcian/ForwardTree",
-      "communitySourceCount": 1,
-      "mentionCount": 1,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50887248",
-          "title": "Show HN: Forward Tree – a Forward button that remembers every branch"
-        }
-      ],
       "rank": 20
     }
   ],
   "monthly": {
     "status": "collecting",
     "coveredFrom": "2026-12-06T00:59:38Z",
-    "asOf": "2026-12-16T13:37:28Z",
-    "observedDays": 11,
+    "asOf": "2026-12-17T08:39:24Z",
+    "observedDays": 12,
     "sourceDays": {
-      "hacker-news": 11,
-      "hello-github": 11,
+      "hacker-news": 12,
+      "hello-github": 12,
       "linux-do": 0,
-      "ruanyf-weekly": 11,
+      "ruanyf-weekly": 12,
       "github-repository-metadata": 1
     }
   }

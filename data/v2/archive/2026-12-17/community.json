@@ -1,0 +1,613 @@
+{
+  "schemaVersion": 2,
+  "kind": "community",
+  "generatedAt": "2026-12-17T08:39:00Z",
+  "window": {
+    "start": "2026-12-10T08:39:00Z",
+    "end": "2026-12-17T08:39:00Z"
+  },
+  "sources": {
+    "github-search": "ok",
+    "hacker-news": "ok",
+    "hello-github": "ok",
+    "linux-do": "unavailable",
+    "oss-radar": "ok",
+    "github-repository-metadata": "partial",
+    "ruanyf-weekly": "ok"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "id": 1496974666,
+      "fullName": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "language": "JavaScript",
+      "stars": 3762,
+      "createdAt": "2026-12-14T22:23:08Z",
+      "topics": [
+        "ai-agent",
+        "chatgpt",
+        "codex",
+        "computer-use",
+        "desktop-agent",
+        "desktop-automation",
+        "electron",
+        "gemini-live",
+        "hyprland",
+        "linux",
+        "macos",
+        "ollama",
+        "omarchy",
+        "openai-skydive",
+        "openrouter",
+        "skydive",
+        "skydive-alternative",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": {
+        "value": 3480,
+        "estimated": false,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/saadkamal/opensky"
+      },
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50920909",
+          "title": "Opensky – Open-source alternative to OpenAI Skydive"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 2,
+      "id": 1471422729,
+      "fullName": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+      "language": "Assembly",
+      "stars": 8779,
+      "createdAt": "2026-11-25T07:28:51Z",
+      "topics": [
+        "assembly",
+        "avx2",
+        "bare-metal",
+        "gpu",
+        "llm",
+        "machine-learning",
+        "nasm",
+        "nvidia",
+        "osdev",
+        "qwen",
+        "rtx3090",
+        "sass",
+        "transformer",
+        "x86-64"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": {
+        "value": 1776,
+        "estimated": false,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/alesha-pro/llm.asm"
+      },
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50921741",
+          "title": "Beyond Linux. Beyond CUDA. Beyond the Operating System"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 3,
+      "id": 1179264259,
+      "fullName": "garrytan/gstack",
+      "url": "https://github.com/garrytan/gstack",
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+      "language": "TypeScript",
+      "stars": 144491,
+      "createdAt": "2026-03-11T21:22:45Z",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "code-review",
+        "codex"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": {
+        "value": 1062,
+        "estimated": false,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/garrytan/gstack"
+      },
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50929517",
+          "title": "Who is using Garry Tan's gstack? How is it?"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 4,
+      "id": 1443186633,
+      "fullName": "libracoder/kiri",
+      "url": "https://github.com/libracoder/kiri",
+      "description": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers ",
+      "language": "Rust",
+      "stars": 18223,
+      "createdAt": "2026-11-02T16:11:30Z",
+      "topics": [
+        "containers",
+        "docker",
+        "kubernetes",
+        "linux",
+        "macos",
+        "oci",
+        "windows"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": {
+        "value": 845,
+        "estimated": false,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/libracoder/kiri"
+      },
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50925247",
+          "title": "Show HN: Kiri, an open-source Docker Desktop replacement written in Rust"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 5,
+      "id": 190416463,
+      "fullName": "actions/runner-images",
+      "url": "https://github.com/actions/runner-images",
+      "description": "GitHub Actions runner images",
+      "language": "PowerShell",
+      "stars": 13662,
+      "createdAt": "2019-06-05T15:02:59Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50926175",
+          "title": "Docker Hub pulls fail on GitHub Runners"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 6,
+      "id": 1499891302,
+      "fullName": "aeeravsar/HashJoin",
+      "url": "https://github.com/aeeravsar/HashJoin",
+      "description": "Memory-bandwidth-bound iterated-join proof of work",
+      "language": "C",
+      "stars": 4,
+      "createdAt": "2026-12-16T22:46:07Z",
+      "topics": [
+        "proof-of-work"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50927683",
+          "title": "Show HN: HashJoin, a memory-bandwidth-bound iterated-join proof of work"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 7,
+      "id": 1481230721,
+      "fullName": "alienlang/alien",
+      "url": "https://github.com/alienlang/alien",
+      "description": null,
+      "language": "Common Lisp",
+      "stars": 130,
+      "createdAt": "2026-12-02T19:55:25Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50925879",
+          "title": "Alien: A fast and verifiable language with batteries included"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 8,
+      "id": 1496775186,
+      "fullName": "anadim/information-theory",
+      "url": "https://github.com/anadim/information-theory",
+      "description": "Information theory manuscripts, exact verification suites, and Lean 4 formalizations.",
+      "language": "Lean",
+      "stars": 64,
+      "createdAt": "2026-12-14T18:55:14Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50924522",
+          "title": "New results on multiple problems in information theory"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 9,
+      "id": 1485894086,
+      "fullName": "andreaardenti/LLM2EXE",
+      "url": "https://github.com/andreaardenti/LLM2EXE",
+      "description": "C inference engine for Mixture-of-Experts LLMs (GGUF) on Windows PCs: experts streamed from the SSD. Runs Qwen3.5-397B-A17B on 64 GB of RAM. Early-stage project.",
+      "language": "C",
+      "stars": 0,
+      "createdAt": "2026-12-06T15:05:04Z",
+      "topics": [
+        "avx2",
+        "c",
+        "cpu-inference",
+        "gguf",
+        "inference",
+        "llm",
+        "local-llm",
+        "mixture-of-experts",
+        "moe",
+        "openai-api",
+        "qwen",
+        "vulkan",
+        "windows"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50920904",
+          "title": "LLM2EXE – Run a 397B MoE model on a 64 GB PC by streaming experts from SSD"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 10,
+      "id": 1450650235,
+      "fullName": "arden-hq/arden",
+      "url": "https://github.com/arden-hq/arden",
+      "description": null,
+      "language": "TypeScript",
+      "stars": 17,
+      "createdAt": "2026-11-08T20:47:19Z",
+      "topics": [
+        "agent",
+        "agent-harness",
+        "harness",
+        "personal-assistant"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50927116",
+          "title": "Show HN: Arden, open-source, local-first personal agent for Mac"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 11,
+      "id": 1479818111,
+      "fullName": "Arkham/elm-tla",
+      "url": "https://github.com/Arkham/elm-tla",
+      "description": "Check a finite Elm transition function against a TLA+ specification",
+      "language": "Rust",
+      "stars": 8,
+      "createdAt": "2026-12-01T20:00:14Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50923593",
+          "title": "Elm-TLA – Check a Finite Elm Transition Function Against a TLA+ Specification"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 12,
+      "id": 1294697574,
+      "fullName": "aryan-pan/researchshelf",
+      "url": "https://github.com/aryan-pan/researchshelf",
+      "description": null,
+      "language": "Python",
+      "stars": 15,
+      "createdAt": "2026-07-09T06:06:55Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50928001",
+          "title": "ResearchShelf: Self-hosted, server-first library for research papers"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 13,
+      "id": 1467926354,
+      "fullName": "asimilon/NoTahoe",
+      "url": "https://github.com/asimilon/NoTahoe",
+      "description": "Stops macOS Sequoia notifying you about Tahoe being available to install",
+      "language": "Swift",
+      "stars": 0,
+      "createdAt": "2026-11-22T19:46:20Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50923500",
+          "title": "Show HN: NoTahoe – stop showing upgrade notification badges"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 14,
+      "id": 1500211761,
+      "fullName": "BlackBadHope/agentops-10d",
+      "url": "https://github.com/BlackBadHope/agentops-10d",
+      "description": "AgentOps-10D: 10 days of production multi-agent swarm telemetry (80.1% queue wall), blind Red-Team convergence, Privacy-Airlock arenas, and 0-VRAM guardrails (30,918 rows, LEAKS=0)",
+      "language": "Python",
+      "stars": 0,
+      "createdAt": "2026-12-17T05:43:22Z",
+      "topics": [
+        "agentops",
+        "benchmark-dataset",
+        "llm-evaluation",
+        "mcp",
+        "multi-agent-systems",
+        "privacy-preserving-ml",
+        "red-teaming"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50931366",
+          "title": "Show HN: AgentOps-10D – 10d production multi-agent swarm telemetry (30.9k rows)"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 15,
+      "id": 1496910725,
+      "fullName": "boscovn/mediarr",
+      "url": "https://github.com/boscovn/mediarr",
+      "description": "Self-hosted media manager and request portal built with Rust and Tokio Topcoat",
+      "language": "Rust",
+      "stars": 1,
+      "createdAt": "2026-12-14T21:10:09Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50923452",
+          "title": "Show HN: Mediarr, Manage TV shows, movies and requests"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 16,
+      "id": 1499951779,
+      "fullName": "carlosphyll/gods-eye-in-design",
+      "url": "https://github.com/carlosphyll/gods-eye-in-design",
+      "description": "Agent skill that reviews, scores (0 to 40) and improves existing UI screens in three passes: revenue, rhythm and rigor. Ships a read-only page audit script.",
+      "language": "JavaScript",
+      "stars": 3,
+      "createdAt": "2026-12-17T00:12:15Z",
+      "topics": [
+        "accessibility",
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "conversion-optimization",
+        "design-audit",
+        "ui-design",
+        "ux-review",
+        "wcag"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50929480",
+          "title": "Show HN: God's Eye in Design – agent skill that audits and fixes existing UI"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 17,
+      "id": 1164294590,
+      "fullName": "chmduquesne/ansible_vault.vim",
+      "url": "https://github.com/chmduquesne/ansible_vault.vim",
+      "description": "Edit Ansible vault files with vim transparently",
+      "language": "Vim Script",
+      "stars": 0,
+      "createdAt": "2026-02-22T22:56:56Z",
+      "topics": [
+        "ansible",
+        "ansible-vault",
+        "vim",
+        "vim-plugin"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50927984",
+          "title": "A Vim plugin to edit ansible vault files transparently"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 18,
+      "id": 60246359,
+      "fullName": "ClickHouse/ClickHouse",
+      "url": "https://github.com/ClickHouse/ClickHouse",
+      "description": "ClickHouse® is a real-time analytics database management system",
+      "language": "C++",
+      "stars": 51568,
+      "createdAt": "2016-06-02T08:28:18Z",
+      "topics": [
+        "ai",
+        "analytics",
+        "big-data",
+        "clickhouse",
+        "cloud-native",
+        "cpp",
+        "database",
+        "dbms",
+        "distributed",
+        "embedded",
+        "hacktoberfest",
+        "lakehouse",
+        "mpp",
+        "olap",
+        "rust",
+        "self-hosted",
+        "sql"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50924795",
+          "title": "ClickHouse: Add the `KDB` table engine and the `kdb` table function"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 19,
+      "id": 1486461288,
+      "fullName": "collectivvsa/collectivvsa",
+      "url": "https://github.com/collectivvsa/collectivvsa",
+      "description": "The source code of the CollectivvsA app, published so anyone can check how it handles members' information.",
+      "language": "TypeScript",
+      "stars": 0,
+      "createdAt": "2026-12-07T02:48:24Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50928922",
+          "title": "Show HN: CollectivvsA, an open-source E2EE tool for early workplace organizing"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 20,
+      "id": 1410960439,
+      "fullName": "ComputerUseAgent/AutoCua",
+      "url": "https://github.com/ComputerUseAgent/AutoCua",
+      "description": "CUA built for humans: a computer-use ecosystem for every OS to control your computer, phone, browser, write/debug code.",
+      "language": "Rust",
+      "stars": 2235,
+      "createdAt": "2026-10-08T21:12:54Z",
+      "topics": [
+        "browser-use",
+        "browser-use-agent",
+        "codex",
+        "computer-agent",
+        "computer-use",
+        "computer-use-agent",
+        "computer-use-agents",
+        "computer-use-linux",
+        "computer-use-preview",
+        "computer-use-windows",
+        "computeruse",
+        "computeruseagents",
+        "cua",
+        "cua-agent",
+        "ios-automation",
+        "linux-ai",
+        "linux-ai-automations",
+        "macos-use",
+        "web-use",
+        "windows-ai"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50928207",
+          "title": "Show HN: I made Computer use feature that doesn't hijack your control."
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    }
+  ]
+}
