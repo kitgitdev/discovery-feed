@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "new-stars",
-  "generatedAt": "2026-12-17T08:39:25Z",
+  "generatedAt": "2026-12-18T08:32:05Z",
   "window": {
     "start": "2026-12-01T00:00:00Z",
     "end": "2027-01-01T00:00:00Z"
@@ -15,7 +15,7 @@
       "fullName": "wrong-nebula/sculta",
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "language": "Rust",
-      "stars": 30494,
+      "stars": 31689,
       "createdAt": "2026-12-02T18:09:07Z",
       "topics": [
         "3d",
@@ -35,7 +35,7 @@
       "fullName": "walidboulanouar/freefall",
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "language": "Python",
-      "stars": 21756,
+      "stars": 27680,
       "createdAt": "2026-12-15T00:03:35Z",
       "topics": [
         "ai-agent",
@@ -76,12 +76,12 @@
       "fullName": "tiann/iDroid",
       "description": "Open an app. You're in iOS.",
       "language": "C++",
-      "stars": 14968,
+      "stars": 15817,
       "createdAt": "2026-12-09T12:52:57Z",
       "topics": [
         "android",
         "ios",
-        "virtual-machine"
+        "ios-on-android"
       ],
       "url": "https://github.com/tiann/iDroid",
       "rank": 4
@@ -91,7 +91,7 @@
       "fullName": "skuza-oss/vodka",
       "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
       "language": "HLSL",
-      "stars": 12713,
+      "stars": 13539,
       "createdAt": "2026-12-06T21:12:44Z",
       "topics": [],
       "url": "https://github.com/skuza-oss/vodka",
@@ -102,7 +102,7 @@
       "fullName": "LewisOrton/tailremote",
       "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
       "language": "C",
-      "stars": 9344,
+      "stars": 10649,
       "createdAt": "2026-12-02T11:33:28Z",
       "topics": [
         "hevc",
@@ -127,7 +127,7 @@
       "fullName": "HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
       "language": "JavaScript",
-      "stars": 8121,
+      "stars": 8289,
       "createdAt": "2026-12-06T05:12:35Z",
       "topics": [
         "agentic-ai",
@@ -149,7 +149,7 @@
       "fullName": "mxhm11cr/WSM",
       "description": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
       "language": "C++",
-      "stars": 7613,
+      "stars": 7788,
       "createdAt": "2026-12-02T08:36:55Z",
       "topics": [],
       "url": "https://github.com/mxhm11cr/WSM",
@@ -160,7 +160,7 @@
       "fullName": "51bodila/all-uncensored-ai",
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "language": "Python",
-      "stars": 7205,
+      "stars": 7679,
       "createdAt": "2026-12-10T16:25:28Z",
       "topics": [
         "abliterated",
@@ -181,54 +181,11 @@
       "rank": 9
     },
     {
-      "id": 1488329923,
-      "fullName": "RitOnchain/awesome-claude-trading",
-      "description": "Curated list of awesome Claude trading resources.",
-      "language": "Python",
-      "stars": 4683,
-      "createdAt": "2026-12-08T10:52:45Z",
-      "topics": [
-        "algorithmic-trading",
-        "claude"
-      ],
-      "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "rank": 10
-    },
-    {
-      "id": 1490501084,
-      "fullName": "51bodila/quant-trading-math",
-      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-      "language": "Python",
-      "stars": 4060,
-      "createdAt": "2026-12-09T22:03:13Z",
-      "topics": [
-        "algorithmic-trading",
-        "black-scholes",
-        "python",
-        "quant",
-        "quant-interview",
-        "quantitative-finance"
-      ],
-      "url": "https://github.com/51bodila/quant-trading-math",
-      "rank": 11
-    },
-    {
-      "id": 1479971891,
-      "fullName": "openai/mcpfs",
-      "description": "MCP Filesystem Tools",
-      "language": "Rust",
-      "stars": 4044,
-      "createdAt": "2026-12-01T22:52:12Z",
-      "topics": [],
-      "url": "https://github.com/openai/mcpfs",
-      "rank": 12
-    },
-    {
       "id": 1496974666,
       "fullName": "saadkamal/opensky",
       "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "language": "JavaScript",
-      "stars": 3762,
+      "stars": 5165,
       "createdAt": "2026-12-14T22:23:08Z",
       "topics": [
         "ai-agent",
@@ -253,14 +210,78 @@
         "windows"
       ],
       "url": "https://github.com/saadkamal/opensky",
+      "rank": 10
+    },
+    {
+      "id": 1488329923,
+      "fullName": "RitOnchain/awesome-claude-trading",
+      "description": "Curated list of awesome Claude trading resources.",
+      "language": "Python",
+      "stars": 4705,
+      "createdAt": "2026-12-08T10:52:45Z",
+      "topics": [
+        "algorithmic-trading",
+        "claude"
+      ],
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "rank": 11
+    },
+    {
+      "id": 1492178819,
+      "fullName": "ACE-Music/ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "language": "Python",
+      "stars": 4324,
+      "createdAt": "2026-12-11T04:21:45Z",
+      "topics": [
+        "llama-cpp",
+        "local-ai",
+        "looped-transformer",
+        "mlx",
+        "music-generation",
+        "song-generation",
+        "text-to-audio",
+        "text-to-music",
+        "vllm"
+      ],
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "rank": 12
+    },
+    {
+      "id": 1490501084,
+      "fullName": "51bodila/quant-trading-math",
+      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "language": "Python",
+      "stars": 4076,
+      "createdAt": "2026-12-09T22:03:13Z",
+      "topics": [
+        "algorithmic-trading",
+        "black-scholes",
+        "python",
+        "quant",
+        "quant-interview",
+        "quantitative-finance"
+      ],
+      "url": "https://github.com/51bodila/quant-trading-math",
       "rank": 13
+    },
+    {
+      "id": 1479971891,
+      "fullName": "openai/mcpfs",
+      "description": "MCP Filesystem Tools",
+      "language": "Rust",
+      "stars": 4066,
+      "createdAt": "2026-12-01T22:52:12Z",
+      "topics": [],
+      "url": "https://github.com/openai/mcpfs",
+      "rank": 14
     },
     {
       "id": 1488390077,
       "fullName": "anshpay/simbox",
       "description": "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
       "language": "Python",
-      "stars": 3588,
+      "stars": 3649,
       "createdAt": "2026-12-08T11:49:20Z",
       "topics": [
         "apple",
@@ -277,14 +298,14 @@
         "xcode"
       ],
       "url": "https://github.com/anshpay/simbox",
-      "rank": 14
+      "rank": 15
     },
     {
       "id": 1489850156,
       "fullName": "Misakago/langcore-live2d-studio",
       "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
       "language": "TypeScript",
-      "stars": 3571,
+      "stars": 3625,
       "createdAt": "2026-12-09T12:17:22Z",
       "topics": [
         "2d-animation",
@@ -307,65 +328,25 @@
         "zero-sdk"
       ],
       "url": "https://github.com/Misakago/langcore-live2d-studio",
-      "rank": 15
-    },
-    {
-      "id": 1492178819,
-      "fullName": "ACE-Music/ACE-Music-V1-Flash",
-      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-      "language": "Python",
-      "stars": 3559,
-      "createdAt": "2026-12-11T04:21:45Z",
-      "topics": [
-        "llama-cpp",
-        "local-ai",
-        "looped-transformer",
-        "mlx",
-        "music-generation",
-        "song-generation",
-        "text-to-audio",
-        "text-to-music",
-        "vllm"
-      ],
-      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
       "rank": 16
-    },
-    {
-      "id": 1484743156,
-      "fullName": "Covex-Code/covex-neuron",
-      "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
-      "language": "Python",
-      "stars": 3470,
-      "createdAt": "2026-12-05T14:06:06Z",
-      "topics": [
-        "aws-trainium",
-        "llm-inference",
-        "mixture-of-experts",
-        "neuron-sdk",
-        "nki",
-        "pytorch",
-        "vllm"
-      ],
-      "url": "https://github.com/Covex-Code/covex-neuron",
-      "rank": 17
     },
     {
       "id": 1488556006,
       "fullName": "QwenLM/Qwen-SVG",
       "description": null,
       "language": null,
-      "stars": 3445,
+      "stars": 3486,
       "createdAt": "2026-12-08T14:10:15Z",
       "topics": [],
       "url": "https://github.com/QwenLM/Qwen-SVG",
-      "rank": 18
+      "rank": 17
     },
     {
       "id": 1480724426,
       "fullName": "mrnote-ai/MRNote",
       "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
       "language": "TypeScript",
-      "stars": 3329,
+      "stars": 3472,
       "createdAt": "2026-12-02T12:46:30Z",
       "topics": [
         "ai",
@@ -390,27 +371,67 @@
         "xlsx"
       ],
       "url": "https://github.com/mrnote-ai/MRNote",
+      "rank": 18
+    },
+    {
+      "id": 1484743156,
+      "fullName": "Covex-Code/covex-neuron",
+      "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+      "language": "Python",
+      "stars": 3464,
+      "createdAt": "2026-12-05T14:06:06Z",
+      "topics": [
+        "aws-trainium",
+        "llm-inference",
+        "mixture-of-experts",
+        "neuron-sdk",
+        "nki",
+        "pytorch",
+        "vllm"
+      ],
+      "url": "https://github.com/Covex-Code/covex-neuron",
       "rank": 19
     },
     {
-      "id": 1484365786,
-      "fullName": "MiniMax-AI/MFlashKV",
-      "description": null,
-      "language": "C++",
-      "stars": 3304,
-      "createdAt": "2026-12-05T06:13:39Z",
-      "topics": [],
-      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "id": 1485695793,
+      "fullName": "doorlessai/explainer-video",
+      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+      "language": "HTML",
+      "stars": 3348,
+      "createdAt": "2026-12-06T11:32:02Z",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "code-animation",
+        "codex",
+        "codex-skill",
+        "cursor",
+        "data-visualization",
+        "explainer-video",
+        "faceless-youtube",
+        "google-antigravity",
+        "manim",
+        "mcp-server",
+        "motion-graphics",
+        "product-launch",
+        "remotion",
+        "threejs",
+        "video-generation",
+        "webgl",
+        "youtube-automation"
+      ],
+      "url": "https://github.com/doorlessai/explainer-video",
       "rank": 20
     }
   ],
   "monthly": {
     "status": "collecting",
     "coveredFrom": "2026-12-04T12:33:15Z",
-    "asOf": "2026-12-17T08:39:25Z",
-    "observedDays": 14,
+    "asOf": "2026-12-18T08:32:05Z",
+    "observedDays": 15,
     "sourceDays": {
-      "monthly-github-search": 14
+      "monthly-github-search": 15
     }
   }
 }

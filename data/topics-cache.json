@@ -1,22 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "alighazal/linkedin-filter": {
-      "topics": [],
-      "fetchedAt": "2026-12-16T13:37:05Z"
-    },
-    "anthropics/claude-code": {
-      "topics": [],
-      "fetchedAt": "2026-12-16T13:37:05Z"
-    },
-    "castor639/airglide": {
-      "topics": [],
-      "fetchedAt": "2026-12-16T13:37:05Z"
-    },
-    "diffen/mash-harness": {
-      "topics": [],
-      "fetchedAt": "2026-12-16T13:37:05Z"
-    },
     "lostfnm/hotd0g": {
       "topics": [],
       "fetchedAt": "2026-12-17T08:39:00Z"
@@ -76,6 +60,54 @@
     "collectivvsa/collectivvsa": {
       "topics": [],
       "fetchedAt": "2026-12-17T08:39:00Z"
+    },
+    "sirillm/siri-llm": {
+      "topics": [],
+      "fetchedAt": "2026-12-18T08:31:41Z"
+    },
+    "lovisdotio/cloud-lab": {
+      "topics": [],
+      "fetchedAt": "2026-12-18T08:31:41Z"
+    },
+    "vanwayplus/open_solved_jepa": {
+      "topics": [],
+      "fetchedAt": "2026-12-18T08:31:41Z"
+    },
+    "12123124/0prompt": {
+      "topics": [],
+      "fetchedAt": "2026-12-18T08:31:41Z"
+    },
+    "1buran/ghost-messenger": {
+      "topics": [],
+      "fetchedAt": "2026-12-18T08:31:41Z"
+    },
+    "aegeaner/halcyon": {
+      "topics": [],
+      "fetchedAt": "2026-12-18T08:31:41Z"
+    },
+    "amir734jj/sql-query-builder-aot": {
+      "topics": [],
+      "fetchedAt": "2026-12-18T08:31:41Z"
+    },
+    "bryanhull/muse-for-3ds": {
+      "topics": [],
+      "fetchedAt": "2026-12-18T08:31:41Z"
+    },
+    "chetaslua/finish-the-wing": {
+      "topics": [],
+      "fetchedAt": "2026-12-18T08:31:41Z"
+    },
+    "dcgrigsby/limits": {
+      "topics": [],
+      "fetchedAt": "2026-12-18T08:31:41Z"
+    },
+    "devdotfast/whiteboard": {
+      "topics": [],
+      "fetchedAt": "2026-12-18T08:31:41Z"
+    },
+    "rokartur/rscode": {
+      "topics": [],
+      "fetchedAt": "2026-12-18T08:31:41Z"
     }
   }
 }

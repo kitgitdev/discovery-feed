@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "community",
-  "generatedAt": "2026-12-17T08:39:00Z",
+  "generatedAt": "2026-12-18T08:31:41Z",
   "window": {
-    "start": "2026-12-10T08:39:00Z",
-    "end": "2026-12-17T08:39:00Z"
+    "start": "2026-12-11T08:31:41Z",
+    "end": "2026-12-18T08:31:41Z"
   },
   "sources": {
     "github-search": "ok",
@@ -17,47 +17,35 @@
   "items": [
     {
       "rank": 1,
-      "id": 1496974666,
-      "fullName": "saadkamal/opensky",
-      "url": "https://github.com/saadkamal/opensky",
-      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-      "language": "JavaScript",
-      "stars": 3762,
-      "createdAt": "2026-12-14T22:23:08Z",
+      "id": 1414867785,
+      "fullName": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+      "language": "C#",
+      "stars": 2243,
+      "createdAt": "2026-10-11T23:52:13Z",
       "topics": [
-        "ai-agent",
-        "chatgpt",
-        "codex",
-        "computer-use",
-        "desktop-agent",
-        "desktop-automation",
-        "electron",
-        "gemini-live",
-        "hyprland",
-        "linux",
-        "macos",
-        "ollama",
-        "omarchy",
-        "openai-skydive",
-        "openrouter",
-        "skydive",
-        "skydive-alternative",
-        "voice-assistant",
-        "voice-control",
-        "windows"
+        "avalonia",
+        "csharp",
+        "debugger",
+        "dotnet",
+        "ide",
+        "mcp",
+        "profiler",
+        "roslyn"
       ],
       "communitySourceCount": 1,
       "starsGained7d": {
-        "value": 3480,
+        "value": 1077,
         "estimated": false,
         "source": "oss-radar",
-        "url": "https://ossradar.net/repo/saadkamal/opensky"
+        "url": "https://ossradar.net/repo/Zaneris/passenger"
       },
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50920909",
-          "title": "Opensky – Open-source alternative to OpenAI Skydive"
+          "url": "https://news.ycombinator.com/item?id=50948427",
+          "title": "Passenger"
         }
       ],
       "streakDays": 1,
@@ -65,41 +53,41 @@
     },
     {
       "rank": 2,
-      "id": 1471422729,
-      "fullName": "alesha-pro/llm.asm",
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
-      "language": "Assembly",
-      "stars": 8779,
-      "createdAt": "2026-11-25T07:28:51Z",
+      "id": 1496828782,
+      "fullName": "0xPayne/mlp3ds",
+      "url": "https://github.com/0xPayne/mlp3ds",
+      "description": "Neural networks for Nintendo 3DS homebrew, in C99. Run a network in your program, train it on the console from the player's input, or load one trained in PyTorch or Keras. No dependencies beyond libc and libm. Examples learn gyroscope gestures and drawn digits on an Old 3DS.",
+      "language": "C",
+      "stars": 8,
+      "createdAt": "2026-12-14T19:46:08Z",
       "topics": [
-        "assembly",
-        "avx2",
-        "bare-metal",
-        "gpu",
-        "llm",
+        "3ds-homebrew",
+        "autodiff",
+        "automatic-differentiation",
+        "backpropagation",
+        "c99",
+        "deep-learning",
+        "devkitpro",
+        "embedded",
+        "gesture-recognition",
+        "gyroscope",
+        "homebrew",
+        "inference",
+        "keras",
         "machine-learning",
-        "nasm",
-        "nvidia",
-        "osdev",
-        "qwen",
-        "rtx3090",
-        "sass",
-        "transformer",
-        "x86-64"
+        "mlp",
+        "neural-network",
+        "nintendo-3ds",
+        "on-device-training",
+        "pytorch"
       ],
       "communitySourceCount": 1,
-      "starsGained7d": {
-        "value": 1776,
-        "estimated": false,
-        "source": "oss-radar",
-        "url": "https://ossradar.net/repo/alesha-pro/llm.asm"
-      },
+      "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50921741",
-          "title": "Beyond Linux. Beyond CUDA. Beyond the Operating System"
+          "url": "https://news.ycombinator.com/item?id=50943505",
+          "title": "Mlp3ds: A neural network library in C99 that trains on the Nintendo 3DS"
         }
       ],
       "streakDays": 1,
@@ -107,32 +95,21 @@
     },
     {
       "rank": 3,
-      "id": 1179264259,
-      "fullName": "garrytan/gstack",
-      "url": "https://github.com/garrytan/gstack",
-      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+      "id": 1501346750,
+      "fullName": "12123124/0prompt",
+      "url": "https://github.com/12123124/0prompt",
+      "description": null,
       "language": "TypeScript",
-      "stars": 144491,
-      "createdAt": "2026-03-11T21:22:45Z",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "code-review",
-        "codex"
-      ],
+      "stars": 13,
+      "createdAt": "2026-12-17T23:50:54Z",
+      "topics": [],
       "communitySourceCount": 1,
-      "starsGained7d": {
-        "value": 1062,
-        "estimated": false,
-        "source": "oss-radar",
-        "url": "https://ossradar.net/repo/garrytan/gstack"
-      },
+      "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50929517",
-          "title": "Who is using Garry Tan's gstack? How is it?"
+          "url": "https://news.ycombinator.com/item?id=50945211",
+          "title": "0prompt – Automated red-teaming, prompt injection, for LLM endpoints"
         }
       ],
       "streakDays": 1,
@@ -140,34 +117,21 @@
     },
     {
       "rank": 4,
-      "id": 1443186633,
-      "fullName": "libracoder/kiri",
-      "url": "https://github.com/libracoder/kiri",
-      "description": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers ",
-      "language": "Rust",
-      "stars": 18223,
-      "createdAt": "2026-11-02T16:11:30Z",
-      "topics": [
-        "containers",
-        "docker",
-        "kubernetes",
-        "linux",
-        "macos",
-        "oci",
-        "windows"
-      ],
+      "id": 1183534041,
+      "fullName": "1buran/ghost-messenger",
+      "url": "https://github.com/1buran/ghost-messenger",
+      "description": "P2P messenger",
+      "language": "Go",
+      "stars": 5,
+      "createdAt": "2026-03-16T17:48:50Z",
+      "topics": [],
       "communitySourceCount": 1,
-      "starsGained7d": {
-        "value": 845,
-        "estimated": false,
-        "source": "oss-radar",
-        "url": "https://ossradar.net/repo/libracoder/kiri"
-      },
+      "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50925247",
-          "title": "Show HN: Kiri, an open-source Docker Desktop replacement written in Rust"
+          "url": "https://news.ycombinator.com/item?id=50939558",
+          "title": "Ghost Messenger – a serverless P2P messenger built on libp2p"
         }
       ],
       "streakDays": 1,
@@ -175,21 +139,21 @@
     },
     {
       "rank": 5,
-      "id": 190416463,
-      "fullName": "actions/runner-images",
-      "url": "https://github.com/actions/runner-images",
-      "description": "GitHub Actions runner images",
-      "language": "PowerShell",
-      "stars": 13662,
-      "createdAt": "2019-06-05T15:02:59Z",
+      "id": 1409253384,
+      "fullName": "Aegeaner/Halcyon",
+      "url": "https://github.com/Aegeaner/Halcyon",
+      "description": "Android client for the Open-Meteo forecast API, using the ECMWF IFS HRES model at its native ~9 km resolution. ",
+      "language": "Kotlin",
+      "stars": 1,
+      "createdAt": "2026-10-07T19:05:09Z",
       "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50926175",
-          "title": "Docker Hub pulls fail on GitHub Runners"
+          "url": "https://news.ycombinator.com/item?id=50939272",
+          "title": "Show HN: Android weather client for the Open-Meteo forecast API"
         }
       ],
       "streakDays": 1,
@@ -197,23 +161,31 @@
     },
     {
       "rank": 6,
-      "id": 1499891302,
-      "fullName": "aeeravsar/HashJoin",
-      "url": "https://github.com/aeeravsar/HashJoin",
-      "description": "Memory-bandwidth-bound iterated-join proof of work",
-      "language": "C",
-      "stars": 4,
-      "createdAt": "2026-12-16T22:46:07Z",
+      "id": 1487729302,
+      "fullName": "aholbreich/tl-spec",
+      "url": "https://github.com/aholbreich/tl-spec",
+      "description": "Specification of the task ledger format: plain files in a Git repository for coordinating work between humans and AI coding agents.",
+      "language": null,
+      "stars": 1,
+      "createdAt": "2026-12-07T23:39:26Z",
       "topics": [
-        "proof-of-work"
+        "agentic-workflow",
+        "ai-agents",
+        "coding-agents",
+        "file-format",
+        "git",
+        "markdown",
+        "plain-text",
+        "specification",
+        "task-management"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50927683",
-          "title": "Show HN: HashJoin, a memory-bandwidth-bound iterated-join proof of work"
+          "url": "https://news.ycombinator.com/item?id=50945480",
+          "title": "Tl-spec: A plain-file task format for humans and coding agents"
         }
       ],
       "streakDays": 1,
@@ -221,21 +193,33 @@
     },
     {
       "rank": 7,
-      "id": 1481230721,
-      "fullName": "alienlang/alien",
-      "url": "https://github.com/alienlang/alien",
-      "description": null,
-      "language": "Common Lisp",
-      "stars": 130,
-      "createdAt": "2026-12-02T19:55:25Z",
-      "topics": [],
+      "id": 1289875854,
+      "fullName": "AImenes/sudokUI",
+      "url": "https://github.com/AImenes/sudokUI",
+      "description": "The ultimate free sudoku app for the community",
+      "language": "TypeScript",
+      "stars": 3,
+      "createdAt": "2026-07-05T10:05:25Z",
+      "topics": [
+        "offline-first",
+        "puzzle",
+        "pwa",
+        "react",
+        "sudoku",
+        "sudoku-game",
+        "sudoku-generator",
+        "sudoku-scanner",
+        "sudoku-solution-finder",
+        "sudoku-solver",
+        "typescript"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50925879",
-          "title": "Alien: A fast and verifiable language with batteries included"
+          "url": "https://news.ycombinator.com/item?id=50941368",
+          "title": "The worlds best open source sudoku app?"
         }
       ],
       "streakDays": 1,
@@ -243,57 +227,43 @@
     },
     {
       "rank": 8,
-      "id": 1496775186,
-      "fullName": "anadim/information-theory",
-      "url": "https://github.com/anadim/information-theory",
-      "description": "Information theory manuscripts, exact verification suites, and Lean 4 formalizations.",
-      "language": "Lean",
-      "stars": 64,
-      "createdAt": "2026-12-14T18:55:14Z",
+      "id": 1481230721,
+      "fullName": "alienlang/alien",
+      "url": "https://github.com/alienlang/alien",
+      "description": null,
+      "language": "Common Lisp",
+      "stars": 231,
+      "createdAt": "2026-12-02T19:55:25Z",
       "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50924522",
-          "title": "New results on multiple problems in information theory"
+          "url": "https://news.ycombinator.com/item?id=50940685",
+          "title": "Really?"
         }
       ],
-      "streakDays": 1,
-      "rankChange": "new"
+      "streakDays": 2,
+      "rankChange": -1
     },
     {
       "rank": 9,
-      "id": 1485894086,
-      "fullName": "andreaardenti/LLM2EXE",
-      "url": "https://github.com/andreaardenti/LLM2EXE",
-      "description": "C inference engine for Mixture-of-Experts LLMs (GGUF) on Windows PCs: experts streamed from the SSD. Runs Qwen3.5-397B-A17B on 64 GB of RAM. Early-stage project.",
-      "language": "C",
+      "id": 1475226792,
+      "fullName": "amir734jj/sql-query-builder-aot",
+      "url": "https://github.com/amir734jj/sql-query-builder-aot",
+      "description": "SQL query builder (AOT) with optional Dapper support",
+      "language": "C#",
       "stars": 0,
-      "createdAt": "2026-12-06T15:05:04Z",
-      "topics": [
-        "avx2",
-        "c",
-        "cpu-inference",
-        "gguf",
-        "inference",
-        "llm",
-        "local-llm",
-        "mixture-of-experts",
-        "moe",
-        "openai-api",
-        "qwen",
-        "vulkan",
-        "windows"
-      ],
+      "createdAt": "2026-11-28T05:17:56Z",
+      "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50920904",
-          "title": "LLM2EXE – Run a 397B MoE model on a 64 GB PC by streaming experts from SSD"
+          "url": "https://news.ycombinator.com/item?id=50943769",
+          "title": "Show HN: SQL Query Builder in C# with AOT + LINQ Expression support"
         }
       ],
       "streakDays": 1,
@@ -301,26 +271,26 @@
     },
     {
       "rank": 10,
-      "id": 1450650235,
-      "fullName": "arden-hq/arden",
-      "url": "https://github.com/arden-hq/arden",
-      "description": null,
-      "language": "TypeScript",
-      "stars": 17,
-      "createdAt": "2026-11-08T20:47:19Z",
+      "id": 1500759196,
+      "fullName": "andreasneofytou/sailfish-pdx234",
+      "url": "https://github.com/andreasneofytou/sailfish-pdx234",
+      "description": "Sailfish OS port for the Sony Xperia 1 V (pdx234), work in progress",
+      "language": "Shell",
+      "stars": 1,
+      "createdAt": "2026-12-17T14:10:17Z",
       "topics": [
-        "agent",
-        "agent-harness",
-        "harness",
-        "personal-assistant"
+        "hybris",
+        "sailfishos",
+        "sony-xperia",
+        "xperia-1-v"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50927116",
-          "title": "Show HN: Arden, open-source, local-first personal agent for Mac"
+          "url": "https://news.ycombinator.com/item?id=50941847",
+          "title": "Sailfish OS port for the Sony Xperia 1 V"
         }
       ],
       "streakDays": 1,
@@ -328,21 +298,21 @@
     },
     {
       "rank": 11,
-      "id": 1479818111,
-      "fullName": "Arkham/elm-tla",
-      "url": "https://github.com/Arkham/elm-tla",
-      "description": "Check a finite Elm transition function against a TLA+ specification",
-      "language": "Rust",
-      "stars": 8,
-      "createdAt": "2026-12-01T20:00:14Z",
+      "id": 1498030094,
+      "fullName": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "language": "JavaScript",
+      "stars": 1821,
+      "createdAt": "2026-12-15T16:09:30Z",
       "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50923593",
-          "title": "Elm-TLA – Check a Finite Elm Transition Function Against a TLA+ Specification"
+          "url": "https://news.ycombinator.com/item?id=50942393",
+          "title": "Show HN: Humanoit – Open-source 3D character editor in the browser"
         }
       ],
       "streakDays": 1,
@@ -350,21 +320,31 @@
     },
     {
       "rank": 12,
-      "id": 1294697574,
-      "fullName": "aryan-pan/researchshelf",
-      "url": "https://github.com/aryan-pan/researchshelf",
-      "description": null,
+      "id": 1501219799,
+      "fullName": "barisser/pyblitz",
+      "url": "https://github.com/barisser/pyblitz",
+      "description": "Make plain Python functions 100x-1,000x faster with one line — compiles loops to native multi-core C with automatic safe fallback",
       "language": "Python",
-      "stars": 15,
-      "createdAt": "2026-07-09T06:06:55Z",
-      "topics": [],
+      "stars": 0,
+      "createdAt": "2026-12-17T21:03:19Z",
+      "topics": [
+        "aot",
+        "c-extension",
+        "compiler",
+        "cpython",
+        "jit",
+        "multithreading",
+        "performance",
+        "python",
+        "simd"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50928001",
-          "title": "ResearchShelf: Self-hosted, server-first library for research papers"
+          "url": "https://news.ycombinator.com/item?id=50946460",
+          "title": "Show HN: Pyblitz – Compile plain Python loops to multi-core C with safe fallback"
         }
       ],
       "streakDays": 1,
@@ -372,21 +352,29 @@
     },
     {
       "rank": 13,
-      "id": 1467926354,
-      "fullName": "asimilon/NoTahoe",
-      "url": "https://github.com/asimilon/NoTahoe",
-      "description": "Stops macOS Sequoia notifying you about Tahoe being available to install",
-      "language": "Swift",
-      "stars": 0,
-      "createdAt": "2026-11-22T19:46:20Z",
-      "topics": [],
+      "id": 1489736566,
+      "fullName": "bhanuprassad/lifefetch",
+      "url": "https://github.com/bhanuprassad/lifefetch",
+      "description": "Gaming-HUD & neofetch-style hardware EOL, remaining life, and local AI/gaming capability estimator",
+      "language": "Rust",
+      "stars": 29,
+      "createdAt": "2026-12-09T10:31:56Z",
+      "topics": [
+        "cli",
+        "hardware",
+        "linux",
+        "llm",
+        "macos",
+        "neofetch",
+        "rust"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50923500",
-          "title": "Show HN: NoTahoe – stop showing upgrade notification badges"
+          "url": "https://news.ycombinator.com/item?id=50942369",
+          "title": "Show HN: Lifefetch, a Rust fetch CLI for hardware era and local LLM fit"
         }
       ],
       "streakDays": 1,
@@ -394,29 +382,33 @@
     },
     {
       "rank": 14,
-      "id": 1500211761,
-      "fullName": "BlackBadHope/agentops-10d",
-      "url": "https://github.com/BlackBadHope/agentops-10d",
-      "description": "AgentOps-10D: 10 days of production multi-agent swarm telemetry (80.1% queue wall), blind Red-Team convergence, Privacy-Airlock arenas, and 0-VRAM guardrails (30,918 rows, LEAKS=0)",
-      "language": "Python",
-      "stars": 0,
-      "createdAt": "2026-12-17T05:43:22Z",
+      "id": 1481455412,
+      "fullName": "Bicycle-HQ/bicycle-app",
+      "url": "https://github.com/Bicycle-HQ/bicycle-app",
+      "description": "Talk to your agents. Understand what they built.",
+      "language": "Swift",
+      "stars": 2,
+      "createdAt": "2026-12-03T00:25:45Z",
       "topics": [
-        "agentops",
-        "benchmark-dataset",
-        "llm-evaluation",
-        "mcp",
-        "multi-agent-systems",
-        "privacy-preserving-ml",
-        "red-teaming"
+        "agent-interface",
+        "agentic-workflows",
+        "ai-agents",
+        "ai-sdlc",
+        "developer-tools",
+        "hci",
+        "human-agent-interaction",
+        "human-ai-interaction",
+        "macos",
+        "voice-first",
+        "voice-interface"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50931366",
-          "title": "Show HN: AgentOps-10D – 10d production multi-agent swarm telemetry (30.9k rows)"
+          "url": "https://news.ycombinator.com/item?id=50937887",
+          "title": "Show HN: Omnimodal harness to increase the bandwidth of human-agent interaction"
         }
       ],
       "streakDays": 1,
@@ -424,21 +416,21 @@
     },
     {
       "rank": 15,
-      "id": 1496910725,
-      "fullName": "boscovn/mediarr",
-      "url": "https://github.com/boscovn/mediarr",
-      "description": "Self-hosted media manager and request portal built with Rust and Tokio Topcoat",
-      "language": "Rust",
+      "id": 1498456024,
+      "fullName": "bryanhull/muse-for-3ds",
+      "url": "https://github.com/bryanhull/muse-for-3ds",
+      "description": "Meta Muse chat client + gadget for the Nintendo 3DS: citro2d light-theme UI, LAN sign-in, TLS 1.3 + Noise XX link, streaming chat, push-to-talk voice notes, screen rotation.",
+      "language": "C",
       "stars": 1,
-      "createdAt": "2026-12-14T21:10:09Z",
+      "createdAt": "2026-12-15T22:54:42Z",
       "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50923452",
-          "title": "Show HN: Mediarr, Manage TV shows, movies and requests"
+          "url": "https://news.ycombinator.com/item?id=50936598",
+          "title": "Muse for 3DS"
         }
       ],
       "streakDays": 1,
@@ -446,31 +438,21 @@
     },
     {
       "rank": 16,
-      "id": 1499951779,
-      "fullName": "carlosphyll/gods-eye-in-design",
-      "url": "https://github.com/carlosphyll/gods-eye-in-design",
-      "description": "Agent skill that reviews, scores (0 to 40) and improves existing UI screens in three passes: revenue, rhythm and rigor. Ships a read-only page audit script.",
-      "language": "JavaScript",
-      "stars": 3,
-      "createdAt": "2026-12-17T00:12:15Z",
-      "topics": [
-        "accessibility",
-        "agent-skills",
-        "claude-code",
-        "claude-skills",
-        "conversion-optimization",
-        "design-audit",
-        "ui-design",
-        "ux-review",
-        "wcag"
-      ],
+      "id": 1500530740,
+      "fullName": "ChetasLua/finish-the-wing",
+      "url": "https://github.com/ChetasLua/finish-the-wing",
+      "description": "A 60-second hand-drawn pelican film where every line is plain JavaScript: Canvas 2D rigs, spring physics and one WebGL2 ink-and-paper shader. No image, video or font files.",
+      "language": "Python",
+      "stars": 1,
+      "createdAt": "2026-12-17T10:49:20Z",
+      "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50929480",
-          "title": "Show HN: God's Eye in Design – agent skill that audits and fixes existing UI"
+          "url": "https://news.ycombinator.com/item?id=50938272",
+          "title": "The Cartoon Network Edition of Pelican"
         }
       ],
       "streakDays": 1,
@@ -478,26 +460,26 @@
     },
     {
       "rank": 17,
-      "id": 1164294590,
-      "fullName": "chmduquesne/ansible_vault.vim",
-      "url": "https://github.com/chmduquesne/ansible_vault.vim",
-      "description": "Edit Ansible vault files with vim transparently",
-      "language": "Vim Script",
-      "stars": 0,
-      "createdAt": "2026-02-22T22:56:56Z",
+      "id": 519282946,
+      "fullName": "DataDog/pprof-format",
+      "url": "https://github.com/DataDog/pprof-format",
+      "description": "Pure JavaScript pprof encoder and decoder",
+      "language": "JavaScript",
+      "stars": 8,
+      "createdAt": "2022-07-29T16:37:26Z",
       "topics": [
-        "ansible",
-        "ansible-vault",
-        "vim",
-        "vim-plugin"
+        "decoder",
+        "encoder",
+        "nodejs",
+        "pprof"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50927984",
-          "title": "A Vim plugin to edit ansible vault files transparently"
+          "url": "https://news.ycombinator.com/item?id=50937712",
+          "title": "Show HN: profiler-md – Let your coding agent read performance profiles"
         }
       ],
       "streakDays": 1,
@@ -505,39 +487,31 @@
     },
     {
       "rank": 18,
-      "id": 60246359,
-      "fullName": "ClickHouse/ClickHouse",
-      "url": "https://github.com/ClickHouse/ClickHouse",
-      "description": "ClickHouse® is a real-time analytics database management system",
-      "language": "C++",
-      "stars": 51568,
-      "createdAt": "2016-06-02T08:28:18Z",
+      "id": 1323173054,
+      "fullName": "dbos-inc/dbos-transact-rust",
+      "url": "https://github.com/dbos-inc/dbos-transact-rust",
+      "description": "Database-Backed Durable Rust Workflows",
+      "language": "Rust",
+      "stars": 58,
+      "createdAt": "2026-08-04T16:45:38Z",
       "topics": [
-        "ai",
-        "analytics",
-        "big-data",
-        "clickhouse",
-        "cloud-native",
-        "cpp",
-        "database",
-        "dbms",
-        "distributed",
-        "embedded",
-        "hacktoberfest",
-        "lakehouse",
-        "mpp",
-        "olap",
+        "dbos",
+        "durable-execution",
+        "durable-workflows",
+        "postgresql",
         "rust",
-        "self-hosted",
-        "sql"
+        "workflow",
+        "workflow-automation",
+        "workflow-orchestration",
+        "workflows"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50924795",
-          "title": "ClickHouse: Add the `KDB` table engine and the `kdb` table function"
+          "url": "https://news.ycombinator.com/item?id=50941442",
+          "title": "Show HN: DBOS Rust – Postgres-Native Durable Execution in Rust"
         }
       ],
       "streakDays": 1,
@@ -545,21 +519,21 @@
     },
     {
       "rank": 19,
-      "id": 1486461288,
-      "fullName": "collectivvsa/collectivvsa",
-      "url": "https://github.com/collectivvsa/collectivvsa",
-      "description": "The source code of the CollectivvsA app, published so anyone can check how it handles members' information.",
-      "language": "TypeScript",
+      "id": 1490450647,
+      "fullName": "dcgrigsby/limits",
+      "url": "https://github.com/dcgrigsby/limits",
+      "description": "Desk e-paper display of remaining AI subscription usage (Claude, Codex)",
+      "language": "Swift",
       "stars": 0,
-      "createdAt": "2026-12-07T02:48:24Z",
+      "createdAt": "2026-12-09T21:05:30Z",
       "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50928922",
-          "title": "Show HN: CollectivvsA, an open-source E2EE tool for early workplace organizing"
+          "url": "https://news.ycombinator.com/item?id=50946580",
+          "title": "A Bluetooth e-paper display for remaining Claude and ChatGPT usage"
         }
       ],
       "streakDays": 1,
@@ -567,42 +541,21 @@
     },
     {
       "rank": 20,
-      "id": 1410960439,
-      "fullName": "ComputerUseAgent/AutoCua",
-      "url": "https://github.com/ComputerUseAgent/AutoCua",
-      "description": "CUA built for humans: a computer-use ecosystem for every OS to control your computer, phone, browser, write/debug code.",
-      "language": "Rust",
-      "stars": 2235,
-      "createdAt": "2026-10-08T21:12:54Z",
-      "topics": [
-        "browser-use",
-        "browser-use-agent",
-        "codex",
-        "computer-agent",
-        "computer-use",
-        "computer-use-agent",
-        "computer-use-agents",
-        "computer-use-linux",
-        "computer-use-preview",
-        "computer-use-windows",
-        "computeruse",
-        "computeruseagents",
-        "cua",
-        "cua-agent",
-        "ios-automation",
-        "linux-ai",
-        "linux-ai-automations",
-        "macos-use",
-        "web-use",
-        "windows-ai"
-      ],
+      "id": 1338539251,
+      "fullName": "devdotfast/whiteboard",
+      "url": "https://github.com/devdotfast/whiteboard",
+      "description": "open-source canvas for thoughtful software design",
+      "language": "TypeScript",
+      "stars": 3658,
+      "createdAt": "2026-08-18T15:06:04Z",
+      "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50928207",
-          "title": "Show HN: I made Computer use feature that doesn't hijack your control."
+          "url": "https://news.ycombinator.com/item?id=50941287",
+          "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR"
         }
       ],
       "streakDays": 1,

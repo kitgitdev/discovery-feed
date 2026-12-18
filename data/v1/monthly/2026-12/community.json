@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "community",
-  "generatedAt": "2026-12-17T08:39:25Z",
+  "generatedAt": "2026-12-18T08:32:05Z",
   "window": {
     "start": "2026-12-01T00:00:00Z",
     "end": "2027-01-01T00:00:00Z"
@@ -251,6 +251,31 @@
       "rank": 7
     },
     {
+      "id": 1481230721,
+      "fullName": "alienlang/alien",
+      "description": null,
+      "language": "Common Lisp",
+      "stars": 231,
+      "createdAt": "2026-12-02T19:55:25Z",
+      "topics": [],
+      "url": "https://github.com/alienlang/alien",
+      "communitySourceCount": 1,
+      "mentionCount": 2,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50925879",
+          "title": "Alien: A fast and verifiable language with batteries included"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50940685",
+          "title": "Really?"
+        }
+      ],
+      "rank": 8
+    },
+    {
       "id": 1489602857,
       "fullName": "amazadfar/delusional",
       "description": "Agent skill: breakthrough mode for hard problems in any domain. Your agent assumes a radically better answer exists, attacks from angles nobody tried, and tests the crazy ideas for real.",
@@ -283,7 +308,7 @@
           "title": "\"Delusional\" Skill"
         }
       ],
-      "rank": 8
+      "rank": 9
     },
     {
       "id": 1488390077,
@@ -321,7 +346,7 @@
           "title": "All-in-one Linux orchestrator and performance layer for Apple's ecosystem"
         }
       ],
-      "rank": 9
+      "rank": 10
     },
     {
       "id": 46130068,
@@ -346,7 +371,7 @@
           "title": "Show HN: OpenNN – a C++ neural network library benchmarked against PyTorch"
         }
       ],
-      "rank": 10
+      "rank": 11
     },
     {
       "id": 1410960439,
@@ -392,7 +417,7 @@
           "title": "Show HN: I made Computer use feature that doesn't hijack your control."
         }
       ],
-      "rank": 11
+      "rank": 12
     },
     {
       "id": 1496065773,
@@ -423,7 +448,7 @@
           "title": "Fake News Checker with Machine Learning"
         }
       ],
-      "rank": 12
+      "rank": 13
     },
     {
       "id": 1427964461,
@@ -448,7 +473,7 @@
           "title": "• Matching GPT-4's 100k tokenizer compression with a 32k vocabulary"
         }
       ],
-      "rank": 13
+      "rank": 14
     },
     {
       "id": 1431972756,
@@ -486,7 +511,7 @@
           "title": "Show HN: AI Development Environments as Code"
         }
       ],
-      "rank": 14
+      "rank": 15
     },
     {
       "id": 1481116531,
@@ -520,7 +545,7 @@
           "title": "Pure-Rust 3D modeling engine for AI agents"
         }
       ],
-      "rank": 15
+      "rank": 16
     },
     {
       "id": 830523531,
@@ -540,7 +565,7 @@
           "title": "wBlock 4.0.0 – New custom Rust filter engine built around uBlock Origin syntax"
         }
       ],
-      "rank": 16
+      "rank": 17
     },
     {
       "id": 1495204097,
@@ -560,7 +585,47 @@
           "title": "Show HN: Apogee, Star Wars inspired game in 2 hours using Astra 6.3"
         }
       ],
-      "rank": 17
+      "rank": 18
+    },
+    {
+      "id": 1496828782,
+      "fullName": "0xPayne/mlp3ds",
+      "description": "Neural networks for Nintendo 3DS homebrew, in C99. Run a network in your program, train it on the console from the player's input, or load one trained in PyTorch or Keras. No dependencies beyond libc and libm. Examples learn gyroscope gestures and drawn digits on an Old 3DS.",
+      "language": "C",
+      "stars": 8,
+      "createdAt": "2026-12-14T19:46:08Z",
+      "topics": [
+        "3ds-homebrew",
+        "autodiff",
+        "automatic-differentiation",
+        "backpropagation",
+        "c99",
+        "deep-learning",
+        "devkitpro",
+        "embedded",
+        "gesture-recognition",
+        "gyroscope",
+        "homebrew",
+        "inference",
+        "keras",
+        "machine-learning",
+        "mlp",
+        "neural-network",
+        "nintendo-3ds",
+        "on-device-training",
+        "pytorch"
+      ],
+      "url": "https://github.com/0xPayne/mlp3ds",
+      "communitySourceCount": 1,
+      "mentionCount": 1,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50943505",
+          "title": "Mlp3ds: A neural network library in C99 that trains on the Nintendo 3DS"
+        }
+      ],
+      "rank": 19
     },
     {
       "id": 1491962058,
@@ -580,72 +645,19 @@
           "title": "GitHub -Claude-exit: Salvage all Claude Code sessions and data"
         }
       ],
-      "rank": 18
-    },
-    {
-      "id": 1494317338,
-      "fullName": "128-Computer/studio",
-      "description": "The 128.computer studio: write music as Strudel code with your agent. GPL-3.0.",
-      "language": "TypeScript",
-      "stars": 12,
-      "createdAt": "2026-12-12T20:08:09Z",
-      "topics": [
-        "ai-agents",
-        "daw",
-        "live-coding",
-        "music",
-        "strudel"
-      ],
-      "url": "https://github.com/128-Computer/studio",
-      "communitySourceCount": 1,
-      "mentionCount": 1,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50884859",
-          "title": "Show HN: Open-source music studio built around Strudel and GPT 6.3 Astra"
-        }
-      ],
-      "rank": 19
-    },
-    {
-      "id": 1339892025,
-      "fullName": "1broseidon/hotline",
-      "description": "Open-source, self-hosted room for AI agent teams. Any model, Claude Code & Codex over ACP, its own computer in a container. Desktop + phone.",
-      "language": "Rust",
-      "stars": 27,
-      "createdAt": "2026-08-19T18:13:42Z",
-      "topics": [
-        "acp",
-        "ai-agents",
-        "claude-code",
-        "llm",
-        "self-hosted",
-        "tauri"
-      ],
-      "url": "https://github.com/1broseidon/hotline",
-      "communitySourceCount": 1,
-      "mentionCount": 1,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50813415",
-          "title": "Show HN: Hotline – Text or call local Claude Code and Codex from your phone"
-        }
-      ],
       "rank": 20
     }
   ],
   "monthly": {
     "status": "collecting",
     "coveredFrom": "2026-12-06T00:59:38Z",
-    "asOf": "2026-12-17T08:39:24Z",
-    "observedDays": 12,
+    "asOf": "2026-12-18T08:32:04Z",
+    "observedDays": 13,
     "sourceDays": {
-      "hacker-news": 12,
-      "hello-github": 12,
+      "hacker-news": 13,
+      "hello-github": 13,
       "linux-do": 0,
-      "ruanyf-weekly": 12,
+      "ruanyf-weekly": 13,
       "github-repository-metadata": 1
     }
   }
