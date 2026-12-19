@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "milestone",
-  "generatedAt": "2026-12-18T08:31:41Z",
+  "generatedAt": "2026-12-19T08:12:26Z",
   "window": {
-    "start": "2026-11-18T08:31:41Z",
-    "end": "2026-12-18T08:31:41Z"
+    "start": "2026-11-19T08:12:26Z",
+    "end": "2026-12-19T08:12:26Z"
   },
   "sources": {
     "github-search": "ok"
@@ -13,27 +13,53 @@
   "items": [
     {
       "rank": 1,
-      "id": 817384953,
-      "fullName": "bq2015/FreeProxies",
-      "url": "https://github.com/bq2015/FreeProxies",
-      "description": "Free proxies for Clash/V2ray/Xray/Trojan. 永久免费科学上网，节点每10分钟自动测速更新，仅保留可用节点。订阅链接可一键导入，无需频繁更换。如果觉得有帮助，请点个星星支持一下。为了防止链接丢失，建议fork到自己的仓库。",
-      "language": null,
+      "id": 1157705791,
+      "fullName": "AVIDS2/memorix",
+      "url": "https://github.com/AVIDS2/memorix",
+      "description": "Open-source cross-agent memory layer for coding agents via MCP. Compatible with Claude Code, Codex, Cursor, Windsurf, Gemini CLI, Antigravity, OpenClaw, Hermes Agent, Oh-my-Pi, Pi, Copilot, Kiro, OpenCode, and Trae.",
+      "language": "TypeScript",
       "stars": 999,
-      "createdAt": "2024-06-19T15:35:24Z",
+      "createdAt": "2026-02-14T06:53:17Z",
       "topics": [
-        "clash",
-        "free-proxies",
-        "gfw",
-        "shadowsocks",
-        "trojan",
-        "v2ray",
-        "vpn"
+        "agent-memory",
+        "ai-coding",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "copilot",
+        "cross-agent-memory",
+        "cursor",
+        "gemini-cli",
+        "hermes-agent",
+        "local-first",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "oh-my-pi",
+        "openclaw",
+        "opencode",
+        "typescript",
+        "windsurf"
       ],
       "milestoneTarget": 1000,
       "starsToTarget": 1
     },
     {
       "rank": 2,
+      "id": 33020174,
+      "fullName": "coreos/ignition",
+      "url": "https://github.com/coreos/ignition",
+      "description": "First boot installer and configuration tool",
+      "language": "Go",
+      "stars": 999,
+      "createdAt": "2015-03-28T03:52:33Z",
+      "topics": [],
+      "milestoneTarget": 1000,
+      "starsToTarget": 1
+    },
+    {
+      "rank": 3,
       "id": 94996777,
       "fullName": "douglasjunior/react-native-keyboard-manager",
       "url": "https://github.com/douglasjunior/react-native-keyboard-manager",
@@ -52,27 +78,33 @@
       "starsToTarget": 1
     },
     {
-      "rank": 3,
-      "id": 102110352,
-      "fullName": "feaser/openblt",
-      "url": "https://github.com/feaser/openblt",
-      "description": "Official read-only mirror of the SVN OpenBLT bootloader repository. Updated daily.",
-      "language": "C",
+      "rank": 4,
+      "id": 1212601019,
+      "fullName": "floci-io/floci-az",
+      "url": "https://github.com/floci-io/floci-az",
+      "description": "Light, fluffy, and always free - Local Azure Emulator ",
+      "language": "Java",
       "stars": 999,
-      "createdAt": "2017-09-01T12:26:08Z",
+      "createdAt": "2026-04-16T14:40:19Z",
       "topics": [
-        "bootloader",
-        "c",
-        "embedded",
-        "firmware",
-        "microcontroller",
-        "stm32"
+        "azure",
+        "azure-devops",
+        "azure-functions",
+        "azure-functions-core-tools",
+        "azure-service",
+        "azure-storage",
+        "azurite",
+        "docker",
+        "emulator",
+        "floci",
+        "floci-az",
+        "testcontainers"
       ],
       "milestoneTarget": 1000,
       "starsToTarget": 1
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": 887914303,
       "fullName": "funstory-ai/BabelDOC",
       "url": "https://github.com/funstory-ai/BabelDOC",
@@ -85,7 +117,7 @@
       "starsToTarget": 1
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": 267715375,
       "fullName": "keras-team/keras-hub",
       "url": "https://github.com/keras-team/keras-hub",
@@ -110,20 +142,39 @@
       "starsToTarget": 1
     },
     {
-      "rank": 6,
-      "id": 398315429,
-      "fullName": "meshtastic/Meshtastic-Apple",
-      "url": "https://github.com/meshtastic/Meshtastic-Apple",
-      "description": "Apple iOS, iPadOS, macOS, watchOS and visionOS Clients For Meshtastic",
-      "language": "Swift",
+      "rank": 7,
+      "id": 132325183,
+      "fullName": "messense/jieba-rs",
+      "url": "https://github.com/messense/jieba-rs",
+      "description": "The Jieba Chinese Word Segmentation Implemented in Rust",
+      "language": "Rust",
       "stars": 999,
-      "createdAt": "2021-08-20T15:09:19Z",
+      "createdAt": "2018-05-06T09:41:22Z",
+      "topics": [
+        "chinese-word-segmentation",
+        "jieba",
+        "jieba-chinese",
+        "nlp",
+        "wasm"
+      ],
+      "milestoneTarget": 1000,
+      "starsToTarget": 1
+    },
+    {
+      "rank": 8,
+      "id": 80988227,
+      "fullName": "msys2/msys2-installer",
+      "url": "https://github.com/msys2/msys2-installer",
+      "description": "The one-click installer for MSYS2",
+      "language": "Shell",
+      "stars": 999,
+      "createdAt": "2017-02-05T11:24:57Z",
       "topics": [],
       "milestoneTarget": 1000,
       "starsToTarget": 1
     },
     {
-      "rank": 7,
+      "rank": 9,
       "id": 220247931,
       "fullName": "mtrudel/thousand_island",
       "url": "https://github.com/mtrudel/thousand_island",
@@ -142,7 +193,41 @@
       "starsToTarget": 1
     },
     {
-      "rank": 8,
+      "rank": 10,
+      "id": 1241987162,
+      "fullName": "officecli/officedex",
+      "url": "https://github.com/officecli/officedex",
+      "description": "Free, open-source AI Office desktop workspace for macOS & Windows. A local-first Microsoft Office alternative for Word (.docx), Excel (.xlsx), and PowerPoint (.pptx). Edit native files with BYOK & hosted runtime options. Automate with OfficeCLI & Agent Skills.",
+      "language": "TypeScript",
+      "stars": 999,
+      "createdAt": "2026-05-18T03:04:37Z",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-office",
+        "ai-presentation",
+        "byok",
+        "claude-code",
+        "codex",
+        "cursor",
+        "desktop-app",
+        "docx",
+        "libreoffice-alternative",
+        "local-first",
+        "microsoft-office-alternative",
+        "office-suite",
+        "officecli",
+        "pptx",
+        "presentation",
+        "spreadsheet",
+        "vibe-officing",
+        "xlsx"
+      ],
+      "milestoneTarget": 1000,
+      "starsToTarget": 1
+    },
+    {
+      "rank": 11,
       "id": 186764695,
       "fullName": "openjdk/jmc",
       "url": "https://github.com/openjdk/jmc",
@@ -162,7 +247,7 @@
       "starsToTarget": 1
     },
     {
-      "rank": 9,
+      "rank": 12,
       "id": 81565159,
       "fullName": "otto-torino/django-baton",
       "url": "https://github.com/otto-torino/django-baton",
@@ -175,37 +260,31 @@
       "starsToTarget": 1
     },
     {
-      "rank": 10,
-      "id": 641292359,
-      "fullName": "samber/oops",
-      "url": "https://github.com/samber/oops",
-      "description": "🔥 Error handling library with context, assertion, stack trace and source fragments",
-      "language": "Go",
+      "rank": 13,
+      "id": 40749402,
+      "fullName": "salesforce/design-system-react",
+      "url": "https://github.com/salesforce/design-system-react",
+      "description": "Salesforce Lightning Design System for React",
+      "language": "JavaScript",
       "stars": 999,
-      "createdAt": "2023-05-16T07:12:16Z",
+      "createdAt": "2015-08-15T06:29:58Z",
       "topics": [
-        "assert",
-        "assertion",
-        "attributes",
-        "context",
-        "error",
-        "exception",
-        "go",
-        "handling",
-        "logger",
-        "logrus",
-        "logrus-fomatter",
-        "slog",
-        "stacktrace",
-        "structured-logging",
-        "zap",
-        "zerolog"
+        "design-systems",
+        "frontend",
+        "javascript",
+        "lightning",
+        "react",
+        "reactjs",
+        "salesforce",
+        "salesforce-lightning",
+        "slds",
+        "ui"
       ],
       "milestoneTarget": 1000,
       "starsToTarget": 1
     },
     {
-      "rank": 11,
+      "rank": 14,
       "id": 969399025,
       "fullName": "SandAI-org/MagiAttention",
       "url": "https://github.com/SandAI-org/MagiAttention",
@@ -218,20 +297,7 @@
       "starsToTarget": 1
     },
     {
-      "rank": 12,
-      "id": 1122096862,
-      "fullName": "Shrike-Lab/HomeLab-PDU-V1",
-      "url": "https://github.com/Shrike-Lab/HomeLab-PDU-V1",
-      "description": "USB-C based homelab PDU for mini and full racks",
-      "language": null,
-      "stars": 999,
-      "createdAt": "2025-12-24T05:16:00Z",
-      "topics": [],
-      "milestoneTarget": 1000,
-      "starsToTarget": 1
-    },
-    {
-      "rank": 13,
+      "rank": 15,
       "id": 281846679,
       "fullName": "v2fly/geoip",
       "url": "https://github.com/v2fly/geoip",
@@ -255,7 +321,20 @@
       "starsToTarget": 1
     },
     {
-      "rank": 14,
+      "rank": 16,
+      "id": 1175946502,
+      "fullName": "zhouchentao666/Fluent-Install",
+      "url": "https://github.com/zhouchentao666/Fluent-Install",
+      "description": "一个免费开源的由cai-install的后端改编的前端自制的fluent，基于steamtools的入库工具 中文名：流畅入库 英文名：FluentInstall",
+      "language": "JavaScript",
+      "stars": 999,
+      "createdAt": "2026-03-08T12:03:33Z",
+      "topics": [],
+      "milestoneTarget": 1000,
+      "starsToTarget": 1
+    },
+    {
+      "rank": 17,
       "id": 60656871,
       "fullName": "zulip/zulip-desktop",
       "url": "https://github.com/zulip/zulip-desktop",
@@ -279,7 +358,7 @@
       "starsToTarget": 1
     },
     {
-      "rank": 15,
+      "rank": 18,
       "id": 493022945,
       "fullName": "apple/unityplugins",
       "url": "https://github.com/apple/unityplugins",
@@ -292,20 +371,7 @@
       "starsToTarget": 2
     },
     {
-      "rank": 16,
-      "id": 33020174,
-      "fullName": "coreos/ignition",
-      "url": "https://github.com/coreos/ignition",
-      "description": "First boot installer and configuration tool",
-      "language": "Go",
-      "stars": 998,
-      "createdAt": "2015-03-28T03:52:33Z",
-      "topics": [],
-      "milestoneTarget": 1000,
-      "starsToTarget": 2
-    },
-    {
-      "rank": 17,
+      "rank": 19,
       "id": 169323643,
       "fullName": "eliboa/NxNandManager",
       "url": "https://github.com/eliboa/NxNandManager",
@@ -322,33 +388,40 @@
       "starsToTarget": 2
     },
     {
-      "rank": 18,
-      "id": 1212601019,
-      "fullName": "floci-io/floci-az",
-      "url": "https://github.com/floci-io/floci-az",
-      "description": "Light, fluffy, and always free - Local Azure Emulator ",
-      "language": "Java",
+      "rank": 20,
+      "id": 510874499,
+      "fullName": "emmercm/igir",
+      "url": "https://github.com/emmercm/igir",
+      "description": "🕹 A zero-setup ROM collection manager that sorts, filters, extracts or archives, patches, and reports on collections of any size on any OS.",
+      "language": "TypeScript",
       "stars": 998,
-      "createdAt": "2026-04-16T14:40:19Z",
+      "createdAt": "2022-07-05T19:47:36Z",
       "topics": [
-        "azure",
-        "azure-devops",
-        "azure-functions",
-        "azure-functions-core-tools",
-        "azure-service",
-        "azure-storage",
-        "azurite",
-        "docker",
-        "emulator",
-        "floci",
-        "floci-az",
-        "testcontainers"
+        "1g1r",
+        "analogue-pocket",
+        "anbernic",
+        "batocera",
+        "cmpro",
+        "emulation",
+        "fpga",
+        "logiqx",
+        "mame",
+        "mister",
+        "no-intro",
+        "recalbox",
+        "redump",
+        "retroarch",
+        "retropie",
+        "roms",
+        "rvzstd",
+        "torrentzip",
+        "tosec"
       ],
       "milestoneTarget": 1000,
       "starsToTarget": 2
     },
     {
-      "rank": 19,
+      "rank": 21,
       "id": 376439965,
       "fullName": "geerlingguy/my-backup-plan",
       "url": "https://github.com/geerlingguy/my-backup-plan",
@@ -361,7 +434,53 @@
       "starsToTarget": 2
     },
     {
-      "rank": 20,
+      "rank": 22,
+      "id": 1118472080,
+      "fullName": "hex/claude-council",
+      "url": "https://github.com/hex/claude-council",
+      "description": "Claude Code plugin that asks several AI coding agents the same question and shows their answers side by side. Gemini, OpenAI, Grok, Perplexity, Kimi and any model OpenRouter routes to over API; codex, antigravity, grok, kimi and cursor CLIs on subscription auth; ollama locally. Codex specialists take coding tasks on their own branch (experimental).",
+      "language": "Shell",
+      "stars": 998,
+      "createdAt": "2025-12-17T20:05:12Z",
+      "topics": [
+        "ai-agents",
+        "antigravity",
+        "claude-code",
+        "claude-code-plugin",
+        "codex",
+        "cursor",
+        "gemini",
+        "grok",
+        "kimi",
+        "llm",
+        "multi-agent",
+        "ollama",
+        "openai",
+        "openrouter",
+        "perplexity",
+        "specialists",
+        "tmux"
+      ],
+      "milestoneTarget": 1000,
+      "starsToTarget": 2
+    },
+    {
+      "rank": 23,
+      "id": 1495995018,
+      "fullName": "IA-pour-adultes/ai-best-video-tool",
+      "url": "https://github.com/IA-pour-adultes/ai-best-video-tool",
+      "description": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
+      "language": null,
+      "stars": 998,
+      "createdAt": "2026-12-14T07:54:36Z",
+      "topics": [
+        "uncensored-ai-image-video-generator"
+      ],
+      "milestoneTarget": 1000,
+      "starsToTarget": 2
+    },
+    {
+      "rank": 24,
       "id": 445477700,
       "fullName": "joBr99/nspanel-lovelace-ui",
       "url": "https://github.com/joBr99/nspanel-lovelace-ui",
@@ -386,7 +505,20 @@
       "starsToTarget": 2
     },
     {
-      "rank": 21,
+      "rank": 25,
+      "id": 1214441018,
+      "fullName": "juicesharp/rpiv-mono",
+      "url": "https://github.com/juicesharp/rpiv-mono",
+      "description": "Monorepo for @juicesharp/rpiv-* Pi plugins (lockstep versions, single install, single publish pipeline)",
+      "language": "TypeScript",
+      "stars": 998,
+      "createdAt": "2026-04-18T15:26:12Z",
+      "topics": [],
+      "milestoneTarget": 1000,
+      "starsToTarget": 2
+    },
+    {
+      "rank": 26,
       "id": 161818242,
       "fullName": "kennbroorg/iKy",
       "url": "https://github.com/kennbroorg/iKy",
@@ -420,7 +552,7 @@
       "starsToTarget": 2
     },
     {
-      "rank": 22,
+      "rank": 27,
       "id": 623495686,
       "fullName": "ki-editor/ki-editor",
       "url": "https://github.com/ki-editor/ki-editor",
@@ -433,7 +565,7 @@
       "starsToTarget": 2
     },
     {
-      "rank": 23,
+      "rank": 28,
       "id": 542170506,
       "fullName": "maxlerebourg/crowdsec-bouncer-traefik-plugin",
       "url": "https://github.com/maxlerebourg/crowdsec-bouncer-traefik-plugin",
@@ -453,94 +585,7 @@
       "starsToTarget": 2
     },
     {
-      "rank": 24,
-      "id": 132325183,
-      "fullName": "messense/jieba-rs",
-      "url": "https://github.com/messense/jieba-rs",
-      "description": "The Jieba Chinese Word Segmentation Implemented in Rust",
-      "language": "Rust",
-      "stars": 998,
-      "createdAt": "2018-05-06T09:41:22Z",
-      "topics": [
-        "chinese-word-segmentation",
-        "jieba",
-        "jieba-chinese",
-        "nlp",
-        "wasm"
-      ],
-      "milestoneTarget": 1000,
-      "starsToTarget": 2
-    },
-    {
-      "rank": 25,
-      "id": 1346253295,
-      "fullName": "nota-daw/nota",
-      "url": "https://github.com/nota-daw/nota",
-      "description": "A free, open-source digital audio workstation for macOS, Windows and Linux. Record a band, build beats, perform live and mix your tracks. No subscription, no account, no feature limits.",
-      "language": "C#",
-      "stars": 998,
-      "createdAt": "2026-08-25T14:43:31Z",
-      "topics": [
-        "audio",
-        "audio-unit",
-        "avalonia",
-        "cpp20",
-        "cross-platform",
-        "daw",
-        "digital-audio-workstation",
-        "dsp",
-        "juce",
-        "linux-audio",
-        "mcp-server",
-        "midi",
-        "music",
-        "music-production",
-        "piano-roll",
-        "plugin-host",
-        "sequencer",
-        "synthesizer",
-        "vst",
-        "vst3"
-      ],
-      "milestoneTarget": 1000,
-      "starsToTarget": 2
-    },
-    {
-      "rank": 26,
-      "id": 1241987162,
-      "fullName": "officecli/officedex",
-      "url": "https://github.com/officecli/officedex",
-      "description": "Free, open-source AI Office desktop workspace for macOS & Windows. A local-first Microsoft Office alternative for Word (.docx), Excel (.xlsx), and PowerPoint (.pptx). Edit native files with BYOK & hosted runtime options. Automate with OfficeCLI & Agent Skills.",
-      "language": "TypeScript",
-      "stars": 998,
-      "createdAt": "2026-05-18T03:04:37Z",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "ai-office",
-        "ai-presentation",
-        "byok",
-        "claude-code",
-        "codex",
-        "cursor",
-        "desktop-app",
-        "docx",
-        "libreoffice-alternative",
-        "local-first",
-        "microsoft-office-alternative",
-        "office-suite",
-        "officecli",
-        "pptx",
-        "presentation",
-        "spreadsheet",
-        "vibe-officing",
-        "xlsx"
-      ],
-      "milestoneTarget": 1000,
-      "starsToTarget": 2
-    },
-    {
-      "rank": 27,
+      "rank": 29,
       "id": 141435447,
       "fullName": "rootless-containers/usernetes",
       "url": "https://github.com/rootless-containers/usernetes",
@@ -559,31 +604,37 @@
       "starsToTarget": 2
     },
     {
-      "rank": 28,
-      "id": 40749402,
-      "fullName": "salesforce/design-system-react",
-      "url": "https://github.com/salesforce/design-system-react",
-      "description": "Salesforce Lightning Design System for React",
-      "language": "JavaScript",
+      "rank": 30,
+      "id": 641292359,
+      "fullName": "samber/oops",
+      "url": "https://github.com/samber/oops",
+      "description": "🔥 Error handling library with context, assertion, stack trace and source fragments",
+      "language": "Go",
       "stars": 998,
-      "createdAt": "2015-08-15T06:29:58Z",
+      "createdAt": "2023-05-16T07:12:16Z",
       "topics": [
-        "design-systems",
-        "frontend",
-        "javascript",
-        "lightning",
-        "react",
-        "reactjs",
-        "salesforce",
-        "salesforce-lightning",
-        "slds",
-        "ui"
+        "assert",
+        "assertion",
+        "attributes",
+        "context",
+        "error",
+        "exception",
+        "go",
+        "handling",
+        "logger",
+        "logrus",
+        "logrus-fomatter",
+        "slog",
+        "stacktrace",
+        "structured-logging",
+        "zap",
+        "zerolog"
       ],
       "milestoneTarget": 1000,
       "starsToTarget": 2
     },
     {
-      "rank": 29,
+      "rank": 31,
       "id": 80711933,
       "fullName": "secureCodeBox/secureCodeBox",
       "url": "https://github.com/secureCodeBox/secureCodeBox",
@@ -608,7 +659,7 @@
       "starsToTarget": 2
     },
     {
-      "rank": 30,
+      "rank": 32,
       "id": 11772159,
       "fullName": "spring-guides/gs-spring-boot",
       "url": "https://github.com/spring-guides/gs-spring-boot",
@@ -621,7 +672,29 @@
       "starsToTarget": 2
     },
     {
-      "rank": 31,
+      "rank": 33,
+      "id": 726580335,
+      "fullName": "TokisanGames/Sky3D",
+      "url": "https://github.com/TokisanGames/Sky3D",
+      "description": "Atmospheric Day/Night Cycle for Godot 4",
+      "language": "GDScript",
+      "stars": 998,
+      "createdAt": "2023-12-02T19:24:45Z",
+      "topics": [
+        "daynight",
+        "gamedev",
+        "godot",
+        "godot-addon",
+        "godot-engine",
+        "godot-plugin",
+        "godot4",
+        "skybox"
+      ],
+      "milestoneTarget": 1000,
+      "starsToTarget": 2
+    },
+    {
+      "rank": 34,
       "id": 608419025,
       "fullName": "yihong0618/bilingual_book_maker",
       "url": "https://github.com/yihong0618/bilingual_book_maker",
@@ -634,7 +707,7 @@
       "starsToTarget": 2
     },
     {
-      "rank": 32,
+      "rank": 35,
       "id": 1284595602,
       "fullName": "zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
       "url": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
@@ -668,7 +741,7 @@
       "starsToTarget": 2
     },
     {
-      "rank": 33,
+      "rank": 36,
       "id": 275910128,
       "fullName": "14islands/r3f-scroll-rig",
       "url": "https://github.com/14islands/r3f-scroll-rig",
@@ -685,41 +758,51 @@
       "starsToTarget": 3
     },
     {
-      "rank": 34,
-      "id": 1157705791,
-      "fullName": "AVIDS2/memorix",
-      "url": "https://github.com/AVIDS2/memorix",
-      "description": "Open-source cross-agent memory layer for coding agents via MCP. Compatible with Claude Code, Codex, Cursor, Windsurf, Gemini CLI, Antigravity, OpenClaw, Hermes Agent, Oh-my-Pi, Pi, Copilot, Kiro, OpenCode, and Trae.",
+      "rank": 37,
+      "id": 1308404399,
+      "fullName": "abcwyc/pi-agent-desktop",
+      "url": "https://github.com/abcwyc/pi-agent-desktop",
+      "description": "Pi — A cross-platform AI coding agent, bringing the Claude Code experience to your desktop. No environment setup, no terminal commands. Download and start coding right away.",
       "language": "TypeScript",
       "stars": 997,
-      "createdAt": "2026-02-14T06:53:17Z",
+      "createdAt": "2026-07-22T05:09:48Z",
       "topics": [
-        "agent-memory",
-        "ai-coding",
-        "antigravity",
-        "claude-code",
-        "codex",
-        "coding-agents",
-        "copilot",
-        "cross-agent-memory",
-        "cursor",
-        "gemini-cli",
-        "hermes-agent",
-        "local-first",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "oh-my-pi",
-        "openclaw",
-        "opencode",
-        "typescript",
-        "windsurf"
+        "ai",
+        "ai-agent",
+        "desktop-app",
+        "pi"
       ],
       "milestoneTarget": 1000,
       "starsToTarget": 3
     },
     {
-      "rank": 35,
+      "rank": 38,
+      "id": 869811492,
+      "fullName": "Filoppi/Luma-Framework",
+      "url": "https://github.com/Filoppi/Luma-Framework",
+      "description": "Luma is DX11 games modding framework based on the ReShade Addon system. Multiple mods are currently included, the biggest one being Prey (2017), which refactors its post processing rendering phase (e.g. adding HDR support, DLSS). Mod list here: https://github.com/Filoppi/Luma-Framework/wiki",
+      "language": "HLSL",
+      "stars": 997,
+      "createdAt": "2024-10-08T23:46:08Z",
+      "topics": [],
+      "milestoneTarget": 1000,
+      "starsToTarget": 3
+    },
+    {
+      "rank": 39,
+      "id": 486434004,
+      "fullName": "guopenghui/obsidian-language-learner",
+      "url": "https://github.com/guopenghui/obsidian-language-learner",
+      "description": null,
+      "language": "TypeScript",
+      "stars": 997,
+      "createdAt": "2022-04-28T03:34:49Z",
+      "topics": [],
+      "milestoneTarget": 1000,
+      "starsToTarget": 3
+    },
+    {
+      "rank": 40,
       "id": 1235980238,
       "fullName": "handbook-academy/engineering-handbook",
       "url": "https://github.com/handbook-academy/engineering-handbook",
@@ -743,20 +826,26 @@
       "starsToTarget": 3
     },
     {
-      "rank": 36,
-      "id": 1214441018,
-      "fullName": "juicesharp/rpiv-mono",
-      "url": "https://github.com/juicesharp/rpiv-mono",
-      "description": "Monorepo for @juicesharp/rpiv-* Pi plugins (lockstep versions, single install, single publish pipeline)",
-      "language": "TypeScript",
-      "stars": 997,
-      "createdAt": "2026-04-18T15:26:12Z",
-      "topics": [],
-      "milestoneTarget": 1000,
+      "rank": 41,
+      "id": 558188628,
+      "fullName": "higress-group/higress",
+      "url": "https://github.com/higress-group/higress",
+      "description": "🤖 AI Gateway | AI Native API Gateway",
+      "language": "Go",
+      "stars": 9997,
+      "createdAt": "2022-10-27T03:53:00Z",
+      "topics": [
+        "ai-gateway",
+        "ai-native",
+        "api-gateway",
+        "cloud-native",
+        "envoy"
+      ],
+      "milestoneTarget": 10000,
       "starsToTarget": 3
     },
     {
-      "rank": 37,
+      "rank": 42,
       "id": 4246391,
       "fullName": "matsumotory/ngx_mruby",
       "url": "https://github.com/matsumotory/ngx_mruby",
@@ -773,7 +862,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 38,
+      "rank": 43,
       "id": 225087307,
       "fullName": "melange-re/melange",
       "url": "https://github.com/melange-re/melange",
@@ -786,7 +875,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 39,
+      "rank": 44,
       "id": 61892189,
       "fullName": "MiKTeX/miktex",
       "url": "https://github.com/MiKTeX/miktex",
@@ -810,20 +899,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 40,
-      "id": 80988227,
-      "fullName": "msys2/msys2-installer",
-      "url": "https://github.com/msys2/msys2-installer",
-      "description": "The one-click installer for MSYS2",
-      "language": "Shell",
-      "stars": 997,
-      "createdAt": "2017-02-05T11:24:57Z",
-      "topics": [],
-      "milestoneTarget": 1000,
-      "starsToTarget": 3
-    },
-    {
-      "rank": 41,
+      "rank": 45,
       "id": 9062260,
       "fullName": "piotrnar/gocoin",
       "url": "https://github.com/piotrnar/gocoin",
@@ -857,7 +933,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 42,
+      "rank": 46,
       "id": 168435609,
       "fullName": "reactjs/zh-hans.react.dev",
       "url": "https://github.com/reactjs/zh-hans.react.dev",
@@ -870,7 +946,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 43,
+      "rank": 47,
       "id": 1079141596,
       "fullName": "sbroenne/mcp-server-excel",
       "url": "https://github.com/sbroenne/mcp-server-excel",
@@ -904,7 +980,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 44,
+      "rank": 48,
       "id": 1292544026,
       "fullName": "Skyvern-AI/rustwright",
       "url": "https://github.com/Skyvern-AI/rustwright",
@@ -928,7 +1004,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 45,
+      "rank": 49,
       "id": 84738742,
       "fullName": "soto-project/soto",
       "url": "https://github.com/soto-project/soto",
@@ -948,98 +1024,62 @@
       "starsToTarget": 3
     },
     {
-      "rank": 46,
-      "id": 305497429,
-      "fullName": "Systems-Modeling/SysML-v2-Release",
-      "url": "https://github.com/Systems-Modeling/SysML-v2-Release",
-      "description": "The latest incremental release of SysML v2. Start here.",
-      "language": "SysML",
-      "stars": 997,
-      "createdAt": "2020-10-19T19:51:35Z",
-      "topics": [
-        "mbse",
-        "sysml",
-        "systems-engineering"
-      ],
-      "milestoneTarget": 1000,
-      "starsToTarget": 3
-    },
-    {
-      "rank": 47,
-      "id": 726580335,
-      "fullName": "TokisanGames/Sky3D",
-      "url": "https://github.com/TokisanGames/Sky3D",
-      "description": "Atmospheric Day/Night Cycle for Godot 4",
-      "language": "GDScript",
-      "stars": 997,
-      "createdAt": "2023-12-02T19:24:45Z",
-      "topics": [
-        "daynight",
-        "gamedev",
-        "godot",
-        "godot-addon",
-        "godot-engine",
-        "godot-plugin",
-        "godot4",
-        "skybox"
-      ],
-      "milestoneTarget": 1000,
-      "starsToTarget": 3
-    },
-    {
-      "rank": 48,
-      "id": 273129304,
-      "fullName": "ViewFaceCore/ViewFaceCore",
-      "url": "https://github.com/ViewFaceCore/ViewFaceCore",
-      "description": "C# 超简单的离线人脸识别库。( 基于 SeetaFace6 )",
-      "language": "C#",
-      "stars": 997,
-      "createdAt": "2020-06-18T03:06:05Z",
-      "topics": [
-        "csharp",
-        "face-detection",
-        "face-recognition",
-        "nuget",
-        "seetaface6"
-      ],
-      "milestoneTarget": 1000,
-      "starsToTarget": 3
-    },
-    {
-      "rank": 49,
-      "id": 486434004,
-      "fullName": "guopenghui/obsidian-language-learner",
-      "url": "https://github.com/guopenghui/obsidian-language-learner",
-      "description": null,
-      "language": "TypeScript",
-      "stars": 996,
-      "createdAt": "2022-04-28T03:34:49Z",
-      "topics": [],
-      "milestoneTarget": 1000,
-      "starsToTarget": 4
-    },
-    {
       "rank": 50,
-      "id": 10585653,
-      "fullName": "php-mime-mail-parser/php-mime-mail-parser",
-      "url": "https://github.com/php-mime-mail-parser/php-mime-mail-parser",
-      "description": "A fully tested email parser for PHP 8.2+ (mailparse extension wrapper).",
-      "language": "PHP",
-      "stars": 996,
-      "createdAt": "2013-06-09T16:18:11Z",
+      "id": 1004328846,
+      "fullName": "UnboundTechCo/defyxVPN",
+      "url": "https://github.com/UnboundTechCo/defyxVPN",
+      "description": "A modern, secure VPN application built with Flutter that provides internet freedom and privacy protection.",
+      "language": "Dart",
+      "stars": 997,
+      "createdAt": "2025-06-18T13:07:54Z",
       "topics": [
-        "email",
-        "mail",
-        "mailparse-extension",
-        "mailparser",
-        "parser",
-        "php"
+        "anticensorship",
+        "defyx",
+        "outline",
+        "psiphon",
+        "serverless",
+        "vpn",
+        "warp",
+        "wireguard",
+        "xray"
       ],
       "milestoneTarget": 1000,
-      "starsToTarget": 4
+      "starsToTarget": 3
     },
     {
       "rank": 51,
+      "id": 549624941,
+      "fullName": "winnow-rs/winnow",
+      "url": "https://github.com/winnow-rs/winnow",
+      "description": "Making parsing a breeze",
+      "language": "Rust",
+      "stars": 997,
+      "createdAt": "2022-10-11T13:31:58Z",
+      "topics": [],
+      "milestoneTarget": 1000,
+      "starsToTarget": 3
+    },
+    {
+      "rank": 52,
+      "id": 564870379,
+      "fullName": "FossifyOrg/Music-Player",
+      "url": "https://github.com/FossifyOrg/Music-Player",
+      "description": "A clean music player with a customizable widget, stylish interface and no ads.",
+      "language": "Kotlin",
+      "stars": 996,
+      "createdAt": "2022-11-11T17:41:12Z",
+      "topics": [
+        "android",
+        "foss",
+        "kotlin",
+        "music-player",
+        "open-source"
+      ],
+      "milestoneTarget": 1000,
+      "starsToTarget": 4
+    },
+    {
+      "rank": 53,
       "id": 175003826,
       "fullName": "py2exe/py2exe",
       "url": "https://github.com/py2exe/py2exe",
@@ -1057,54 +1097,17 @@
       "starsToTarget": 4
     },
     {
-      "rank": 52,
-      "id": 549624941,
-      "fullName": "winnow-rs/winnow",
-      "url": "https://github.com/winnow-rs/winnow",
-      "description": "Making parsing a breeze",
-      "language": "Rust",
-      "stars": 996,
-      "createdAt": "2022-10-11T13:31:58Z",
-      "topics": [],
-      "milestoneTarget": 1000,
-      "starsToTarget": 4
-    },
-    {
-      "rank": 53,
-      "id": 65212856,
-      "fullName": "gitkraken/vscode-gitlens",
-      "url": "https://github.com/gitkraken/vscode-gitlens",
-      "description": "Supercharge Git inside VS Code and unlock untapped knowledge within each repository — Visualize code authorship at a glance via Git blame annotations and CodeLens, seamlessly navigate and explore Git repositories, gain valuable insights via rich visualizations and powerful comparison commands, and so much more",
-      "language": "TypeScript",
-      "stars": 9993,
-      "createdAt": "2016-08-08T14:50:30Z",
-      "topics": [
-        "git",
-        "github",
-        "vscode",
-        "vscode-extension"
-      ],
-      "milestoneTarget": 10000,
-      "starsToTarget": 7
-    },
-    {
       "rank": 54,
-      "id": 558188628,
-      "fullName": "higress-group/higress",
-      "url": "https://github.com/higress-group/higress",
-      "description": "🤖 AI Gateway | AI Native API Gateway",
-      "language": "Go",
-      "stars": 9992,
-      "createdAt": "2022-10-27T03:53:00Z",
-      "topics": [
-        "ai-gateway",
-        "ai-native",
-        "api-gateway",
-        "cloud-native",
-        "envoy"
-      ],
+      "id": 1450963843,
+      "fullName": "huami1314/GestaltX",
+      "url": "https://github.com/huami1314/GestaltX",
+      "description": "An MobileGestalt editor for iOS 27.0 – 27.3 beta 1, featuring region-code tweaks, device presets, backups.",
+      "language": "Swift",
+      "stars": 9994,
+      "createdAt": "2026-11-09T05:15:48Z",
+      "topics": [],
       "milestoneTarget": 10000,
-      "starsToTarget": 8
+      "starsToTarget": 6
     },
     {
       "rank": 55,
@@ -1113,7 +1116,7 @@
       "url": "https://github.com/ThreeDotsLabs/watermill",
       "description": "Building event-driven applications the easy way in Go.",
       "language": "Go",
-      "stars": 9992,
+      "stars": 9994,
       "createdAt": "2018-11-08T21:01:09Z",
       "topics": [
         "cqrs",
@@ -1131,16 +1134,34 @@
         "watermill"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 8
+      "starsToTarget": 6
     },
     {
       "rank": 56,
+      "id": 65212856,
+      "fullName": "gitkraken/vscode-gitlens",
+      "url": "https://github.com/gitkraken/vscode-gitlens",
+      "description": "Supercharge Git inside VS Code and unlock untapped knowledge within each repository — Visualize code authorship at a glance via Git blame annotations and CodeLens, seamlessly navigate and explore Git repositories, gain valuable insights via rich visualizations and powerful comparison commands, and so much more",
+      "language": "TypeScript",
+      "stars": 9993,
+      "createdAt": "2016-08-08T14:50:30Z",
+      "topics": [
+        "git",
+        "github",
+        "vscode",
+        "vscode-extension"
+      ],
+      "milestoneTarget": 10000,
+      "starsToTarget": 7
+    },
+    {
+      "rank": 57,
       "id": 47440536,
       "fullName": "cocos/cocos-engine",
       "url": "https://github.com/cocos/cocos-engine",
       "description": "Cocos simplifies game creation and distribution with Cocos Creator, a free, open-source, cross-platform game engine. Empowering millions of developers to create high-performance, engaging 2D/3D games and instant web entertainment.",
       "language": "C++",
-      "stars": 9991,
+      "stars": 9992,
       "createdAt": "2015-12-05T03:28:59Z",
       "topics": [
         "3d",
@@ -1159,36 +1180,36 @@
         "webgpu"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 9
+      "starsToTarget": 8
     },
     {
-      "rank": 57,
+      "rank": 58,
       "id": 60349380,
       "fullName": "godotengine/godot-demo-projects",
       "url": "https://github.com/godotengine/godot-demo-projects",
       "description": "Demonstration and Template Projects",
       "language": "GDScript",
-      "stars": 9985,
+      "stars": 9990,
       "createdAt": "2016-06-03T13:22:28Z",
       "topics": [],
       "milestoneTarget": 10000,
-      "starsToTarget": 15
+      "starsToTarget": 10
     },
     {
-      "rank": 58,
+      "rank": 59,
       "id": 308638334,
       "fullName": "huggingface/accelerate",
       "url": "https://github.com/huggingface/accelerate",
       "description": "🚀 A simple way to launch, train, and use PyTorch models on almost any device and distributed configuration, automatic mixed precision (including fp8), and easy-to-configure FSDP and DeepSpeed support",
       "language": "Python",
-      "stars": 9984,
+      "stars": 9986,
       "createdAt": "2020-10-30T13:27:12Z",
       "topics": [],
       "milestoneTarget": 10000,
-      "starsToTarget": 16
+      "starsToTarget": 14
     },
     {
-      "rank": 59,
+      "rank": 60,
       "id": 87067212,
       "fullName": "google-deepmind/sonnet",
       "url": "https://github.com/google-deepmind/sonnet",
@@ -1207,13 +1228,13 @@
       "starsToTarget": 18
     },
     {
-      "rank": 60,
+      "rank": 61,
       "id": 743436,
       "fullName": "egametang/ET",
       "url": "https://github.com/egametang/ET",
       "description": "Unity3D Client And C# Server Framework",
       "language": "C#",
-      "stars": 9978,
+      "stars": 9979,
       "createdAt": "2010-06-27T15:50:52Z",
       "topics": [
         "actor",
@@ -1231,10 +1252,10 @@
         "web3"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 22
+      "starsToTarget": 21
     },
     {
-      "rank": 61,
+      "rank": 62,
       "id": 59522149,
       "fullName": "gruntwork-io/terragrunt",
       "url": "https://github.com/gruntwork-io/terragrunt",
@@ -1254,26 +1275,13 @@
       "starsToTarget": 33
     },
     {
-      "rank": 62,
-      "id": 1450963843,
-      "fullName": "huami1314/GestaltX",
-      "url": "https://github.com/huami1314/GestaltX",
-      "description": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
-      "language": "Swift",
-      "stars": 9964,
-      "createdAt": "2026-11-09T05:15:48Z",
-      "topics": [],
-      "milestoneTarget": 10000,
-      "starsToTarget": 36
-    },
-    {
       "rank": 63,
       "id": 144708327,
       "fullName": "gorse-io/gorse",
       "url": "https://github.com/gorse-io/gorse",
       "description": "AI powered open source recommender system engine supports classical/LLM rankers and multimodal content via embedding",
       "language": "Go",
-      "stars": 9963,
+      "stars": 9966,
       "createdAt": "2018-08-14T11:01:09Z",
       "topics": [
         "collaborative-filtering",
@@ -1283,25 +1291,26 @@
         "recommender-system"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 37
+      "starsToTarget": 34
     },
     {
       "rank": 64,
-      "id": 862570523,
-      "fullName": "modelcontextprotocol/modelcontextprotocol",
-      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol",
-      "description": "Specification and documentation for the Model Context Protocol",
-      "language": "TypeScript",
-      "stars": 9960,
-      "createdAt": "2024-09-24T20:26:52Z",
+      "id": 1400136506,
+      "fullName": "storytold/effectcraft",
+      "url": "https://github.com/storytold/effectcraft",
+      "description": "EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust",
+      "language": "Rust",
+      "stars": 9966,
+      "createdAt": "2026-10-01T14:24:46Z",
       "topics": [
-        "docs",
-        "mcp",
-        "specification",
-        "standard"
+        "art",
+        "compositing",
+        "compositing-software",
+        "motion-graphics",
+        "rust"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 40
+      "starsToTarget": 34
     },
     {
       "rank": 65,
@@ -1310,7 +1319,7 @@
       "url": "https://github.com/galaxy-s10/billd-desk",
       "description": "基于Vue3 + WebRTC + Nodejs + Flutter搭建的远程桌面控制、游戏串流",
       "language": "TypeScript",
-      "stars": 9957,
+      "stars": 9965,
       "createdAt": "2024-02-27T10:48:07Z",
       "topics": [
         "coturn",
@@ -1327,16 +1336,51 @@
         "webrtc"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 43
+      "starsToTarget": 35
     },
     {
       "rank": 66,
+      "id": 862570523,
+      "fullName": "modelcontextprotocol/modelcontextprotocol",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol",
+      "description": "Specification and documentation for the Model Context Protocol",
+      "language": "TypeScript",
+      "stars": 9963,
+      "createdAt": "2024-09-24T20:26:52Z",
+      "topics": [
+        "docs",
+        "mcp",
+        "specification",
+        "standard"
+      ],
+      "milestoneTarget": 10000,
+      "starsToTarget": 37
+    },
+    {
+      "rank": 67,
+      "id": 67508428,
+      "fullName": "jgraph/drawio",
+      "url": "https://github.com/jgraph/drawio",
+      "description": "draw.io is a JavaScript, client-side editor for general diagramming.",
+      "language": "JavaScript",
+      "stars": 9959,
+      "createdAt": "2016-09-06T12:59:15Z",
+      "topics": [
+        "diagram",
+        "javascript",
+        "whiteboard"
+      ],
+      "milestoneTarget": 10000,
+      "starsToTarget": 41
+    },
+    {
+      "rank": 68,
       "id": 24774658,
       "fullName": "boto/boto3",
       "url": "https://github.com/boto/boto3",
       "description": "AWS SDK for Python (Boto3)",
       "language": "Python",
-      "stars": 9949,
+      "stars": 9951,
       "createdAt": "2014-10-03T21:38:03Z",
       "topics": [
         "aws",
@@ -1346,33 +1390,16 @@
         "python"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 51
+      "starsToTarget": 49
     },
     {
-      "rank": 67,
-      "id": 67508428,
-      "fullName": "jgraph/drawio",
-      "url": "https://github.com/jgraph/drawio",
-      "description": "draw.io is a JavaScript, client-side editor for general diagramming.",
-      "language": "JavaScript",
-      "stars": 9949,
-      "createdAt": "2016-09-06T12:59:15Z",
-      "topics": [
-        "diagram",
-        "javascript",
-        "whiteboard"
-      ],
-      "milestoneTarget": 10000,
-      "starsToTarget": 51
-    },
-    {
-      "rank": 68,
+      "rank": 69,
       "id": 823429665,
       "fullName": "QwenAudio/SenseVoice",
       "url": "https://github.com/QwenAudio/SenseVoice",
       "description": "Open-source SenseVoiceSmall model for Mandarin, Cantonese, English, Japanese, and Korean ASR, language ID, emotion recognition, and audio event detection.",
       "language": "C",
-      "stars": 9945,
+      "stars": 9950,
       "createdAt": "2024-07-03T02:56:46Z",
       "topics": [
         "asr",
@@ -1397,10 +1424,38 @@
         "whisper-alternative"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 55
+      "starsToTarget": 50
     },
     {
-      "rank": 69,
+      "rank": 70,
+      "id": 158025849,
+      "fullName": "AutoDarkMode/Windows-Auto-Night-Mode",
+      "url": "https://github.com/AutoDarkMode/Windows-Auto-Night-Mode",
+      "description": "Automatically switches between the dark and light theme of Windows 10 and Windows 11",
+      "language": "C#",
+      "stars": 9948,
+      "createdAt": "2018-11-17T21:19:37Z",
+      "topics": [
+        "csharp",
+        "dark-theme",
+        "darkmode",
+        "light-theme",
+        "lightweight",
+        "theme-switch",
+        "wallpaper-changer",
+        "windows",
+        "windows-10",
+        "windows-11",
+        "windows-desktop",
+        "windowsappsdk",
+        "winui3",
+        "wpf"
+      ],
+      "milestoneTarget": 10000,
+      "starsToTarget": 52
+    },
+    {
+      "rank": 71,
       "id": 20989983,
       "fullName": "evolus/pencil",
       "url": "https://github.com/evolus/pencil",
@@ -1424,7 +1479,7 @@
       "starsToTarget": 56
     },
     {
-      "rank": 70,
+      "rank": 72,
       "id": 430183021,
       "fullName": "pkgxdev/pkgx",
       "url": "https://github.com/pkgxdev/pkgx",
@@ -1441,41 +1496,47 @@
       "starsToTarget": 56
     },
     {
-      "rank": 71,
-      "id": 158025849,
-      "fullName": "AutoDarkMode/Windows-Auto-Night-Mode",
-      "url": "https://github.com/AutoDarkMode/Windows-Auto-Night-Mode",
-      "description": "Automatically switches between the dark and light theme of Windows 10 and Windows 11",
-      "language": "C#",
+      "rank": 73,
+      "id": 258973148,
+      "fullName": "LmeSzinc/AzurLaneAutoScript",
+      "url": "https://github.com/LmeSzinc/AzurLaneAutoScript",
+      "description": "Azur Lane bot (CN/EN/JP/TW) 碧蓝航线脚本 | 无缝委托科研，全自动大世界",
+      "language": "Python",
       "stars": 9943,
-      "createdAt": "2018-11-17T21:19:37Z",
+      "createdAt": "2020-04-26T07:58:15Z",
       "topics": [
-        "csharp",
-        "dark-theme",
-        "darkmode",
-        "light-theme",
-        "lightweight",
-        "theme-switch",
-        "wallpaper-changer",
-        "windows",
-        "windows-10",
-        "windows-11",
-        "windows-desktop",
-        "windowsappsdk",
-        "winui3",
-        "wpf"
+        "alas",
+        "azur-lane",
+        "azurlane",
+        "bot"
       ],
       "milestoneTarget": 10000,
       "starsToTarget": 57
     },
     {
-      "rank": 72,
+      "rank": 74,
+      "id": 51868010,
+      "fullName": "containers/bubblewrap",
+      "url": "https://github.com/containers/bubblewrap",
+      "description": "Low-level unprivileged sandboxing tool used by Flatpak and similar projects",
+      "language": "C",
+      "stars": 9941,
+      "createdAt": "2016-02-16T20:36:10Z",
+      "topics": [
+        "linux-containers",
+        "user-namespaces"
+      ],
+      "milestoneTarget": 10000,
+      "starsToTarget": 59
+    },
+    {
+      "rank": 75,
       "id": 126250425,
       "fullName": "google/go-cloud",
       "url": "https://github.com/google/go-cloud",
       "description": "The Go Cloud Development Kit (Go CDK): A library and tools for open cloud development in Go.",
       "language": "Go",
-      "stars": 9940,
+      "stars": 9941,
       "createdAt": "2018-03-21T22:57:26Z",
       "topics": [
         "aws",
@@ -1490,110 +1551,29 @@
         "server"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 60
+      "starsToTarget": 59
     },
     {
-      "rank": 73,
-      "id": 258973148,
-      "fullName": "LmeSzinc/AzurLaneAutoScript",
-      "url": "https://github.com/LmeSzinc/AzurLaneAutoScript",
-      "description": "Azur Lane bot (CN/EN/JP/TW) 碧蓝航线脚本 | 无缝委托科研，全自动大世界",
-      "language": "Python",
-      "stars": 9940,
-      "createdAt": "2020-04-26T07:58:15Z",
-      "topics": [
-        "alas",
-        "azur-lane",
-        "azurlane",
-        "bot"
-      ],
-      "milestoneTarget": 10000,
-      "starsToTarget": 60
-    },
-    {
-      "rank": 74,
+      "rank": 76,
       "id": 94593596,
       "fullName": "etcd-io/bbolt",
       "url": "https://github.com/etcd-io/bbolt",
       "description": "An embedded key/value database for Go.",
       "language": "Go",
-      "stars": 9939,
+      "stars": 9938,
       "createdAt": "2017-06-17T01:42:09Z",
       "topics": [],
       "milestoneTarget": 10000,
-      "starsToTarget": 61
-    },
-    {
-      "rank": 75,
-      "id": 1400136506,
-      "fullName": "storytold/effectcraft",
-      "url": "https://github.com/storytold/effectcraft",
-      "description": "EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust",
-      "language": "Rust",
-      "stars": 9939,
-      "createdAt": "2026-10-01T14:24:46Z",
-      "topics": [
-        "art",
-        "compositing",
-        "compositing-software",
-        "motion-graphics",
-        "rust"
-      ],
-      "milestoneTarget": 10000,
-      "starsToTarget": 61
-    },
-    {
-      "rank": 76,
-      "id": 51868010,
-      "fullName": "containers/bubblewrap",
-      "url": "https://github.com/containers/bubblewrap",
-      "description": "Low-level unprivileged sandboxing tool used by Flatpak and similar projects",
-      "language": "C",
-      "stars": 9932,
-      "createdAt": "2016-02-16T20:36:10Z",
-      "topics": [
-        "linux-containers",
-        "user-namespaces"
-      ],
-      "milestoneTarget": 10000,
-      "starsToTarget": 68
+      "starsToTarget": 62
     },
     {
       "rank": 77,
-      "id": 119609,
-      "fullName": "paramiko/paramiko",
-      "url": "https://github.com/paramiko/paramiko",
-      "description": "The leading native Python SSHv2 protocol library.",
-      "language": "Python",
-      "stars": 9927,
-      "createdAt": "2009-02-02T03:41:08Z",
-      "topics": [],
-      "milestoneTarget": 10000,
-      "starsToTarget": 73
-    },
-    {
-      "rank": 78,
-      "id": 66509131,
-      "fullName": "kubernetes/client-go",
-      "url": "https://github.com/kubernetes/client-go",
-      "description": "Go client for Kubernetes.",
-      "language": "Go",
-      "stars": 9926,
-      "createdAt": "2016-08-25T00:19:38Z",
-      "topics": [
-        "k8s-staging"
-      ],
-      "milestoneTarget": 10000,
-      "starsToTarget": 74
-    },
-    {
-      "rank": 79,
       "id": 134949638,
       "fullName": "hoochanlon/fq-book",
       "url": "https://github.com/hoochanlon/fq-book",
       "description": "📖《这本书能让你连接互联网》 详细阐述代理、隧道、VPN运作过程，并对GFW策略如：地址端口封锁、服务器缓存投毒、数字验证攻击、SSL连接阻断做相关的原理说明",
       "language": "Shell",
-      "stars": 9925,
+      "stars": 9930,
       "createdAt": "2018-05-26T09:57:13Z",
       "topics": [
         "deep-web",
@@ -1613,7 +1593,35 @@
         "vpn"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 75
+      "starsToTarget": 70
+    },
+    {
+      "rank": 78,
+      "id": 119609,
+      "fullName": "paramiko/paramiko",
+      "url": "https://github.com/paramiko/paramiko",
+      "description": "The leading native Python SSHv2 protocol library.",
+      "language": "Python",
+      "stars": 9928,
+      "createdAt": "2009-02-02T03:41:08Z",
+      "topics": [],
+      "milestoneTarget": 10000,
+      "starsToTarget": 72
+    },
+    {
+      "rank": 79,
+      "id": 66509131,
+      "fullName": "kubernetes/client-go",
+      "url": "https://github.com/kubernetes/client-go",
+      "description": "Go client for Kubernetes.",
+      "language": "Go",
+      "stars": 9927,
+      "createdAt": "2016-08-25T00:19:38Z",
+      "topics": [
+        "k8s-staging"
+      ],
+      "milestoneTarget": 10000,
+      "starsToTarget": 73
     },
     {
       "rank": 80,
@@ -1622,7 +1630,7 @@
       "url": "https://github.com/owasp-modsecurity/ModSecurity",
       "description": "ModSecurity is an open source, cross platform web application firewall (WAF) engine for Apache, IIS and Nginx. It has a robust event-based programming language which provides protection from a range of attacks against web applications and allows for HTTP traffic monitoring, logging and real-time analysis.",
       "language": "C++",
-      "stars": 9921,
+      "stars": 9922,
       "createdAt": "2011-02-02T14:57:01Z",
       "topics": [
         "apache",
@@ -1632,7 +1640,7 @@
         "waf"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 79
+      "starsToTarget": 78
     }
   ]
 }

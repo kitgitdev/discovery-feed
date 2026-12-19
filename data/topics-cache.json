@@ -1,66 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "lostfnm/hotd0g": {
-      "topics": [],
-      "fetchedAt": "2026-12-17T08:39:00Z"
-    },
-    "petergpt/cpp-3d-styles": {
-      "topics": [],
-      "fetchedAt": "2026-12-17T08:39:00Z"
-    },
-    "anomalyco/tear": {
-      "topics": [],
-      "fetchedAt": "2026-12-17T08:39:00Z"
-    },
-    "huami1314/facet": {
-      "topics": [],
-      "fetchedAt": "2026-12-17T08:39:00Z"
-    },
-    "azakhary/humanoit": {
-      "topics": [],
-      "fetchedAt": "2026-12-17T08:39:00Z"
-    },
-    "zhenbai123/gpt-code-video-skills": {
-      "topics": [],
-      "fetchedAt": "2026-12-17T08:39:00Z"
-    },
-    "samg-coder/procthreetree": {
-      "topics": [],
-      "fetchedAt": "2026-12-17T08:39:00Z"
-    },
-    "actions/runner-images": {
-      "topics": [],
-      "fetchedAt": "2026-12-17T08:39:00Z"
-    },
-    "alienlang/alien": {
-      "topics": [],
-      "fetchedAt": "2026-12-17T08:39:00Z"
-    },
-    "anadim/information-theory": {
-      "topics": [],
-      "fetchedAt": "2026-12-17T08:39:00Z"
-    },
-    "arkham/elm-tla": {
-      "topics": [],
-      "fetchedAt": "2026-12-17T08:39:00Z"
-    },
-    "aryan-pan/researchshelf": {
-      "topics": [],
-      "fetchedAt": "2026-12-17T08:39:00Z"
-    },
-    "asimilon/notahoe": {
-      "topics": [],
-      "fetchedAt": "2026-12-17T08:39:00Z"
-    },
-    "boscovn/mediarr": {
-      "topics": [],
-      "fetchedAt": "2026-12-17T08:39:00Z"
-    },
-    "collectivvsa/collectivvsa": {
-      "topics": [],
-      "fetchedAt": "2026-12-17T08:39:00Z"
-    },
     "sirillm/siri-llm": {
       "topics": [],
       "fetchedAt": "2026-12-18T08:31:41Z"
@@ -108,6 +48,62 @@
     "rokartur/rscode": {
       "topics": [],
       "fetchedAt": "2026-12-18T08:31:41Z"
+    },
+    "anthropics/rattle": {
+      "topics": [],
+      "fetchedAt": "2026-12-19T08:12:26Z"
+    },
+    "jonathanmuller/nomodem": {
+      "topics": [],
+      "fetchedAt": "2026-12-19T08:12:26Z"
+    },
+    "azakhary/humanoit": {
+      "topics": [],
+      "fetchedAt": "2026-12-19T08:12:26Z"
+    },
+    "huami1314/facet": {
+      "topics": [],
+      "fetchedAt": "2026-12-19T08:12:26Z"
+    },
+    "51bodila/101-percent-of-astra-6.3": {
+      "topics": [],
+      "fetchedAt": "2026-12-19T08:12:26Z"
+    },
+    "murad135/agebloom": {
+      "topics": [],
+      "fetchedAt": "2026-12-19T08:12:26Z"
+    },
+    "xzx34/paperdraw": {
+      "topics": [],
+      "fetchedAt": "2026-12-19T08:12:26Z"
+    },
+    "aafimalek/kitewake": {
+      "topics": [],
+      "fetchedAt": "2026-12-19T08:12:26Z"
+    },
+    "achimala/waiting-for-tibo": {
+      "topics": [],
+      "fetchedAt": "2026-12-19T08:12:26Z"
+    },
+    "agent-of-empires/plugin-desks": {
+      "topics": [],
+      "fetchedAt": "2026-12-19T08:12:26Z"
+    },
+    "aminozuur/pairs": {
+      "topics": [],
+      "fetchedAt": "2026-12-19T08:12:26Z"
+    },
+    "anthropics/flashprove": {
+      "topics": [],
+      "fetchedAt": "2026-12-19T08:12:26Z"
+    },
+    "anthropocentric-innovation/schema": {
+      "topics": [],
+      "fetchedAt": "2026-12-19T08:12:26Z"
+    },
+    "citizenadam/kingbalancemusic": {
+      "topics": [],
+      "fetchedAt": "2026-12-19T08:12:26Z"
     }
   }
 }

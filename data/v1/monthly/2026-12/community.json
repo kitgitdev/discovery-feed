@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "community",
-  "generatedAt": "2026-12-18T08:32:05Z",
+  "generatedAt": "2026-12-19T08:12:47Z",
   "window": {
     "start": "2026-12-01T00:00:00Z",
     "end": "2027-01-01T00:00:00Z"
@@ -201,6 +201,61 @@
       "rank": 5
     },
     {
+      "id": 1500835946,
+      "fullName": "anthropics/rattle",
+      "description": null,
+      "language": "Rust",
+      "stars": 13240,
+      "createdAt": "2026-12-17T15:10:54Z",
+      "topics": [],
+      "url": "https://github.com/anthropics/rattle",
+      "communitySourceCount": 1,
+      "mentionCount": 3,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50957745",
+          "title": "Claude Code is killing the Clean Code star"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50953345",
+          "title": "Anthropic's Rattle Language"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50952448",
+          "title": "Rattle: Anthropic's Formally Verified Rust"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "id": 1501346750,
+      "fullName": "12123124/0prompt",
+      "description": null,
+      "language": "TypeScript",
+      "stars": 33,
+      "createdAt": "2026-12-17T23:50:54Z",
+      "topics": [],
+      "url": "https://github.com/12123124/0prompt",
+      "communitySourceCount": 1,
+      "mentionCount": 2,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50945211",
+          "title": "0prompt – Automated red-teaming, prompt injection, for LLM endpoints"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50952109",
+          "title": "No Way an AI Tool That Hacks LLM Endpoints"
+        }
+      ],
+      "rank": 7
+    },
+    {
       "id": 1453357079,
       "fullName": "Aaryan1524/Visualize",
       "description": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
@@ -223,7 +278,7 @@
           "title": "Visualize: Agent Skill that turns a one-line request into a step-through visual"
         }
       ],
-      "rank": 6
+      "rank": 8
     },
     {
       "id": 1477088548,
@@ -248,7 +303,7 @@
           "title": "Linux 7.3 on a stock 4 MB Macintosh Plus"
         }
       ],
-      "rank": 7
+      "rank": 9
     },
     {
       "id": 1481230721,
@@ -273,7 +328,7 @@
           "title": "Really?"
         }
       ],
-      "rank": 8
+      "rank": 10
     },
     {
       "id": 1489602857,
@@ -308,7 +363,7 @@
           "title": "\"Delusional\" Skill"
         }
       ],
-      "rank": 9
+      "rank": 11
     },
     {
       "id": 1488390077,
@@ -346,7 +401,7 @@
           "title": "All-in-one Linux orchestrator and performance layer for Apple's ecosystem"
         }
       ],
-      "rank": 10
+      "rank": 12
     },
     {
       "id": 46130068,
@@ -371,7 +426,7 @@
           "title": "Show HN: OpenNN – a C++ neural network library benchmarked against PyTorch"
         }
       ],
-      "rank": 11
+      "rank": 13
     },
     {
       "id": 1410960439,
@@ -417,7 +472,7 @@
           "title": "Show HN: I made Computer use feature that doesn't hijack your control."
         }
       ],
-      "rank": 12
+      "rank": 14
     },
     {
       "id": 1496065773,
@@ -448,7 +503,7 @@
           "title": "Fake News Checker with Machine Learning"
         }
       ],
-      "rank": 13
+      "rank": 15
     },
     {
       "id": 1427964461,
@@ -473,7 +528,7 @@
           "title": "• Matching GPT-4's 100k tokenizer compression with a 32k vocabulary"
         }
       ],
-      "rank": 14
+      "rank": 16
     },
     {
       "id": 1431972756,
@@ -511,7 +566,7 @@
           "title": "Show HN: AI Development Environments as Code"
         }
       ],
-      "rank": 15
+      "rank": 17
     },
     {
       "id": 1481116531,
@@ -545,7 +600,7 @@
           "title": "Pure-Rust 3D modeling engine for AI agents"
         }
       ],
-      "rank": 16
+      "rank": 18
     },
     {
       "id": 830523531,
@@ -565,7 +620,7 @@
           "title": "wBlock 4.0.0 – New custom Rust filter engine built around uBlock Origin syntax"
         }
       ],
-      "rank": 17
+      "rank": 19
     },
     {
       "id": 1495204097,
@@ -585,79 +640,19 @@
           "title": "Show HN: Apogee, Star Wars inspired game in 2 hours using Astra 6.3"
         }
       ],
-      "rank": 18
-    },
-    {
-      "id": 1496828782,
-      "fullName": "0xPayne/mlp3ds",
-      "description": "Neural networks for Nintendo 3DS homebrew, in C99. Run a network in your program, train it on the console from the player's input, or load one trained in PyTorch or Keras. No dependencies beyond libc and libm. Examples learn gyroscope gestures and drawn digits on an Old 3DS.",
-      "language": "C",
-      "stars": 8,
-      "createdAt": "2026-12-14T19:46:08Z",
-      "topics": [
-        "3ds-homebrew",
-        "autodiff",
-        "automatic-differentiation",
-        "backpropagation",
-        "c99",
-        "deep-learning",
-        "devkitpro",
-        "embedded",
-        "gesture-recognition",
-        "gyroscope",
-        "homebrew",
-        "inference",
-        "keras",
-        "machine-learning",
-        "mlp",
-        "neural-network",
-        "nintendo-3ds",
-        "on-device-training",
-        "pytorch"
-      ],
-      "url": "https://github.com/0xPayne/mlp3ds",
-      "communitySourceCount": 1,
-      "mentionCount": 1,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50943505",
-          "title": "Mlp3ds: A neural network library in C99 that trains on the Nintendo 3DS"
-        }
-      ],
-      "rank": 19
-    },
-    {
-      "id": 1491962058,
-      "fullName": "0xSero/claude-exit",
-      "description": "Salvage all Claude Code sessions and data, verify the backup, then completely remove every trace of Claude software",
-      "language": "Shell",
-      "stars": 170,
-      "createdAt": "2026-12-10T23:32:28Z",
-      "topics": [],
-      "url": "https://github.com/0xSero/claude-exit",
-      "communitySourceCount": 1,
-      "mentionCount": 1,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50847374",
-          "title": "GitHub -Claude-exit: Salvage all Claude Code sessions and data"
-        }
-      ],
       "rank": 20
     }
   ],
   "monthly": {
     "status": "collecting",
     "coveredFrom": "2026-12-06T00:59:38Z",
-    "asOf": "2026-12-18T08:32:04Z",
-    "observedDays": 13,
+    "asOf": "2026-12-19T08:12:46Z",
+    "observedDays": 14,
     "sourceDays": {
-      "hacker-news": 13,
-      "hello-github": 13,
+      "hacker-news": 14,
+      "hello-github": 14,
       "linux-do": 0,
-      "ruanyf-weekly": 13,
+      "ruanyf-weekly": 14,
       "github-repository-metadata": 1
     }
   }
