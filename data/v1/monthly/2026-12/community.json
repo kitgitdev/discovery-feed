@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "community",
-  "generatedAt": "2026-12-19T08:12:47Z",
+  "generatedAt": "2026-12-20T08:29:05Z",
   "window": {
     "start": "2026-12-01T00:00:00Z",
     "end": "2027-01-01T00:00:00Z"
@@ -61,6 +61,41 @@
       "rank": 1
     },
     {
+      "id": 1500835946,
+      "fullName": "anthropics/rattle",
+      "description": null,
+      "language": "Rust",
+      "stars": 22458,
+      "createdAt": "2026-12-17T15:10:54Z",
+      "topics": [],
+      "url": "https://github.com/anthropics/rattle",
+      "communitySourceCount": 1,
+      "mentionCount": 4,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50957745",
+          "title": "Claude Code is killing the Clean Code star"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50953345",
+          "title": "Anthropic's Rattle Language"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50952448",
+          "title": "Rattle: Anthropic's Formally Verified Rust"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50968830",
+          "title": "No Thanks"
+        }
+      ],
+      "rank": 2
+    },
+    {
       "id": 1480450111,
       "fullName": "mxhm11cr/WSM",
       "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
@@ -93,7 +128,7 @@
           "title": "Xcode Running on Windows"
         }
       ],
-      "rank": 2
+      "rank": 3
     },
     {
       "id": 1471422729,
@@ -138,7 +173,7 @@
           "title": "Beyond Linux. Beyond CUDA. Beyond the Operating System"
         }
       ],
-      "rank": 3
+      "rank": 4
     },
     {
       "id": 1221369134,
@@ -168,7 +203,7 @@
           "title": "Show HN: [ccbuild] A C++ build system where your build scripts are C++"
         }
       ],
-      "rank": 4
+      "rank": 5
     },
     {
       "id": 937253475,
@@ -196,36 +231,6 @@
           "source": "hacker-news",
           "url": "https://news.ycombinator.com/item?id=50917553",
           "title": "Claude Code bug causing reduced usage limits"
-        }
-      ],
-      "rank": 5
-    },
-    {
-      "id": 1500835946,
-      "fullName": "anthropics/rattle",
-      "description": null,
-      "language": "Rust",
-      "stars": 13240,
-      "createdAt": "2026-12-17T15:10:54Z",
-      "topics": [],
-      "url": "https://github.com/anthropics/rattle",
-      "communitySourceCount": 1,
-      "mentionCount": 3,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50957745",
-          "title": "Claude Code is killing the Clean Code star"
-        },
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50953345",
-          "title": "Anthropic's Rattle Language"
-        },
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50952448",
-          "title": "Rattle: Anthropic's Formally Verified Rust"
         }
       ],
       "rank": 6
@@ -306,6 +311,35 @@
       "rank": 9
     },
     {
+      "id": 1434082742,
+      "fullName": "aidenybai/tla-ts",
+      "description": "Formally verified TypeScript",
+      "language": "TLA",
+      "stars": 1168,
+      "createdAt": "2026-10-26T08:07:52Z",
+      "topics": [
+        "formal-verification",
+        "tlaplus",
+        "typescript"
+      ],
+      "url": "https://github.com/aidenybai/tla-ts",
+      "communitySourceCount": 1,
+      "mentionCount": 2,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50954111",
+          "title": "Show HN: Formal Verification for TypeScript"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50970217",
+          "title": "Formally Verified TypeScript"
+        }
+      ],
+      "rank": 10
+    },
+    {
       "id": 1481230721,
       "fullName": "alienlang/alien",
       "description": null,
@@ -328,7 +362,7 @@
           "title": "Really?"
         }
       ],
-      "rank": 10
+      "rank": 11
     },
     {
       "id": 1489602857,
@@ -363,7 +397,7 @@
           "title": "\"Delusional\" Skill"
         }
       ],
-      "rank": 11
+      "rank": 12
     },
     {
       "id": 1488390077,
@@ -401,7 +435,7 @@
           "title": "All-in-one Linux orchestrator and performance layer for Apple's ecosystem"
         }
       ],
-      "rank": 12
+      "rank": 13
     },
     {
       "id": 46130068,
@@ -426,7 +460,7 @@
           "title": "Show HN: OpenNN – a C++ neural network library benchmarked against PyTorch"
         }
       ],
-      "rank": 13
+      "rank": 14
     },
     {
       "id": 1410960439,
@@ -472,7 +506,7 @@
           "title": "Show HN: I made Computer use feature that doesn't hijack your control."
         }
       ],
-      "rank": 14
+      "rank": 15
     },
     {
       "id": 1496065773,
@@ -503,7 +537,7 @@
           "title": "Fake News Checker with Machine Learning"
         }
       ],
-      "rank": 15
+      "rank": 16
     },
     {
       "id": 1427964461,
@@ -528,7 +562,7 @@
           "title": "• Matching GPT-4's 100k tokenizer compression with a 32k vocabulary"
         }
       ],
-      "rank": 16
+      "rank": 17
     },
     {
       "id": 1431972756,
@@ -566,7 +600,7 @@
           "title": "Show HN: AI Development Environments as Code"
         }
       ],
-      "rank": 17
+      "rank": 18
     },
     {
       "id": 1481116531,
@@ -600,7 +634,7 @@
           "title": "Pure-Rust 3D modeling engine for AI agents"
         }
       ],
-      "rank": 18
+      "rank": 19
     },
     {
       "id": 830523531,
@@ -620,39 +654,19 @@
           "title": "wBlock 4.0.0 – New custom Rust filter engine built around uBlock Origin syntax"
         }
       ],
-      "rank": 19
-    },
-    {
-      "id": 1495204097,
-      "fullName": "0xnikter/apogee",
-      "description": "Apogee · A 3D spaceflight simulator for the browser",
-      "language": "JavaScript",
-      "stars": 0,
-      "createdAt": "2026-12-13T15:48:44Z",
-      "topics": [],
-      "url": "https://github.com/0xnikter/apogee",
-      "communitySourceCount": 1,
-      "mentionCount": 1,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50887427",
-          "title": "Show HN: Apogee, Star Wars inspired game in 2 hours using Astra 6.3"
-        }
-      ],
       "rank": 20
     }
   ],
   "monthly": {
     "status": "collecting",
     "coveredFrom": "2026-12-06T00:59:38Z",
-    "asOf": "2026-12-19T08:12:46Z",
-    "observedDays": 14,
+    "asOf": "2026-12-20T08:29:04Z",
+    "observedDays": 15,
     "sourceDays": {
-      "hacker-news": 14,
-      "hello-github": 14,
+      "hacker-news": 15,
+      "hello-github": 15,
       "linux-do": 0,
-      "ruanyf-weekly": 14,
+      "ruanyf-weekly": 15,
       "github-repository-metadata": 1
     }
   }

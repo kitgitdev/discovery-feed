@@ -1,109 +1,85 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "sirillm/siri-llm": {
-      "topics": [],
-      "fetchedAt": "2026-12-18T08:31:41Z"
-    },
-    "lovisdotio/cloud-lab": {
-      "topics": [],
-      "fetchedAt": "2026-12-18T08:31:41Z"
-    },
-    "vanwayplus/open_solved_jepa": {
-      "topics": [],
-      "fetchedAt": "2026-12-18T08:31:41Z"
-    },
-    "12123124/0prompt": {
-      "topics": [],
-      "fetchedAt": "2026-12-18T08:31:41Z"
-    },
-    "1buran/ghost-messenger": {
-      "topics": [],
-      "fetchedAt": "2026-12-18T08:31:41Z"
-    },
-    "aegeaner/halcyon": {
-      "topics": [],
-      "fetchedAt": "2026-12-18T08:31:41Z"
-    },
-    "amir734jj/sql-query-builder-aot": {
-      "topics": [],
-      "fetchedAt": "2026-12-18T08:31:41Z"
-    },
-    "bryanhull/muse-for-3ds": {
-      "topics": [],
-      "fetchedAt": "2026-12-18T08:31:41Z"
-    },
-    "chetaslua/finish-the-wing": {
-      "topics": [],
-      "fetchedAt": "2026-12-18T08:31:41Z"
-    },
-    "dcgrigsby/limits": {
-      "topics": [],
-      "fetchedAt": "2026-12-18T08:31:41Z"
-    },
-    "devdotfast/whiteboard": {
-      "topics": [],
-      "fetchedAt": "2026-12-18T08:31:41Z"
-    },
-    "rokartur/rscode": {
-      "topics": [],
-      "fetchedAt": "2026-12-18T08:31:41Z"
-    },
     "anthropics/rattle": {
       "topics": [],
-      "fetchedAt": "2026-12-19T08:12:26Z"
+      "fetchedAt": "2026-12-20T08:28:38Z"
     },
     "jonathanmuller/nomodem": {
       "topics": [],
-      "fetchedAt": "2026-12-19T08:12:26Z"
+      "fetchedAt": "2026-12-20T08:28:38Z"
+    },
+    "the-shop/mitnc": {
+      "topics": [],
+      "fetchedAt": "2026-12-20T08:28:38Z"
     },
     "azakhary/humanoit": {
       "topics": [],
-      "fetchedAt": "2026-12-19T08:12:26Z"
+      "fetchedAt": "2026-12-20T08:28:38Z"
     },
-    "huami1314/facet": {
+    "sirillm/siri-llm": {
       "topics": [],
-      "fetchedAt": "2026-12-19T08:12:26Z"
+      "fetchedAt": "2026-12-20T08:28:38Z"
+    },
+    "emberian/swarmholler": {
+      "topics": [],
+      "fetchedAt": "2026-12-20T08:28:38Z"
     },
     "51bodila/101-percent-of-astra-6.3": {
       "topics": [],
-      "fetchedAt": "2026-12-19T08:12:26Z"
-    },
-    "murad135/agebloom": {
-      "topics": [],
-      "fetchedAt": "2026-12-19T08:12:26Z"
+      "fetchedAt": "2026-12-20T08:28:38Z"
     },
     "xzx34/paperdraw": {
       "topics": [],
-      "fetchedAt": "2026-12-19T08:12:26Z"
+      "fetchedAt": "2026-12-20T08:28:38Z"
     },
-    "aafimalek/kitewake": {
+    "murad135/agebloom": {
       "topics": [],
-      "fetchedAt": "2026-12-19T08:12:26Z"
+      "fetchedAt": "2026-12-20T08:28:38Z"
     },
-    "achimala/waiting-for-tibo": {
+    "vanwayplus/open_solved_jepa": {
       "topics": [],
-      "fetchedAt": "2026-12-19T08:12:26Z"
+      "fetchedAt": "2026-12-20T08:28:38Z"
     },
-    "agent-of-empires/plugin-desks": {
+    "a2o-labs/zipsr-adamw": {
       "topics": [],
-      "fetchedAt": "2026-12-19T08:12:26Z"
+      "fetchedAt": "2026-12-20T08:28:38Z"
     },
-    "aminozuur/pairs": {
+    "abhijith-0033/gastos_expense": {
       "topics": [],
-      "fetchedAt": "2026-12-19T08:12:26Z"
+      "fetchedAt": "2026-12-20T08:28:38Z"
     },
-    "anthropics/flashprove": {
+    "ahmadmustafaanis/gradsmith": {
       "topics": [],
-      "fetchedAt": "2026-12-19T08:12:26Z"
+      "fetchedAt": "2026-12-20T08:28:38Z"
     },
-    "anthropocentric-innovation/schema": {
+    "aimannajjar/linkers_loaders": {
       "topics": [],
-      "fetchedAt": "2026-12-19T08:12:26Z"
+      "fetchedAt": "2026-12-20T08:28:38Z"
     },
-    "citizenadam/kingbalancemusic": {
+    "andyfowler/addrbench": {
       "topics": [],
-      "fetchedAt": "2026-12-19T08:12:26Z"
+      "fetchedAt": "2026-12-20T08:28:38Z"
+    },
+    "atomic14/chess-tutor": {
+      "topics": [],
+      "fetchedAt": "2026-12-20T08:28:38Z"
+    },
+    "backmystack/backmystack": {
+      "topics": [],
+      "fetchedAt": "2026-12-20T08:28:38Z"
+    },
+    "binbin7418-dotcom/page2md-mcp": {
+      "topics": [],
+      "fetchedAt": "2026-12-20T08:28:38Z"
+    },
+    "cybedefend/cybedefend-scanners": {
+      "topics": [],
+      "fetchedAt": "2026-12-20T08:28:38Z"
+    },
+    "rokartur/rscode": {
+      "topics": [],
+      "fetchedAt": "2026-12-20T08:28:38Z"
     }
   }
 }

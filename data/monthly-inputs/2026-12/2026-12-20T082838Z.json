@@ -1,0 +1,2654 @@
+{
+  "cutoffAt": "2026-12-20T08:28:38Z",
+  "newRepoObservedAt": "2026-12-20T08:29:05Z",
+  "communityObservedAt": "2026-12-20T08:29:04Z",
+  "sources": {
+    "github-search": "ok",
+    "hacker-news": "ok",
+    "hello-github": "ok",
+    "linux-do": "unavailable",
+    "oss-radar": "ok",
+    "github-repository-metadata": "partial",
+    "ruanyf-weekly": "ok",
+    "monthly-github-search": "ok"
+  },
+  "newRepos": [
+    {
+      "id": 1497050842,
+      "fullName": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "language": "Python",
+      "stars": 34631,
+      "createdAt": "2026-12-15T00:03:35Z",
+      "topics": [
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "desktop-agent",
+        "gemini",
+        "linux",
+        "llm",
+        "macos",
+        "mcp",
+        "open-source",
+        "openai",
+        "screen-agent",
+        "skydive-alternative",
+        "swift",
+        "swiftui",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ]
+    },
+    {
+      "id": 1481116531,
+      "fullName": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "language": "Rust",
+      "stars": 33428,
+      "createdAt": "2026-12-02T18:09:07Z",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ]
+    },
+    {
+      "id": 1500835946,
+      "fullName": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "description": null,
+      "language": "Rust",
+      "stars": 22461,
+      "createdAt": "2026-12-17T15:10:54Z",
+      "topics": []
+    },
+    {
+      "id": 1489890511,
+      "fullName": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "description": "Open an app. You're in iOS.",
+      "language": "C++",
+      "stars": 17289,
+      "createdAt": "2026-12-09T12:52:57Z",
+      "topics": [
+        "android",
+        "ios",
+        "ios-on-android"
+      ]
+    },
+    {
+      "id": 1486230957,
+      "fullName": "skuza-oss/vodka",
+      "url": "https://github.com/skuza-oss/vodka",
+      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+      "language": "HLSL",
+      "stars": 15220,
+      "createdAt": "2026-12-06T21:12:44Z",
+      "topics": []
+    },
+    {
+      "id": 1480643791,
+      "fullName": "LewisOrton/tailremote",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+      "language": "C",
+      "stars": 11949,
+      "createdAt": "2026-12-02T11:33:28Z",
+      "topics": [
+        "hevc",
+        "hyprland",
+        "linux",
+        "low-latency",
+        "macos",
+        "omarchy",
+        "remote-desktop",
+        "screen-sharing",
+        "self-hosted",
+        "tailscale",
+        "virtual-display",
+        "webrtc",
+        "windows"
+      ]
+    },
+    {
+      "id": 1485412935,
+      "fullName": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "language": "JavaScript",
+      "stars": 8601,
+      "createdAt": "2026-12-06T05:12:35Z",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "game-based-learning",
+        "game-development",
+        "game-generation",
+        "llm",
+        "reinforcement-learning",
+        "rl-environment"
+      ]
+    },
+    {
+      "id": 1491559010,
+      "fullName": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "language": "Python",
+      "stars": 8181,
+      "createdAt": "2026-12-10T16:25:28Z",
+      "topics": [
+        "abliterated",
+        "cli",
+        "gguf",
+        "llm",
+        "local-ai",
+        "local-llm",
+        "offline-ai",
+        "ollama",
+        "privacy",
+        "python",
+        "self-hosted",
+        "uncensored",
+        "uncensored-ai"
+      ]
+    },
+    {
+      "id": 1480450111,
+      "fullName": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "description": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
+      "language": "C++",
+      "stars": 8036,
+      "createdAt": "2026-12-02T08:36:55Z",
+      "topics": []
+    },
+    {
+      "id": 1496974666,
+      "fullName": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "language": "JavaScript",
+      "stars": 6334,
+      "createdAt": "2026-12-14T22:23:08Z",
+      "topics": [
+        "ai-agent",
+        "chatgpt",
+        "codex",
+        "computer-use",
+        "desktop-agent",
+        "desktop-automation",
+        "electron",
+        "gemini-live",
+        "hyprland",
+        "linux",
+        "macos",
+        "ollama",
+        "omarchy",
+        "openai-skydive",
+        "openrouter",
+        "skydive",
+        "skydive-alternative",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ]
+    },
+    {
+      "id": 1500399727,
+      "fullName": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "language": "C",
+      "stars": 6298,
+      "createdAt": "2026-12-17T08:51:46Z",
+      "topics": []
+    },
+    {
+      "id": 1492178819,
+      "fullName": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "language": "Python",
+      "stars": 5977,
+      "createdAt": "2026-12-11T04:21:45Z",
+      "topics": [
+        "llama-cpp",
+        "local-ai",
+        "looped-transformer",
+        "mlx",
+        "music-generation",
+        "song-generation",
+        "text-to-audio",
+        "text-to-music",
+        "vllm"
+      ]
+    },
+    {
+      "id": 1503277210,
+      "fullName": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "language": null,
+      "stars": 4958,
+      "createdAt": "2026-12-19T13:24:49Z",
+      "topics": []
+    },
+    {
+      "id": 1488329923,
+      "fullName": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "description": "Curated list of awesome Claude trading resources.",
+      "language": "Python",
+      "stars": 4737,
+      "createdAt": "2026-12-08T10:52:45Z",
+      "topics": [
+        "algorithmic-trading",
+        "claude"
+      ]
+    },
+    {
+      "id": 1498030094,
+      "fullName": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "language": "JavaScript",
+      "stars": 4585,
+      "createdAt": "2026-12-15T16:09:30Z",
+      "topics": []
+    },
+    {
+      "id": 1497571407,
+      "fullName": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "language": "Rust",
+      "stars": 4160,
+      "createdAt": "2026-12-15T09:45:49Z",
+      "topics": [
+        "codex",
+        "computer-use",
+        "computer-use-agent",
+        "deepseek",
+        "desktop-agent",
+        "desktop-automation",
+        "gemini-live",
+        "gui-agent",
+        "linux",
+        "macos",
+        "mcp",
+        "ollama",
+        "openai-skydive",
+        "rust",
+        "skydive",
+        "skydive-alternative",
+        "voice-control",
+        "windows"
+      ]
+    },
+    {
+      "id": 1479971891,
+      "fullName": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "description": "MCP Filesystem Tools",
+      "language": "Rust",
+      "stars": 4122,
+      "createdAt": "2026-12-01T22:52:12Z",
+      "topics": []
+    },
+    {
+      "id": 1490501084,
+      "fullName": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "language": "Python",
+      "stars": 4110,
+      "createdAt": "2026-12-09T22:03:13Z",
+      "topics": [
+        "algorithmic-trading",
+        "black-scholes",
+        "python",
+        "quant",
+        "quant-interview",
+        "quantitative-finance"
+      ]
+    },
+    {
+      "id": 1485695793,
+      "fullName": "doorlessai/explainer-video",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+      "language": "HTML",
+      "stars": 4061,
+      "createdAt": "2026-12-06T11:32:02Z",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "code-animation",
+        "codex",
+        "codex-skill",
+        "cursor",
+        "data-visualization",
+        "explainer-video",
+        "faceless-youtube",
+        "google-antigravity",
+        "manim",
+        "mcp-server",
+        "motion-graphics",
+        "product-launch",
+        "remotion",
+        "threejs",
+        "video-generation",
+        "webgl",
+        "youtube-automation"
+      ]
+    },
+    {
+      "id": 1486665636,
+      "fullName": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "language": "Rust",
+      "stars": 3852,
+      "createdAt": "2026-12-07T06:58:03Z",
+      "topics": []
+    },
+    {
+      "id": 1480724426,
+      "fullName": "mrnote-ai/MRNote",
+      "url": "https://github.com/mrnote-ai/MRNote",
+      "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+      "language": "TypeScript",
+      "stars": 3783,
+      "createdAt": "2026-12-02T12:46:30Z",
+      "topics": [
+        "ai",
+        "app",
+        "crdt",
+        "docx",
+        "editor",
+        "electron",
+        "knowledge-base",
+        "markdown",
+        "mcp",
+        "miro",
+        "notes",
+        "notion",
+        "notion-alternative",
+        "office-suite",
+        "pptx",
+        "table",
+        "whiteboard",
+        "wiki",
+        "workspace",
+        "xlsx"
+      ]
+    },
+    {
+      "id": 1489850156,
+      "fullName": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+      "language": "TypeScript",
+      "stars": 3735,
+      "createdAt": "2026-12-09T12:17:22Z",
+      "topics": [
+        "2d-animation",
+        "agent-skills",
+        "ai-agent",
+        "anime",
+        "arkit",
+        "avatar",
+        "cloudflare-workers",
+        "face-tracking",
+        "gemini",
+        "live2d",
+        "mediapipe",
+        "nano-banana-3",
+        "physics",
+        "react",
+        "typescript",
+        "vtuber",
+        "webgl2",
+        "zero-sdk"
+      ]
+    },
+    {
+      "id": 1488390077,
+      "fullName": "anshpay/simbox",
+      "url": "https://github.com/anshpay/simbox",
+      "description": "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
+      "language": "Python",
+      "stars": 3708,
+      "createdAt": "2026-12-08T11:49:20Z",
+      "topics": [
+        "apple",
+        "devtools",
+        "ios-simulator",
+        "kvm",
+        "linux",
+        "macos",
+        "qemu",
+        "swift",
+        "swiftui",
+        "vulkan",
+        "x86sim",
+        "xcode"
+      ]
+    },
+    {
+      "id": 1488556006,
+      "fullName": "QwenLM/Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "description": null,
+      "language": null,
+      "stars": 3523,
+      "createdAt": "2026-12-08T14:10:15Z",
+      "topics": []
+    },
+    {
+      "id": 1484743156,
+      "fullName": "Covex-Code/covex-neuron",
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+      "language": "Python",
+      "stars": 3464,
+      "createdAt": "2026-12-05T14:06:06Z",
+      "topics": [
+        "aws-trainium",
+        "llm-inference",
+        "mixture-of-experts",
+        "neuron-sdk",
+        "nki",
+        "pytorch",
+        "vllm"
+      ]
+    },
+    {
+      "id": 1484365786,
+      "fullName": "MiniMax-AI/MFlashKV",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "description": null,
+      "language": "C++",
+      "stars": 3363,
+      "createdAt": "2026-12-05T06:13:39Z",
+      "topics": []
+    },
+    {
+      "id": 1482853152,
+      "fullName": "xikhar/pixelcore",
+      "url": "https://github.com/xikhar/pixelcore",
+      "description": "An Agent Skill for making pixel art games and animations",
+      "language": "JavaScript",
+      "stars": 3287,
+      "createdAt": "2026-12-04T00:52:37Z",
+      "topics": []
+    },
+    {
+      "id": 1491482026,
+      "fullName": "RitOnchain/awesome-free-ai-apis",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "language": "Python",
+      "stars": 3257,
+      "createdAt": "2026-12-10T15:21:20Z",
+      "topics": [
+        "awesome-list",
+        "free-llm-api"
+      ]
+    },
+    {
+      "id": 1485631459,
+      "fullName": "QwinkleTee/fastsh",
+      "url": "https://github.com/QwinkleTee/fastsh",
+      "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+      "language": "Rust",
+      "stars": 2699,
+      "createdAt": "2026-12-06T10:15:16Z",
+      "topics": []
+    },
+    {
+      "id": 1493371032,
+      "fullName": "anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "language": null,
+      "stars": 2605,
+      "createdAt": "2026-12-12T01:26:58Z",
+      "topics": [
+        "algebraic-effects",
+        "blood",
+        "cli",
+        "compiler",
+        "programming-language",
+        "refinement-types",
+        "systems-programming"
+      ]
+    }
+  ],
+  "repoObservations": [
+    {
+      "id": 1497050842,
+      "fullName": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "language": "Python",
+      "stars": 34631,
+      "createdAt": "2026-12-15T00:03:35Z",
+      "topics": [
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "desktop-agent",
+        "gemini",
+        "linux",
+        "llm",
+        "macos",
+        "mcp",
+        "open-source",
+        "openai",
+        "screen-agent",
+        "skydive-alternative",
+        "swift",
+        "swiftui",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ]
+    },
+    {
+      "id": 1500835946,
+      "fullName": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "description": null,
+      "language": "Rust",
+      "stars": 22458,
+      "createdAt": "2026-12-17T15:10:54Z",
+      "topics": []
+    },
+    {
+      "id": 1496974666,
+      "fullName": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "language": "JavaScript",
+      "stars": 6334,
+      "createdAt": "2026-12-14T22:23:08Z",
+      "topics": [
+        "ai-agent",
+        "chatgpt",
+        "codex",
+        "computer-use",
+        "desktop-agent",
+        "desktop-automation",
+        "electron",
+        "gemini-live",
+        "hyprland",
+        "linux",
+        "macos",
+        "ollama",
+        "omarchy",
+        "openai-skydive",
+        "openrouter",
+        "skydive",
+        "skydive-alternative",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ]
+    },
+    {
+      "id": 1500399727,
+      "fullName": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "language": "C",
+      "stars": 6296,
+      "createdAt": "2026-12-17T08:51:46Z",
+      "topics": []
+    },
+    {
+      "id": 1503277210,
+      "fullName": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "language": null,
+      "stars": 4956,
+      "createdAt": "2026-12-19T13:24:49Z",
+      "topics": []
+    },
+    {
+      "id": 1498030094,
+      "fullName": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "language": "JavaScript",
+      "stars": 4585,
+      "createdAt": "2026-12-15T16:09:30Z",
+      "topics": []
+    },
+    {
+      "id": 1497571407,
+      "fullName": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "language": "Rust",
+      "stars": 4159,
+      "createdAt": "2026-12-15T09:45:49Z",
+      "topics": [
+        "codex",
+        "computer-use",
+        "computer-use-agent",
+        "deepseek",
+        "desktop-agent",
+        "desktop-automation",
+        "gemini-live",
+        "gui-agent",
+        "linux",
+        "macos",
+        "mcp",
+        "ollama",
+        "openai-skydive",
+        "rust",
+        "skydive",
+        "skydive-alternative",
+        "voice-control",
+        "windows"
+      ]
+    },
+    {
+      "id": 1499319429,
+      "fullName": "SirilLM/siri-llm",
+      "url": "https://github.com/SirilLM/siri-llm",
+      "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "language": "JavaScript",
+      "stars": 2317,
+      "createdAt": "2026-12-16T14:01:50Z",
+      "topics": []
+    },
+    {
+      "id": 1502548912,
+      "fullName": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "description": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+      "language": "Python",
+      "stars": 1709,
+      "createdAt": "2026-12-18T20:56:48Z",
+      "topics": [
+        "3d",
+        "agents",
+        "ai-agents",
+        "cad",
+        "llm-tools",
+        "mcp",
+        "path-tracing",
+        "rattle",
+        "render",
+        "rendering"
+      ]
+    },
+    {
+      "id": 1496612577,
+      "fullName": "nexu-io/opentv",
+      "url": "https://github.com/nexu-io/opentv",
+      "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+      "language": "TypeScript",
+      "stars": 1664,
+      "createdAt": "2026-12-14T16:35:31Z",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "claude-code",
+        "codex",
+        "deepseek",
+        "deepseek-harness",
+        "dramabox",
+        "dsh",
+        "dsh-plugin",
+        "ffmpeg",
+        "higgsfield-alternative",
+        "libtv-alternative",
+        "local-first",
+        "mcp",
+        "minimax",
+        "motion-comic",
+        "reelshort",
+        "short-drama",
+        "video-generation"
+      ]
+    },
+    {
+      "id": 1499823223,
+      "fullName": "emberian/swarmholler",
+      "url": "https://github.com/emberian/swarmholler",
+      "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+      "language": "Python",
+      "stars": 1509,
+      "createdAt": "2026-12-16T21:24:57Z",
+      "topics": []
+    },
+    {
+      "id": 1502267087,
+      "fullName": "stefaniaeth2/uncensored-ai-photo-video-generator",
+      "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+      "description": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
+      "language": null,
+      "stars": 1443,
+      "createdAt": "2026-12-18T16:12:00Z",
+      "topics": [
+        "adult-api",
+        "ai-image-generator-free",
+        "chatbot",
+        "chatbot-development",
+        "chatbots",
+        "nudity",
+        "uncensored-ai-image-video-generator"
+      ]
+    },
+    {
+      "id": 1501017030,
+      "fullName": "51bodila/101-percent-of-astra-6.3",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+      "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+      "language": "PowerShell",
+      "stars": 1350,
+      "createdAt": "2026-12-17T17:43:09Z",
+      "topics": []
+    },
+    {
+      "id": 1499238862,
+      "fullName": "TiElixir/blender-anything",
+      "url": "https://github.com/TiElixir/blender-anything",
+      "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+      "language": "Python",
+      "stars": 1174,
+      "createdAt": "2026-12-16T12:56:18Z",
+      "topics": [
+        "3d-reconstruction",
+        "agent-skills",
+        "blender",
+        "camera-tracking",
+        "claude-code",
+        "python"
+      ]
+    },
+    {
+      "id": 1498891528,
+      "fullName": "yushu-ing/MacOverseas",
+      "url": "https://github.com/yushu-ing/MacOverseas",
+      "description": "【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）",
+      "language": "Swift",
+      "stars": 1141,
+      "createdAt": "2026-12-16T07:40:07Z",
+      "topics": [
+        "cat-app",
+        "liquid-glass",
+        "macos",
+        "swiftui"
+      ]
+    },
+    {
+      "id": 1500150563,
+      "fullName": "web-casa/divemakeup",
+      "url": "https://github.com/web-casa/divemakeup",
+      "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+      "language": "Go",
+      "stars": 1101,
+      "createdAt": "2026-12-17T04:27:51Z",
+      "topics": [
+        "ai-agent",
+        "byok",
+        "computer-use",
+        "computer-use-agent",
+        "desktop-agent",
+        "desktop-automation",
+        "gemini-live",
+        "linux",
+        "macos",
+        "mcp",
+        "mcp-server",
+        "mygo",
+        "ollama",
+        "openai-skydive",
+        "realtime-ai",
+        "skydive",
+        "skydive-alternative",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ]
+    },
+    {
+      "id": 1495995018,
+      "fullName": "IA-pour-adultes/ai-best-video-tool",
+      "url": "https://github.com/IA-pour-adultes/ai-best-video-tool",
+      "description": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
+      "language": null,
+      "stars": 997,
+      "createdAt": "2026-12-14T07:54:36Z",
+      "topics": [
+        "uncensored-ai-image-video-generator"
+      ]
+    },
+    {
+      "id": 1499845223,
+      "fullName": "xzx34/PaperDraw",
+      "url": "https://github.com/xzx34/PaperDraw",
+      "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+      "language": "Python",
+      "stars": 963,
+      "createdAt": "2026-12-16T21:50:17Z",
+      "topics": []
+    },
+    {
+      "id": 1497848432,
+      "fullName": "MURAD135/AgeBloom",
+      "url": "https://github.com/MURAD135/AgeBloom",
+      "description": "A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser.",
+      "language": "HTML",
+      "stars": 956,
+      "createdAt": "2026-12-15T13:46:53Z",
+      "topics": []
+    },
+    {
+      "id": 1496311588,
+      "fullName": "vanwayplus/open_solved_jepa",
+      "url": "https://github.com/vanwayplus/open_solved_jepa",
+      "description": "Open 'Solved JEPA'",
+      "language": "Python",
+      "stars": 871,
+      "createdAt": "2026-12-14T12:38:15Z",
+      "topics": []
+    },
+    {
+      "id": 1498974460,
+      "fullName": "huizhi-ai/AI-IAM",
+      "url": "https://github.com/huizhi-ai/AI-IAM",
+      "description": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+      "language": "Java",
+      "stars": 850,
+      "createdAt": "2026-12-16T08:59:17Z",
+      "topics": [
+        "ai-agent",
+        "apisix",
+        "iam",
+        "litellm",
+        "mcp",
+        "oauth2",
+        "oidc",
+        "rbac",
+        "spring-boot",
+        "vue3"
+      ]
+    },
+    {
+      "id": 1498578373,
+      "fullName": "naklecha/caramel-2",
+      "url": "https://github.com/naklecha/caramel-2",
+      "description": "Caramel-2, a voice model that runs on your MacBook",
+      "language": "Python",
+      "stars": 796,
+      "createdAt": "2026-12-16T01:37:29Z",
+      "topics": []
+    },
+    {
+      "id": 1503106147,
+      "fullName": "khanhduytran0/3uFPSync",
+      "url": "https://github.com/khanhduytran0/3uFPSync",
+      "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+      "language": "Python",
+      "stars": 796,
+      "createdAt": "2026-12-19T10:07:18Z",
+      "topics": []
+    },
+    {
+      "id": 1497081023,
+      "fullName": "IdentityCop/car-negotiation-skill",
+      "url": "https://github.com/IdentityCop/car-negotiation-skill",
+      "description": null,
+      "language": null,
+      "stars": 792,
+      "createdAt": "2026-12-15T00:43:49Z",
+      "topics": []
+    },
+    {
+      "id": 1499377149,
+      "fullName": "xuliang2024/lowb",
+      "url": "https://github.com/xuliang2024/lowb",
+      "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
+      "language": "TypeScript",
+      "stars": 783,
+      "createdAt": "2026-12-16T14:46:24Z",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-pricing",
+        "ai-subscription",
+        "api-relay",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "cli",
+        "codex",
+        "cursor",
+        "gemini",
+        "grok",
+        "llms-txt",
+        "openai",
+        "price-comparison",
+        "price-tracker",
+        "react",
+        "typescript",
+        "vite"
+      ]
+    },
+    {
+      "id": 1495844566,
+      "fullName": "ds-kimi/keytremor",
+      "url": "https://github.com/ds-kimi/keytremor",
+      "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
+      "language": "Python",
+      "stars": 761,
+      "createdAt": "2026-12-14T05:09:41Z",
+      "topics": [
+        "accelerometer",
+        "apple-silicon",
+        "gyroscope",
+        "keystroke-inference",
+        "macbook",
+        "machine-learning",
+        "macos",
+        "privacy",
+        "pytorch",
+        "security-research",
+        "side-channel",
+        "swift"
+      ]
+    },
+    {
+      "id": 1496357476,
+      "fullName": "rustyardorg/rustyard",
+      "url": "https://github.com/rustyardorg/rustyard",
+      "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+      "language": "Rust",
+      "stars": 732,
+      "createdAt": "2026-12-14T13:17:13Z",
+      "topics": [
+        "ai-agents",
+        "app-store",
+        "cli",
+        "cross-platform",
+        "desktop-app",
+        "developer-tools",
+        "iced",
+        "linux",
+        "macos",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "openapi",
+        "package-manager",
+        "registry",
+        "rest-api",
+        "rust",
+        "rust-alternatives",
+        "rust-apps",
+        "windows"
+      ]
+    },
+    {
+      "id": 1496533865,
+      "fullName": "A7s-AI/a7s-builder",
+      "url": "https://github.com/A7s-AI/a7s-builder",
+      "description": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
+      "language": "TypeScript",
+      "stars": 686,
+      "createdAt": "2026-12-14T15:33:41Z",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "cloudflare-d1",
+        "cloudflare-workers",
+        "codex",
+        "mcp",
+        "saas-starter",
+        "tanstack-start",
+        "typescript",
+        "vibe-coding"
+      ]
+    },
+    {
+      "id": 1498552509,
+      "fullName": "fundotinc/joyride",
+      "url": "https://github.com/fundotinc/joyride",
+      "description": "Skydive foreground prototype for stock Android",
+      "language": "Kotlin",
+      "stars": 666,
+      "createdAt": "2026-12-16T01:03:43Z",
+      "topics": []
+    },
+    {
+      "id": 1500215143,
+      "fullName": "jd-opensource/AnyDive",
+      "url": "https://github.com/jd-opensource/AnyDive",
+      "description": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
+      "language": "Python",
+      "stars": 658,
+      "createdAt": "2026-12-17T05:47:05Z",
+      "topics": []
+    },
+    {
+      "id": 1503263795,
+      "fullName": "288233197a-sudo/smk",
+      "url": "https://github.com/288233197a-sudo/smk",
+      "description": "Zero-copy streaming content-addressable version control in Rust without working trees",
+      "language": "Rust",
+      "stars": 2,
+      "createdAt": "2026-12-19T13:09:57Z",
+      "topics": [
+        "ai-infrastructure",
+        "cli",
+        "content-addressable-storage",
+        "deduplication",
+        "rust",
+        "streaming",
+        "version-control",
+        "zero-copy"
+      ]
+    },
+    {
+      "id": 1503985920,
+      "fullName": "a2o-labs/zipsr-adamw",
+      "url": "https://github.com/a2o-labs/zipsr-adamw",
+      "description": "Masterless BF16 + 4-bit stochastic-rounded AdamW optimizer (Triton v3, chunked CE, FSDP2/DTensor/DCP, CPU offload)",
+      "language": "Python",
+      "stars": 1,
+      "createdAt": "2026-12-20T04:46:47Z",
+      "topics": []
+    },
+    {
+      "id": 1493892611,
+      "fullName": "Abhijith-0033/Gastos_expense",
+      "url": "https://github.com/Abhijith-0033/Gastos_expense",
+      "description": null,
+      "language": "TypeScript",
+      "stars": 1,
+      "createdAt": "2026-12-12T12:42:12Z",
+      "topics": []
+    },
+    {
+      "id": 1420620447,
+      "fullName": "achedon12/guestroll",
+      "url": "https://github.com/achedon12/guestroll",
+      "description": "Self-hosted QR code photo sharing for weddings, parties and events. Guests scan, the camera opens, every photo lands in your private album. No app, no account.",
+      "language": "TypeScript",
+      "stars": 19,
+      "createdAt": "2026-10-15T11:39:38Z",
+      "topics": [
+        "docker",
+        "docker-compose",
+        "event-photos",
+        "events",
+        "guest-photos",
+        "homelab",
+        "nextjs",
+        "open-source",
+        "party",
+        "photo-gallery",
+        "photo-sharing",
+        "photo-upload",
+        "qr-code",
+        "raspberry-pi",
+        "self-hosted",
+        "selfhosted",
+        "slideshow",
+        "sqlite",
+        "wedding",
+        "wedding-photos"
+      ]
+    },
+    {
+      "id": 1502567138,
+      "fullName": "ahmadmustafaanis/gradsmith",
+      "url": "https://github.com/ahmadmustafaanis/gradsmith",
+      "description": "verify your backprop using lean",
+      "language": "Python",
+      "stars": 2,
+      "createdAt": "2026-12-18T21:19:18Z",
+      "topics": []
+    },
+    {
+      "id": 1434082742,
+      "fullName": "aidenybai/tla-ts",
+      "url": "https://github.com/aidenybai/tla-ts",
+      "description": "Formally verified TypeScript",
+      "language": "TLA",
+      "stars": 1168,
+      "createdAt": "2026-10-26T08:07:52Z",
+      "topics": [
+        "formal-verification",
+        "tlaplus",
+        "typescript"
+      ]
+    },
+    {
+      "id": 1503377533,
+      "fullName": "aimannajjar/linkers_loaders",
+      "url": "https://github.com/aimannajjar/linkers_loaders",
+      "description": "A Rust implementation of Levine's Linkers and Loaders book",
+      "language": "Rust",
+      "stars": 1,
+      "createdAt": "2026-12-19T15:07:18Z",
+      "topics": []
+    },
+    {
+      "id": 1503784757,
+      "fullName": "aLexzzz430/lsbmt-miner",
+      "url": "https://github.com/aLexzzz430/lsbmt-miner",
+      "description": "LSBMT 27B · Search 32 output weights from a public random pool using one CPU thread. Open-source Go client for a weight-only experiment. 27B 创世池，免注册，无代币。",
+      "language": "Go",
+      "stars": 1,
+      "createdAt": "2026-12-19T23:15:52Z",
+      "topics": [
+        "combinatorial-optimization",
+        "discrete-optimization",
+        "distributed-computing",
+        "go",
+        "neural-networks",
+        "transformer",
+        "volunteer-computing"
+      ]
+    },
+    {
+      "id": 1502652602,
+      "fullName": "andyfowler/addrbench",
+      "url": "https://github.com/andyfowler/addrbench",
+      "description": "Benchmark geocoders on real addresses and compare the results",
+      "language": "Rust",
+      "stars": 5,
+      "createdAt": "2026-12-18T23:10:47Z",
+      "topics": []
+    },
+    {
+      "id": 1110629675,
+      "fullName": "anthropics/claude-ai-mcp",
+      "url": "https://github.com/anthropics/claude-ai-mcp",
+      "description": "Report issues related to MCP integration with Claude here.",
+      "language": null,
+      "stars": 643,
+      "createdAt": "2025-12-05T13:36:46Z",
+      "topics": [
+        "anthropic",
+        "claude",
+        "claude-ai",
+        "mcp",
+        "model-context-protocol"
+      ]
+    },
+    {
+      "id": 1495033724,
+      "fullName": "arsentev-ai/piiranha-alternative-detect-personal-information",
+      "url": "https://github.com/arsentev-ai/piiranha-alternative-detect-personal-information",
+      "description": "MIT-licensed alternative to Piiranha-v1 (CC BY-NC-ND) for detecting and redacting PII in English text: 17 types incl. secrets and IPs, 71M params, 3.9x faster on CPU. PII F1 0.72 vs 0.68 (OpenMed Small) on out-of-domain ai4privacy. Code and weights MIT, commercial use OK.",
+      "language": "Python",
+      "stars": 2,
+      "createdAt": "2026-12-13T13:03:47Z",
+      "topics": [
+        "anonymization",
+        "data-privacy",
+        "deberta-v3",
+        "gdpr",
+        "huggingface",
+        "ner",
+        "personal-data",
+        "pii",
+        "pii-detection",
+        "redaction",
+        "token-classification",
+        "transformers"
+      ]
+    },
+    {
+      "id": 1503537980,
+      "fullName": "atomic14/chess-tutor",
+      "url": "https://github.com/atomic14/chess-tutor",
+      "description": "An MCP server that turns claude code into a chess tutor.",
+      "language": "TypeScript",
+      "stars": 1,
+      "createdAt": "2026-12-19T17:52:47Z",
+      "topics": []
+    },
+    {
+      "id": 1501587996,
+      "fullName": "AugustusW/codekb-local-bridge",
+      "url": "https://github.com/AugustusW/codekb-local-bridge",
+      "description": "Run an unmodified CodeKB on your own machine: Claude API, Ollama embeddings and pgvector instead of AWS services",
+      "language": "Python",
+      "stars": 2,
+      "createdAt": "2026-12-18T05:25:00Z",
+      "topics": [
+        "claude",
+        "codekb",
+        "ollama",
+        "pgvector"
+      ]
+    },
+    {
+      "id": 1501159267,
+      "fullName": "BackMyStack/backmystack",
+      "url": "https://github.com/BackMyStack/backmystack",
+      "description": "BackMyStack is a single-binary backup tool targeted towards self-hosters. It makes it convenient and simple to do backups with plugins and discovery. The core is powered by proven tools like restic and rclone.",
+      "language": "Rust",
+      "stars": 13,
+      "createdAt": "2026-12-17T19:58:08Z",
+      "topics": []
+    },
+    {
+      "id": 1484926147,
+      "fullName": "binbin7418-dotcom/page2md-mcp",
+      "url": "https://github.com/binbin7418-dotcom/page2md-mcp",
+      "description": null,
+      "language": "Python",
+      "stars": 1,
+      "createdAt": "2026-12-05T17:20:13Z",
+      "topics": []
+    },
+    {
+      "id": 1202238749,
+      "fullName": "BMC-INC/buddy-voice",
+      "url": "https://github.com/BMC-INC/buddy-voice",
+      "description": "Hear Skydive replies aloud on your Mac. Free, local menu-bar speech with optional voice restart. Also includes the Frostwig CLI and VS Code companion tools.",
+      "language": "Swift",
+      "stars": 2,
+      "createdAt": "2026-04-05T19:29:23Z",
+      "topics": [
+        "accessibility",
+        "developer-tools",
+        "macos",
+        "menu-bar",
+        "ocr",
+        "offline",
+        "skydive",
+        "swift",
+        "text-to-speech",
+        "typescript",
+        "vscode-extension"
+      ]
+    },
+    {
+      "id": 1455943917,
+      "fullName": "CybeDefend/cybedefend-scanners",
+      "url": "https://github.com/CybeDefend/cybedefend-scanners",
+      "description": "Open-source security scanners that send their SARIF to a CybeDefend AppSec Community Edition instance",
+      "language": "Go",
+      "stars": 11,
+      "createdAt": "2026-11-12T23:36:01Z",
+      "topics": []
+    },
+    {
+      "id": 44236277,
+      "fullName": "daniel64/lspf",
+      "url": "https://github.com/daniel64/lspf",
+      "description": "Open source Linux version of the IBM mainframe z/OS ISPF Dialogue Manager",
+      "language": "C++",
+      "stars": 107,
+      "createdAt": "2015-10-14T09:02:36Z",
+      "topics": [
+        "dialogue-manager",
+        "editor",
+        "ibm",
+        "ispf",
+        "linux",
+        "rexx",
+        "text-editor",
+        "zos"
+      ]
+    },
+    {
+      "id": 1413071290,
+      "fullName": "David-Porto-Baraldes/Viveka_Web",
+      "url": "https://github.com/David-Porto-Baraldes/Viveka_Web",
+      "description": "Homo Universalis · Viveka — Swiss Ephemeris 7-Wisdoms & 4-Elements Oracle (<1.5ms, Zero-Auth, Rule 14) · Official AAIF A2A v1.0 + MCP Server · Linux Foundation OpenSSF Best Practices GOLD #16118 (300%)",
+      "language": "Python",
+      "stars": 2,
+      "createdAt": "2026-10-10T10:46:14Z",
+      "topics": [
+        "a2a",
+        "agent2agent",
+        "agentic-commerce",
+        "cybersecurity",
+        "cyclonedx",
+        "ephemeris",
+        "eu-ai-act",
+        "eu-cyber-resilience-act",
+        "fintech",
+        "know-your-agent",
+        "kya",
+        "mcp",
+        "model-context-protocol",
+        "post-quantum-cryptography",
+        "python",
+        "ros2",
+        "sbom",
+        "verifiable-credentials",
+        "x402",
+        "zero-dependency"
+      ]
+    },
+    {
+      "id": 1349340121,
+      "fullName": "dstrml/wu",
+      "url": "https://github.com/dstrml/wu",
+      "description": "The fast, native code editor and agent workspace.",
+      "language": "Rust",
+      "stars": 932,
+      "createdAt": "2026-08-28T07:47:50Z",
+      "topics": [
+        "ai",
+        "code-editor",
+        "coding-agent",
+        "developer-tools",
+        "gpui",
+        "native",
+        "rust"
+      ]
+    },
+    {
+      "id": 1348911566,
+      "fullName": "ElunGR/first-person-tales",
+      "url": "https://github.com/ElunGR/first-person-tales",
+      "description": "A local-first, single-player AI roleplaying game powered by Venice.ai",
+      "language": "TypeScript",
+      "stars": 1,
+      "createdAt": "2026-08-27T20:22:36Z",
+      "topics": [
+        "ai-rpg",
+        "interactive-fiction",
+        "local-first",
+        "roleplay",
+        "roleplaying-game",
+        "storytelling",
+        "sveltekit",
+        "text-adventure",
+        "text-rpg",
+        "typescript",
+        "venice-ai"
+      ]
+    },
+    {
+      "id": 1498207094,
+      "fullName": "ErnieTech101/Sim390-MUSIC-SP_WebPanel",
+      "url": "https://github.com/ErnieTech101/Sim390-MUSIC-SP_WebPanel",
+      "description": null,
+      "language": "HTML",
+      "stars": 1,
+      "createdAt": "2026-12-15T18:36:33Z",
+      "topics": []
+    },
+    {
+      "id": 1502448228,
+      "fullName": "float64co/TermEarth",
+      "url": "https://github.com/float64co/TermEarth",
+      "description": "Terminal-based SimEarth ",
+      "language": "C",
+      "stars": 1,
+      "createdAt": "2026-12-18T19:03:37Z",
+      "topics": []
+    },
+    {
+      "id": 1263224438,
+      "fullName": "Flux159/nebula",
+      "url": "https://github.com/Flux159/nebula",
+      "description": "A cross platform, embeddable microVM and container runtime",
+      "language": "Rust",
+      "stars": 11,
+      "createdAt": "2026-06-08T18:40:40Z",
+      "topics": []
+    },
+    {
+      "id": 1503702070,
+      "fullName": "GavinRay97/cargo-antt",
+      "url": "https://github.com/GavinRay97/cargo-antt",
+      "description": "Formal verification for safe Rust using Aeneas and Anthropic's AnTT dependent type theory — Rust-native contracts, linear obligations, and kernel-checked proofs.",
+      "language": "Python",
+      "stars": 0,
+      "createdAt": "2026-12-19T21:13:35Z",
+      "topics": [
+        "aeneas",
+        "antt",
+        "cargo",
+        "charon",
+        "dependent-types",
+        "formal-verification",
+        "linear-types",
+        "proof-assistant",
+        "rattle",
+        "rust",
+        "static-analysis",
+        "theorem-proving"
+      ]
+    },
+    {
+      "id": 1471593203,
+      "fullName": "rokartur/rscode",
+      "url": "https://github.com/rokartur/rscode",
+      "description": "Visual Studio Code, rebuilt in Rust",
+      "language": "Rust",
+      "stars": 13911,
+      "createdAt": "2026-11-25T10:08:13Z",
+      "topics": []
+    },
+    {
+      "id": 1489922521,
+      "fullName": "chiehmin/miband-pulse",
+      "url": "https://github.com/chiehmin/miband-pulse",
+      "description": "Open-source Mi Band HRV, Recovery, Strain & Sleep analytics — Android & iOS Mobile App",
+      "language": "TypeScript",
+      "stars": 140,
+      "createdAt": "2026-12-09T13:19:42Z",
+      "topics": [
+        "android",
+        "docker",
+        "hrv",
+        "ios",
+        "mi-band",
+        "pwa",
+        "recovery",
+        "self-hosted",
+        "sleep-tracking",
+        "xiaomi"
+      ]
+    },
+    {
+      "id": 1056081236,
+      "fullName": "coneshare/coneshare",
+      "url": "https://github.com/coneshare/coneshare",
+      "description": "Self-Hosted Virtual Data Room (VDR) & Document Tracking. Open-Source DocSend alternative with Built-in MCP Server.",
+      "language": "Python",
+      "stars": 96,
+      "createdAt": "2025-09-13T10:53:42Z",
+      "topics": [
+        "chatgpt",
+        "claude",
+        "dataroom",
+        "docsend-alternative",
+        "document-tracking",
+        "dropbox",
+        "gdrive",
+        "gemini",
+        "mcp",
+        "nextcloud",
+        "secure-sharing",
+        "self-hosted",
+        "vitual-data-room"
+      ]
+    },
+    {
+      "id": 1498604377,
+      "fullName": "Dreamt-Deer-Waking-Fish/galasphere-2027",
+      "url": "https://github.com/Dreamt-Deer-Waking-Fish/galasphere-2027",
+      "description": "Zero-CDN single-file offline 3D sphere corporate annual gala lottery screen (企业年会纯离线3D球体抽奖大屏)",
+      "language": "HTML",
+      "stars": 58,
+      "createdAt": "2026-12-16T02:11:12Z",
+      "topics": [
+        "3d-sphere",
+        "annual-meeting",
+        "chinese-tools",
+        "html5-canvas",
+        "lottery",
+        "offline-first"
+      ]
+    },
+    {
+      "id": 1134894674,
+      "fullName": "gfddmw/Lightweight-SRT",
+      "url": "https://github.com/gfddmw/Lightweight-SRT",
+      "description": "100% offline real-time Chinese Sign Language Recognition & Translation on Android (MediaPipe Holistic + ONNX Runtime XNNPACK INT8 + T5)",
+      "language": "Python",
+      "stars": 48,
+      "createdAt": "2026-01-15T11:02:16Z",
+      "topics": [
+        "accessibility",
+        "android",
+        "conformer",
+        "csl-daily",
+        "edge-ai",
+        "int8-quantization",
+        "jetpack-compose",
+        "knowledge-distillation",
+        "kotlin",
+        "mediapipe",
+        "onnx-runtime",
+        "sign-language-recognition",
+        "sign-language-translation",
+        "stgcn",
+        "xnnpack"
+      ]
+    },
+    {
+      "id": 1458981115,
+      "fullName": "holynova/photo-breakout",
+      "url": "https://github.com/holynova/photo-breakout",
+      "description": "照片本地自动抠像与破框网格编辑器 · Local photo editor for breakout grids and vertical strips",
+      "language": "JavaScript",
+      "stars": 113,
+      "createdAt": "2026-11-15T16:07:13Z",
+      "topics": []
+    },
+    {
+      "id": 1496302523,
+      "fullName": "Hugohong258/difftape",
+      "url": "https://github.com/Hugohong258/difftape",
+      "description": "Turn a git diff into an animated SVG for your README. Offline editor, GIF & PNG export, and a zero-dependency CLI.",
+      "language": "JavaScript",
+      "stars": 53,
+      "createdAt": "2026-12-14T12:30:32Z",
+      "topics": [
+        "animated-svg",
+        "animation",
+        "cli",
+        "code-animation",
+        "code-snippets",
+        "developer-tools",
+        "diff",
+        "gif",
+        "git",
+        "github-pages",
+        "javascript",
+        "offline",
+        "readme",
+        "svg"
+      ]
+    },
+    {
+      "id": 1422379184,
+      "fullName": "Lyra-Language/termina",
+      "url": "https://github.com/Lyra-Language/termina",
+      "description": "A terminal written in Lyra",
+      "language": "Shell",
+      "stars": 30,
+      "createdAt": "2026-10-16T16:05:39Z",
+      "topics": []
+    },
+    {
+      "id": 1480545436,
+      "fullName": "mengdehong/GiliGili",
+      "url": "https://github.com/mengdehong/GiliGili",
+      "description": "GiliGili: A third-party Bilibili desktop client built with GPUI",
+      "language": "Rust",
+      "stars": 259,
+      "createdAt": "2026-12-02T10:03:20Z",
+      "topics": [
+        "bilibili",
+        "gpui",
+        "linux-desktop",
+        "macos",
+        "mpv",
+        "rust",
+        "windows-app"
+      ]
+    },
+    {
+      "id": 1461469885,
+      "fullName": "openboard-chat/openboard",
+      "url": "https://github.com/openboard-chat/openboard",
+      "description": "自托管即时通信 · Self-hosted IM running on Cloudflare's free tier. Native clients for Android, HarmonyOS, Windows, Linux & Web. Two interchangeable backends (Workers or FastAPI), MIT.",
+      "language": "Kotlin",
+      "stars": 65,
+      "createdAt": "2026-11-17T13:45:20Z",
+      "topics": [
+        "android",
+        "arkts",
+        "chat",
+        "cloudflare-d1",
+        "cloudflare-workers",
+        "durable-objects",
+        "fastapi",
+        "harmonyos",
+        "hono",
+        "im",
+        "instant-messaging",
+        "kotlin",
+        "privacy",
+        "realtime",
+        "self-hosted",
+        "selfhosted",
+        "sqlite",
+        "websocket"
+      ]
+    },
+    {
+      "id": 1496348416,
+      "fullName": "xiaoguo123456/qc-meteo",
+      "url": "https://github.com/xiaoguo123456/qc-meteo",
+      "description": "免费中国城市天气(3577城)、全国中央气象台实时预警、ECMWF/GFS/GRAPES数值预报与ERA5历史API · 零依赖CLI(qc-meteo) / AI Skill / Remote MCP Server",
+      "language": "Python",
+      "stars": 183,
+      "createdAt": "2026-12-14T13:09:45Z",
+      "topics": [
+        "agent-skills",
+        "ai-agent",
+        "china-weather",
+        "claude-code",
+        "cli",
+        "cursor",
+        "ecmwf",
+        "era5",
+        "mcp",
+        "mcp-server",
+        "meteorology",
+        "nwp",
+        "open-meteo",
+        "python",
+        "weather-api",
+        "weather-warnings"
+      ]
+    }
+  ],
+  "mentions": [
+    {
+      "repoId": null,
+      "fullName": "rob-rogers/priority-source-tagging",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50974631",
+      "title": "Show HN: Priority and source tagging for long-running LLM agents",
+      "articleKey": "https://news.ycombinator.com/item?id=50974631",
+      "publishedAt": "2026-12-20T08:23:49Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "rysert-llc/upsertch",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50974389",
+      "title": "UpsertCH – Query current state in ClickHouse without FINAL",
+      "articleKey": "https://news.ycombinator.com/item?id=50974389",
+      "publishedAt": "2026-12-20T07:39:33Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "kennynewsom/microcraft",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50974158",
+      "title": "Microcraft – a Minecraft server smaller than Bareiron",
+      "articleKey": "https://news.ycombinator.com/item?id=50974158",
+      "publishedAt": "2026-12-20T06:58:48Z"
+    },
+    {
+      "repoId": 1484926147,
+      "fullName": "binbin7418-dotcom/page2md-mcp",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50973951",
+      "title": "Show HN: Page2MD – web pages to Markdown, with a completeness report",
+      "articleKey": "https://news.ycombinator.com/item?id=50973951",
+      "publishedAt": "2026-12-20T06:15:34Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "xibe-ai/xibe",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50973935",
+      "title": "Show HN: Xibe – a coding agent that starts in 47ms and uses just 21MB RAM",
+      "articleKey": "https://news.ycombinator.com/item?id=50973935",
+      "publishedAt": "2026-12-20T06:11:45Z"
+    },
+    {
+      "repoId": 1503985920,
+      "fullName": "a2o-labs/zipsr-adamw",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50973929",
+      "title": "Show HN: ZipSR-AdamW – Masterless BF16 and 4-bit SR AdamW in Triton (3.23B/p)",
+      "articleKey": "https://news.ycombinator.com/item?id=50973929",
+      "publishedAt": "2026-12-20T06:10:41Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "tenox7/neopine",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50973798",
+      "title": "NeoPINE – a modern re-implementation of PINE / ALPINE terminal email client",
+      "articleKey": "https://news.ycombinator.com/item?id=50973798",
+      "publishedAt": "2026-12-20T05:37:52Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "hatonthecat/rockpis",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50973704",
+      "title": "GLXgears on a headless RockPi S viewed through X11 forwarding",
+      "articleKey": "https://news.ycombinator.com/item?id=50973704",
+      "publishedAt": "2026-12-20T05:15:59Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "noclipepe/poseidons-kiss",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50973587",
+      "title": "Poseidon's Kiss",
+      "articleKey": "https://news.ycombinator.com/item?id=50973587",
+      "publishedAt": "2026-12-20T04:52:49Z"
+    },
+    {
+      "repoId": 1493892611,
+      "fullName": "Abhijith-0033/Gastos_expense",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50973356",
+      "title": "Do You Know Where 50% of Your Salary Goes Every Month?",
+      "articleKey": "https://news.ycombinator.com/item?id=50973356",
+      "publishedAt": "2026-12-20T04:10:49Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "ringlochid/polyact-cli",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50973206",
+      "title": "Show HN: Harness that makes multi-agent collaboration the default",
+      "articleKey": "https://news.ycombinator.com/item?id=50973206",
+      "publishedAt": "2026-12-20T03:40:43Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "nadyuksystems/the-economic-mycelium",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50972985",
+      "title": "Look at HN:Economic Mycelium Macro and supply-chain shock propagation(Rust/WASM)",
+      "articleKey": "https://news.ycombinator.com/item?id=50972985",
+      "publishedAt": "2026-12-20T03:04:18Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "gianklug/esp-dect",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50972864",
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "articleKey": "https://news.ycombinator.com/item?id=50972864",
+      "publishedAt": "2026-12-20T02:43:03Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "ravegoth/agentic-par",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50972858",
+      "title": "Show HN: Par – run many shell commands in one agent tool call, ~98% fewer tokens",
+      "articleKey": "https://news.ycombinator.com/item?id=50972858",
+      "publishedAt": "2026-12-20T02:41:25Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "openai/math",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50972612",
+      "title": "Riemann Hypothesis for elliptic curves over Q and their symmetric powers [pdf]",
+      "articleKey": "https://news.ycombinator.com/item?id=50972612",
+      "publishedAt": "2026-12-20T02:04:06Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "zzgtylor/n8n-xray",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50972550",
+      "title": "Show HN: N8n-xray – semantic diffs, linting, and offline replay for n8n",
+      "articleKey": "https://news.ycombinator.com/item?id=50972550",
+      "publishedAt": "2026-12-20T01:51:48Z"
+    },
+    {
+      "repoId": 1110629675,
+      "fullName": "anthropics/claude-ai-mcp",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50972393",
+      "title": "187 days after a bug report, Claude still leaves MCP tokens valid on disconnect",
+      "articleKey": "https://news.ycombinator.com/item?id=50972393",
+      "publishedAt": "2026-12-20T01:27:57Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "openai/math",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50972351",
+      "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+      "articleKey": "https://news.ycombinator.com/item?id=50972351",
+      "publishedAt": "2026-12-20T01:22:26Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "slashrevet/locarness-public",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50972221",
+      "title": "A 27B Q2 model (32K context, no-think) GBA decompile inside 12GB VRAM almost",
+      "articleKey": "https://news.ycombinator.com/item?id=50972221",
+      "publishedAt": "2026-12-20T01:01:19Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "openai/math",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50972208",
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "articleKey": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "publishedAt": "2026-12-20T00:59:15Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "saadfikri/rattle-mac",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50972067",
+      "title": "Show HN: Rattle-Mac – Run Anthropic's Rattle on macOS Apple Silicon in 1.1s",
+      "articleKey": "https://news.ycombinator.com/item?id=50972067",
+      "publishedAt": "2026-12-20T00:38:40Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "jietra/semantic-invariants",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50971977",
+      "title": "Towards More Robust Semantic Representations: From Vectors to Distributions",
+      "articleKey": "https://news.ycombinator.com/item?id=50971977",
+      "publishedAt": "2026-12-20T00:25:56Z"
+    },
+    {
+      "repoId": 1503784757,
+      "fullName": "aLexzzz430/lsbmt-miner",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50971943",
+      "title": "Show HN: Lsbmt – Mining Transformer weights from a public pool of random numbers",
+      "articleKey": "https://news.ycombinator.com/item?id=50971943",
+      "publishedAt": "2026-12-20T00:22:12Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "kingofalldevs/google-drive-semantic",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50971914",
+      "title": "Show HN: Google Drive Semantic Search with Spring Boot and Pgvector",
+      "articleKey": "https://news.ycombinator.com/item?id=50971914",
+      "publishedAt": "2026-12-20T00:17:45Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "odtboun/app-harness",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50971829",
+      "title": "Show HN: Agent Harness for Mobile App Back Ends, Open Source",
+      "articleKey": "https://news.ycombinator.com/item?id=50971829",
+      "publishedAt": "2026-12-20T00:07:45Z"
+    },
+    {
+      "repoId": 1503702070,
+      "fullName": "GavinRay97/cargo-antt",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50971567",
+      "title": "Show HN: Cargo-Antt – Verify Safe Rust with Aeneas and Anthropic's AnTT",
+      "articleKey": "https://news.ycombinator.com/item?id=50971567",
+      "publishedAt": "2026-12-19T23:39:07Z"
+    },
+    {
+      "repoId": 44236277,
+      "fullName": "daniel64/lspf",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50971442",
+      "title": "Daniel64/lspf: Linux version of the IBM mainframe z/OS ISPF Dialogue Manager",
+      "articleKey": "https://news.ycombinator.com/item?id=50971442",
+      "publishedAt": "2026-12-19T23:25:53Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "punnerud/rattle",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50971360",
+      "title": "Show HN: Rattle now self-hosts natively on Apple Silicon (no Docker/Rosetta)",
+      "articleKey": "https://news.ycombinator.com/item?id=50971360",
+      "publishedAt": "2026-12-19T23:19:04Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "kubernetes-sigs/cluster-api-provider-azure",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50971304",
+      "title": "Kubernetes CAPZ flaws (CVSS 9.9) let tenants steal namespaces' Azure credentials",
+      "articleKey": "https://news.ycombinator.com/item?id=50971304",
+      "publishedAt": "2026-12-19T23:13:09Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "jonclegg/lambda-vpn",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50970920",
+      "title": "Show HN: Lambda VPN – A Mac VPN Using AWS Lambda or Google Runner",
+      "articleKey": "https://news.ycombinator.com/item?id=50970920",
+      "publishedAt": "2026-12-19T22:28:04Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "tatopenn-cell/learch-soundsystem",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50970699",
+      "title": "Show HN: Real-Time -Analytic Complex Synthesizer",
+      "articleKey": "https://news.ycombinator.com/item?id=50970699",
+      "publishedAt": "2026-12-19T22:04:27Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "leonlarsson/linjal",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50970619",
+      "title": "Show HN: Linjal – A vector drawing and animation editor in the browser",
+      "articleKey": "https://linjal.app/template/spectrum",
+      "publishedAt": "2026-12-19T21:57:38Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "jiayaoqijia/openssl-rattle",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50970551",
+      "title": "OpenSSL-rattle: A port of parts of OpenSSL to Rattle",
+      "articleKey": "https://news.ycombinator.com/item?id=50970551",
+      "publishedAt": "2026-12-19T21:50:33Z"
+    },
+    {
+      "repoId": 1495033724,
+      "fullName": "arsentev-ai/piiranha-alternative-detect-personal-information",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50970455",
+      "title": "Show HN: PII Detector – MIT-licensed model for redacting personal data",
+      "articleKey": "https://news.ycombinator.com/item?id=50970455",
+      "publishedAt": "2026-12-19T21:39:07Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "google/gnm",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50970395",
+      "title": "GNM Prediction; an open-source inference and optimization suite for GNM",
+      "articleKey": "https://news.ycombinator.com/item?id=50970395",
+      "publishedAt": "2026-12-19T21:31:51Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "jeboldman-rgb/hyper-palace-4d",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50970312",
+      "title": "Show HN: Hyper-Palace 4D – Real-time 4D walkthrough in one HTML file",
+      "articleKey": "https://news.ycombinator.com/item?id=50970312",
+      "publishedAt": "2026-12-19T21:20:53Z"
+    },
+    {
+      "repoId": 1502652602,
+      "fullName": "andyfowler/addrbench",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50970307",
+      "title": "Show HN: Addrbench, a Geocoder Benchmark",
+      "articleKey": "https://news.ycombinator.com/item?id=50970307",
+      "publishedAt": "2026-12-19T21:20:06Z"
+    },
+    {
+      "repoId": 1434082742,
+      "fullName": "aidenybai/tla-ts",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50970217",
+      "title": "Formally Verified TypeScript",
+      "articleKey": "https://news.ycombinator.com/item?id=50970217",
+      "publishedAt": "2026-12-19T21:11:04Z"
+    },
+    {
+      "repoId": 1503537980,
+      "fullName": "atomic14/chess-tutor",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50970087",
+      "title": "Show HN: Claude Code Chess Tutor",
+      "articleKey": "https://news.ycombinator.com/item?id=50970087",
+      "publishedAt": "2026-12-19T20:58:20Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "prefrontal-ai/latent-sparse-attention",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50969812",
+      "title": "Scaling LLM Context Up to 10M Tokens with Latent Sparse Attention",
+      "articleKey": "https://news.ycombinator.com/item?id=50969812",
+      "publishedAt": "2026-12-19T20:32:13Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "skorotkiewicz/sideband-fm",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50969807",
+      "title": "Show HN: Sideband FM - RSS alternative with signatures and public edit history",
+      "articleKey": "https://news.ycombinator.com/item?id=50969807",
+      "publishedAt": "2026-12-19T20:32:06Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "marcoarment/flame",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50969636",
+      "title": "Flame – LAME MP3 encoder, optimized for podcasts",
+      "articleKey": "https://news.ycombinator.com/item?id=50969636",
+      "publishedAt": "2026-12-19T20:16:45Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "waterbongo/b70-soft-mxfp4",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50969546",
+      "title": "Running 510GB DeepSeek-v4.1-Flash at 11 Tok/S on a 32GB Intel Arc B70",
+      "articleKey": "https://news.ycombinator.com/item?id=50969546",
+      "publishedAt": "2026-12-19T20:08:27Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "thorstenhans/nagi",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50969521",
+      "title": "Nagi: Distraction free omawrite clone for macOS",
+      "articleKey": "https://news.ycombinator.com/item?id=50969521",
+      "publishedAt": "2026-12-19T20:06:13Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "kahler-web/ai-building",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50969511",
+      "title": "From 386DX to RTX: local model for the heavy work, cloud bots for review – FULL",
+      "articleKey": "https://news.ycombinator.com/item?id=50969511",
+      "publishedAt": "2026-12-19T20:05:33Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "sumant1122/crabpad",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50969408",
+      "title": "Show HN: CrabPad – A local-first Rust notebook with a live Stack/Heap visualizer",
+      "articleKey": "https://news.ycombinator.com/item?id=50969408",
+      "publishedAt": "2026-12-19T19:59:12Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "jihedbz/locally-source",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50969108",
+      "title": "An open-source desktop workspace for managing local web projects",
+      "articleKey": "https://news.ycombinator.com/item?id=50969108",
+      "publishedAt": "2026-12-19T19:34:17Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "x86ag/mtt",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50969066",
+      "title": "x86 Memory Tagging Technology (MTT) Architecture Specification [pdf]",
+      "articleKey": "https://news.ycombinator.com/item?id=50969066",
+      "publishedAt": "2026-12-19T19:30:56Z"
+    },
+    {
+      "repoId": 1498207094,
+      "fullName": "ErnieTech101/Sim390-MUSIC-SP_WebPanel",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50969033",
+      "title": "Sim390 Music/SP Web Panel",
+      "articleKey": "https://news.ycombinator.com/item?id=50969033",
+      "publishedAt": "2026-12-19T19:28:06Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "gvbytes/blueski",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50968984",
+      "title": "Show HN: BlueSki – an open-source macOS desktop assistant",
+      "articleKey": "https://news.ycombinator.com/item?id=50968984",
+      "publishedAt": "2026-12-19T19:23:59Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "weiiwang01/magi",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50968849",
+      "title": "Trilithon Magi is the smallest Raspberry Pi cluster",
+      "articleKey": "https://news.ycombinator.com/item?id=50968849",
+      "publishedAt": "2026-12-19T19:13:28Z"
+    },
+    {
+      "repoId": 1500835946,
+      "fullName": "anthropics/rattle",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50968830",
+      "title": "No Thanks",
+      "articleKey": "https://news.ycombinator.com/item?id=50968830",
+      "publishedAt": "2026-12-19T19:12:00Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "gulbaki/mac-disk-guardian",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50968752",
+      "title": "Show HN: Mac Disk Guardian – a read-only disk usage analyzer for macOS",
+      "articleKey": "https://news.ycombinator.com/item?id=50968752",
+      "publishedAt": "2026-12-19T19:05:34Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "localhost-server/termon",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50968465",
+      "title": "Show HN: Termon – Offline browser-style terminal with live Ctrl+Shift+T undo",
+      "articleKey": "https://news.ycombinator.com/item?id=50968465",
+      "publishedAt": "2026-12-19T18:38:57Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "hledgerorg/hledger",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50968381",
+      "title": "Hledger 2.0",
+      "articleKey": "https://news.ycombinator.com/item?id=50968381",
+      "publishedAt": "2026-12-19T18:31:23Z"
+    },
+    {
+      "repoId": 1263224438,
+      "fullName": "Flux159/nebula",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50968272",
+      "title": "Show HN: Nebula – an embeddable MicroVM and container runtime for desktop apps",
+      "articleKey": "https://news.ycombinator.com/item?id=50968272",
+      "publishedAt": "2026-12-19T18:22:57Z"
+    },
+    {
+      "repoId": 1202238749,
+      "fullName": "BMC-INC/buddy-voice",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50968157",
+      "title": "Buddy Voice reads Skydive replies aloud using your Mac's built-in voices",
+      "articleKey": "https://news.ycombinator.com/item?id=50968157",
+      "publishedAt": "2026-12-19T18:12:06Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "jacksonking109/fencepost",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50968153",
+      "title": "Fencepost: A race detector for Metal 3 and Metal 4 synchronization",
+      "articleKey": "https://news.ycombinator.com/item?id=50968153",
+      "publishedAt": "2026-12-19T18:11:42Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "kate8382/aura",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50968071",
+      "title": "Show HN: Aura v0.3.0 – Deterministic, zero-network guard for AI agents (NPM)",
+      "articleKey": "https://news.ycombinator.com/item?id=50968071",
+      "publishedAt": "2026-12-19T18:05:19Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "manish59/rigel",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50967941",
+      "title": "Rigel – Open-source end-to-end API testing across HTTP, SQL, Kafka and email",
+      "articleKey": "https://news.ycombinator.com/item?id=50967941",
+      "publishedAt": "2026-12-19T17:55:25Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "manifold-security/chicane",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50967734",
+      "title": "Show HN: Chicane, a proxy that answers AI pentest agents with fake secrets",
+      "articleKey": "https://news.ycombinator.com/item?id=50967734",
+      "publishedAt": "2026-12-19T17:37:37Z"
+    },
+    {
+      "repoId": 1349340121,
+      "fullName": "dstrml/wu",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50967704",
+      "title": "Zed fork without AI service, collaboration and telemetry",
+      "articleKey": "https://news.ycombinator.com/item?id=50967704",
+      "publishedAt": "2026-12-19T17:35:26Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "lucas-gonzales-dev/pkgpls",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50967659",
+      "title": "Show HN: Pkgpls–coding agents fix missing Linux packages without guessing names",
+      "articleKey": "https://news.ycombinator.com/item?id=50967659",
+      "publishedAt": "2026-12-19T17:32:31Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "wireless4024/clumsy-tensor",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50967440",
+      "title": "Show HN: Clumsy's Tensor, A hackable vendor-neutral heterogeneous tensor library",
+      "articleKey": "https://news.ycombinator.com/item?id=50967440",
+      "publishedAt": "2026-12-19T17:17:24Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "gibbo101/ra2-decomp",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50967359",
+      "title": "Command and Conquer: Red Alert 2 – Yuri's Revenge – Decompiled from Source",
+      "articleKey": "https://news.ycombinator.com/item?id=50967359",
+      "publishedAt": "2026-12-19T17:11:32Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "keycoreossmartwatch/keycore-os",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50967325",
+      "title": "Keycore OS – A C/LVGL Smartwatch UI for PineTime (Runs on ARM and x86)",
+      "articleKey": "https://news.ycombinator.com/item?id=50967325",
+      "publishedAt": "2026-12-19T17:09:35Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "researchbook-team/researchbook",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50967297",
+      "title": "Show HN: ResearchBook – Local, open-source NotebookLM alternative with MCP",
+      "articleKey": "https://news.ycombinator.com/item?id=50967297",
+      "publishedAt": "2026-12-19T17:08:15Z"
+    },
+    {
+      "repoId": 1420620447,
+      "fullName": "achedon12/guestroll",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50967205",
+      "title": "Show HN: Guestroll – Self-hosted QR-code photo sharing for events",
+      "articleKey": "https://news.ycombinator.com/item?id=50967205",
+      "publishedAt": "2026-12-19T17:01:41Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "ronfriedhaber/sqlitekernel",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50967019",
+      "title": "Show HN: SqliteKernel – Embedded Database Engine as Kernel (WIP)",
+      "articleKey": "https://news.ycombinator.com/item?id=50967019",
+      "publishedAt": "2026-12-19T16:49:55Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "pieria-art/pieria",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50966836",
+      "title": "Show HN: Pieria – Open-source museum art for any screen, no subscription",
+      "articleKey": "https://news.ycombinator.com/item?id=50966836",
+      "publishedAt": "2026-12-19T16:36:29Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "sshah03/recalc",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50966742",
+      "title": "Show HN: Tasklings: turn a CC/Codex session that went well into a reusable agent",
+      "articleKey": "https://news.ycombinator.com/item?id=50966742",
+      "publishedAt": "2026-12-19T16:27:02Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "sshah03/tasklings",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50966742",
+      "title": "Show HN: Tasklings: turn a CC/Codex session that went well into a reusable agent",
+      "articleKey": "https://news.ycombinator.com/item?id=50966742",
+      "publishedAt": "2026-12-19T16:27:02Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "mmalinovski/envguard",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50966711",
+      "title": "An Unaudited Verifier Killed Our Qwen-2.5 GRPO Run at 100% Proxy Reward",
+      "articleKey": "https://news.ycombinator.com/item?id=50966711",
+      "publishedAt": "2026-12-19T16:24:20Z"
+    },
+    {
+      "repoId": 1413071290,
+      "fullName": "David-Porto-Baraldes/Viveka_Web",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50966681",
+      "title": "Zero-Dependency Python Verifier for MCP, Know-Your-Agent and EU CRA SBoM",
+      "articleKey": "https://news.ycombinator.com/item?id=50966681",
+      "publishedAt": "2026-12-19T16:21:35Z"
+    },
+    {
+      "repoId": 1503277210,
+      "fullName": "the-shop/mitnc",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50966598",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "articleKey": "https://news.ycombinator.com/item?id=50966598",
+      "publishedAt": "2026-12-19T16:14:51Z"
+    },
+    {
+      "repoId": 1502567138,
+      "fullName": "ahmadmustafaanis/gradsmith",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50966501",
+      "title": "Lean-Verified Backprop for PyTorch",
+      "articleKey": "https://news.ycombinator.com/item?id=50966501",
+      "publishedAt": "2026-12-19T16:08:37Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "lastcopy/lastcopy",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50966426",
+      "title": "Show HN: Last Copy – the library from my novel, real code with a deliberate flaw",
+      "articleKey": "https://news.ycombinator.com/item?id=50966426",
+      "publishedAt": "2026-12-19T16:04:04Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "mantou132/agentdeck",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50966416",
+      "title": "Show HN: AgentDeck – E2EE Mobile Remote for Claude Code, Codex, and ACP Agents",
+      "articleKey": "https://news.ycombinator.com/item?id=50966416",
+      "publishedAt": "2026-12-19T16:03:17Z"
+    },
+    {
+      "repoId": 1348911566,
+      "fullName": "ElunGR/first-person-tales",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50966398",
+      "title": "Show HN: First Person Tales – a roleplay with LLM app",
+      "articleKey": "https://news.ycombinator.com/item?id=50966398",
+      "publishedAt": "2026-12-19T16:02:17Z"
+    },
+    {
+      "repoId": 1503377533,
+      "fullName": "aimannajjar/linkers_loaders",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50966142",
+      "title": "A Rust implementation of the conceptual linker from Linkers and Loaders",
+      "articleKey": "https://news.ycombinator.com/item?id=50966142",
+      "publishedAt": "2026-12-19T15:44:03Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "mrdulasolutions/astraone",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50966122",
+      "title": "AstraOne. OSS AI control layer for macOS",
+      "articleKey": "https://news.ycombinator.com/item?id=50966122",
+      "publishedAt": "2026-12-19T15:42:34Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "richardsuper0/flib",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50966073",
+      "title": "I built a Flat Library (FLIB) for Linux x86-64",
+      "articleKey": "https://news.ycombinator.com/item?id=50966073",
+      "publishedAt": "2026-12-19T15:38:14Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "inagavazova/wednesday",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50966049",
+      "title": "Wednesday, a self-hosted, open-source alternative to monday.com",
+      "articleKey": "https://news.ycombinator.com/item?id=50966049",
+      "publishedAt": "2026-12-19T15:36:26Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "nn-ht/chasm",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50965833",
+      "title": "Chasm: Optimizing Assembler for Malbolge, Dis and Malbolge Unshackled",
+      "articleKey": "https://news.ycombinator.com/item?id=50965833",
+      "publishedAt": "2026-12-19T15:19:52Z"
+    },
+    {
+      "repoId": 1502448228,
+      "fullName": "float64co/TermEarth",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50965726",
+      "title": "Show HN: TermEarth – Terminal-Based SimEarth",
+      "articleKey": "https://news.ycombinator.com/item?id=50965726",
+      "publishedAt": "2026-12-19T15:10:13Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "rcarmo/dip",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50965725",
+      "title": "Release dip 0.1.0 · rcarmo/dip",
+      "articleKey": "https://news.ycombinator.com/item?id=50965725",
+      "publishedAt": "2026-12-19T15:10:04Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "hattdroid/quantum-vkvm",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50965672",
+      "title": "Quantum vKVM – open-source software KVM",
+      "articleKey": "https://news.ycombinator.com/item?id=50965672",
+      "publishedAt": "2026-12-19T15:06:41Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "google-antigravity/antigravity-cli",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50965614",
+      "title": "Antigravity CLI tool call re-review bug drains usage",
+      "articleKey": "https://news.ycombinator.com/item?id=50965614",
+      "publishedAt": "2026-12-19T15:01:06Z"
+    },
+    {
+      "repoId": 1455943917,
+      "fullName": "CybeDefend/cybedefend-scanners",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50965449",
+      "title": "Show HN: Open source security rules for Opengrep, tested on real CVEs",
+      "articleKey": "https://news.ycombinator.com/item?id=50965449",
+      "publishedAt": "2026-12-19T14:44:49Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "samarkandiy/eyro.ai",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50965387",
+      "title": "Show HN: Eyro.ai – Open Robotics and Physics-AI Data Index",
+      "articleKey": "https://news.ycombinator.com/item?id=50965387",
+      "publishedAt": "2026-12-19T14:37:56Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "magodo/terraform-provider-ai",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50965305",
+      "title": "Terraform-provider-AI: A Terraform provider driven by AI",
+      "articleKey": "https://news.ycombinator.com/item?id=50965305",
+      "publishedAt": "2026-12-19T14:28:43Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "smartimberwolf-coder/us-china-2026-hts-tariff-dataset",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50965126",
+      "title": "Show HN: Open MIT 60-SKU Dec 2026 US-China HTS Tariff Dataset and CLI",
+      "articleKey": "https://news.ycombinator.com/item?id=50965126",
+      "publishedAt": "2026-12-19T14:11:30Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "nelson4ntonio-rgb/luct-3grid-ctrl",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50964933",
+      "title": "Deterministic C99 fixed-point 3-grid balancer (376B RAM, 0 float)",
+      "articleKey": "https://news.ycombinator.com/item?id=50964933",
+      "publishedAt": "2026-12-19T13:48:56Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "simonschubert/omalauncher",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50964894",
+      "title": "Show HN: Omalauncher 2.0 – Open-source voice screen control for Android",
+      "articleKey": "https://news.ycombinator.com/item?id=50964894",
+      "publishedAt": "2026-12-19T13:44:59Z"
+    },
+    {
+      "repoId": 1501159267,
+      "fullName": "BackMyStack/backmystack",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50964855",
+      "title": "Show HN: Backups for selfhosted apps made easy",
+      "articleKey": "https://news.ycombinator.com/item?id=50964855",
+      "publishedAt": "2026-12-19T13:39:24Z"
+    },
+    {
+      "repoId": 1501587996,
+      "fullName": "AugustusW/codekb-local-bridge",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50964755",
+      "title": "Show HN: Run awslabs/codekb locally without an AWS account",
+      "articleKey": "https://news.ycombinator.com/item?id=50964755",
+      "publishedAt": "2026-12-19T13:25:22Z"
+    },
+    {
+      "repoId": 1503263795,
+      "fullName": "288233197a-sudo/smk",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50964737",
+      "title": "Smk – Zero-copy streaming VCS in Rust without working trees",
+      "articleKey": "https://news.ycombinator.com/item?id=50964737",
+      "publishedAt": "2026-12-19T13:23:18Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "murat65536/dcat",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50964715",
+      "title": "Show HN: 3D model viewer that runs in the terminal",
+      "articleKey": "https://news.ycombinator.com/item?id=50964715",
+      "publishedAt": "2026-12-19T13:20:24Z"
+    },
+    {
+      "repoId": null,
+      "fullName": "uemacs-rs/uemacs-rs",
+      "source": "hacker-news",
+      "url": "https://news.ycombinator.com/item?id=50964547",
+      "title": "Uemacs-rs: a Rust port of Torvalds' MicroEMACS",
+      "articleKey": "https://news.ycombinator.com/item?id=50964547",
+      "publishedAt": "2026-12-19T12:56:15Z"
+    },
+    {
+      "repoId": 1489922521,
+      "fullName": "chiehmin/miband-pulse",
+      "source": "ruanyf-weekly",
+      "url": "https://github.com/ruanyf/weekly/blob/master/docs/issue-424.md",
+      "title": "Awesome 仓库不再 awesome",
+      "articleKey": "https://github.com/ruanyf/weekly/blob/master/docs/issue-424.md",
+      "publishedAt": "2026-12-18T00:16:43Z"
+    },
+    {
+      "repoId": 1056081236,
+      "fullName": "coneshare/coneshare",
+      "source": "ruanyf-weekly",
+      "url": "https://github.com/ruanyf/weekly/blob/master/docs/issue-424.md",
+      "title": "Awesome 仓库不再 awesome",
+      "articleKey": "https://github.com/ruanyf/weekly/blob/master/docs/issue-424.md",
+      "publishedAt": "2026-12-18T00:16:43Z"
+    },
+    {
+      "repoId": 1498604377,
+      "fullName": "Dreamt-Deer-Waking-Fish/galasphere-2027",
+      "source": "ruanyf-weekly",
+      "url": "https://github.com/ruanyf/weekly/blob/master/docs/issue-424.md",
+      "title": "Awesome 仓库不再 awesome",
+      "articleKey": "https://github.com/ruanyf/weekly/blob/master/docs/issue-424.md",
+      "publishedAt": "2026-12-18T00:16:43Z"
+    },
+    {
+      "repoId": 1134894674,
+      "fullName": "gfddmw/Lightweight-SRT",
+      "source": "ruanyf-weekly",
+      "url": "https://github.com/ruanyf/weekly/blob/master/docs/issue-424.md",
+      "title": "Awesome 仓库不再 awesome",
+      "articleKey": "https://github.com/ruanyf/weekly/blob/master/docs/issue-424.md",
+      "publishedAt": "2026-12-18T00:16:43Z"
+    },
+    {
+      "repoId": 1458981115,
+      "fullName": "holynova/photo-breakout",
+      "source": "ruanyf-weekly",
+      "url": "https://github.com/ruanyf/weekly/blob/master/docs/issue-424.md",
+      "title": "Awesome 仓库不再 awesome",
+      "articleKey": "https://github.com/ruanyf/weekly/blob/master/docs/issue-424.md",
+      "publishedAt": "2026-12-18T00:16:43Z"
+    },
+    {
+      "repoId": 1496302523,
+      "fullName": "Hugohong258/difftape",
+      "source": "ruanyf-weekly",
+      "url": "https://github.com/ruanyf/weekly/blob/master/docs/issue-424.md",
+      "title": "Awesome 仓库不再 awesome",
+      "articleKey": "https://github.com/ruanyf/weekly/blob/master/docs/issue-424.md",
+      "publishedAt": "2026-12-18T00:16:43Z"
+    },
+    {
+      "repoId": 1422379184,
+      "fullName": "Lyra-Language/termina",
+      "source": "ruanyf-weekly",
+      "url": "https://github.com/ruanyf/weekly/blob/master/docs/issue-424.md",
+      "title": "Awesome 仓库不再 awesome",
+      "articleKey": "https://github.com/ruanyf/weekly/blob/master/docs/issue-424.md",
+      "publishedAt": "2026-12-18T00:16:43Z"
+    },
+    {
+      "repoId": 1480545436,
+      "fullName": "mengdehong/GiliGili",
+      "source": "ruanyf-weekly",
+      "url": "https://github.com/ruanyf/weekly/blob/master/docs/issue-424.md",
+      "title": "Awesome 仓库不再 awesome",
+      "articleKey": "https://github.com/ruanyf/weekly/blob/master/docs/issue-424.md",
+      "publishedAt": "2026-12-18T00:16:43Z"
+    },
+    {
+      "repoId": 1461469885,
+      "fullName": "openboard-chat/openboard",
+      "source": "ruanyf-weekly",
+      "url": "https://github.com/ruanyf/weekly/blob/master/docs/issue-424.md",
+      "title": "Awesome 仓库不再 awesome",
+      "articleKey": "https://github.com/ruanyf/weekly/blob/master/docs/issue-424.md",
+      "publishedAt": "2026-12-18T00:16:43Z"
+    },
+    {
+      "repoId": 1471593203,
+      "fullName": "rokartur/rscode",
+      "source": "ruanyf-weekly",
+      "url": "https://github.com/ruanyf/weekly/blob/master/docs/issue-424.md",
+      "title": "Awesome 仓库不再 awesome",
+      "articleKey": "https://github.com/ruanyf/weekly/blob/master/docs/issue-424.md",
+      "publishedAt": "2026-12-18T00:16:43Z"
+    },
+    {
+      "repoId": 1496348416,
+      "fullName": "xiaoguo123456/qc-meteo",
+      "source": "ruanyf-weekly",
+      "url": "https://github.com/ruanyf/weekly/blob/master/docs/issue-424.md",
+      "title": "Awesome 仓库不再 awesome",
+      "articleKey": "https://github.com/ruanyf/weekly/blob/master/docs/issue-424.md",
+      "publishedAt": "2026-12-18T00:16:43Z"
+    }
+  ]
+}
