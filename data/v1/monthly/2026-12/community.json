@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "community",
-  "generatedAt": "2026-12-20T08:29:05Z",
+  "generatedAt": "2026-12-21T09:16:35Z",
   "window": {
     "start": "2026-12-01T00:00:00Z",
     "end": "2027-01-01T00:00:00Z"
@@ -65,12 +65,12 @@
       "fullName": "anthropics/rattle",
       "description": null,
       "language": "Rust",
-      "stars": 22458,
+      "stars": 27445,
       "createdAt": "2026-12-17T15:10:54Z",
       "topics": [],
       "url": "https://github.com/anthropics/rattle",
       "communitySourceCount": 1,
-      "mentionCount": 4,
+      "mentionCount": 9,
       "mentions": [
         {
           "source": "hacker-news",
@@ -91,6 +91,31 @@
           "source": "hacker-news",
           "url": "https://news.ycombinator.com/item?id=50968830",
           "title": "No Thanks"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50982500",
+          "title": "Show HN: Request for GPU Support in Ant Rattle"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50981113",
+          "title": "GitHub PR to delete Anthropic repo is not readable anymore"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50980416",
+          "title": "Show HN: Pel – A language for fast, provably correct software"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50979814",
+          "title": "No Thanks"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50979555",
+          "title": "Please consider making Rattle private"
         }
       ],
       "rank": 2
@@ -129,6 +154,54 @@
         }
       ],
       "rank": 3
+    },
+    {
+      "id": 1453357079,
+      "fullName": "Aaryan1524/Visualize",
+      "description": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
+      "language": "HTML",
+      "stars": 2443,
+      "createdAt": "2026-11-11T00:46:03Z",
+      "topics": [
+        "3d",
+        "agent-skill",
+        "agent-skills",
+        "algorithms",
+        "animation",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "data-structures",
+        "education",
+        "explainer",
+        "explorable-explanations",
+        "interactive-learning",
+        "svg",
+        "text-to-speech",
+        "threejs",
+        "visualization"
+      ],
+      "url": "https://github.com/Aaryan1524/Visualize",
+      "communitySourceCount": 1,
+      "mentionCount": 3,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50770010",
+          "title": "/visualize Turn a prompt into an interactive visual explainer"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50779997",
+          "title": "Visualize: Agent Skill that turns a one-line request into a step-through visual"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50980065",
+          "title": "Visualize: An Agent Skill that turns one-line requests into visual walkthroughs"
+        }
+      ],
+      "rank": 4
     },
     {
       "id": 1471422729,
@@ -173,7 +246,7 @@
           "title": "Beyond Linux. Beyond CUDA. Beyond the Operating System"
         }
       ],
-      "rank": 4
+      "rank": 5
     },
     {
       "id": 1221369134,
@@ -203,7 +276,7 @@
           "title": "Show HN: [ccbuild] A C++ build system where your build scripts are C++"
         }
       ],
-      "rank": 5
+      "rank": 6
     },
     {
       "id": 937253475,
@@ -233,7 +306,7 @@
           "title": "Claude Code bug causing reduced usage limits"
         }
       ],
-      "rank": 6
+      "rank": 7
     },
     {
       "id": 1501346750,
@@ -256,31 +329,6 @@
           "source": "hacker-news",
           "url": "https://news.ycombinator.com/item?id=50952109",
           "title": "No Way an AI Tool That Hacks LLM Endpoints"
-        }
-      ],
-      "rank": 7
-    },
-    {
-      "id": 1453357079,
-      "fullName": "Aaryan1524/Visualize",
-      "description": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
-      "language": "TypeScript",
-      "stars": 921,
-      "createdAt": "2026-11-11T00:46:03Z",
-      "topics": [],
-      "url": "https://github.com/Aaryan1524/Visualize",
-      "communitySourceCount": 1,
-      "mentionCount": 2,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50770010",
-          "title": "/visualize Turn a prompt into an interactive visual explainer"
-        },
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50779997",
-          "title": "Visualize: Agent Skill that turns a one-line request into a step-through visual"
         }
       ],
       "rank": 8
@@ -660,13 +708,13 @@
   "monthly": {
     "status": "collecting",
     "coveredFrom": "2026-12-06T00:59:38Z",
-    "asOf": "2026-12-20T08:29:04Z",
-    "observedDays": 15,
+    "asOf": "2026-12-21T09:16:34Z",
+    "observedDays": 16,
     "sourceDays": {
-      "hacker-news": 15,
-      "hello-github": 15,
+      "hacker-news": 16,
+      "hello-github": 16,
       "linux-do": 0,
-      "ruanyf-weekly": 15,
+      "ruanyf-weekly": 16,
       "github-repository-metadata": 1
     }
   }
