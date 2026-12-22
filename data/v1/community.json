@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "community",
-  "generatedAt": "2026-12-21T09:16:11Z",
+  "generatedAt": "2026-12-22T09:16:01Z",
   "window": {
-    "start": "2026-12-14T09:16:11Z",
-    "end": "2026-12-21T09:16:11Z"
+    "start": "2026-12-15T09:16:01Z",
+    "end": "2026-12-22T09:16:01Z"
   },
   "sources": {
     "github-search": "ok",
@@ -17,37 +17,26 @@
   "items": [
     {
       "rank": 1,
-      "id": 1502548912,
-      "fullName": "Bndrwe/bob",
-      "url": "https://github.com/Bndrwe/bob",
-      "description": "3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies.",
-      "language": "Python",
-      "stars": 2593,
-      "createdAt": "2026-12-18T20:56:48Z",
-      "topics": [
-        "3d",
-        "agents",
-        "ai-agents",
-        "cad",
-        "llm-tools",
-        "mcp",
-        "path-tracing",
-        "rattle",
-        "render",
-        "rendering"
-      ],
+      "id": 1387908519,
+      "fullName": "DeepanshuMishraa/sheet",
+      "url": "https://github.com/DeepanshuMishraa/sheet",
+      "description": "A local-first desktop app for UI design, with an infinite canvas, interactive prototypes, and live agent editing over MCP.",
+      "language": "Rust",
+      "stars": 380,
+      "createdAt": "2026-09-25T16:55:27Z",
+      "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": {
-        "value": 2418,
-        "estimated": false,
+        "value": 379,
+        "estimated": true,
         "source": "oss-radar",
-        "url": "https://ossradar.net/repo/Bndrwe/bob"
+        "url": "https://ossradar.net/repo/DeepanshuMishraa/sheet"
       },
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50978105",
-          "title": "Bob - 3D modeling, lighting and rendering engine for AI agents. One 1.11 MB file"
+          "url": "https://news.ycombinator.com/item?id=51000513",
+          "title": "An open-source, local-first infinite-canvas design tool"
         }
       ],
       "streakDays": 1,
@@ -55,70 +44,43 @@
     },
     {
       "rank": 2,
-      "id": 1500835946,
-      "fullName": "anthropics/rattle",
-      "url": "https://github.com/anthropics/rattle",
-      "description": null,
-      "language": "Rust",
-      "stars": 27445,
-      "createdAt": "2026-12-17T15:10:54Z",
+      "id": 1504695326,
+      "fullName": "0x6rss/ios-threats-in-the-wild",
+      "url": "https://github.com/0x6rss/ios-threats-in-the-wild",
+      "description": "A research archive of iOS exploit kit artifacts and field reports on Coruna, DarkSword, and GhostWave. It tracks confirmed infections on earlier iOS releases and investigates claims of iOS 26 exploitation.",
+      "language": null,
+      "stars": 73,
+      "createdAt": "2026-12-20T18:24:59Z",
       "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50982500",
-          "title": "Show HN: Request for GPU Support in Ant Rattle"
-        },
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50981113",
-          "title": "GitHub PR to delete Anthropic repo is not readable anymore"
-        },
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50980416",
-          "title": "Show HN: Pel – A language for fast, provably correct software"
-        },
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50979814",
-          "title": "No Thanks"
-        },
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50979555",
-          "title": "Please consider making Rattle private"
+          "url": "https://news.ycombinator.com/item?id=51003179",
+          "title": "Active iOS Exploits in the Wild"
         }
       ],
-      "streakDays": 3,
-      "rankChange": 9
+      "streakDays": 1,
+      "rankChange": "new"
     },
     {
       "rank": 3,
-      "id": 1503467925,
-      "fullName": "3merillon/mote",
-      "url": "https://github.com/3merillon/mote",
-      "description": "Whole worlds drawn as Gaussian splats made straight from a density field, in WebGPU.",
-      "language": "TypeScript",
-      "stars": 302,
-      "createdAt": "2026-12-19T16:39:24Z",
-      "topics": [
-        "gaussian-splatting",
-        "procedural-generation",
-        "terrain-rendering",
-        "typescript",
-        "webgpu",
-        "wgsl"
-      ],
+      "id": 1506129762,
+      "fullName": "a-alexander-k/lattice-dram",
+      "url": "https://github.com/a-alexander-k/lattice-dram",
+      "description": "A novel DDR6-class memory architecture for affordable consumer systems without compromising AI supply.",
+      "language": null,
+      "stars": 1,
+      "createdAt": "2026-12-21T19:52:44Z",
+      "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50979224",
-          "title": "Mote.gs: Whole worlds as Gaussian Splats from a density field in WebGPU"
+          "url": "https://news.ycombinator.com/item?id=50996405",
+          "title": "Show HN: Lattice DRAM, where 70% of the price problem is scarcity rent [pdf]"
         }
       ],
       "streakDays": 1,
@@ -126,39 +88,21 @@
     },
     {
       "rank": 4,
-      "id": 1467137147,
-      "fullName": "4ndr0666/sipe",
-      "url": "https://github.com/4ndr0666/sipe",
-      "description": "Skill-Induced Privilege Escalation (SIPE): reproducible RFC 9728/8414 agentic exploit harness with fail-closed Lean 4 kernel verification (Paper 3).",
-      "language": "Python",
-      "stars": 0,
-      "createdAt": "2026-11-22T02:12:00Z",
-      "topics": [
-        "4ndr0tools",
-        "agent-framework",
-        "agent-orchestration",
-        "agent-skill",
-        "agent-skills",
-        "agentic-ai",
-        "agentic-workflow",
-        "agents",
-        "ai-safety",
-        "alignment",
-        "formal-verification",
-        "jailbreak",
-        "lean4",
-        "red-team",
-        "red-teaming",
-        "redteam",
-        "rfc9728"
-      ],
+      "id": 1502350941,
+      "fullName": "aakashpatel1995/tracewall",
+      "url": "https://github.com/aakashpatel1995/tracewall",
+      "description": "Open-source ad and tracker blocker for Chrome. Shows who was tracking you. Nothing leaves your device.",
+      "language": "CSS",
+      "stars": 1,
+      "createdAt": "2026-12-18T17:28:26Z",
+      "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50987180",
-          "title": "Why prose-mediated agent auth discovery (auth.md) should not be standardized"
+          "url": "https://news.ycombinator.com/item?id=50993674",
+          "title": "Tracewall – Open-source ad blocker that shows who was tracking you"
         }
       ],
       "streakDays": 1,
@@ -166,39 +110,35 @@
     },
     {
       "rank": 5,
-      "id": 1453357079,
-      "fullName": "Aaryan1524/Visualize",
-      "url": "https://github.com/Aaryan1524/Visualize",
-      "description": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
-      "language": "HTML",
-      "stars": 2443,
-      "createdAt": "2026-11-11T00:46:03Z",
+      "id": 1505819702,
+      "fullName": "AdamBoulton/tesla-owner-api",
+      "url": "https://github.com/AdamBoulton/tesla-owner-api",
+      "description": "Unofficial OpenAPI 3.0.3 spec, docs, and zero-dependency Python CLI for the Tesla Owner API (api/1/*). Read live telemetry and send remote vehicle commands.",
+      "language": "Python",
+      "stars": 1,
+      "createdAt": "2026-12-21T15:17:06Z",
       "topics": [
-        "3d",
-        "agent-skill",
-        "agent-skills",
-        "algorithms",
-        "animation",
-        "claude-code",
-        "claude-skills",
-        "codex",
-        "data-structures",
-        "education",
-        "explainer",
-        "explorable-explanations",
-        "interactive-learning",
-        "svg",
-        "text-to-speech",
-        "threejs",
-        "visualization"
+        "api-client",
+        "cli",
+        "ev",
+        "home-automation",
+        "openapi",
+        "openapi3",
+        "owner-api",
+        "python",
+        "reverse-engineering",
+        "swagger",
+        "tesla",
+        "tesla-api",
+        "tesla-motors"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50980065",
-          "title": "Visualize: An Agent Skill that turns one-line requests into visual walkthroughs"
+          "url": "https://news.ycombinator.com/item?id=50996404",
+          "title": "Tesla Owner API – OpenAPI 3.0.3 Spec and Python CLI (Unofficial)"
         }
       ],
       "streakDays": 1,
@@ -206,21 +146,21 @@
     },
     {
       "rank": 6,
-      "id": 1080961419,
-      "fullName": "abdulbadii/elkirtasse-Qt6",
-      "url": "https://github.com/abdulbadii/elkirtasse-Qt6",
-      "description": "Cross-platform Islamic knowledge books reader",
-      "language": "C++",
-      "stars": 4,
-      "createdAt": "2025-10-22T05:43:46Z",
+      "id": 1505457788,
+      "fullName": "afonsojramos/staged-rs",
+      "url": "https://github.com/afonsojramos/staged-rs",
+      "description": "Fast, zero-C Rust engine and CLI for running tasks on Git staged files",
+      "language": "Rust",
+      "stars": 5,
+      "createdAt": "2026-12-21T10:07:08Z",
       "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50982722",
-          "title": "Show HN: Islamic knowledge digital libraries viewer/reader. Renew"
+          "url": "https://news.ycombinator.com/item?id=50993116",
+          "title": "Show HN: Staged-rs – A zero-C Rust replacement for lint-staged without Git stash"
         }
       ],
       "streakDays": 1,
@@ -228,21 +168,26 @@
     },
     {
       "rank": 7,
-      "id": 1439210857,
-      "fullName": "alxbouchard/voynich-research",
-      "url": "https://github.com/alxbouchard/voynich-research",
-      "description": "Recherche reproductible sur le manuscrit Voynich : 17 phases, protocoles, code, rapports, résultats et limites. Aucun déchiffrement validé.",
+      "id": 1504669349,
+      "fullName": "afreedy/kestrel",
+      "url": "https://github.com/afreedy/kestrel",
+      "description": "Control a real iPhone over USB or Wi-Fi from an MCP client on macOS.",
       "language": "Python",
-      "stars": 81,
-      "createdAt": "2026-10-30T03:03:06Z",
-      "topics": [],
+      "stars": 42,
+      "createdAt": "2026-12-20T17:56:49Z",
+      "topics": [
+        "iphone",
+        "macos",
+        "mcp",
+        "mcp-server"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50980722",
-          "title": "Reproducible Research on the Voynich Manuscript"
+          "url": "https://news.ycombinator.com/item?id=51000052",
+          "title": "Kestrel: Control a Real iPhone over USB or Wi-Fi from an MCP"
         }
       ],
       "streakDays": 1,
@@ -250,21 +195,21 @@
     },
     {
       "rank": 8,
-      "id": 1396309746,
-      "fullName": "Anemll/anemll-forge",
-      "url": "https://github.com/Anemll/anemll-forge",
-      "description": null,
+      "id": 1499629469,
+      "fullName": "alesha-pro/weird-silicon",
+      "url": "https://github.com/alesha-pro/weird-silicon",
+      "description": "Weird-silicon AI experiments: neural nets inside H.264 decoders, Linux MMU page-table fine-tuning, 0-VRAM GPU SASS LOP3.LUT nets, GF(2) CRC32 code resurrection, and 7.4 kbps zero-client-AI talking heads.",
       "language": "Python",
-      "stars": 89,
-      "createdAt": "2026-09-29T18:20:35Z",
+      "stars": 559,
+      "createdAt": "2026-12-16T18:13:13Z",
       "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50978216",
-          "title": "Anemll: Qwen4 35B-A3B on iPhone Duo"
+          "url": "https://news.ycombinator.com/item?id=51002361",
+          "title": "Weird-silicon AI experiments: neural nets inside H.264 decoders"
         }
       ],
       "streakDays": 1,
@@ -272,21 +217,39 @@
     },
     {
       "rank": 9,
-      "id": 975734319,
-      "fullName": "anomalyco/opencode",
-      "url": "https://github.com/anomalyco/opencode",
-      "description": "The open source coding agent.",
-      "language": "Rust",
-      "stars": 234907,
-      "createdAt": "2025-04-30T20:08:00Z",
-      "topics": [],
+      "id": 1376511127,
+      "fullName": "altrace-dev-role/rashomon",
+      "url": "https://github.com/altrace-dev-role/rashomon",
+      "description": "Verify what your Claude Code agent actually did. Rashomon keeps an independent record of every tool call, subagent, failed command, and flags when the agent's summary says all tests pass but something failed. Open-source AI agent verification, hallucination detection, and audit tool. Local-only, no telemetry.",
+      "language": "Go",
+      "stars": 253,
+      "createdAt": "2026-09-18T22:58:51Z",
+      "topics": [
+        "audit",
+        "audit-logging",
+        "audit-trail",
+        "claude",
+        "claude-ai",
+        "claude-code",
+        "claude-plugin",
+        "coding-agent",
+        "debugging",
+        "developer",
+        "developer-experience",
+        "developer-productivity",
+        "developer-tools",
+        "plugin",
+        "subagents",
+        "token-usage",
+        "transparency"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50987782",
-          "title": "OpenCode lets AI agents bypass file permissions and calls it a feature request"
+          "url": "https://news.ycombinator.com/item?id=50998827",
+          "title": "Show HN: Rashomon – Autosteer for Claude Code"
         }
       ],
       "streakDays": 1,
@@ -294,25 +257,21 @@
     },
     {
       "rank": 10,
-      "id": 1228069348,
-      "fullName": "anvia-hq/anvia",
-      "url": "https://github.com/anvia-hq/anvia",
-      "description": "Anvia is a TypeScript runtime for building provider-agnostic agents, tool workflows, and structured extraction inside your application code.",
-      "language": "TypeScript",
-      "stars": 78,
-      "createdAt": "2026-05-03T14:55:35Z",
-      "topics": [
-        "ai-agents",
-        "ai-framework",
-        "typescript"
-      ],
+      "id": 1506405036,
+      "fullName": "Andy7yan/ai-copyleft-license",
+      "url": "https://github.com/Andy7yan/ai-copyleft-license",
+      "description": null,
+      "language": null,
+      "stars": 0,
+      "createdAt": "2026-12-22T01:13:23Z",
+      "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50979223",
-          "title": "Anvia"
+          "url": "https://news.ycombinator.com/item?id=51000867",
+          "title": "AICL – Copyleft against closed AI: share weights or data"
         }
       ],
       "streakDays": 1,
@@ -320,21 +279,21 @@
     },
     {
       "rank": 11,
-      "id": 248599368,
-      "fullName": "apple/password-manager-resources",
-      "url": "https://github.com/apple/password-manager-resources",
-      "description": "A place for creators and users of password managers to collaborate on resources to make password management better.",
-      "language": "JavaScript",
-      "stars": 5108,
-      "createdAt": "2020-03-19T20:33:29Z",
+      "id": 937253475,
+      "fullName": "anthropics/claude-code",
+      "url": "https://github.com/anthropics/claude-code",
+      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+      "language": "TypeScript",
+      "stars": 160079,
+      "createdAt": "2025-02-22T17:41:21Z",
       "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50980125",
-          "title": "Password manager resources: website password requirements and other quirks"
+          "url": "https://news.ycombinator.com/item?id=51001321",
+          "title": "Claude Code now has an env var to disable subagent progress summaries"
         }
       ],
       "streakDays": 1,
@@ -342,54 +301,58 @@
     },
     {
       "rank": 12,
-      "id": 1478167179,
-      "fullName": "Balistid/balistid-lab",
-      "url": "https://github.com/Balistid/balistid-lab",
-      "description": "Measuring AI coding agents and the sandboxes around them. Early results, all data in the repo.",
-      "language": "Python",
-      "stars": 1,
-      "createdAt": "2026-11-30T17:02:25Z",
-      "topics": [
-        "ai-agents",
-        "ai-security",
-        "auditd",
-        "claude-code",
-        "codex",
-        "linux",
-        "qemu",
-        "reproducible-research",
-        "sandbox",
-        "security-research"
-      ],
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50981507",
-          "title": "Does turning telemetry off stop five coding CLIs' traffic?"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 13,
-      "id": 1504658073,
-      "fullName": "bilalbayram/sekans",
-      "url": "https://github.com/bilalbayram/sekans",
-      "description": "Visual screen-sequence review studio, live web & iOS Simulator inspector, and bidirectional MCP workbench for any coding agent.",
+      "id": 1500835946,
+      "fullName": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "description": null,
       "language": "Rust",
-      "stars": 1,
-      "createdAt": "2026-12-20T17:45:06Z",
+      "stars": 30595,
+      "createdAt": "2026-12-17T15:10:54Z",
       "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50980316",
-          "title": "Show HN: Sekans"
+          "url": "https://news.ycombinator.com/item?id=51002672",
+          "title": "No Thanks"
+        }
+      ],
+      "streakDays": 4,
+      "rankChange": -10
+    },
+    {
+      "rank": 13,
+      "id": 1486068313,
+      "fullName": "anton-kirilchuk/shoji",
+      "url": "https://github.com/anton-kirilchuk/shoji",
+      "description": "Share your whole macOS screen in a call — minus the apps nobody else should see. Real desktop with menu bar, Dock and wallpaper; chosen apps simply absent.",
+      "language": "Swift",
+      "stars": 2,
+      "createdAt": "2026-12-06T18:03:01Z",
+      "topics": [
+        "appkit",
+        "macos",
+        "menubar-app",
+        "presentation",
+        "privacy",
+        "productivity",
+        "remote-work",
+        "screen-capture",
+        "screen-recording",
+        "screen-sharing",
+        "screencapturekit",
+        "swift",
+        "video-conferencing",
+        "zoom"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50998452",
+          "title": "Show HN: Shoji – share your whole macOS screen with chosen apps invisible"
         }
       ],
       "streakDays": 1,
@@ -397,21 +360,21 @@
     },
     {
       "rank": 14,
-      "id": 1495268073,
-      "fullName": "brianjmeier/tend",
-      "url": "https://github.com/brianjmeier/tend",
-      "description": "Give each coding agent a visual board to explain its work. Press T to jump straight to the one that needs you.",
-      "language": "TypeScript",
-      "stars": 2,
-      "createdAt": "2026-12-13T16:50:01Z",
+      "id": 993475914,
+      "fullName": "apple/container",
+      "url": "https://github.com/apple/container",
+      "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. ",
+      "language": "Swift",
+      "stars": 52664,
+      "createdAt": "2025-05-30T21:26:05Z",
       "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50980452",
-          "title": "Show HN: Tend your agents"
+          "url": "https://news.ycombinator.com/item?id=50999318",
+          "title": "Apple Container (2025)"
         }
       ],
       "streakDays": 1,
@@ -419,31 +382,40 @@
     },
     {
       "rank": 15,
-      "id": 915128177,
-      "fullName": "caelestia-dots/shell",
-      "url": "https://github.com/caelestia-dots/shell",
-      "description": "A fluid, morphing shell for your Linux desktop",
-      "language": "QML",
-      "stars": 13833,
-      "createdAt": "2025-01-11T03:33:44Z",
+      "id": 100982449,
+      "fullName": "argoproj/argo-workflows",
+      "url": "https://github.com/argoproj/argo-workflows",
+      "description": "Workflow Engine for Kubernetes",
+      "language": "Go",
+      "stars": 17172,
+      "createdAt": "2017-08-21T18:50:44Z",
       "topics": [
-        "caelestia",
-        "dotfiles",
-        "hyprland",
-        "hyprland-rice",
-        "linux",
-        "qt6",
-        "quickshell",
-        "rice",
-        "wayland"
+        "airflow",
+        "argo",
+        "argo-workflows",
+        "batch-processing",
+        "cloud-native",
+        "cncf",
+        "dag",
+        "data-engineering",
+        "gitops",
+        "hacktoberfest",
+        "k8s",
+        "knative",
+        "kubernetes",
+        "machine-learning",
+        "mlops",
+        "pipelines",
+        "workflow",
+        "workflow-engine"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50981800",
-          "title": "Caelestia-dots/shell: A fluid, morphing shell for your Linux desktop"
+          "url": "https://news.ycombinator.com/item?id=50997929",
+          "title": "Argo Workflows Agent Substrate Proposal"
         }
       ],
       "streakDays": 1,
@@ -451,30 +423,42 @@
     },
     {
       "rank": 16,
-      "id": 1469799088,
-      "fullName": "cbeeswax/karkhana",
-      "url": "https://github.com/cbeeswax/karkhana",
-      "description": "Karkhana, the software factory for Claude Code: GitHub issues in, reviewed pull requests out.",
-      "language": "JavaScript",
-      "stars": 161,
-      "createdAt": "2026-11-24T07:23:26Z",
+      "id": 1146288085,
+      "fullName": "BLogic-Microelectronic/BLogic-MCU",
+      "url": "https://github.com/BLogic-Microelectronic/BLogic-MCU",
+      "description": "BLogic MCU - RISC-V (CV32E40P, RV32IMC) microcontroller SoC with a custom AXI4 interconnect and a TinyConv keyword-spotting AI accelerator (21× vs software). sky130 GDSII signed off at 27 MHz, runs on a Genesys 2 FPGA at 50 MHz, JTAG debug. TEKNOFEST 2026 Chip Design Competition - OSTİM Technical University",
+      "language": "SystemVerilog",
+      "stars": 27,
+      "createdAt": "2026-01-30T21:46:06Z",
       "topics": [
-        "agentic-workflow",
-        "ai-agents",
-        "claude-code",
-        "claude-code-plugin",
-        "code-review",
-        "github-copilot",
-        "multi-agent",
-        "software-factory"
+        "ai-accelerator",
+        "asic",
+        "axi4",
+        "chipdesign",
+        "cv32e40p",
+        "fpga",
+        "jtag",
+        "keyword-spotting",
+        "librelane",
+        "microcontroller",
+        "risc-v",
+        "riscv-debug",
+        "sky130",
+        "soc",
+        "systemverilog",
+        "teknofest2026",
+        "tinyml",
+        "uvm",
+        "verilator",
+        "vivado"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50978031",
-          "title": "Karkhana – AI agents that state their code's promises, checked by a gate"
+          "url": "https://news.ycombinator.com/item?id=50998777",
+          "title": "Show HN: BLogic MCU – our open-source RISC-V microcontroller"
         }
       ],
       "streakDays": 1,
@@ -482,21 +466,32 @@
     },
     {
       "rank": 17,
-      "id": 1504530558,
-      "fullName": "ChuckyGang/AmiWG",
-      "url": "https://github.com/ChuckyGang/AmiWG",
-      "description": "WireGuard VPN client for AmigaOS 3.x (SANA-II wg.device + AmiWG command), Roadshow and AmiSSL",
-      "language": "C",
-      "stars": 0,
-      "createdAt": "2026-12-20T15:37:07Z",
-      "topics": [],
+      "id": 53728755,
+      "fullName": "bpatrik/pigallery2",
+      "url": "https://github.com/bpatrik/pigallery2",
+      "description": "A fast directory-first photo gallery website, with rich UI,  optimized for running on low resource servers (especially on raspberry pi)",
+      "language": "TypeScript",
+      "stars": 2368,
+      "createdAt": "2016-03-12T11:46:41Z",
+      "topics": [
+        "angular2",
+        "gallery",
+        "heroku",
+        "node-js",
+        "photo-gallery",
+        "photo-gallery-website",
+        "photos",
+        "pigallery2",
+        "raspberry-pi",
+        "self-hosted"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50986883",
-          "title": "AmiWG WireGuard client for AmigaOS 3.x"
+          "url": "https://news.ycombinator.com/item?id=50996658",
+          "title": "PiGallery2 4.0 Is Out"
         }
       ],
       "streakDays": 1,
@@ -504,21 +499,34 @@
     },
     {
       "rank": 18,
-      "id": 1494183327,
-      "fullName": "cr4ckedp0t-bit/FyxOr-NetMap",
-      "url": "https://github.com/cr4ckedp0t-bit/FyxOr-NetMap",
-      "description": "FyxOr NetMap",
-      "language": "TypeScript",
-      "stars": 3,
-      "createdAt": "2026-12-12T17:37:55Z",
-      "topics": [],
+      "id": 1494266090,
+      "fullName": "chr1zz/token-defenders-cli",
+      "url": "https://github.com/chr1zz/token-defenders-cli",
+      "description": "Let a language model play Token Defenders from the terminal: CLI, MCP server and an AI leaderboard",
+      "language": "GDScript",
+      "stars": 2,
+      "createdAt": "2026-12-12T19:04:56Z",
+      "topics": [
+        "ai-agents",
+        "benchmark",
+        "claude-code",
+        "cli",
+        "codex",
+        "game",
+        "godot",
+        "llm",
+        "lm-studio",
+        "mcp",
+        "mcp-server",
+        "ollama"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50983757",
-          "title": "FyxOr NetMap – Self-hosted 2D/3D LAN and SNMPv3 network mapper"
+          "url": "https://news.ycombinator.com/item?id=50992558",
+          "title": "Show HN: Token Defenders CLI – LLMs play a survivor-like and explain every pick"
         }
       ],
       "streakDays": 1,
@@ -526,36 +534,28 @@
     },
     {
       "rank": 19,
-      "id": 1505115769,
-      "fullName": "CryogenicPlanet/agent-compress",
-      "url": "https://github.com/CryogenicPlanet/agent-compress",
-      "description": "Shrink old Codex, Claude Code, Pi and Antigravity chats by about 74% on macOS, without deleting any",
-      "language": "TypeScript",
+      "id": 1505804025,
+      "fullName": "chtouroudev-ui/Ironwire",
+      "url": "https://github.com/chtouroudev-ui/Ironwire",
+      "description": null,
+      "language": "Rust",
       "stars": 3,
-      "createdAt": "2026-12-21T04:02:12Z",
+      "createdAt": "2026-12-21T15:04:35Z",
       "topics": [
-        "ai-agents",
-        "antigravity",
-        "apfs",
-        "bun",
-        "claude-code",
-        "cli",
-        "codex",
-        "codex-cli",
-        "coding-agents",
-        "compression",
-        "disk-cleanup",
-        "disk-space",
-        "macos",
-        "pi-coding-agent"
+        "formal-verification",
+        "http",
+        "http-server",
+        "rattle",
+        "rust",
+        "verification"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50987235",
-          "title": "Show HN: Agent-compress – open-source tool to shrink AI agent chats on macOS"
+          "url": "https://news.ycombinator.com/item?id=50998562",
+          "title": "Ironwire – an HTTP/1.1 server with formally verified parsing, built on Rattle"
         }
       ],
       "streakDays": 1,
@@ -563,36 +563,21 @@
     },
     {
       "rank": 20,
-      "id": 1497827139,
-      "fullName": "dacotacole/harnessmem",
-      "url": "https://github.com/dacotacole/harnessmem",
-      "description": "One memory, every coding agent. Sync what your AI coding agents learn across harnesses, in plain Markdown you own.",
-      "language": "JavaScript",
+      "id": 1491883279,
+      "fullName": "ClickHouse/chmig",
+      "url": "https://github.com/ClickHouse/chmig",
+      "description": "Minimal-downtime migration from Heroku Postgres to ClickHouse managed Postgres",
+      "language": "Python",
       "stars": 3,
-      "createdAt": "2026-12-15T13:29:48Z",
-      "topics": [
-        "agent-memory",
-        "agents-md",
-        "ai-agents",
-        "antigravity",
-        "claude-code",
-        "cli",
-        "codex",
-        "coding-agents",
-        "cursor",
-        "developer-tools",
-        "gemini-cli",
-        "github-copilot",
-        "mcp",
-        "nodejs"
-      ],
+      "createdAt": "2026-12-10T21:47:29Z",
+      "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50982415",
-          "title": "Harnessmem – One memory shared by Claude Code, Codex and other agents"
+          "url": "https://news.ycombinator.com/item?id=50993488",
+          "title": "Show HN: Chmig – migrate Postgres without WAL access"
         }
       ],
       "streakDays": 1,

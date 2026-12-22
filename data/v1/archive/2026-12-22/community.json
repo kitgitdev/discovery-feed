@@ -1,0 +1,587 @@
+{
+  "schemaVersion": 1,
+  "kind": "community",
+  "generatedAt": "2026-12-22T09:16:01Z",
+  "window": {
+    "start": "2026-12-15T09:16:01Z",
+    "end": "2026-12-22T09:16:01Z"
+  },
+  "sources": {
+    "github-search": "ok",
+    "hacker-news": "ok",
+    "hello-github": "ok",
+    "linux-do": "unavailable",
+    "oss-radar": "ok",
+    "github-repository-metadata": "partial"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "id": 1387908519,
+      "fullName": "DeepanshuMishraa/sheet",
+      "url": "https://github.com/DeepanshuMishraa/sheet",
+      "description": "A local-first desktop app for UI design, with an infinite canvas, interactive prototypes, and live agent editing over MCP.",
+      "language": "Rust",
+      "stars": 380,
+      "createdAt": "2026-09-25T16:55:27Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": {
+        "value": 379,
+        "estimated": true,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/DeepanshuMishraa/sheet"
+      },
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51000513",
+          "title": "An open-source, local-first infinite-canvas design tool"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 2,
+      "id": 1504695326,
+      "fullName": "0x6rss/ios-threats-in-the-wild",
+      "url": "https://github.com/0x6rss/ios-threats-in-the-wild",
+      "description": "A research archive of iOS exploit kit artifacts and field reports on Coruna, DarkSword, and GhostWave. It tracks confirmed infections on earlier iOS releases and investigates claims of iOS 26 exploitation.",
+      "language": null,
+      "stars": 73,
+      "createdAt": "2026-12-20T18:24:59Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51003179",
+          "title": "Active iOS Exploits in the Wild"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 3,
+      "id": 1506129762,
+      "fullName": "a-alexander-k/lattice-dram",
+      "url": "https://github.com/a-alexander-k/lattice-dram",
+      "description": "A novel DDR6-class memory architecture for affordable consumer systems without compromising AI supply.",
+      "language": null,
+      "stars": 1,
+      "createdAt": "2026-12-21T19:52:44Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50996405",
+          "title": "Show HN: Lattice DRAM, where 70% of the price problem is scarcity rent [pdf]"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 4,
+      "id": 1502350941,
+      "fullName": "aakashpatel1995/tracewall",
+      "url": "https://github.com/aakashpatel1995/tracewall",
+      "description": "Open-source ad and tracker blocker for Chrome. Shows who was tracking you. Nothing leaves your device.",
+      "language": "CSS",
+      "stars": 1,
+      "createdAt": "2026-12-18T17:28:26Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50993674",
+          "title": "Tracewall – Open-source ad blocker that shows who was tracking you"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 5,
+      "id": 1505819702,
+      "fullName": "AdamBoulton/tesla-owner-api",
+      "url": "https://github.com/AdamBoulton/tesla-owner-api",
+      "description": "Unofficial OpenAPI 3.0.3 spec, docs, and zero-dependency Python CLI for the Tesla Owner API (api/1/*). Read live telemetry and send remote vehicle commands.",
+      "language": "Python",
+      "stars": 1,
+      "createdAt": "2026-12-21T15:17:06Z",
+      "topics": [
+        "api-client",
+        "cli",
+        "ev",
+        "home-automation",
+        "openapi",
+        "openapi3",
+        "owner-api",
+        "python",
+        "reverse-engineering",
+        "swagger",
+        "tesla",
+        "tesla-api",
+        "tesla-motors"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50996404",
+          "title": "Tesla Owner API – OpenAPI 3.0.3 Spec and Python CLI (Unofficial)"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 6,
+      "id": 1505457788,
+      "fullName": "afonsojramos/staged-rs",
+      "url": "https://github.com/afonsojramos/staged-rs",
+      "description": "Fast, zero-C Rust engine and CLI for running tasks on Git staged files",
+      "language": "Rust",
+      "stars": 5,
+      "createdAt": "2026-12-21T10:07:08Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50993116",
+          "title": "Show HN: Staged-rs – A zero-C Rust replacement for lint-staged without Git stash"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 7,
+      "id": 1504669349,
+      "fullName": "afreedy/kestrel",
+      "url": "https://github.com/afreedy/kestrel",
+      "description": "Control a real iPhone over USB or Wi-Fi from an MCP client on macOS.",
+      "language": "Python",
+      "stars": 42,
+      "createdAt": "2026-12-20T17:56:49Z",
+      "topics": [
+        "iphone",
+        "macos",
+        "mcp",
+        "mcp-server"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51000052",
+          "title": "Kestrel: Control a Real iPhone over USB or Wi-Fi from an MCP"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 8,
+      "id": 1499629469,
+      "fullName": "alesha-pro/weird-silicon",
+      "url": "https://github.com/alesha-pro/weird-silicon",
+      "description": "Weird-silicon AI experiments: neural nets inside H.264 decoders, Linux MMU page-table fine-tuning, 0-VRAM GPU SASS LOP3.LUT nets, GF(2) CRC32 code resurrection, and 7.4 kbps zero-client-AI talking heads.",
+      "language": "Python",
+      "stars": 559,
+      "createdAt": "2026-12-16T18:13:13Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51002361",
+          "title": "Weird-silicon AI experiments: neural nets inside H.264 decoders"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 9,
+      "id": 1376511127,
+      "fullName": "altrace-dev-role/rashomon",
+      "url": "https://github.com/altrace-dev-role/rashomon",
+      "description": "Verify what your Claude Code agent actually did. Rashomon keeps an independent record of every tool call, subagent, failed command, and flags when the agent's summary says all tests pass but something failed. Open-source AI agent verification, hallucination detection, and audit tool. Local-only, no telemetry.",
+      "language": "Go",
+      "stars": 253,
+      "createdAt": "2026-09-18T22:58:51Z",
+      "topics": [
+        "audit",
+        "audit-logging",
+        "audit-trail",
+        "claude",
+        "claude-ai",
+        "claude-code",
+        "claude-plugin",
+        "coding-agent",
+        "debugging",
+        "developer",
+        "developer-experience",
+        "developer-productivity",
+        "developer-tools",
+        "plugin",
+        "subagents",
+        "token-usage",
+        "transparency"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50998827",
+          "title": "Show HN: Rashomon – Autosteer for Claude Code"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 10,
+      "id": 1506405036,
+      "fullName": "Andy7yan/ai-copyleft-license",
+      "url": "https://github.com/Andy7yan/ai-copyleft-license",
+      "description": null,
+      "language": null,
+      "stars": 0,
+      "createdAt": "2026-12-22T01:13:23Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51000867",
+          "title": "AICL – Copyleft against closed AI: share weights or data"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 11,
+      "id": 937253475,
+      "fullName": "anthropics/claude-code",
+      "url": "https://github.com/anthropics/claude-code",
+      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+      "language": "TypeScript",
+      "stars": 160079,
+      "createdAt": "2025-02-22T17:41:21Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51001321",
+          "title": "Claude Code now has an env var to disable subagent progress summaries"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 12,
+      "id": 1500835946,
+      "fullName": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "description": null,
+      "language": "Rust",
+      "stars": 30595,
+      "createdAt": "2026-12-17T15:10:54Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51002672",
+          "title": "No Thanks"
+        }
+      ],
+      "streakDays": 4,
+      "rankChange": -10
+    },
+    {
+      "rank": 13,
+      "id": 1486068313,
+      "fullName": "anton-kirilchuk/shoji",
+      "url": "https://github.com/anton-kirilchuk/shoji",
+      "description": "Share your whole macOS screen in a call — minus the apps nobody else should see. Real desktop with menu bar, Dock and wallpaper; chosen apps simply absent.",
+      "language": "Swift",
+      "stars": 2,
+      "createdAt": "2026-12-06T18:03:01Z",
+      "topics": [
+        "appkit",
+        "macos",
+        "menubar-app",
+        "presentation",
+        "privacy",
+        "productivity",
+        "remote-work",
+        "screen-capture",
+        "screen-recording",
+        "screen-sharing",
+        "screencapturekit",
+        "swift",
+        "video-conferencing",
+        "zoom"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50998452",
+          "title": "Show HN: Shoji – share your whole macOS screen with chosen apps invisible"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 14,
+      "id": 993475914,
+      "fullName": "apple/container",
+      "url": "https://github.com/apple/container",
+      "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. ",
+      "language": "Swift",
+      "stars": 52664,
+      "createdAt": "2025-05-30T21:26:05Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50999318",
+          "title": "Apple Container (2025)"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 15,
+      "id": 100982449,
+      "fullName": "argoproj/argo-workflows",
+      "url": "https://github.com/argoproj/argo-workflows",
+      "description": "Workflow Engine for Kubernetes",
+      "language": "Go",
+      "stars": 17172,
+      "createdAt": "2017-08-21T18:50:44Z",
+      "topics": [
+        "airflow",
+        "argo",
+        "argo-workflows",
+        "batch-processing",
+        "cloud-native",
+        "cncf",
+        "dag",
+        "data-engineering",
+        "gitops",
+        "hacktoberfest",
+        "k8s",
+        "knative",
+        "kubernetes",
+        "machine-learning",
+        "mlops",
+        "pipelines",
+        "workflow",
+        "workflow-engine"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50997929",
+          "title": "Argo Workflows Agent Substrate Proposal"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 16,
+      "id": 1146288085,
+      "fullName": "BLogic-Microelectronic/BLogic-MCU",
+      "url": "https://github.com/BLogic-Microelectronic/BLogic-MCU",
+      "description": "BLogic MCU - RISC-V (CV32E40P, RV32IMC) microcontroller SoC with a custom AXI4 interconnect and a TinyConv keyword-spotting AI accelerator (21× vs software). sky130 GDSII signed off at 27 MHz, runs on a Genesys 2 FPGA at 50 MHz, JTAG debug. TEKNOFEST 2026 Chip Design Competition - OSTİM Technical University",
+      "language": "SystemVerilog",
+      "stars": 27,
+      "createdAt": "2026-01-30T21:46:06Z",
+      "topics": [
+        "ai-accelerator",
+        "asic",
+        "axi4",
+        "chipdesign",
+        "cv32e40p",
+        "fpga",
+        "jtag",
+        "keyword-spotting",
+        "librelane",
+        "microcontroller",
+        "risc-v",
+        "riscv-debug",
+        "sky130",
+        "soc",
+        "systemverilog",
+        "teknofest2026",
+        "tinyml",
+        "uvm",
+        "verilator",
+        "vivado"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50998777",
+          "title": "Show HN: BLogic MCU – our open-source RISC-V microcontroller"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 17,
+      "id": 53728755,
+      "fullName": "bpatrik/pigallery2",
+      "url": "https://github.com/bpatrik/pigallery2",
+      "description": "A fast directory-first photo gallery website, with rich UI,  optimized for running on low resource servers (especially on raspberry pi)",
+      "language": "TypeScript",
+      "stars": 2368,
+      "createdAt": "2016-03-12T11:46:41Z",
+      "topics": [
+        "angular2",
+        "gallery",
+        "heroku",
+        "node-js",
+        "photo-gallery",
+        "photo-gallery-website",
+        "photos",
+        "pigallery2",
+        "raspberry-pi",
+        "self-hosted"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50996658",
+          "title": "PiGallery2 4.0 Is Out"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 18,
+      "id": 1494266090,
+      "fullName": "chr1zz/token-defenders-cli",
+      "url": "https://github.com/chr1zz/token-defenders-cli",
+      "description": "Let a language model play Token Defenders from the terminal: CLI, MCP server and an AI leaderboard",
+      "language": "GDScript",
+      "stars": 2,
+      "createdAt": "2026-12-12T19:04:56Z",
+      "topics": [
+        "ai-agents",
+        "benchmark",
+        "claude-code",
+        "cli",
+        "codex",
+        "game",
+        "godot",
+        "llm",
+        "lm-studio",
+        "mcp",
+        "mcp-server",
+        "ollama"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50992558",
+          "title": "Show HN: Token Defenders CLI – LLMs play a survivor-like and explain every pick"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 19,
+      "id": 1505804025,
+      "fullName": "chtouroudev-ui/Ironwire",
+      "url": "https://github.com/chtouroudev-ui/Ironwire",
+      "description": null,
+      "language": "Rust",
+      "stars": 3,
+      "createdAt": "2026-12-21T15:04:35Z",
+      "topics": [
+        "formal-verification",
+        "http",
+        "http-server",
+        "rattle",
+        "rust",
+        "verification"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50998562",
+          "title": "Ironwire – an HTTP/1.1 server with formally verified parsing, built on Rattle"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 20,
+      "id": 1491883279,
+      "fullName": "ClickHouse/chmig",
+      "url": "https://github.com/ClickHouse/chmig",
+      "description": "Minimal-downtime migration from Heroku Postgres to ClickHouse managed Postgres",
+      "language": "Python",
+      "stars": 3,
+      "createdAt": "2026-12-10T21:47:29Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50993488",
+          "title": "Show HN: Chmig – migrate Postgres without WAL access"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    }
+  ]
+}
