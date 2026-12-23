@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "milestone",
-  "generatedAt": "2026-12-22T09:16:01Z",
+  "generatedAt": "2026-12-23T08:55:53Z",
   "window": {
-    "start": "2026-11-22T09:16:01Z",
-    "end": "2026-12-22T09:16:01Z"
+    "start": "2026-11-23T08:55:53Z",
+    "end": "2026-12-23T08:55:53Z"
   },
   "sources": {
     "github-search": "ok"
@@ -26,46 +26,27 @@
     },
     {
       "rank": 2,
-      "id": 847554389,
-      "fullName": "bpwhelan/GameSentenceMiner",
-      "url": "https://github.com/bpwhelan/GameSentenceMiner",
-      "description": "An immersion toolkit for learning Languages through games and other visual media.",
-      "language": "Rust",
+      "id": 864952112,
+      "fullName": "CS-BAOYAN/CS-BAOYAN-Wiki",
+      "url": "https://github.com/CS-BAOYAN/CS-BAOYAN-Wiki",
+      "description": null,
+      "language": "MDX",
       "stars": 999,
-      "createdAt": "2024-08-26T05:02:29Z",
-      "topics": [
-        "ai",
-        "anki",
-        "chinese",
-        "gaming",
-        "immersion",
-        "japanese",
-        "korean",
-        "language-learning",
-        "ocr",
-        "sentence-mining",
-        "translation"
-      ],
+      "createdAt": "2024-09-29T15:53:13Z",
+      "topics": [],
       "milestoneTarget": 1000,
       "starsToTarget": 1
     },
     {
       "rank": 3,
-      "id": 1258788077,
-      "fullName": "coreyhaines31/makerskills",
-      "url": "https://github.com/coreyhaines31/makerskills",
-      "description": "AI agent skills for the personal operator's craft — decisions, research, second-brain, content rotation, scenario modeling, and meta-skills to author more. Works with Claude Code, Codex, Cursor.",
+      "id": 1407046885,
+      "fullName": "D3ATHLY/blackbox",
+      "url": "https://github.com/D3ATHLY/blackbox",
+      "description": "Package installer for PS5",
       "language": "Python",
       "stars": 999,
-      "createdAt": "2026-06-03T23:23:24Z",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "claude-skills",
-        "personal-knowledge-management",
-        "productivity"
-      ],
+      "createdAt": "2026-10-06T09:37:56Z",
+      "topics": [],
       "milestoneTarget": 1000,
       "starsToTarget": 1
     },
@@ -90,35 +71,28 @@
     },
     {
       "rank": 5,
-      "id": 510874499,
-      "fullName": "emmercm/igir",
-      "url": "https://github.com/emmercm/igir",
-      "description": "🕹 A zero-setup ROM collection manager that sorts, filters, extracts or archives, patches, and reports on collections of any size on any OS.",
+      "id": 764024387,
+      "fullName": "galaxy-s10/billd-desk",
+      "url": "https://github.com/galaxy-s10/billd-desk",
+      "description": "基于Vue3 + WebRTC + Nodejs + Flutter搭建的远程桌面控制、游戏串流",
       "language": "TypeScript",
-      "stars": 999,
-      "createdAt": "2022-07-05T19:47:36Z",
+      "stars": 9999,
+      "createdAt": "2024-02-27T10:48:07Z",
       "topics": [
-        "1g1r",
-        "analogue-pocket",
-        "anbernic",
-        "batocera",
-        "cmpro",
-        "emulation",
-        "fpga",
-        "logiqx",
-        "mame",
-        "mister",
-        "no-intro",
-        "recalbox",
-        "redump",
-        "retroarch",
-        "retropie",
-        "roms",
-        "rvzstd",
-        "torrentzip",
-        "tosec"
+        "coturn",
+        "electron",
+        "flutter",
+        "nodejs",
+        "parsec",
+        "remote-desktop",
+        "rustdesk",
+        "socket-io",
+        "todesk",
+        "typescript",
+        "vue3",
+        "webrtc"
       ],
-      "milestoneTarget": 1000,
+      "milestoneTarget": 10000,
       "starsToTarget": 1
     },
     {
@@ -147,57 +121,6 @@
     },
     {
       "rank": 7,
-      "id": 67508428,
-      "fullName": "jgraph/drawio",
-      "url": "https://github.com/jgraph/drawio",
-      "description": "draw.io is a JavaScript, client-side editor for general diagramming.",
-      "language": "JavaScript",
-      "stars": 9999,
-      "createdAt": "2016-09-06T12:59:15Z",
-      "topics": [
-        "diagram",
-        "javascript",
-        "whiteboard"
-      ],
-      "milestoneTarget": 10000,
-      "starsToTarget": 1
-    },
-    {
-      "rank": 8,
-      "id": 161818242,
-      "fullName": "kennbroorg/iKy",
-      "url": "https://github.com/kennbroorg/iKy",
-      "description": "OSINT Project. Collect information from a mail. Gather. Profile. Timeline.",
-      "language": "Python",
-      "stars": 999,
-      "createdAt": "2018-12-14T17:20:15Z",
-      "topics": [
-        "email",
-        "github",
-        "gitlab",
-        "hacking",
-        "iky",
-        "infosec",
-        "intelligence",
-        "keybase",
-        "leaks",
-        "linkedin",
-        "mastodon",
-        "osint",
-        "privacy",
-        "profile",
-        "recon",
-        "reddit",
-        "spotify",
-        "timeline",
-        "twitch",
-        "twitter"
-      ],
-      "milestoneTarget": 1000,
-      "starsToTarget": 1
-    },
-    {
-      "rank": 9,
       "id": 267715375,
       "fullName": "keras-team/keras-hub",
       "url": "https://github.com/keras-team/keras-hub",
@@ -222,20 +145,50 @@
       "starsToTarget": 1
     },
     {
-      "rank": 10,
-      "id": 132325183,
-      "fullName": "messense/jieba-rs",
-      "url": "https://github.com/messense/jieba-rs",
-      "description": "The Jieba Chinese Word Segmentation Implemented in Rust",
-      "language": "Rust",
+      "rank": 8,
+      "id": 142222440,
+      "fullName": "maxmind/geoipupdate",
+      "url": "https://github.com/maxmind/geoipupdate",
+      "description": "GeoIP update client code",
+      "language": "Go",
       "stars": 999,
-      "createdAt": "2018-05-06T09:41:22Z",
+      "createdAt": "2018-07-24T23:21:34Z",
       "topics": [
-        "chinese-word-segmentation",
-        "jieba",
-        "jieba-chinese",
-        "nlp",
-        "wasm"
+        "geoip",
+        "geolite",
+        "maxmind"
+      ],
+      "milestoneTarget": 1000,
+      "starsToTarget": 1
+    },
+    {
+      "rank": 9,
+      "id": 1212912877,
+      "fullName": "microsoft/microsoft-ui-reactor",
+      "url": "https://github.com/microsoft/microsoft-ui-reactor",
+      "description": "Reactor is an experimental set of extensions to WinUI",
+      "language": "C#",
+      "stars": 999,
+      "createdAt": "2026-04-16T21:22:49Z",
+      "topics": [],
+      "milestoneTarget": 1000,
+      "starsToTarget": 1
+    },
+    {
+      "rank": 10,
+      "id": 1091573378,
+      "fullName": "NextKde/NextKde",
+      "url": "https://github.com/NextKde/NextKde",
+      "description": "NextKde (KOS Desktop Shell) is a modern desktop shell project.It replaces or enhances parts of Plasma's native interface, providing an integrated user interface that combines a top panel, application dock, launcher, global search, notification center, and system settings. ",
+      "language": "QML",
+      "stars": 999,
+      "createdAt": "2025-11-07T07:52:14Z",
+      "topics": [
+        "kde",
+        "kde-plasma",
+        "liquid-glass",
+        "macos",
+        "quickshell"
       ],
       "milestoneTarget": 1000,
       "starsToTarget": 1
@@ -262,78 +215,59 @@
     },
     {
       "rank": 12,
-      "id": 969399025,
-      "fullName": "SandAI-org/MagiAttention",
-      "url": "https://github.com/SandAI-org/MagiAttention",
-      "description": "A Distributed Attention Towards Linear Scalability for Ultra-Long Context, Heterogeneous Data Training",
-      "language": "Python",
+      "id": 141435447,
+      "fullName": "rootless-containers/usernetes",
+      "url": "https://github.com/rootless-containers/usernetes",
+      "description": "Kubernetes without the root privileges",
+      "language": "Shell",
       "stars": 999,
-      "createdAt": "2025-04-20T03:57:24Z",
-      "topics": [],
+      "createdAt": "2018-07-18T13:01:15Z",
+      "topics": [
+        "containerd",
+        "cri-o",
+        "docker",
+        "kubernetes",
+        "rootless-containers"
+      ],
       "milestoneTarget": 1000,
       "starsToTarget": 1
     },
     {
       "rank": 13,
-      "id": 1079141596,
-      "fullName": "sbroenne/mcp-server-excel",
-      "url": "https://github.com/sbroenne/mcp-server-excel",
-      "description": "Automate real Microsoft Excel with AI via MCP Server or CLI — Power Query, DAX, VBA, PivotTables, and charts.",
-      "language": "C#",
+      "id": 1221303916,
+      "fullName": "smixs/visual-skills",
+      "url": "https://github.com/smixs/visual-skills",
+      "description": "AI film director skills for agents: cinematic dramaturgy (Murch, blocking, montage) + exact prompt syntax for Seedance 2.5, Kling 3.0 Turbo/Omni, Veo 3.1, Nano Banana 2, GPT Image 2.5.",
+      "language": "Python",
       "stars": 999,
-      "createdAt": "2025-10-19T07:31:03Z",
+      "createdAt": "2026-04-26T02:46:33Z",
       "topics": [
-        "ai-automation",
-        "claude-ai",
-        "com-automation",
-        "conditional-formatting",
-        "data-connections",
-        "dax",
-        "dotnet",
-        "excel",
-        "excel-automation",
-        "excel-charts",
-        "excel-pivottables",
-        "excel-tables",
-        "github-copilot",
-        "mcp-server",
-        "model-context-protocol",
-        "named-ranges",
-        "power-pivot",
-        "power-query",
-        "vba",
-        "windows"
+        "ai-image-generation",
+        "ai-prompts",
+        "ai-video-generation",
+        "claude",
+        "claude-agent-sdk",
+        "claude-code",
+        "claude-skills",
+        "cline",
+        "creative-director",
+        "cursor",
+        "generative-ai",
+        "gpt-image",
+        "hermes-agent",
+        "kling",
+        "nano-banana",
+        "opencode",
+        "prompt-engineering",
+        "seedance",
+        "veo",
+        "windsurf"
       ],
       "milestoneTarget": 1000,
       "starsToTarget": 1
     },
     {
       "rank": 14,
-      "id": 80711933,
-      "fullName": "secureCodeBox/secureCodeBox",
-      "url": "https://github.com/secureCodeBox/secureCodeBox",
-      "description": "secureCodeBox (SCB) - continuous secure delivery out of the box ",
-      "language": "Go",
-      "stars": 999,
-      "createdAt": "2017-02-02T09:48:05Z",
-      "topics": [
-        "devsecops",
-        "hacktoberfest",
-        "kubernetes",
-        "kubernetes-operator",
-        "owasp",
-        "securecodebox",
-        "security",
-        "security-automation",
-        "security-testing",
-        "security-tools",
-        "zaproxy"
-      ],
-      "milestoneTarget": 1000,
-      "starsToTarget": 1
-    },
-    {
-      "rank": 15,
       "id": 11772159,
       "fullName": "spring-guides/gs-spring-boot",
       "url": "https://github.com/spring-guides/gs-spring-boot",
@@ -346,78 +280,60 @@
       "starsToTarget": 1
     },
     {
-      "rank": 16,
-      "id": 726580335,
-      "fullName": "TokisanGames/Sky3D",
-      "url": "https://github.com/TokisanGames/Sky3D",
-      "description": "Atmospheric Day/Night Cycle for Godot 4",
-      "language": "GDScript",
+      "rank": 15,
+      "id": 1143440578,
+      "fullName": "unbrowse-ai/unbrowse",
+      "url": "https://github.com/unbrowse-ai/unbrowse",
+      "description": "Give your AI agent direct access to the entire internet. Search, read, and act on X, Reddit, Amazon, YouTube, LinkedIn, and any site, even logged in. One local app and CLI, zero API fees.",
+      "language": "Rust",
       "stars": 999,
-      "createdAt": "2023-12-02T19:24:45Z",
+      "createdAt": "2026-01-27T15:30:07Z",
       "topics": [
-        "daynight",
-        "gamedev",
-        "godot",
-        "godot-addon",
-        "godot-engine",
-        "godot-plugin",
-        "godot4",
-        "skybox"
+        "agents",
+        "antibot",
+        "antibot-bypass",
+        "antibot-detection",
+        "antibot-solver",
+        "browser-use",
+        "claude-code-plugin",
+        "cloakbrowser",
+        "codex-plugin",
+        "gemini-cli-extension",
+        "grok-bot",
+        "har",
+        "mcp-server",
+        "model-context-protocol",
+        "muse",
+        "openclaw",
+        "openclaw-skill",
+        "openclaw-skills",
+        "reverse-engineering",
+        "skills"
+      ],
+      "milestoneTarget": 1000,
+      "starsToTarget": 1
+    },
+    {
+      "rank": 16,
+      "id": 720497299,
+      "fullName": "yuzono/tachiyomi-extensions",
+      "url": "https://github.com/yuzono/tachiyomi-extensions",
+      "description": "Source code of extensions for Komikku / Mihon & forks.",
+      "language": "Kotlin",
+      "stars": 999,
+      "createdAt": "2023-11-18T17:05:11Z",
+      "topics": [
+        "extension",
+        "komikku",
+        "manga",
+        "mihon",
+        "tachiyomi"
       ],
       "milestoneTarget": 1000,
       "starsToTarget": 1
     },
     {
       "rank": 17,
-      "id": 549624941,
-      "fullName": "winnow-rs/winnow",
-      "url": "https://github.com/winnow-rs/winnow",
-      "description": "Making parsing a breeze",
-      "language": "Rust",
-      "stars": 999,
-      "createdAt": "2022-10-11T13:31:58Z",
-      "topics": [],
-      "milestoneTarget": 1000,
-      "starsToTarget": 1
-    },
-    {
-      "rank": 18,
-      "id": 864952112,
-      "fullName": "CS-BAOYAN/CS-BAOYAN-Wiki",
-      "url": "https://github.com/CS-BAOYAN/CS-BAOYAN-Wiki",
-      "description": null,
-      "language": "MDX",
-      "stars": 998,
-      "createdAt": "2024-09-29T15:53:13Z",
-      "topics": [],
-      "milestoneTarget": 1000,
-      "starsToTarget": 2
-    },
-    {
-      "rank": 19,
-      "id": 1487695960,
-      "fullName": "DominikScholz/walzer",
-      "url": "https://github.com/DominikScholz/walzer",
-      "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
-      "language": "TypeScript",
-      "stars": 998,
-      "createdAt": "2026-12-07T22:52:50Z",
-      "topics": [
-        "ai",
-        "audio",
-        "game-audio",
-        "live-coding",
-        "music",
-        "rust",
-        "typescript",
-        "wasm",
-        "web-audio"
-      ],
-      "milestoneTarget": 1000,
-      "starsToTarget": 2
-    },
-    {
-      "rank": 20,
       "id": 169323643,
       "fullName": "eliboa/NxNandManager",
       "url": "https://github.com/eliboa/NxNandManager",
@@ -434,7 +350,38 @@
       "starsToTarget": 2
     },
     {
-      "rank": 21,
+      "rank": 18,
+      "id": 690636028,
+      "fullName": "HarbourMasters/Ghostship",
+      "url": "https://github.com/HarbourMasters/Ghostship",
+      "description": null,
+      "language": "C",
+      "stars": 998,
+      "createdAt": "2023-09-12T15:12:59Z",
+      "topics": [],
+      "milestoneTarget": 1000,
+      "starsToTarget": 2
+    },
+    {
+      "rank": 19,
+      "id": 132547490,
+      "fullName": "itzg/mc-router",
+      "url": "https://github.com/itzg/mc-router",
+      "description": "Routes Minecraft client connections to backend servers based upon the requested server address",
+      "language": "Go",
+      "stars": 998,
+      "createdAt": "2018-05-08T03:15:51Z",
+      "topics": [
+        "docker-image",
+        "hacktoberfest",
+        "minecraft",
+        "minecraft-server"
+      ],
+      "milestoneTarget": 1000,
+      "starsToTarget": 2
+    },
+    {
+      "rank": 20,
       "id": 445477700,
       "fullName": "joBr99/nspanel-lovelace-ui",
       "url": "https://github.com/joBr99/nspanel-lovelace-ui",
@@ -459,20 +406,37 @@
       "starsToTarget": 2
     },
     {
-      "rank": 22,
-      "id": 1214441018,
-      "fullName": "juicesharp/rpiv-mono",
-      "url": "https://github.com/juicesharp/rpiv-mono",
-      "description": "Monorepo for @juicesharp/rpiv-* Pi plugins (lockstep versions, single install, single publish pipeline)",
-      "language": "TypeScript",
+      "rank": 21,
+      "id": 1338445797,
+      "fullName": "Johnson-Durui/Companion-Space",
+      "url": "https://github.com/Johnson-Durui/Companion-Space",
+      "description": "伴学空间：本地优先的开源 AI 学习伙伴。用自己的教材和课件上 1 对 1 AI 课，探索 5 类互动世界，并通过 FSRS 间隔复习巩固知识。含 19 位原创导师和免 API Key 在线试课。 | Open-source, local-first AI tutoring for your materials, with 19 tutors, 5 interactive worlds, FSRS spaced repetition and a no-key demo.",
+      "language": "Python",
       "stars": 998,
-      "createdAt": "2026-04-18T15:26:12Z",
-      "topics": [],
+      "createdAt": "2026-08-18T13:35:32Z",
+      "topics": [
+        "ai-companion",
+        "ai-tutor",
+        "anime-avatar",
+        "edtech",
+        "fastapi",
+        "fsrs",
+        "interactive-learning",
+        "local-first",
+        "ollama",
+        "open-source",
+        "rag",
+        "react",
+        "self-hosted",
+        "spaced-repetition",
+        "video-avatar",
+        "voice-ai"
+      ],
       "milestoneTarget": 1000,
       "starsToTarget": 2
     },
     {
-      "rank": 23,
+      "rank": 22,
       "id": 623495686,
       "fullName": "ki-editor/ki-editor",
       "url": "https://github.com/ki-editor/ki-editor",
@@ -485,24 +449,20 @@
       "starsToTarget": 2
     },
     {
-      "rank": 24,
-      "id": 142222440,
-      "fullName": "maxmind/geoipupdate",
-      "url": "https://github.com/maxmind/geoipupdate",
-      "description": "GeoIP update client code",
-      "language": "Go",
+      "rank": 23,
+      "id": 1025581045,
+      "fullName": "mattpocock/course-video-manager",
+      "url": "https://github.com/mattpocock/course-video-manager",
+      "description": null,
+      "language": "TypeScript",
       "stars": 998,
-      "createdAt": "2018-07-24T23:21:34Z",
-      "topics": [
-        "geoip",
-        "geolite",
-        "maxmind"
-      ],
+      "createdAt": "2025-07-24T13:24:35Z",
+      "topics": [],
       "milestoneTarget": 1000,
       "starsToTarget": 2
     },
     {
-      "rank": 25,
+      "rank": 24,
       "id": 220247931,
       "fullName": "mtrudel/thousand_island",
       "url": "https://github.com/mtrudel/thousand_island",
@@ -521,26 +481,7 @@
       "starsToTarget": 2
     },
     {
-      "rank": 26,
-      "id": 141435447,
-      "fullName": "rootless-containers/usernetes",
-      "url": "https://github.com/rootless-containers/usernetes",
-      "description": "Kubernetes without the root privileges",
-      "language": "Shell",
-      "stars": 998,
-      "createdAt": "2018-07-18T13:01:15Z",
-      "topics": [
-        "containerd",
-        "cri-o",
-        "docker",
-        "kubernetes",
-        "rootless-containers"
-      ],
-      "milestoneTarget": 1000,
-      "starsToTarget": 2
-    },
-    {
-      "rank": 27,
+      "rank": 25,
       "id": 40749402,
       "fullName": "salesforce/design-system-react",
       "url": "https://github.com/salesforce/design-system-react",
@@ -564,7 +505,7 @@
       "starsToTarget": 2
     },
     {
-      "rank": 28,
+      "rank": 26,
       "id": 641292359,
       "fullName": "samber/oops",
       "url": "https://github.com/samber/oops",
@@ -594,7 +535,7 @@
       "starsToTarget": 2
     },
     {
-      "rank": 29,
+      "rank": 27,
       "id": 281846679,
       "fullName": "v2fly/geoip",
       "url": "https://github.com/v2fly/geoip",
@@ -618,26 +559,37 @@
       "starsToTarget": 2
     },
     {
-      "rank": 30,
-      "id": 720497299,
-      "fullName": "yuzono/tachiyomi-extensions",
-      "url": "https://github.com/yuzono/tachiyomi-extensions",
-      "description": "Source code of extensions for Komikku / Mihon & forks.",
-      "language": "Kotlin",
+      "rank": 28,
+      "id": 837947388,
+      "fullName": "x86byte/RE-MA-Roadmap",
+      "url": "https://github.com/x86byte/RE-MA-Roadmap",
+      "description": "Reverse Engineering and Malware Analysis Roadmap",
+      "language": null,
       "stars": 998,
-      "createdAt": "2023-11-18T17:05:11Z",
+      "createdAt": "2024-08-04T14:14:58Z",
       "topics": [
-        "extension",
-        "komikku",
-        "manga",
-        "mihon",
-        "tachiyomi"
+        "assembly",
+        "binary-exploitation",
+        "binary-reversing",
+        "compiler",
+        "exploit-development",
+        "malware",
+        "malware-analysis",
+        "malware-analyzer",
+        "malware-detection",
+        "malware-development",
+        "malware-research",
+        "malware-reverse",
+        "obfuscation",
+        "reverse",
+        "reverse-engineering",
+        "virtualization"
       ],
       "milestoneTarget": 1000,
       "starsToTarget": 2
     },
     {
-      "rank": 31,
+      "rank": 29,
       "id": 1284595602,
       "fullName": "zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
       "url": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
@@ -671,7 +623,28 @@
       "starsToTarget": 2
     },
     {
-      "rank": 32,
+      "rank": 30,
+      "id": 527179353,
+      "fullName": "0xPugal/fuzz4bounty",
+      "url": "https://github.com/0xPugal/fuzz4bounty",
+      "description": "1337 Wordlists for Bug Bounty Hunting",
+      "language": "Go",
+      "stars": 997,
+      "createdAt": "2022-08-21T10:56:53Z",
+      "topics": [
+        "bruteforce",
+        "bugbounty",
+        "dirsearch",
+        "ffuf",
+        "fuzz",
+        "fuzz4bounty",
+        "wordlist"
+      ],
+      "milestoneTarget": 1000,
+      "starsToTarget": 3
+    },
+    {
+      "rank": 31,
       "id": 275910128,
       "fullName": "14islands/r3f-scroll-rig",
       "url": "https://github.com/14islands/r3f-scroll-rig",
@@ -688,7 +661,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 33,
+      "rank": 32,
       "id": 25205317,
       "fullName": "axelor/axelor-open-suite",
       "url": "https://github.com/axelor/axelor-open-suite",
@@ -701,7 +674,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 34,
+      "rank": 33,
       "id": 436290390,
       "fullName": "BaekjoonHub/BaekjoonHub",
       "url": "https://github.com/BaekjoonHub/BaekjoonHub",
@@ -720,22 +693,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 35,
-      "id": 1422246121,
-      "fullName": "datadog-labs/ephyra",
-      "url": "https://github.com/datadog-labs/ephyra",
-      "description": "A property-based testing library for the LLM era",
-      "language": "Rust",
-      "stars": 997,
-      "createdAt": "2026-10-16T14:08:25Z",
-      "topics": [
-        "rust"
-      ],
-      "milestoneTarget": 1000,
-      "starsToTarget": 3
-    },
-    {
-      "rank": 36,
+      "rank": 34,
       "id": 869263252,
       "fullName": "foqos-community/foqos",
       "url": "https://github.com/foqos-community/foqos",
@@ -752,7 +710,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 37,
+      "rank": 35,
       "id": 376439965,
       "fullName": "geerlingguy/my-backup-plan",
       "url": "https://github.com/geerlingguy/my-backup-plan",
@@ -765,7 +723,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 38,
+      "rank": 36,
       "id": 207988802,
       "fullName": "ghostdogpr/caliban",
       "url": "https://github.com/ghostdogpr/caliban",
@@ -784,20 +742,48 @@
       "starsToTarget": 3
     },
     {
-      "rank": 39,
-      "id": 690636028,
-      "fullName": "HarbourMasters/Ghostship",
-      "url": "https://github.com/HarbourMasters/Ghostship",
-      "description": null,
-      "language": "C",
+      "rank": 37,
+      "id": 65212856,
+      "fullName": "gitkraken/vscode-gitlens",
+      "url": "https://github.com/gitkraken/vscode-gitlens",
+      "description": "Supercharge Git inside VS Code and unlock untapped knowledge within each repository — Visualize code authorship at a glance via Git blame annotations and CodeLens, seamlessly navigate and explore Git repositories, gain valuable insights via rich visualizations and powerful comparison commands, and so much more",
+      "language": "TypeScript",
+      "stars": 9997,
+      "createdAt": "2016-08-08T14:50:30Z",
+      "topics": [
+        "git",
+        "github",
+        "vscode",
+        "vscode-extension"
+      ],
+      "milestoneTarget": 10000,
+      "starsToTarget": 3
+    },
+    {
+      "rank": 38,
+      "id": 666878035,
+      "fullName": "jordond/MaterialKolor",
+      "url": "https://github.com/jordond/MaterialKolor",
+      "description": "🎨 Generate a dynamic Material3 color scheme from a seed color",
+      "language": "Kotlin",
       "stars": 997,
-      "createdAt": "2023-09-12T15:12:59Z",
-      "topics": [],
+      "createdAt": "2023-07-15T22:16:56Z",
+      "topics": [
+        "android",
+        "compose",
+        "compose-multiplatform",
+        "compose-web",
+        "kotlin",
+        "kotlin-multiplatform",
+        "material",
+        "material-design",
+        "material3"
+      ],
       "milestoneTarget": 1000,
       "starsToTarget": 3
     },
     {
-      "rank": 40,
+      "rank": 39,
       "id": 122540847,
       "fullName": "juzzlin/Heimer",
       "url": "https://github.com/juzzlin/Heimer",
@@ -830,7 +816,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 41,
+      "rank": 40,
       "id": 4246391,
       "fullName": "matsumotory/ngx_mruby",
       "url": "https://github.com/matsumotory/ngx_mruby",
@@ -847,20 +833,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 42,
-      "id": 1025581045,
-      "fullName": "mattpocock/course-video-manager",
-      "url": "https://github.com/mattpocock/course-video-manager",
-      "description": null,
-      "language": "TypeScript",
-      "stars": 997,
-      "createdAt": "2025-07-24T13:24:35Z",
-      "topics": [],
-      "milestoneTarget": 1000,
-      "starsToTarget": 3
-    },
-    {
-      "rank": 43,
+      "rank": 41,
       "id": 225087307,
       "fullName": "melange-re/melange",
       "url": "https://github.com/melange-re/melange",
@@ -873,26 +846,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 44,
-      "id": 1091573378,
-      "fullName": "NextKde/NextKde",
-      "url": "https://github.com/NextKde/NextKde",
-      "description": "NextKde (KOS Desktop Shell) is a modern desktop shell project.It replaces or enhances parts of Plasma's native interface, providing an integrated user interface that combines a top panel, application dock, launcher, global search, notification center, and system settings. ",
-      "language": "QML",
-      "stars": 997,
-      "createdAt": "2025-11-07T07:52:14Z",
-      "topics": [
-        "kde",
-        "kde-plasma",
-        "liquid-glass",
-        "macos",
-        "quickshell"
-      ],
-      "milestoneTarget": 1000,
-      "starsToTarget": 3
-    },
-    {
-      "rank": 45,
+      "rank": 42,
       "id": 9062260,
       "fullName": "piotrnar/gocoin",
       "url": "https://github.com/piotrnar/gocoin",
@@ -926,7 +880,25 @@
       "starsToTarget": 3
     },
     {
-      "rank": 46,
+      "rank": 43,
+      "id": 102508648,
+      "fullName": "qmcloud/momo",
+      "url": "https://github.com/qmcloud/momo",
+      "description": "开源 AI 数字人工作台于全直播平台,一套代码同时支持 1V1 实时视频陪伴与数字人直播间， 核心链路可在本地电脑单卡 RTX 4090/5090 上运行，无需云端 API Key，token，积分等花销，0费用。",
+      "language": "TypeScript",
+      "stars": 997,
+      "createdAt": "2017-09-05T17:07:06Z",
+      "topics": [
+        "avatar",
+        "livekit",
+        "rtmp",
+        "rtx4090"
+      ],
+      "milestoneTarget": 1000,
+      "starsToTarget": 3
+    },
+    {
+      "rank": 44,
       "id": 168435609,
       "fullName": "reactjs/zh-hans.react.dev",
       "url": "https://github.com/reactjs/zh-hans.react.dev",
@@ -939,31 +911,22 @@
       "starsToTarget": 3
     },
     {
-      "rank": 47,
-      "id": 1292544026,
-      "fullName": "Skyvern-AI/rustwright",
-      "url": "https://github.com/Skyvern-AI/rustwright",
-      "description": "Playwright's API on a Rust CDP engine — Chromium browser automation for Python & Node, no driver subprocess. (Alpha)",
-      "language": "Python",
+      "rank": 45,
+      "id": 1454708045,
+      "fullName": "Simon3Sarkis/super-odyssey-pc-recomp",
+      "url": "https://github.com/Simon3Sarkis/super-odyssey-pc-recomp",
+      "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
+      "language": "C",
       "stars": 997,
-      "createdAt": "2026-07-07T16:00:40Z",
+      "createdAt": "2026-11-12T01:49:10Z",
       "topics": [
-        "browser-automation",
-        "cdp",
-        "chrome-devtools-protocol",
-        "chromium",
-        "napi-rs",
-        "nodejs",
-        "playwright",
-        "pyo3",
-        "python",
-        "rust"
+        "recomp"
       ],
       "milestoneTarget": 1000,
       "starsToTarget": 3
     },
     {
-      "rank": 48,
+      "rank": 46,
       "id": 305497429,
       "fullName": "Systems-Modeling/SysML-v2-Release",
       "url": "https://github.com/Systems-Modeling/SysML-v2-Release",
@@ -980,7 +943,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 49,
+      "rank": 47,
       "id": 26513148,
       "fullName": "WebGLSamples/WebGLSamples.github.io",
       "url": "https://github.com/WebGLSamples/WebGLSamples.github.io",
@@ -993,13 +956,92 @@
       "starsToTarget": 3
     },
     {
+      "rank": 48,
+      "id": 277085996,
+      "fullName": "1Password/arboard",
+      "url": "https://github.com/1Password/arboard",
+      "description": "A clipboard for Rust",
+      "language": "Rust",
+      "stars": 996,
+      "createdAt": "2020-07-04T10:15:12Z",
+      "topics": [],
+      "milestoneTarget": 1000,
+      "starsToTarget": 4
+    },
+    {
+      "rank": 49,
+      "id": 147809279,
+      "fullName": "everget/tradingview-pinescript-indicators",
+      "url": "https://github.com/everget/tradingview-pinescript-indicators",
+      "description": "A collection of various technical indicators implemented in Pine Script for the TradingView platform",
+      "language": null,
+      "stars": 996,
+      "createdAt": "2018-09-07T10:33:17Z",
+      "topics": [
+        "average",
+        "bands",
+        "indicator",
+        "indicators",
+        "moving-average",
+        "oscillator",
+        "pine",
+        "pine-script",
+        "pinescript",
+        "strategy",
+        "technical-indicators",
+        "trading",
+        "tradingview",
+        "volatility"
+      ],
+      "milestoneTarget": 1000,
+      "starsToTarget": 4
+    },
+    {
       "rank": 50,
+      "id": 175003826,
+      "fullName": "py2exe/py2exe",
+      "url": "https://github.com/py2exe/py2exe",
+      "description": "Create standalone Windows programs from Python code",
+      "language": "Python",
+      "stars": 996,
+      "createdAt": "2019-03-11T13:16:35Z",
+      "topics": [
+        "packaging-python",
+        "py2exe",
+        "python",
+        "wheel"
+      ],
+      "milestoneTarget": 1000,
+      "starsToTarget": 4
+    },
+    {
+      "rank": 51,
+      "id": 84738742,
+      "fullName": "soto-project/soto",
+      "url": "https://github.com/soto-project/soto",
+      "description": "Swift SDK for AWS that works on Linux, macOS and iOS",
+      "language": "Swift",
+      "stars": 996,
+      "createdAt": "2017-03-12T16:07:09Z",
+      "topics": [
+        "aws",
+        "aws-sdk",
+        "aws-sdk-swift",
+        "server-side-swift",
+        "swift",
+        "swift-nio"
+      ],
+      "milestoneTarget": 1000,
+      "starsToTarget": 4
+    },
+    {
+      "rank": 52,
       "id": 895392825,
       "fullName": "Widdit/now-playing-service",
       "url": "https://github.com/Widdit/now-playing-service",
       "description": "一款全能的「正在播放」歌曲展示工具。支持检测 20+ 款音乐软件的歌曲信息，内置精美歌曲组件、歌词组件、播放器，提供 API 接口。适配 OBS 等直播软件以及日常桌面使用。",
       "language": "Java",
-      "stars": 997,
+      "stars": 996,
       "createdAt": "2024-11-28T05:58:28Z",
       "topics": [
         "live",
@@ -1014,103 +1056,29 @@
         "widget"
       ],
       "milestoneTarget": 1000,
-      "starsToTarget": 3
-    },
-    {
-      "rank": 51,
-      "id": 837947388,
-      "fullName": "x86byte/RE-MA-Roadmap",
-      "url": "https://github.com/x86byte/RE-MA-Roadmap",
-      "description": "Reverse Engineering and Malware Analysis Roadmap",
-      "language": null,
-      "stars": 997,
-      "createdAt": "2024-08-04T14:14:58Z",
-      "topics": [
-        "assembly",
-        "binary-exploitation",
-        "binary-reversing",
-        "compiler",
-        "exploit-development",
-        "malware",
-        "malware-analysis",
-        "malware-analyzer",
-        "malware-detection",
-        "malware-development",
-        "malware-research",
-        "malware-reverse",
-        "obfuscation",
-        "reverse",
-        "reverse-engineering",
-        "virtualization"
-      ],
-      "milestoneTarget": 1000,
-      "starsToTarget": 3
-    },
-    {
-      "rank": 52,
-      "id": 65212856,
-      "fullName": "gitkraken/vscode-gitlens",
-      "url": "https://github.com/gitkraken/vscode-gitlens",
-      "description": "Supercharge Git inside VS Code and unlock untapped knowledge within each repository — Visualize code authorship at a glance via Git blame annotations and CodeLens, seamlessly navigate and explore Git repositories, gain valuable insights via rich visualizations and powerful comparison commands, and so much more",
-      "language": "TypeScript",
-      "stars": 9996,
-      "createdAt": "2016-08-08T14:50:30Z",
-      "topics": [
-        "git",
-        "github",
-        "vscode",
-        "vscode-extension"
-      ],
-      "milestoneTarget": 10000,
       "starsToTarget": 4
     },
     {
       "rank": 53,
-      "id": 764024387,
-      "fullName": "galaxy-s10/billd-desk",
-      "url": "https://github.com/galaxy-s10/billd-desk",
-      "description": "基于Vue3 + WebRTC + Nodejs + Flutter搭建的远程桌面控制、游戏串流",
-      "language": "TypeScript",
-      "stars": 9994,
-      "createdAt": "2024-02-27T10:48:07Z",
-      "topics": [
-        "coturn",
-        "electron",
-        "flutter",
-        "nodejs",
-        "parsec",
-        "remote-desktop",
-        "rustdesk",
-        "socket-io",
-        "todesk",
-        "typescript",
-        "vue3",
-        "webrtc"
-      ],
-      "milestoneTarget": 10000,
-      "starsToTarget": 6
-    },
-    {
-      "rank": 54,
       "id": 308638334,
       "fullName": "huggingface/accelerate",
       "url": "https://github.com/huggingface/accelerate",
       "description": "🚀 A simple way to launch, train, and use PyTorch models on almost any device and distributed configuration, automatic mixed precision (including fp8), and easy-to-configure FSDP and DeepSpeed support",
       "language": "Python",
-      "stars": 9992,
+      "stars": 9994,
       "createdAt": "2020-10-30T13:27:12Z",
       "topics": [],
       "milestoneTarget": 10000,
-      "starsToTarget": 8
+      "starsToTarget": 6
     },
     {
-      "rank": 55,
+      "rank": 54,
       "id": 862570523,
       "fullName": "modelcontextprotocol/modelcontextprotocol",
       "url": "https://github.com/modelcontextprotocol/modelcontextprotocol",
       "description": "Specification and documentation for the Model Context Protocol",
       "language": "TypeScript",
-      "stars": 9986,
+      "stars": 9989,
       "createdAt": "2024-09-24T20:26:52Z",
       "topics": [
         "docs",
@@ -1119,26 +1087,44 @@
         "standard"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 14
+      "starsToTarget": 11
+    },
+    {
+      "rank": 55,
+      "id": 823429665,
+      "fullName": "QwenAudio/SenseVoice",
+      "url": "https://github.com/QwenAudio/SenseVoice",
+      "description": "Open-source SenseVoiceSmall model for Mandarin, Cantonese, English, Japanese, and Korean ASR, language ID, emotion recognition, and audio event detection.",
+      "language": "C",
+      "stars": 9985,
+      "createdAt": "2024-07-03T02:56:46Z",
+      "topics": [
+        "asr",
+        "audio-analysis",
+        "audio-event-detection",
+        "cantonese",
+        "cross-lingual",
+        "emotion-detection",
+        "funasr",
+        "language-identification",
+        "llama-cpp",
+        "multilingual",
+        "multilingual-asr",
+        "pytorch",
+        "sensevoice",
+        "speech-emotion-recognition",
+        "speech-recognition",
+        "speech-to-text",
+        "speech-understanding",
+        "transcription",
+        "voice-ai",
+        "whisper-alternative"
+      ],
+      "milestoneTarget": 10000,
+      "starsToTarget": 15
     },
     {
       "rank": 56,
-      "id": 51868010,
-      "fullName": "containers/bubblewrap",
-      "url": "https://github.com/containers/bubblewrap",
-      "description": "Low-level unprivileged sandboxing tool used by Flatpak and similar projects",
-      "language": "C",
-      "stars": 9982,
-      "createdAt": "2016-02-16T20:36:10Z",
-      "topics": [
-        "linux-containers",
-        "user-namespaces"
-      ],
-      "milestoneTarget": 10000,
-      "starsToTarget": 18
-    },
-    {
-      "rank": 57,
       "id": 87067212,
       "fullName": "google-deepmind/sonnet",
       "url": "https://github.com/google-deepmind/sonnet",
@@ -1157,7 +1143,7 @@
       "starsToTarget": 18
     },
     {
-      "rank": 58,
+      "rank": 57,
       "id": 743436,
       "fullName": "egametang/ET",
       "url": "https://github.com/egametang/ET",
@@ -1184,41 +1170,7 @@
       "starsToTarget": 20
     },
     {
-      "rank": 59,
-      "id": 823429665,
-      "fullName": "QwenAudio/SenseVoice",
-      "url": "https://github.com/QwenAudio/SenseVoice",
-      "description": "Open-source SenseVoiceSmall model for Mandarin, Cantonese, English, Japanese, and Korean ASR, language ID, emotion recognition, and audio event detection.",
-      "language": "C",
-      "stars": 9978,
-      "createdAt": "2024-07-03T02:56:46Z",
-      "topics": [
-        "asr",
-        "audio-analysis",
-        "audio-event-detection",
-        "cantonese",
-        "cross-lingual",
-        "emotion-detection",
-        "funasr",
-        "language-identification",
-        "llama-cpp",
-        "multilingual",
-        "multilingual-asr",
-        "pytorch",
-        "sensevoice",
-        "speech-emotion-recognition",
-        "speech-recognition",
-        "speech-to-text",
-        "speech-understanding",
-        "transcription",
-        "voice-ai",
-        "whisper-alternative"
-      ],
-      "milestoneTarget": 10000,
-      "starsToTarget": 22
-    },
-    {
-      "rank": 60,
+      "rank": 58,
       "id": 3698588,
       "fullName": "lib/pq",
       "url": "https://github.com/lib/pq",
@@ -1231,26 +1183,13 @@
       "starsToTarget": 24
     },
     {
-      "rank": 61,
-      "id": 1137388347,
-      "fullName": "remotion-dev/skills",
-      "url": "https://github.com/remotion-dev/skills",
-      "description": "Agent Skills",
-      "language": "TypeScript",
-      "stars": 9976,
-      "createdAt": "2026-01-19T09:58:43Z",
-      "topics": [],
-      "milestoneTarget": 10000,
-      "starsToTarget": 24
-    },
-    {
-      "rank": 62,
+      "rank": 59,
       "id": 144708327,
       "fullName": "gorse-io/gorse",
       "url": "https://github.com/gorse-io/gorse",
       "description": "AI powered open source recommender system engine supports classical/LLM rankers and multimodal content via embedding",
       "language": "Go",
-      "stars": 9969,
+      "stars": 9970,
       "createdAt": "2018-08-14T11:01:09Z",
       "topics": [
         "collaborative-filtering",
@@ -1260,16 +1199,16 @@
         "recommender-system"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 31
+      "starsToTarget": 30
     },
     {
-      "rank": 63,
+      "rank": 60,
       "id": 59522149,
       "fullName": "gruntwork-io/terragrunt",
       "url": "https://github.com/gruntwork-io/terragrunt",
       "description": "Terragrunt is a flexible orchestration tool that allows Infrastructure as Code written in OpenTofu/Terraform to scale.",
       "language": "Go",
-      "stars": 9965,
+      "stars": 9968,
       "createdAt": "2016-05-23T22:17:48Z",
       "topics": [
         "aws",
@@ -1280,16 +1219,16 @@
         "terraform"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 35
+      "starsToTarget": 32
     },
     {
-      "rank": 64,
+      "rank": 61,
       "id": 158025849,
       "fullName": "AutoDarkMode/Windows-Auto-Night-Mode",
       "url": "https://github.com/AutoDarkMode/Windows-Auto-Night-Mode",
       "description": "Automatically switches between the dark and light theme of Windows 10 and Windows 11",
       "language": "C#",
-      "stars": 9956,
+      "stars": 9959,
       "createdAt": "2018-11-17T21:19:37Z",
       "topics": [
         "csharp",
@@ -1308,10 +1247,10 @@
         "wpf"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 44
+      "starsToTarget": 41
     },
     {
-      "rank": 65,
+      "rank": 62,
       "id": 258973148,
       "fullName": "LmeSzinc/AzurLaneAutoScript",
       "url": "https://github.com/LmeSzinc/AzurLaneAutoScript",
@@ -1329,7 +1268,7 @@
       "starsToTarget": 48
     },
     {
-      "rank": 66,
+      "rank": 63,
       "id": 24774658,
       "fullName": "boto/boto3",
       "url": "https://github.com/boto/boto3",
@@ -1348,13 +1287,13 @@
       "starsToTarget": 50
     },
     {
-      "rank": 67,
+      "rank": 64,
       "id": 20989983,
       "fullName": "evolus/pencil",
       "url": "https://github.com/evolus/pencil",
       "description": "The Pencil Project's unique mission is to build a free and opensource tool for making diagrams and GUI prototyping that everyone can use. ",
       "language": "JavaScript",
-      "stars": 9949,
+      "stars": 9950,
       "createdAt": "2014-06-19T06:23:06Z",
       "topics": [
         "drawing",
@@ -1369,36 +1308,10 @@
         "wireframe"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 51
+      "starsToTarget": 50
     },
     {
-      "rank": 68,
-      "id": 1261571908,
-      "fullName": "ScrapeCreators/social-media-research-skills",
-      "url": "https://github.com/ScrapeCreators/social-media-research-skills",
-      "description": "AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries & trends across TikTok, Instagram, YouTube, Reddit, X, LinkedIn & more. Powered by ScrapeCreators. Works with Claude Code, Cursor, Codex, Gemini CLI.",
-      "language": "Python",
-      "stars": 9947,
-      "createdAt": "2026-06-06T21:47:43Z",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "claude-skills",
-        "competitor-analysis",
-        "content-marketing",
-        "cursor",
-        "influencer-marketing",
-        "market-research",
-        "social-media",
-        "social-media-research",
-        "workflow-automation"
-      ],
-      "milestoneTarget": 10000,
-      "starsToTarget": 53
-    },
-    {
-      "rank": 69,
+      "rank": 65,
       "id": 430183021,
       "fullName": "pkgxdev/pkgx",
       "url": "https://github.com/pkgxdev/pkgx",
@@ -1415,20 +1328,49 @@
       "starsToTarget": 54
     },
     {
-      "rank": 70,
+      "rank": 66,
+      "id": 134949638,
+      "fullName": "hoochanlon/fq-book",
+      "url": "https://github.com/hoochanlon/fq-book",
+      "description": "📖《这本书能让你连接互联网》 详细阐述代理、隧道、VPN运作过程，并对GFW策略如：地址端口封锁、服务器缓存投毒、数字验证攻击、SSL连接阻断做相关的原理说明",
+      "language": "Shell",
+      "stars": 9944,
+      "createdAt": "2018-05-26T09:57:13Z",
+      "topics": [
+        "deep-web",
+        "digital-certificate",
+        "fq-book",
+        "gfw",
+        "https",
+        "ip-blocking",
+        "ipfs",
+        "proxy",
+        "rst",
+        "shadowsocks",
+        "ssh",
+        "ssr",
+        "tcp",
+        "tunnel",
+        "vpn"
+      ],
+      "milestoneTarget": 10000,
+      "starsToTarget": 56
+    },
+    {
+      "rank": 67,
       "id": 94593596,
       "fullName": "etcd-io/bbolt",
       "url": "https://github.com/etcd-io/bbolt",
       "description": "An embedded key/value database for Go.",
       "language": "Go",
-      "stars": 9940,
+      "stars": 9942,
       "createdAt": "2017-06-17T01:42:09Z",
       "topics": [],
       "milestoneTarget": 10000,
-      "starsToTarget": 60
+      "starsToTarget": 58
     },
     {
-      "rank": 71,
+      "rank": 68,
       "id": 126250425,
       "fullName": "google/go-cloud",
       "url": "https://github.com/google/go-cloud",
@@ -1452,36 +1394,7 @@
       "starsToTarget": 62
     },
     {
-      "rank": 72,
-      "id": 134949638,
-      "fullName": "hoochanlon/fq-book",
-      "url": "https://github.com/hoochanlon/fq-book",
-      "description": "📖《这本书能让你连接互联网》 详细阐述代理、隧道、VPN运作过程，并对GFW策略如：地址端口封锁、服务器缓存投毒、数字验证攻击、SSL连接阻断做相关的原理说明",
-      "language": "Shell",
-      "stars": 9938,
-      "createdAt": "2018-05-26T09:57:13Z",
-      "topics": [
-        "deep-web",
-        "digital-certificate",
-        "fq-book",
-        "gfw",
-        "https",
-        "ip-blocking",
-        "ipfs",
-        "proxy",
-        "rst",
-        "shadowsocks",
-        "ssh",
-        "ssr",
-        "tcp",
-        "tunnel",
-        "vpn"
-      ],
-      "milestoneTarget": 10000,
-      "starsToTarget": 62
-    },
-    {
-      "rank": 73,
+      "rank": 69,
       "id": 119609,
       "fullName": "paramiko/paramiko",
       "url": "https://github.com/paramiko/paramiko",
@@ -1494,7 +1407,26 @@
       "starsToTarget": 71
     },
     {
-      "rank": 74,
+      "rank": 70,
+      "id": 1320594,
+      "fullName": "owasp-modsecurity/ModSecurity",
+      "url": "https://github.com/owasp-modsecurity/ModSecurity",
+      "description": "ModSecurity is an open source, cross platform web application firewall (WAF) engine for Apache, IIS and Nginx. It has a robust event-based programming language which provides protection from a range of attacks against web applications and allows for HTTP traffic monitoring, logging and real-time analysis.",
+      "language": "C++",
+      "stars": 9928,
+      "createdAt": "2011-02-02T14:57:01Z",
+      "topics": [
+        "apache",
+        "apache2",
+        "modsecurity",
+        "nginx",
+        "waf"
+      ],
+      "milestoneTarget": 10000,
+      "starsToTarget": 72
+    },
+    {
+      "rank": 71,
       "id": 66509131,
       "fullName": "kubernetes/client-go",
       "url": "https://github.com/kubernetes/client-go",
@@ -1509,32 +1441,13 @@
       "starsToTarget": 74
     },
     {
-      "rank": 75,
-      "id": 1320594,
-      "fullName": "owasp-modsecurity/ModSecurity",
-      "url": "https://github.com/owasp-modsecurity/ModSecurity",
-      "description": "ModSecurity is an open source, cross platform web application firewall (WAF) engine for Apache, IIS and Nginx. It has a robust event-based programming language which provides protection from a range of attacks against web applications and allows for HTTP traffic monitoring, logging and real-time analysis.",
-      "language": "C++",
-      "stars": 9926,
-      "createdAt": "2011-02-02T14:57:01Z",
-      "topics": [
-        "apache",
-        "apache2",
-        "modsecurity",
-        "nginx",
-        "waf"
-      ],
-      "milestoneTarget": 10000,
-      "starsToTarget": 74
-    },
-    {
-      "rank": 76,
+      "rank": 72,
       "id": 22117770,
       "fullName": "ashishb/android-security-awesome",
       "url": "https://github.com/ashishb/android-security-awesome",
       "description": "A collection of android security related resources",
       "language": "Makefile",
-      "stars": 9920,
+      "stars": 9923,
       "createdAt": "2014-07-22T19:30:51Z",
       "topics": [
         "android",
@@ -1542,6 +1455,50 @@
         "awesome-list",
         "list",
         "security"
+      ],
+      "milestoneTarget": 10000,
+      "starsToTarget": 77
+    },
+    {
+      "rank": 73,
+      "id": 4994614,
+      "fullName": "wpscanteam/wpscan",
+      "url": "https://github.com/wpscanteam/wpscan",
+      "description": "WPScan WordPress security scanner. Written for security professionals and blog maintainers to test the security of their WordPress websites. Contact us via contact@wpscan.com",
+      "language": "Ruby",
+      "stars": 9922,
+      "createdAt": "2012-07-11T20:27:47Z",
+      "topics": [
+        "hacking-tool",
+        "scan",
+        "scanner",
+        "security",
+        "security-scanner",
+        "wordpress",
+        "wpscan",
+        "wpvulndb"
+      ],
+      "milestoneTarget": 10000,
+      "starsToTarget": 78
+    },
+    {
+      "rank": 74,
+      "id": 1431851693,
+      "fullName": "rddmwmddr/android-ad-cleaner",
+      "url": "https://github.com/rddmwmddr/android-ad-cleaner",
+      "description": "关掉国产安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。",
+      "language": "Python",
+      "stars": 9920,
+      "createdAt": "2026-10-24T05:35:47Z",
+      "topics": [
+        "adb",
+        "ai-agent",
+        "android",
+        "coloros",
+        "debloat",
+        "hyperos",
+        "magicos",
+        "originos"
       ],
       "milestoneTarget": 10000,
       "starsToTarget": 80

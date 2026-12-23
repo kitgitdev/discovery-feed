@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "community",
-  "generatedAt": "2026-12-22T09:16:27Z",
+  "generatedAt": "2026-12-23T08:56:19Z",
   "window": {
     "start": "2026-12-01T00:00:00Z",
     "end": "2027-01-01T00:00:00Z"
@@ -65,12 +65,12 @@
       "fullName": "anthropics/rattle",
       "description": null,
       "language": "Rust",
-      "stars": 30595,
+      "stars": 31873,
       "createdAt": "2026-12-17T15:10:54Z",
       "topics": [],
       "url": "https://github.com/anthropics/rattle",
       "communitySourceCount": 1,
-      "mentionCount": 10,
+      "mentionCount": 11,
       "mentions": [
         {
           "source": "hacker-news",
@@ -120,6 +120,11 @@
         {
           "source": "hacker-news",
           "url": "https://news.ycombinator.com/item?id=51002672",
+          "title": "No Thanks"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51009245",
           "title": "No Thanks"
         }
       ],
@@ -319,6 +324,36 @@
       "rank": 7
     },
     {
+      "id": 1482457390,
+      "fullName": "anthropics/crypto-notes",
+      "description": null,
+      "language": "Lean",
+      "stars": 1306,
+      "createdAt": "2026-12-03T17:21:01Z",
+      "topics": [],
+      "url": "https://github.com/anthropics/crypto-notes",
+      "communitySourceCount": 1,
+      "mentionCount": 3,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51014771",
+          "title": "Anthropic Crypto-Notes"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51014616",
+          "title": "Anthropic Crypto-Notes"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51012335",
+          "title": "Anthropic's Crypto-Notes"
+        }
+      ],
+      "rank": 8
+    },
+    {
       "id": 1501346750,
       "fullName": "12123124/0prompt",
       "description": null,
@@ -341,7 +376,7 @@
           "title": "No Way an AI Tool That Hacks LLM Endpoints"
         }
       ],
-      "rank": 8
+      "rank": 9
     },
     {
       "id": 1477088548,
@@ -366,7 +401,7 @@
           "title": "Linux 7.3 on a stock 4 MB Macintosh Plus"
         }
       ],
-      "rank": 9
+      "rank": 10
     },
     {
       "id": 1434082742,
@@ -395,7 +430,7 @@
           "title": "Formally Verified TypeScript"
         }
       ],
-      "rank": 10
+      "rank": 11
     },
     {
       "id": 1481230721,
@@ -420,7 +455,7 @@
           "title": "Really?"
         }
       ],
-      "rank": 11
+      "rank": 12
     },
     {
       "id": 1489602857,
@@ -455,7 +490,7 @@
           "title": "\"Delusional\" Skill"
         }
       ],
-      "rank": 12
+      "rank": 13
     },
     {
       "id": 1488390077,
@@ -493,7 +528,7 @@
           "title": "All-in-one Linux orchestrator and performance layer for Apple's ecosystem"
         }
       ],
-      "rank": 13
+      "rank": 14
     },
     {
       "id": 46130068,
@@ -518,7 +553,7 @@
           "title": "Show HN: OpenNN – a C++ neural network library benchmarked against PyTorch"
         }
       ],
-      "rank": 14
+      "rank": 15
     },
     {
       "id": 1410960439,
@@ -564,7 +599,7 @@
           "title": "Show HN: I made Computer use feature that doesn't hijack your control."
         }
       ],
-      "rank": 15
+      "rank": 16
     },
     {
       "id": 1496065773,
@@ -595,7 +630,7 @@
           "title": "Fake News Checker with Machine Learning"
         }
       ],
-      "rank": 16
+      "rank": 17
     },
     {
       "id": 1427964461,
@@ -620,7 +655,7 @@
           "title": "• Matching GPT-4's 100k tokenizer compression with a 32k vocabulary"
         }
       ],
-      "rank": 17
+      "rank": 18
     },
     {
       "id": 1431972756,
@@ -658,7 +693,7 @@
           "title": "Show HN: AI Development Environments as Code"
         }
       ],
-      "rank": 18
+      "rank": 19
     },
     {
       "id": 1481116531,
@@ -692,39 +727,19 @@
           "title": "Pure-Rust 3D modeling engine for AI agents"
         }
       ],
-      "rank": 19
-    },
-    {
-      "id": 1504695326,
-      "fullName": "0x6rss/ios-threats-in-the-wild",
-      "description": "A research archive of iOS exploit kit artifacts and field reports on Coruna, DarkSword, and GhostWave. It tracks confirmed infections on earlier iOS releases and investigates claims of iOS 26 exploitation.",
-      "language": null,
-      "stars": 73,
-      "createdAt": "2026-12-20T18:24:59Z",
-      "topics": [],
-      "url": "https://github.com/0x6rss/ios-threats-in-the-wild",
-      "communitySourceCount": 1,
-      "mentionCount": 1,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51003179",
-          "title": "Active iOS Exploits in the Wild"
-        }
-      ],
       "rank": 20
     }
   ],
   "monthly": {
     "status": "collecting",
     "coveredFrom": "2026-12-06T00:59:38Z",
-    "asOf": "2026-12-22T09:16:26Z",
-    "observedDays": 17,
+    "asOf": "2026-12-23T08:56:18Z",
+    "observedDays": 18,
     "sourceDays": {
-      "hacker-news": 17,
-      "hello-github": 17,
+      "hacker-news": 18,
+      "hello-github": 18,
       "linux-do": 0,
-      "ruanyf-weekly": 17,
+      "ruanyf-weekly": 18,
       "github-repository-metadata": 1
     }
   }
