@@ -1,0 +1,617 @@
+{
+  "schemaVersion": 1,
+  "kind": "community",
+  "generatedAt": "2026-12-24T09:01:47Z",
+  "window": {
+    "start": "2026-12-17T09:01:47Z",
+    "end": "2026-12-24T09:01:47Z"
+  },
+  "sources": {
+    "github-search": "ok",
+    "hacker-news": "ok",
+    "hello-github": "ok",
+    "linux-do": "unavailable",
+    "oss-radar": "ok",
+    "github-repository-metadata": "partial"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "id": 1481116531,
+      "fullName": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "language": "Rust",
+      "stars": 37123,
+      "createdAt": "2026-12-02T18:09:07Z",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": {
+        "value": 5720,
+        "estimated": false,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/wrong-nebula/sculta"
+      },
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51024522",
+          "title": "Show HN: 1.2 MB pure-Rust 3D modeling engine"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 2,
+      "id": 1503764845,
+      "fullName": "PycKamil/skyfall",
+      "url": "https://github.com/PycKamil/skyfall",
+      "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+      "language": "Swift",
+      "stars": 2299,
+      "createdAt": "2026-12-19T22:45:06Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": {
+        "value": 2043,
+        "estimated": false,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/PycKamil/skyfall"
+      },
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51027509",
+          "title": "Skyfall: A local-first macOS computer-use agent powered by Gemma"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 3,
+      "id": 1465102730,
+      "fullName": "dream-num/openworkspace",
+      "url": "https://github.com/dream-num/openworkspace",
+      "description": "An agentic workspace for your organization. Office, Drive, Chat, Meet, Mail, Calendar, Projects, and automation in one place.",
+      "language": "TypeScript",
+      "stars": 813,
+      "createdAt": "2026-11-20T07:08:58Z",
+      "topics": [
+        "aiops",
+        "all-in-one",
+        "chat",
+        "googleworkspace",
+        "llmops",
+        "mail",
+        "meet",
+        "meeting",
+        "microsoft365",
+        "office",
+        "office-365",
+        "univer",
+        "workspace"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": {
+        "value": 572,
+        "estimated": true,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/dream-num/openworkspace"
+      },
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51027286",
+          "title": "Open Workspace – Self-hosted office suite for people and agents"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 4,
+      "id": 1482457390,
+      "fullName": "anthropics/crypto-notes",
+      "url": "https://github.com/anthropics/crypto-notes",
+      "description": null,
+      "language": "Lean",
+      "stars": 1976,
+      "createdAt": "2026-12-03T17:21:01Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51032204",
+          "title": "Notes on a design for a Bitcoin cryptography upgrade"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51027673",
+          "title": "Anthropic: Crypto-Notes"
+        }
+      ],
+      "streakDays": 2,
+      "rankChange": -1
+    },
+    {
+      "rank": 5,
+      "id": 1491928991,
+      "fullName": "0xSero/anthropic-gdpr-toolkit",
+      "url": "https://github.com/0xSero/anthropic-gdpr-toolkit",
+      "description": "Public, zero-PII GDPR / UK GDPR / CCPA / global privacy rights templates & offline generator aligned with Anthropic's Privacy Policy",
+      "language": "HTML",
+      "stars": 428,
+      "createdAt": "2026-12-10T22:45:34Z",
+      "topics": [
+        "anthropic",
+        "ccpa",
+        "claude",
+        "data-protection",
+        "dsar",
+        "gdpr",
+        "privacy",
+        "right-to-be-forgotten"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51026245",
+          "title": "Anthropic / Claude Privacy Rights and GDPR Toolkit"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 6,
+      "id": 1481577449,
+      "fullName": "abdshaat/Catervas",
+      "url": "https://github.com/abdshaat/Catervas",
+      "description": "Give every client project its own AI agent, with its own GitHub account, service logins, skills and memory. Runs Claude Code and Codex on your own computer",
+      "language": "TypeScript",
+      "stars": 5,
+      "createdAt": "2026-12-03T03:05:24Z",
+      "topics": [
+        "agentic-workflow",
+        "claude-code",
+        "codex",
+        "developer-tools",
+        "mcp",
+        "self-hosted"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51025416",
+          "title": "Catervas- Each project gets a separate agent with unique skills and connectors"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 7,
+      "id": 1473506849,
+      "fullName": "agentum-cloud/z0",
+      "url": "https://github.com/agentum-cloud/z0",
+      "description": "Let AI build your business app, in code you can still read. An open-source Go framework: declare your data once, get the API, MCP server, policy engine, workflows and sign-in.",
+      "language": "Go",
+      "stars": 3,
+      "createdAt": "2026-11-26T17:59:42Z",
+      "topics": [
+        "authorization",
+        "framework",
+        "go",
+        "mcp",
+        "openapi",
+        "postgresql"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51025939",
+          "title": "Show HN: Z0 – Math proven web framework for AI agents"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 8,
+      "id": 1506741962,
+      "fullName": "alpha21/better-hn",
+      "url": "https://github.com/alpha21/better-hn",
+      "description": "Chrome extension that adds summaries and highlights to Hacker News",
+      "language": "JavaScript",
+      "stars": 1,
+      "createdAt": "2026-12-22T07:24:26Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51027087",
+          "title": "Show HN: Better HN – Chrome extension with tldr, filtering, dark mode, etc."
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 9,
+      "id": 1506388789,
+      "fullName": "amplifiedarchitect/SumoBrowser",
+      "url": "https://github.com/amplifiedarchitect/SumoBrowser",
+      "description": null,
+      "language": "TypeScript",
+      "stars": 5,
+      "createdAt": "2026-12-22T00:52:30Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51027635",
+          "title": "Show HN: Sumo – A private Chromium browser built for you and your AI agents"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 10,
+      "id": 1406225794,
+      "fullName": "andrewmccall/sproozi",
+      "url": "https://github.com/andrewmccall/sproozi",
+      "description": null,
+      "language": "Go",
+      "stars": 2,
+      "createdAt": "2026-10-05T18:32:18Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51024868",
+          "title": "Show HN: Sproozi run and move agents between local and K8s"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 11,
+      "id": 1489422132,
+      "fullName": "AnmolSahai/mergeclause",
+      "url": "https://github.com/AnmolSahai/mergeclause",
+      "description": "Headless three-way merge, semantic diff, and playbook lint for Word and PDF contracts.",
+      "language": "TypeScript",
+      "stars": 0,
+      "createdAt": "2026-12-09T05:22:34Z",
+      "topics": [
+        "cli",
+        "contracts",
+        "docx",
+        "legal-tech",
+        "mcp",
+        "model-context-protocol",
+        "pdf",
+        "semantic-diff",
+        "typescript",
+        "word"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51029358",
+          "title": "Show HN: Mergeclause – Three-way merge for Word contracts, as tracked changes"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 12,
+      "id": 1508792026,
+      "fullName": "arthurffht/irpf-local",
+      "url": "https://github.com/arthurffht/irpf-local",
+      "description": "Local-first Brazilian IRPF 2026 calculator (offline, Zero-PII): Law 15.270/2025, Completa vs. Simplificada, B3/DARF 6015, Crypto & Foreign, PGD forms, and Malha Fina audit in pure Python.",
+      "language": "Python",
+      "stars": 2,
+      "createdAt": "2026-12-23T14:40:19Z",
+      "topics": [
+        "b3",
+        "brasil",
+        "cripto",
+        "darf",
+        "financas-pessoais",
+        "imposto-de-renda",
+        "investimentos",
+        "irpf",
+        "local-first",
+        "malha-fina",
+        "open-source",
+        "privacy",
+        "python",
+        "receita-federal"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51027990",
+          "title": "Irpf-local – Offline, zero-dep Python workbench for Brazilian IRPF"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 13,
+      "id": 1508852633,
+      "fullName": "babashka/babashka.tinycc",
+      "url": "https://github.com/babashka/babashka.tinycc",
+      "description": "Compile and call C from Clojure and babashka with TinyCC",
+      "language": "Clojure",
+      "stars": 8,
+      "createdAt": "2026-12-23T15:27:19Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51027473",
+          "title": "Babashka TinyCC: compile and call C functions in Babashka"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 14,
+      "id": 1508933196,
+      "fullName": "Balanov/setti",
+      "url": "https://github.com/Balanov/setti",
+      "description": "Native Windows settings launcher: instant fuzzy search over 220 Windows Settings pages and 25 native toggles in one 3.4 MB executable",
+      "language": "Go",
+      "stars": 0,
+      "createdAt": "2026-12-23T16:30:32Z",
+      "topics": [
+        "fuzzy-search",
+        "golang",
+        "hotkeys",
+        "launcher",
+        "portable",
+        "productivity",
+        "settings",
+        "win32",
+        "windows",
+        "windows-11"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51026426",
+          "title": "Show HN: Setti – native Windows settings launcher, window in 47 ms"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 15,
+      "id": 1503261579,
+      "fullName": "bcanata/flipper-smart-ir-remote",
+      "url": "https://github.com/bcanata/flipper-smart-ir-remote",
+      "description": "Smart universal IR remote for Flipper Zero (TV, audio, projector, set-top box): scan by code family, browse brands, identify from a working remote, save the full remote",
+      "language": "C",
+      "stars": 4,
+      "createdAt": "2026-12-19T13:07:32Z",
+      "topics": [
+        "audio",
+        "bluetooth-le",
+        "companion-app",
+        "fap",
+        "flipper-app",
+        "flipper-zero",
+        "flipper-zero-app",
+        "flipperzero",
+        "infrared",
+        "ios",
+        "ir-protocols",
+        "ir-remote",
+        "irdb",
+        "projector",
+        "set-top-box",
+        "tv-remote",
+        "ufbt",
+        "universal-remote"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51026864",
+          "title": "Show HN: Find the IR Code for Any TV with a Flipper Zero and Apple Watch"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 16,
+      "id": 1505778124,
+      "fullName": "bensterne/free-website-skill",
+      "url": "https://github.com/bensterne/free-website-skill",
+      "description": "An AI skill and non-technical guide for building a personal website that costs $0 to run (Astro + Cloudflare + OpenCode). This is a totally free project and I have no association to any tools/platforms used.",
+      "language": null,
+      "stars": 4,
+      "createdAt": "2026-12-21T14:44:09Z",
+      "topics": [
+        "agent-skills",
+        "astro",
+        "cloudflare-workers",
+        "free-hosting",
+        "obsidian",
+        "opencode",
+        "personal-website",
+        "skill",
+        "static-site"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51027739",
+          "title": "Show HN: Free-website skill, a skill to setup a website that costs $0 to run"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 17,
+      "id": 671269505,
+      "fullName": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "language": "Python",
+      "stars": 65648,
+      "createdAt": "2023-07-27T00:09:52Z",
+      "topics": [
+        "ai-gateway",
+        "anthropic",
+        "azure-openai",
+        "bedrock",
+        "gateway",
+        "langchain",
+        "litellm",
+        "llm",
+        "llm-gateway",
+        "llmops",
+        "mcp-gateway",
+        "openai",
+        "openai-proxy",
+        "rust",
+        "rust-ai",
+        "vertex-ai"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51026157",
+          "title": "LiteLLM is being exploited for unauthenticated ACE in the wild"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 18,
+      "id": 1261244719,
+      "fullName": "bilalnaseer/wsp-wordpress-mcp",
+      "url": "https://github.com/bilalnaseer/wsp-wordpress-mcp",
+      "description": "WSP MCP - Free WordPress MCP For Connecting AI Coding Agents",
+      "language": "PHP",
+      "stars": 82,
+      "createdAt": "2026-06-06T12:35:37Z",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "model-context-protocol",
+        "wordpress",
+        "wordpress-plugin"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51034743",
+          "title": "WSP MCP — Free MCP Plugin for WordPress"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 19,
+      "id": 1467852271,
+      "fullName": "braheezy/zaza",
+      "url": "https://github.com/braheezy/zaza",
+      "description": "modern gba emu",
+      "language": "Zig",
+      "stars": 3,
+      "createdAt": "2026-11-22T18:17:38Z",
+      "topics": [
+        "gba-emulator",
+        "zig"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51027516",
+          "title": "Show HN: Modern GBA Emulator in Zig"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 20,
+      "id": 1508827645,
+      "fullName": "brianegge/rattle-json",
+      "url": "https://github.com/brianegge/rattle-json",
+      "description": "Proof of concept: a verified JSON reader and writer in Rattle, compared with orjson on safety",
+      "language": "Python",
+      "stars": 0,
+      "createdAt": "2026-12-23T15:07:33Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51025543",
+          "title": "A JSON parser and writer with machine-checked proofs, in Rattle"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    }
+  ]
+}

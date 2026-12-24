@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "community",
-  "generatedAt": "2026-12-23T08:55:53Z",
+  "generatedAt": "2026-12-24T09:01:47Z",
   "window": {
-    "start": "2026-12-16T08:55:53Z",
-    "end": "2026-12-23T08:55:53Z"
+    "start": "2026-12-17T09:01:47Z",
+    "end": "2026-12-24T09:01:47Z"
   },
   "sources": {
     "github-search": "ok",
@@ -17,33 +17,35 @@
   "items": [
     {
       "rank": 1,
-      "id": 1493371032,
-      "fullName": "anomalyco/blood",
-      "url": "https://github.com/anomalyco/blood",
-      "description": "A stupidly fast language for building anything.",
-      "language": "C",
-      "stars": 5071,
-      "createdAt": "2026-12-12T01:26:58Z",
+      "id": 1481116531,
+      "fullName": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "language": "Rust",
+      "stars": 37123,
+      "createdAt": "2026-12-02T18:09:07Z",
       "topics": [
-        "blood",
-        "cli",
-        "compiler",
-        "programming-language",
-        "refinement-types",
-        "systems-programming"
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
       ],
       "communitySourceCount": 1,
       "starsGained7d": {
-        "value": 2897,
+        "value": 5720,
         "estimated": false,
-        "source": "github-snapshots",
-        "baselineAt": "2026-12-16T13:37:05Z"
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/wrong-nebula/sculta"
       },
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51013015",
-          "title": "The Blood programming language"
+          "url": "https://news.ycombinator.com/item?id=51024522",
+          "title": "Show HN: 1.2 MB pure-Rust 3D modeling engine"
         }
       ],
       "streakDays": 1,
@@ -51,39 +53,26 @@
     },
     {
       "rank": 2,
-      "id": 1504335604,
-      "fullName": "thom-heinrich/piratecontextprotocol",
-      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-      "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do.",
-      "language": "Python",
-      "stars": 290,
-      "createdAt": "2026-12-20T12:23:43Z",
-      "topics": [
-        "agent-to-agent",
-        "ai-agents",
-        "capability-urls",
-        "hypermedia",
-        "llm",
-        "mcp",
-        "model-context-protocol",
-        "multi-agent",
-        "pcp",
-        "pirate-context-protocol",
-        "python",
-        "self-hosted"
-      ],
+      "id": 1503764845,
+      "fullName": "PycKamil/skyfall",
+      "url": "https://github.com/PycKamil/skyfall",
+      "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+      "language": "Swift",
+      "stars": 2299,
+      "createdAt": "2026-12-19T22:45:06Z",
+      "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": {
-        "value": 184,
-        "estimated": true,
+        "value": 2043,
+        "estimated": false,
         "source": "oss-radar",
-        "url": "https://ossradar.net/repo/thom-heinrich/piratecontextprotocol"
+        "url": "https://ossradar.net/repo/PycKamil/skyfall"
       },
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51012583",
-          "title": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)"
+          "url": "https://news.ycombinator.com/item?id=51027509",
+          "title": "Skyfall: A local-first macOS computer-use agent powered by Gemma"
         }
       ],
       "streakDays": 1,
@@ -91,31 +80,40 @@
     },
     {
       "rank": 3,
-      "id": 1482457390,
-      "fullName": "anthropics/crypto-notes",
-      "url": "https://github.com/anthropics/crypto-notes",
-      "description": null,
-      "language": "Lean",
-      "stars": 1306,
-      "createdAt": "2026-12-03T17:21:01Z",
-      "topics": [],
+      "id": 1465102730,
+      "fullName": "dream-num/openworkspace",
+      "url": "https://github.com/dream-num/openworkspace",
+      "description": "An agentic workspace for your organization. Office, Drive, Chat, Meet, Mail, Calendar, Projects, and automation in one place.",
+      "language": "TypeScript",
+      "stars": 813,
+      "createdAt": "2026-11-20T07:08:58Z",
+      "topics": [
+        "aiops",
+        "all-in-one",
+        "chat",
+        "googleworkspace",
+        "llmops",
+        "mail",
+        "meet",
+        "meeting",
+        "microsoft365",
+        "office",
+        "office-365",
+        "univer",
+        "workspace"
+      ],
       "communitySourceCount": 1,
-      "starsGained7d": null,
+      "starsGained7d": {
+        "value": 572,
+        "estimated": true,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/dream-num/openworkspace"
+      },
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51014771",
-          "title": "Anthropic Crypto-Notes"
-        },
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51014616",
-          "title": "Anthropic Crypto-Notes"
-        },
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51012335",
-          "title": "Anthropic's Crypto-Notes"
+          "url": "https://news.ycombinator.com/item?id=51027286",
+          "title": "Open Workspace – Self-hosted office suite for people and agents"
         }
       ],
       "streakDays": 1,
@@ -123,49 +121,57 @@
     },
     {
       "rank": 4,
-      "id": 397401267,
-      "fullName": "advplyr/audiobookshelf",
-      "url": "https://github.com/advplyr/audiobookshelf",
-      "description": "Self-hosted audiobook and podcast server",
-      "language": "JavaScript",
-      "stars": 15430,
-      "createdAt": "2021-08-17T22:00:40Z",
-      "topics": [
-        "audiobook-manager",
-        "audiobooks",
-        "audiobookshelf",
-        "podcasts",
-        "self-hosted"
-      ],
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51017917",
-          "title": "Audiobookshelf v3.0.0"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 5,
-      "id": 1507727150,
-      "fullName": "ahmadmustafaanis/KernelProof",
-      "url": "https://github.com/ahmadmustafaanis/KernelProof",
-      "description": "Lean 4 verification for PyTorch and Triton kernel pairs, with a model-driven generation and repair loop.",
-      "language": "Python",
-      "stars": 3,
-      "createdAt": "2026-12-22T20:53:05Z",
+      "id": 1482457390,
+      "fullName": "anthropics/crypto-notes",
+      "url": "https://github.com/anthropics/crypto-notes",
+      "description": null,
+      "language": "Lean",
+      "stars": 1976,
+      "createdAt": "2026-12-03T17:21:01Z",
       "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51013669",
-          "title": "KernelProof: Verify Custom CUDA and Triton"
+          "url": "https://news.ycombinator.com/item?id=51032204",
+          "title": "Notes on a design for a Bitcoin cryptography upgrade"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51027673",
+          "title": "Anthropic: Crypto-Notes"
+        }
+      ],
+      "streakDays": 2,
+      "rankChange": -1
+    },
+    {
+      "rank": 5,
+      "id": 1491928991,
+      "fullName": "0xSero/anthropic-gdpr-toolkit",
+      "url": "https://github.com/0xSero/anthropic-gdpr-toolkit",
+      "description": "Public, zero-PII GDPR / UK GDPR / CCPA / global privacy rights templates & offline generator aligned with Anthropic's Privacy Policy",
+      "language": "HTML",
+      "stars": 428,
+      "createdAt": "2026-12-10T22:45:34Z",
+      "topics": [
+        "anthropic",
+        "ccpa",
+        "claude",
+        "data-protection",
+        "dsar",
+        "gdpr",
+        "privacy",
+        "right-to-be-forgotten"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51026245",
+          "title": "Anthropic / Claude Privacy Rights and GDPR Toolkit"
         }
       ],
       "streakDays": 1,
@@ -173,21 +179,28 @@
     },
     {
       "rank": 6,
-      "id": 1503876082,
-      "fullName": "ahmadyahya-fr/ratpress",
-      "url": "https://github.com/ahmadyahya-fr/ratpress",
-      "description": "Fast single-binary PDF generator & Factur-X invoice engine written in Rattle",
-      "language": "Python",
-      "stars": 0,
-      "createdAt": "2026-12-20T01:44:45Z",
-      "topics": [],
+      "id": 1481577449,
+      "fullName": "abdshaat/Catervas",
+      "url": "https://github.com/abdshaat/Catervas",
+      "description": "Give every client project its own AI agent, with its own GitHub account, service logins, skills and memory. Runs Claude Code and Codex on your own computer",
+      "language": "TypeScript",
+      "stars": 5,
+      "createdAt": "2026-12-03T03:05:24Z",
+      "topics": [
+        "agentic-workflow",
+        "claude-code",
+        "codex",
+        "developer-tools",
+        "mcp",
+        "self-hosted"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51010530",
-          "title": "Show HN: Ratpress – 4.1 MB single-binary PDF, slide, and Factur-X engine"
+          "url": "https://news.ycombinator.com/item?id=51025416",
+          "title": "Catervas- Each project gets a separate agent with unique skills and connectors"
         }
       ],
       "streakDays": 1,
@@ -195,21 +208,28 @@
     },
     {
       "rank": 7,
-      "id": 1505900279,
-      "fullName": "amarcheschi/nedo_agnostic",
-      "url": "https://github.com/amarcheschi/nedo_agnostic",
-      "description": null,
-      "language": "Python",
-      "stars": 0,
-      "createdAt": "2026-12-21T16:22:49Z",
-      "topics": [],
+      "id": 1473506849,
+      "fullName": "agentum-cloud/z0",
+      "url": "https://github.com/agentum-cloud/z0",
+      "description": "Let AI build your business app, in code you can still read. An open-source Go framework: declare your data once, get the API, MCP server, policy engine, workflows and sign-in.",
+      "language": "Go",
+      "stars": 3,
+      "createdAt": "2026-11-26T17:59:42Z",
+      "topics": [
+        "authorization",
+        "framework",
+        "go",
+        "mcp",
+        "openapi",
+        "postgresql"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51013925",
-          "title": "Show HN: Nedo agnostic, neural cloth deformer ported for any GPU"
+          "url": "https://news.ycombinator.com/item?id=51025939",
+          "title": "Show HN: Z0 – Math proven web framework for AI agents"
         }
       ],
       "streakDays": 1,
@@ -217,42 +237,21 @@
     },
     {
       "rank": 8,
-      "id": 1483011569,
-      "fullName": "ambujone/frugl",
-      "url": "https://github.com/ambujone/frugl",
-      "description": "Train your own AI model on your laptop. Show a small open model some example chats and it learns to answer your way. No cloud GPU and no API key. Your data stays on your machine. An open-source language and compiler for LLMs on Mac, Linux and NVIDIA GPUs.",
-      "language": "Rust",
-      "stars": 18,
-      "createdAt": "2026-12-04T04:19:06Z",
-      "topics": [
-        "apple-silicon",
-        "compiler",
-        "cuda",
-        "deep-learning",
-        "fine-tuning",
-        "from-scratch",
-        "grpo",
-        "llama",
-        "llm",
-        "llm-training",
-        "local-llm",
-        "lora",
-        "machine-learning",
-        "metal",
-        "ollama",
-        "programming-language",
-        "qlora",
-        "rust",
-        "transformer",
-        "webassembly"
-      ],
+      "id": 1506741962,
+      "fullName": "alpha21/better-hn",
+      "url": "https://github.com/alpha21/better-hn",
+      "description": "Chrome extension that adds summaries and highlights to Hacker News",
+      "language": "JavaScript",
+      "stars": 1,
+      "createdAt": "2026-12-22T07:24:26Z",
+      "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51018468",
-          "title": "Show HN: Frugl a compiler that trains small LLMs on your laptop"
+          "url": "https://news.ycombinator.com/item?id=51027087",
+          "title": "Show HN: Better HN – Chrome extension with tldr, filtering, dark mode, etc."
         }
       ],
       "streakDays": 1,
@@ -260,54 +259,43 @@
     },
     {
       "rank": 9,
-      "id": 1500835946,
-      "fullName": "anthropics/rattle",
-      "url": "https://github.com/anthropics/rattle",
+      "id": 1506388789,
+      "fullName": "amplifiedarchitect/SumoBrowser",
+      "url": "https://github.com/amplifiedarchitect/SumoBrowser",
       "description": null,
-      "language": "Rust",
-      "stars": 31873,
-      "createdAt": "2026-12-17T15:10:54Z",
+      "language": "TypeScript",
+      "stars": 5,
+      "createdAt": "2026-12-22T00:52:30Z",
       "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51009245",
-          "title": "No Thanks"
+          "url": "https://news.ycombinator.com/item?id=51027635",
+          "title": "Show HN: Sumo – A private Chromium browser built for you and your AI agents"
         }
       ],
-      "streakDays": 5,
-      "rankChange": 3
+      "streakDays": 1,
+      "rankChange": "new"
     },
     {
       "rank": 10,
-      "id": 1506710635,
-      "fullName": "avinashgaurav/taintwall",
-      "url": "https://github.com/avinashgaurav/taintwall",
-      "description": "A safety layer between an AI agent and its tools: taint gating, approvals bound to the exact action, run budgets, India-first redaction.",
-      "language": "TypeScript",
-      "stars": 0,
-      "createdAt": "2026-12-22T06:55:46Z",
-      "topics": [
-        "ai-agents",
-        "ai-safety",
-        "guardrails",
-        "human-in-the-loop",
-        "llm",
-        "prompt-injection",
-        "redaction",
-        "security",
-        "taint-analysis",
-        "typescript"
-      ],
+      "id": 1406225794,
+      "fullName": "andrewmccall/sproozi",
+      "url": "https://github.com/andrewmccall/sproozi",
+      "description": null,
+      "language": "Go",
+      "stars": 2,
+      "createdAt": "2026-10-05T18:32:18Z",
+      "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51011919",
-          "title": "Show HN: Taintwall, stop AI agents from acting on prompt-injected emails"
+          "url": "https://news.ycombinator.com/item?id=51024868",
+          "title": "Show HN: Sproozi run and move agents between local and K8s"
         }
       ],
       "streakDays": 1,
@@ -315,29 +303,32 @@
     },
     {
       "rank": 11,
-      "id": 1409334756,
-      "fullName": "awesomic/awesomic",
-      "url": "https://github.com/awesomic/awesomic",
-      "description": "Agents + Humans = Super Intelligence",
+      "id": 1489422132,
+      "fullName": "AnmolSahai/mergeclause",
+      "url": "https://github.com/AnmolSahai/mergeclause",
+      "description": "Headless three-way merge, semantic diff, and playbook lint for Word and PDF contracts.",
       "language": "TypeScript",
-      "stars": 121,
-      "createdAt": "2026-10-07T20:20:38Z",
+      "stars": 0,
+      "createdAt": "2026-12-09T05:22:34Z",
       "topics": [
-        "ai-agents",
-        "ai-workspace",
-        "design",
-        "llm",
-        "open-source",
-        "self-hosted",
-        "typescript"
+        "cli",
+        "contracts",
+        "docx",
+        "legal-tech",
+        "mcp",
+        "model-context-protocol",
+        "pdf",
+        "semantic-diff",
+        "typescript",
+        "word"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51017106",
-          "title": "Awesomic – AI workspace for your team"
+          "url": "https://news.ycombinator.com/item?id=51029358",
+          "title": "Show HN: Mergeclause – Three-way merge for Word contracts, as tracked changes"
         }
       ],
       "streakDays": 1,
@@ -345,21 +336,36 @@
     },
     {
       "rank": 12,
-      "id": 1342077965,
-      "fullName": "babashka/babashka.sqlite",
-      "url": "https://github.com/babashka/babashka.sqlite",
-      "description": "Babashka FFI bindings for Sqlite 3",
-      "language": "Clojure",
-      "stars": 16,
-      "createdAt": "2026-08-21T17:45:36Z",
-      "topics": [],
+      "id": 1508792026,
+      "fullName": "arthurffht/irpf-local",
+      "url": "https://github.com/arthurffht/irpf-local",
+      "description": "Local-first Brazilian IRPF 2026 calculator (offline, Zero-PII): Law 15.270/2025, Completa vs. Simplificada, B3/DARF 6015, Crypto & Foreign, PGD forms, and Malha Fina audit in pure Python.",
+      "language": "Python",
+      "stars": 2,
+      "createdAt": "2026-12-23T14:40:19Z",
+      "topics": [
+        "b3",
+        "brasil",
+        "cripto",
+        "darf",
+        "financas-pessoais",
+        "imposto-de-renda",
+        "investimentos",
+        "irpf",
+        "local-first",
+        "malha-fina",
+        "open-source",
+        "privacy",
+        "python",
+        "receita-federal"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51017291",
-          "title": "Babashka.SQLite – Babashka FFI bindings for SQLite 3"
+          "url": "https://news.ycombinator.com/item?id=51027990",
+          "title": "Irpf-local – Offline, zero-dep Python workbench for Brazilian IRPF"
         }
       ],
       "streakDays": 1,
@@ -367,31 +373,21 @@
     },
     {
       "rank": 13,
-      "id": 1483116627,
-      "fullName": "bartosl/aultrai",
-      "url": "https://github.com/bartosl/aultrai",
-      "description": "Vulkan 1.4 LLM runtime · disk-streamed weights · single binary · Linux/Xubuntu next",
-      "language": "C++",
-      "stars": 3,
-      "createdAt": "2026-12-04T06:27:24Z",
-      "topics": [
-        "amd",
-        "cpp",
-        "gguf",
-        "inference",
-        "linux",
-        "llm",
-        "local-llm",
-        "radv",
-        "vulkan"
-      ],
+      "id": 1508852633,
+      "fullName": "babashka/babashka.tinycc",
+      "url": "https://github.com/babashka/babashka.tinycc",
+      "description": "Compile and call C from Clojure and babashka with TinyCC",
+      "language": "Clojure",
+      "stars": 8,
+      "createdAt": "2026-12-23T15:27:19Z",
+      "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51011040",
-          "title": "Show HN: Aultrai – C++20/Vulkan 1.4 LLM runtime (new releases, Muse support)"
+          "url": "https://news.ycombinator.com/item?id=51027473",
+          "title": "Babashka TinyCC: compile and call C functions in Babashka"
         }
       ],
       "streakDays": 1,
@@ -399,29 +395,32 @@
     },
     {
       "rank": 14,
-      "id": 11328616,
-      "fullName": "cblage/elixir-json",
-      "url": "https://github.com/cblage/elixir-json",
-      "description": "Native JSON library for Elixir",
-      "language": "Elixir",
-      "stars": 217,
-      "createdAt": "2013-07-11T00:38:05Z",
+      "id": 1508933196,
+      "fullName": "Balanov/setti",
+      "url": "https://github.com/Balanov/setti",
+      "description": "Native Windows settings launcher: instant fuzzy search over 220 Windows Settings pages and 25 native toggles in one 3.4 MB executable",
+      "language": "Go",
+      "stars": 0,
+      "createdAt": "2026-12-23T16:30:32Z",
       "topics": [
-        "decoding",
-        "elixir",
-        "elixir-json",
-        "encoding",
-        "hex",
-        "json",
-        "native"
+        "fuzzy-search",
+        "golang",
+        "hotkeys",
+        "launcher",
+        "portable",
+        "productivity",
+        "settings",
+        "win32",
+        "windows",
+        "windows-11"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51012096",
-          "title": "Show HN: ExJSON 2.0 – Beating Elixir's Stdlib JSON and Jason Without NIFs"
+          "url": "https://news.ycombinator.com/item?id=51026426",
+          "title": "Show HN: Setti – native Windows settings launcher, window in 47 ms"
         }
       ],
       "streakDays": 1,
@@ -429,32 +428,40 @@
     },
     {
       "rank": 15,
-      "id": 1468552698,
-      "fullName": "Cevanos/CeDesk",
-      "url": "https://github.com/Cevanos/CeDesk",
-      "description": "Open-source help desk: tickets, email, customer portal, SLAs, automations, campaigns, reports and imports from Zendesk & co. Self-host with Docker. Optional AI agent and live chat via Cevanos.",
-      "language": "Python",
-      "stars": 85,
-      "createdAt": "2026-11-23T09:31:33Z",
+      "id": 1503261579,
+      "fullName": "bcanata/flipper-smart-ir-remote",
+      "url": "https://github.com/bcanata/flipper-smart-ir-remote",
+      "description": "Smart universal IR remote for Flipper Zero (TV, audio, projector, set-top box): scan by code family, browse brands, identify from a working remote, save the full remote",
+      "language": "C",
+      "stars": 4,
+      "createdAt": "2026-12-19T13:07:32Z",
       "topics": [
-        "customer-support",
-        "fastapi",
-        "helpdesk",
-        "nextjs",
-        "open-source",
-        "postgresql",
-        "python",
-        "self-hosted",
-        "ticketing",
-        "zendesk-alternative"
+        "audio",
+        "bluetooth-le",
+        "companion-app",
+        "fap",
+        "flipper-app",
+        "flipper-zero",
+        "flipper-zero-app",
+        "flipperzero",
+        "infrared",
+        "ios",
+        "ir-protocols",
+        "ir-remote",
+        "irdb",
+        "projector",
+        "set-top-box",
+        "tv-remote",
+        "ufbt",
+        "universal-remote"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51019279",
-          "title": "Show HN: CeDesk – MIT-licensed, self-hosted alternative to Zendesk and Intercom"
+          "url": "https://news.ycombinator.com/item?id=51026864",
+          "title": "Show HN: Find the IR Code for Any TV with a Flipper Zero and Apple Watch"
         }
       ],
       "streakDays": 1,
@@ -462,29 +469,31 @@
     },
     {
       "rank": 16,
-      "id": 1503524371,
-      "fullName": "chandanasrividya99/driftsieve",
-      "url": "https://github.com/chandanasrividya99/driftsieve",
-      "description": "Config drift risk scoring CLI & GitHub Action across environments",
-      "language": "Go",
-      "stars": 0,
-      "createdAt": "2026-12-19T17:38:11Z",
+      "id": 1505778124,
+      "fullName": "bensterne/free-website-skill",
+      "url": "https://github.com/bensterne/free-website-skill",
+      "description": "An AI skill and non-technical guide for building a personal website that costs $0 to run (Astro + Cloudflare + OpenCode). This is a totally free project and I have no association to any tools/platforms used.",
+      "language": null,
+      "stars": 4,
+      "createdAt": "2026-12-21T14:44:09Z",
       "topics": [
-        "configuration-management",
-        "devops",
-        "github-actions",
-        "gitops",
-        "golang",
-        "kubernetes",
-        "sre"
+        "agent-skills",
+        "astro",
+        "cloudflare-workers",
+        "free-hosting",
+        "obsidian",
+        "opencode",
+        "personal-website",
+        "skill",
+        "static-site"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51013210",
-          "title": "DriftSieve: Risk-score config drift,run cross-env YAML tests, and mutate configs"
+          "url": "https://news.ycombinator.com/item?id=51027739",
+          "title": "Show HN: Free-website skill, a skill to setup a website that costs $0 to run"
         }
       ],
       "streakDays": 1,
@@ -492,30 +501,38 @@
     },
     {
       "rank": 17,
-      "id": 1507442244,
-      "fullName": "codomposer/NORYVI",
-      "url": "https://github.com/codomposer/NORYVI",
-      "description": "A lightweight Windows browser that uses as little RAM as possible",
-      "language": "C#",
-      "stars": 9,
-      "createdAt": "2026-12-22T16:45:37Z",
+      "id": 671269505,
+      "fullName": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "language": "Python",
+      "stars": 65648,
+      "createdAt": "2023-07-27T00:09:52Z",
       "topics": [
-        "browser",
-        "csharp",
-        "dotnet",
-        "lightweight",
-        "low-memory",
-        "web-browser",
-        "webview2",
-        "windows"
+        "ai-gateway",
+        "anthropic",
+        "azure-openai",
+        "bedrock",
+        "gateway",
+        "langchain",
+        "litellm",
+        "llm",
+        "llm-gateway",
+        "llmops",
+        "mcp-gateway",
+        "openai",
+        "openai-proxy",
+        "rust",
+        "rust-ai",
+        "vertex-ai"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51009963",
-          "title": "Show HN: Noryvi, a low-RAM Windows web browser"
+          "url": "https://news.ycombinator.com/item?id=51026157",
+          "title": "LiteLLM is being exploited for unauthenticated ACE in the wild"
         }
       ],
       "streakDays": 1,
@@ -523,30 +540,27 @@
     },
     {
       "rank": 18,
-      "id": 1505307899,
-      "fullName": "colt2822/xeno-codec",
-      "url": "https://github.com/colt2822/xeno-codec",
-      "description": "Fast AVX2 numeric columnar compression (u32/f64) with zero-decompression queries",
-      "language": "Rust",
-      "stars": 1,
-      "createdAt": "2026-12-21T07:46:51Z",
+      "id": 1261244719,
+      "fullName": "bilalnaseer/wsp-wordpress-mcp",
+      "url": "https://github.com/bilalnaseer/wsp-wordpress-mcp",
+      "description": "WSP MCP - Free WordPress MCP For Connecting AI Coding Agents",
+      "language": "PHP",
+      "stars": 82,
+      "createdAt": "2026-06-06T12:35:37Z",
       "topics": [
-        "analytics",
-        "avx2",
-        "bitpacking",
-        "columnar",
-        "compression",
-        "performance",
-        "rust",
-        "simd"
+        "ai",
+        "ai-agents",
+        "model-context-protocol",
+        "wordpress",
+        "wordpress-plugin"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51018345",
-          "title": "Show HN: Xeno-codec – Fast AVX2 numeric compression with compressed queries"
+          "url": "https://news.ycombinator.com/item?id=51034743",
+          "title": "WSP MCP — Free MCP Plugin for WordPress"
         }
       ],
       "streakDays": 1,
@@ -554,21 +568,24 @@
     },
     {
       "rank": 19,
-      "id": 1329920361,
-      "fullName": "curzel-it/voicebox",
-      "url": "https://github.com/curzel-it/voicebox",
-      "description": null,
-      "language": "Rust",
-      "stars": 0,
-      "createdAt": "2026-08-10T14:34:59Z",
-      "topics": [],
+      "id": 1467852271,
+      "fullName": "braheezy/zaza",
+      "url": "https://github.com/braheezy/zaza",
+      "description": "modern gba emu",
+      "language": "Zig",
+      "stars": 3,
+      "createdAt": "2026-11-22T18:17:38Z",
+      "topics": [
+        "gba-emulator",
+        "zig"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51013526",
-          "title": "A text-to-speech non-model"
+          "url": "https://news.ycombinator.com/item?id=51027516",
+          "title": "Show HN: Modern GBA Emulator in Zig"
         }
       ],
       "streakDays": 1,
@@ -576,32 +593,21 @@
     },
     {
       "rank": 20,
-      "id": 1501816577,
-      "fullName": "cyranohelp/cyrano",
-      "url": "https://github.com/cyranohelp/cyrano",
-      "description": "Dead-simple tech support for your parents",
-      "language": "Rust",
-      "stars": 8,
-      "createdAt": "2026-12-18T09:26:19Z",
-      "topics": [
-        "accessibility",
-        "ai-assistant",
-        "end-to-end-encryption",
-        "linux",
-        "macos",
-        "remote-support",
-        "rust",
-        "screen-sharing",
-        "seniors",
-        "tech-support"
-      ],
+      "id": 1508827645,
+      "fullName": "brianegge/rattle-json",
+      "url": "https://github.com/brianegge/rattle-json",
+      "description": "Proof of concept: a verified JSON reader and writer in Rattle, compared with orjson on safety",
+      "language": "Python",
+      "stars": 0,
+      "createdAt": "2026-12-23T15:07:33Z",
+      "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51015424",
-          "title": "Show HN: Dead-simple tech support for your parents"
+          "url": "https://news.ycombinator.com/item?id=51025543",
+          "title": "A JSON parser and writer with machine-checked proofs, in Rattle"
         }
       ],
       "streakDays": 1,

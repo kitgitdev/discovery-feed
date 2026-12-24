@@ -1,117 +1,73 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "deepanshumishraa/sheet": {
-      "topics": [],
-      "fetchedAt": "2026-12-22T09:16:01Z"
-    },
-    "0x6rss/ios-threats-in-the-wild": {
-      "topics": [],
-      "fetchedAt": "2026-12-22T09:16:01Z"
-    },
-    "a-alexander-k/lattice-dram": {
-      "topics": [],
-      "fetchedAt": "2026-12-22T09:16:01Z"
-    },
-    "aakashpatel1995/tracewall": {
-      "topics": [],
-      "fetchedAt": "2026-12-22T09:16:01Z"
-    },
-    "afonsojramos/staged-rs": {
-      "topics": [],
-      "fetchedAt": "2026-12-22T09:16:01Z"
-    },
-    "alesha-pro/weird-silicon": {
-      "topics": [],
-      "fetchedAt": "2026-12-22T09:16:01Z"
-    },
-    "andy7yan/ai-copyleft-license": {
-      "topics": [],
-      "fetchedAt": "2026-12-22T09:16:01Z"
-    },
-    "anthropics/claude-code": {
-      "topics": [],
-      "fetchedAt": "2026-12-22T09:16:01Z"
-    },
-    "apple/container": {
-      "topics": [],
-      "fetchedAt": "2026-12-22T09:16:01Z"
-    },
-    "clickhouse/chmig": {
-      "topics": [],
-      "fetchedAt": "2026-12-22T09:16:01Z"
-    },
     "anthropics/rattle": {
       "topics": [],
-      "fetchedAt": "2026-12-23T08:55:53Z"
+      "fetchedAt": "2026-12-24T09:01:47Z"
     },
     "the-shop/mitnc": {
       "topics": [],
-      "fetchedAt": "2026-12-23T08:55:53Z"
-    },
-    "jonathanmuller/nomodem": {
-      "topics": [],
-      "fetchedAt": "2026-12-23T08:55:53Z"
-    },
-    "guangyiding/oppo-pad-mini-macos-release": {
-      "topics": [],
-      "fetchedAt": "2026-12-23T08:55:53Z"
+      "fetchedAt": "2026-12-24T09:01:47Z"
     },
     "21ar/open-ui": {
       "topics": [],
-      "fetchedAt": "2026-12-23T08:55:53Z"
+      "fetchedAt": "2026-12-24T09:01:47Z"
     },
-    "sirillm/siri-llm": {
+    "pyckamil/skyfall": {
       "topics": [],
-      "fetchedAt": "2026-12-23T08:55:53Z"
-    },
-    "emberian/swarmholler": {
-      "topics": [],
-      "fetchedAt": "2026-12-23T08:55:53Z"
+      "fetchedAt": "2026-12-24T09:01:47Z"
     },
     "khanhduytran0/3ufpsync": {
       "topics": [],
-      "fetchedAt": "2026-12-23T08:55:53Z"
+      "fetchedAt": "2026-12-24T09:01:47Z"
+    },
+    "taichu-ai/zdtaichu5.1-4b": {
+      "topics": [],
+      "fetchedAt": "2026-12-24T09:01:47Z"
     },
     "51bodila/101-percent-of-astra-6.3": {
       "topics": [],
-      "fetchedAt": "2026-12-23T08:55:53Z"
-    },
-    "xzx34/paperdraw": {
-      "topics": [],
-      "fetchedAt": "2026-12-23T08:55:53Z"
+      "fetchedAt": "2026-12-24T09:01:47Z"
     },
     "whstudio123/chipcell": {
       "topics": [],
-      "fetchedAt": "2026-12-23T08:55:53Z"
+      "fetchedAt": "2026-12-24T09:01:47Z"
+    },
+    "soci-art/3ufpsync-ios": {
+      "topics": [],
+      "fetchedAt": "2026-12-24T09:01:47Z"
+    },
+    "lexuge/robotic": {
+      "topics": [],
+      "fetchedAt": "2026-12-24T09:01:47Z"
     },
     "anthropics/crypto-notes": {
       "topics": [],
-      "fetchedAt": "2026-12-23T08:55:53Z"
+      "fetchedAt": "2026-12-24T09:01:47Z"
     },
-    "ahmadmustafaanis/kernelproof": {
+    "alpha21/better-hn": {
       "topics": [],
-      "fetchedAt": "2026-12-23T08:55:53Z"
+      "fetchedAt": "2026-12-24T09:01:47Z"
     },
-    "ahmadyahya-fr/ratpress": {
+    "amplifiedarchitect/sumobrowser": {
       "topics": [],
-      "fetchedAt": "2026-12-23T08:55:53Z"
+      "fetchedAt": "2026-12-24T09:01:47Z"
     },
-    "amarcheschi/nedo_agnostic": {
+    "andrewmccall/sproozi": {
       "topics": [],
-      "fetchedAt": "2026-12-23T08:55:53Z"
+      "fetchedAt": "2026-12-24T09:01:47Z"
     },
-    "babashka/babashka.sqlite": {
+    "babashka/babashka.tinycc": {
       "topics": [],
-      "fetchedAt": "2026-12-23T08:55:53Z"
+      "fetchedAt": "2026-12-24T09:01:47Z"
     },
-    "curzel-it/voicebox": {
+    "brianegge/rattle-json": {
       "topics": [],
-      "fetchedAt": "2026-12-23T08:55:53Z"
+      "fetchedAt": "2026-12-24T09:01:47Z"
     },
     "rokartur/rscode": {
       "topics": [],
-      "fetchedAt": "2026-12-23T08:55:53Z"
+      "fetchedAt": "2026-12-24T09:01:47Z"
     }
   }
 }
