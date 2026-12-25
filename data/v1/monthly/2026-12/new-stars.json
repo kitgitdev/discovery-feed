@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "new-stars",
-  "generatedAt": "2026-12-24T09:02:10Z",
+  "generatedAt": "2026-12-25T09:15:29Z",
   "window": {
     "start": "2026-12-01T00:00:00Z",
     "end": "2027-01-01T00:00:00Z"
@@ -15,7 +15,7 @@
       "fullName": "walidboulanouar/freefall",
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "language": "Python",
-      "stars": 42076,
+      "stars": 43123,
       "createdAt": "2026-12-15T00:03:35Z",
       "topics": [
         "ai-agent",
@@ -45,7 +45,7 @@
       "fullName": "wrong-nebula/sculta",
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "language": "Rust",
-      "stars": 37123,
+      "stars": 37871,
       "createdAt": "2026-12-02T18:09:07Z",
       "topics": [
         "3d",
@@ -65,7 +65,7 @@
       "fullName": "anthropics/rattle",
       "description": null,
       "language": "Rust",
-      "stars": 32634,
+      "stars": 33097,
       "createdAt": "2026-12-17T15:10:54Z",
       "topics": [],
       "url": "https://github.com/anthropics/rattle",
@@ -76,7 +76,7 @@
       "fullName": "the-shop/mitnc",
       "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "language": null,
-      "stars": 23767,
+      "stars": 24422,
       "createdAt": "2026-12-19T13:24:49Z",
       "topics": [],
       "url": "https://github.com/the-shop/mitnc",
@@ -87,7 +87,7 @@
       "fullName": "tiann/iDroid",
       "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
       "language": "C++",
-      "stars": 20256,
+      "stars": 20824,
       "createdAt": "2026-12-09T12:52:57Z",
       "topics": [
         "android",
@@ -129,7 +129,7 @@
       "fullName": "LewisOrton/tailremote",
       "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
       "language": "C",
-      "stars": 15610,
+      "stars": 16484,
       "createdAt": "2026-12-02T11:33:28Z",
       "topics": [
         "hevc",
@@ -154,18 +154,36 @@
       "fullName": "jonathanmuller/NoModem",
       "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
       "language": "C",
-      "stars": 11114,
+      "stars": 11450,
       "createdAt": "2026-12-17T08:51:46Z",
       "topics": [],
       "url": "https://github.com/jonathanmuller/NoModem",
       "rank": 9
     },
     {
+      "id": 1493371032,
+      "fullName": "anomalyco/blood",
+      "description": "A stupidly fast language for building anything.",
+      "language": "C",
+      "stars": 10273,
+      "createdAt": "2026-12-12T01:26:58Z",
+      "topics": [
+        "blood",
+        "cli",
+        "compiler",
+        "programming-language",
+        "refinement-types",
+        "systems-programming"
+      ],
+      "url": "https://github.com/anomalyco/blood",
+      "rank": 10
+    },
+    {
       "id": 1485412935,
       "fullName": "HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
       "language": "JavaScript",
-      "stars": 9221,
+      "stars": 9343,
       "createdAt": "2026-12-06T05:12:35Z",
       "topics": [
         "agentic-ai",
@@ -180,14 +198,14 @@
         "rl-environment"
       ],
       "url": "https://github.com/HKUDS/Game-Anything",
-      "rank": 10
+      "rank": 11
     },
     {
       "id": 1491559010,
       "fullName": "51bodila/all-uncensored-ai",
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "language": "Python",
-      "stars": 8565,
+      "stars": 8621,
       "createdAt": "2026-12-10T16:25:28Z",
       "topics": [
         "abliterated",
@@ -205,64 +223,25 @@
         "uncensored-ai"
       ],
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "rank": 11
+      "rank": 12
     },
     {
       "id": 1480450111,
       "fullName": "mxhm11cr/WSM",
       "description": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
       "language": "C++",
-      "stars": 8388,
+      "stars": 8475,
       "createdAt": "2026-12-02T08:36:55Z",
       "topics": [],
       "url": "https://github.com/mxhm11cr/WSM",
-      "rank": 12
-    },
-    {
-      "id": 1493371032,
-      "fullName": "anomalyco/blood",
-      "description": "A stupidly fast language for building anything.",
-      "language": "C",
-      "stars": 8165,
-      "createdAt": "2026-12-12T01:26:58Z",
-      "topics": [
-        "blood",
-        "cli",
-        "compiler",
-        "programming-language",
-        "refinement-types",
-        "systems-programming"
-      ],
-      "url": "https://github.com/anomalyco/blood",
       "rank": 13
-    },
-    {
-      "id": 1492178819,
-      "fullName": "ACE-Music/ACE-Music-V1-Flash",
-      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-      "language": "Python",
-      "stars": 7964,
-      "createdAt": "2026-12-11T04:21:45Z",
-      "topics": [
-        "llama-cpp",
-        "local-ai",
-        "looped-transformer",
-        "mlx",
-        "music-generation",
-        "song-generation",
-        "text-to-audio",
-        "text-to-music",
-        "vllm"
-      ],
-      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "rank": 14
     },
     {
       "id": 1496974666,
       "fullName": "saadkamal/opensky",
       "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "language": "JavaScript",
-      "stars": 7962,
+      "stars": 8283,
       "createdAt": "2026-12-14T22:23:08Z",
       "topics": [
         "ai-agent",
@@ -287,6 +266,27 @@
         "windows"
       ],
       "url": "https://github.com/saadkamal/opensky",
+      "rank": 14
+    },
+    {
+      "id": 1492178819,
+      "fullName": "ACE-Music/ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "language": "Python",
+      "stars": 8048,
+      "createdAt": "2026-12-11T04:21:45Z",
+      "topics": [
+        "llama-cpp",
+        "local-ai",
+        "looped-transformer",
+        "mlx",
+        "music-generation",
+        "song-generation",
+        "text-to-audio",
+        "text-to-music",
+        "vllm"
+      ],
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
       "rank": 15
     },
     {
@@ -294,7 +294,7 @@
       "fullName": "azakhary/humanoit",
       "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
       "language": "JavaScript",
-      "stars": 7360,
+      "stars": 7675,
       "createdAt": "2026-12-15T16:09:30Z",
       "topics": [],
       "url": "https://github.com/azakhary/humanoit",
@@ -305,50 +305,18 @@
       "fullName": "sai2fast/zword",
       "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
       "language": "Rust",
-      "stars": 6235,
+      "stars": 6472,
       "createdAt": "2026-12-07T06:58:03Z",
       "topics": [],
       "url": "https://github.com/sai2fast/zword",
       "rank": 17
     },
     {
-      "id": 1497571407,
-      "fullName": "lymvista/DeskDive",
-      "description": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.",
-      "language": "Rust",
-      "stars": 5978,
-      "createdAt": "2026-12-15T09:45:49Z",
-      "topics": [
-        "claude-code",
-        "codex",
-        "computer-use",
-        "computer-use-agent",
-        "deepseek",
-        "desktop-agent",
-        "desktop-automation",
-        "gemini-live",
-        "gui-agent",
-        "linux",
-        "macos",
-        "mcp",
-        "ollama",
-        "openai-skydive",
-        "rust",
-        "skydive",
-        "skydive-alternative",
-        "voice-control",
-        "wayland",
-        "windows"
-      ],
-      "url": "https://github.com/lymvista/DeskDive",
-      "rank": 18
-    },
-    {
       "id": 1485695793,
       "fullName": "doorlessai/explainer-video",
       "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
       "language": "HTML",
-      "stars": 5969,
+      "stars": 6276,
       "createdAt": "2026-12-06T11:32:02Z",
       "topics": [
         "agent-skills",
@@ -373,30 +341,68 @@
         "youtube-automation"
       ],
       "url": "https://github.com/doorlessai/explainer-video",
+      "rank": 18
+    },
+    {
+      "id": 1497571407,
+      "fullName": "lymvista/DeskDive",
+      "description": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.",
+      "language": "Rust",
+      "stars": 6225,
+      "createdAt": "2026-12-15T09:45:49Z",
+      "topics": [
+        "claude-code",
+        "codex",
+        "computer-use",
+        "computer-use-agent",
+        "deepseek",
+        "desktop-agent",
+        "desktop-automation",
+        "gemini-live",
+        "gui-agent",
+        "linux",
+        "macos",
+        "mcp",
+        "ollama",
+        "openai-skydive",
+        "rust",
+        "skydive",
+        "skydive-alternative",
+        "voice-control",
+        "wayland",
+        "windows"
+      ],
+      "url": "https://github.com/lymvista/DeskDive",
       "rank": 19
     },
     {
-      "id": 1488329923,
-      "fullName": "RitOnchain/awesome-claude-trading",
-      "description": "Curated list of awesome Claude trading resources.",
-      "language": "Python",
-      "stars": 4801,
-      "createdAt": "2026-12-08T10:52:45Z",
+      "id": 1490952445,
+      "fullName": "future-agi/omega",
+      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "language": "TypeScript",
+      "stars": 5014,
+      "createdAt": "2026-12-10T07:24:56Z",
       "topics": [
-        "algorithmic-trading",
-        "claude"
+        "agent-framework",
+        "ai-agents",
+        "autonomous-agents",
+        "mcp",
+        "multi-agent",
+        "open-source",
+        "python",
+        "typescript"
       ],
-      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/future-agi/omega",
       "rank": 20
     }
   ],
   "monthly": {
     "status": "collecting",
     "coveredFrom": "2026-12-04T12:33:15Z",
-    "asOf": "2026-12-24T09:02:10Z",
-    "observedDays": 21,
+    "asOf": "2026-12-25T09:15:29Z",
+    "observedDays": 22,
     "sourceDays": {
-      "monthly-github-search": 21
+      "monthly-github-search": 22
     }
   }
 }

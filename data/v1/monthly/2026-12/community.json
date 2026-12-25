@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "community",
-  "generatedAt": "2026-12-24T09:02:10Z",
+  "generatedAt": "2026-12-25T09:15:29Z",
   "window": {
     "start": "2026-12-01T00:00:00Z",
     "end": "2027-01-01T00:00:00Z"
@@ -14,6 +14,77 @@
     "github-repository-metadata": "partial"
   },
   "items": [
+    {
+      "id": 1444438859,
+      "fullName": "corvus-gateway/corvus",
+      "description": "Corvus AWPG: open-source, self-hosted reverse proxy with a built-in WAF. Free SSL, attack blocking, automatic bans, rate limits, bot challenge, live monitoring and a waiting room (access queue).",
+      "language": "Go",
+      "stars": 450,
+      "createdAt": "2026-11-03T14:57:26Z",
+      "topics": [
+        "bot-protection",
+        "ddos-protection",
+        "docker",
+        "golang",
+        "homelab",
+        "lets-encrypt",
+        "nginx",
+        "nginx-proxy-manager",
+        "nginx-proxy-manager-alternative",
+        "openresty",
+        "rate-limiting",
+        "reverse-proxy",
+        "security",
+        "self-hosted",
+        "selfhosted",
+        "ssl-certificates",
+        "waf",
+        "waiting-room",
+        "web-application-firewall",
+        "web-security"
+      ],
+      "url": "https://github.com/corvus-gateway/corvus",
+      "communitySourceCount": 2,
+      "mentionCount": 2,
+      "mentions": [
+        {
+          "source": "ruanyf-weekly",
+          "url": "https://github.com/ruanyf/weekly/blob/master/docs/issue-425.md",
+          "title": "数学末日"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50762198",
+          "title": "Show HN: Corvus – Open-source, self-hosted reverse proxy with a built-in WAF"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "id": 1503277210,
+      "fullName": "the-shop/mitnc",
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "language": null,
+      "stars": 24422,
+      "createdAt": "2026-12-19T13:24:49Z",
+      "topics": [],
+      "url": "https://github.com/the-shop/mitnc",
+      "communitySourceCount": 2,
+      "mentionCount": 2,
+      "mentions": [
+        {
+          "source": "ruanyf-weekly",
+          "url": "https://github.com/ruanyf/weekly/blob/master/docs/issue-425.md",
+          "title": "数学末日"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50966598",
+          "title": "MIT + NO CLAUDE License (MITNC-1.0)"
+        }
+      ],
+      "rank": 2
+    },
     {
       "id": 1451867290,
       "fullName": "weavon/weavon",
@@ -58,7 +129,7 @@
           "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX"
         }
       ],
-      "rank": 1
+      "rank": 3
     },
     {
       "id": 1500835946,
@@ -128,19 +199,19 @@
           "title": "No Thanks"
         }
       ],
-      "rank": 2
+      "rank": 4
     },
     {
       "id": 1482457390,
       "fullName": "anthropics/crypto-notes",
       "description": null,
       "language": "Lean",
-      "stars": 1976,
+      "stars": 2583,
       "createdAt": "2026-12-03T17:21:01Z",
       "topics": [],
       "url": "https://github.com/anthropics/crypto-notes",
       "communitySourceCount": 1,
-      "mentionCount": 5,
+      "mentionCount": 7,
       "mentions": [
         {
           "source": "hacker-news",
@@ -166,9 +237,19 @@
           "source": "hacker-news",
           "url": "https://news.ycombinator.com/item?id=51027673",
           "title": "Anthropic: Crypto-Notes"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51038634",
+          "title": "Anthropic: Notes on a design for a Bitcoin cryptography upgrade"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51038622",
+          "title": "Anthropic: Cypto-Notes"
         }
       ],
-      "rank": 3
+      "rank": 5
     },
     {
       "id": 937253475,
@@ -203,7 +284,7 @@
           "title": "Claude Code now has an env var to disable subagent progress summaries"
         }
       ],
-      "rank": 4
+      "rank": 6
     },
     {
       "id": 1480450111,
@@ -238,7 +319,7 @@
           "title": "Xcode Running on Windows"
         }
       ],
-      "rank": 5
+      "rank": 7
     },
     {
       "id": 1453357079,
@@ -286,7 +367,7 @@
           "title": "Visualize: An Agent Skill that turns one-line requests into visual walkthroughs"
         }
       ],
-      "rank": 6
+      "rank": 8
     },
     {
       "id": 1471422729,
@@ -331,7 +412,7 @@
           "title": "Beyond Linux. Beyond CUDA. Beyond the Operating System"
         }
       ],
-      "rank": 7
+      "rank": 9
     },
     {
       "id": 1221369134,
@@ -361,7 +442,7 @@
           "title": "Show HN: [ccbuild] A C++ build system where your build scripts are C++"
         }
       ],
-      "rank": 8
+      "rank": 10
     },
     {
       "id": 1481116531,
@@ -400,7 +481,7 @@
           "title": "Show HN: 1.2 MB pure-Rust 3D modeling engine"
         }
       ],
-      "rank": 9
+      "rank": 11
     },
     {
       "id": 1501346750,
@@ -425,7 +506,7 @@
           "title": "No Way an AI Tool That Hacks LLM Endpoints"
         }
       ],
-      "rank": 10
+      "rank": 12
     },
     {
       "id": 1477088548,
@@ -450,7 +531,7 @@
           "title": "Linux 7.3 on a stock 4 MB Macintosh Plus"
         }
       ],
-      "rank": 11
+      "rank": 13
     },
     {
       "id": 1434082742,
@@ -479,7 +560,7 @@
           "title": "Formally Verified TypeScript"
         }
       ],
-      "rank": 12
+      "rank": 14
     },
     {
       "id": 1481230721,
@@ -504,7 +585,7 @@
           "title": "Really?"
         }
       ],
-      "rank": 13
+      "rank": 15
     },
     {
       "id": 1489602857,
@@ -539,7 +620,7 @@
           "title": "\"Delusional\" Skill"
         }
       ],
-      "rank": 14
+      "rank": 16
     },
     {
       "id": 1488390077,
@@ -577,7 +658,7 @@
           "title": "All-in-one Linux orchestrator and performance layer for Apple's ecosystem"
         }
       ],
-      "rank": 15
+      "rank": 17
     },
     {
       "id": 46130068,
@@ -602,7 +683,7 @@
           "title": "Show HN: OpenNN – a C++ neural network library benchmarked against PyTorch"
         }
       ],
-      "rank": 16
+      "rank": 18
     },
     {
       "id": 1261244719,
@@ -633,7 +714,7 @@
           "title": "WSP MCP — Free MCP Plugin for WordPress"
         }
       ],
-      "rank": 17
+      "rank": 19
     },
     {
       "id": 1410960439,
@@ -679,75 +760,19 @@
           "title": "Show HN: I made Computer use feature that doesn't hijack your control."
         }
       ],
-      "rank": 18
-    },
-    {
-      "id": 1496065773,
-      "fullName": "deste04/fake-news-checker",
-      "description": "Paste a news link and Veritas tells you whether it reads like real reporting or fake news.",
-      "language": "TypeScript",
-      "stars": 1,
-      "createdAt": "2026-12-14T09:00:00Z",
-      "topics": [
-        "fake-news",
-        "misinformation",
-        "nlp",
-        "nlp-machine-learning",
-        "tensorflowjs"
-      ],
-      "url": "https://github.com/deste04/fake-news-checker",
-      "communitySourceCount": 1,
-      "mentionCount": 2,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50890710",
-          "title": "Fake News Checker Machine Learning"
-        },
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50908521",
-          "title": "Fake News Checker with Machine Learning"
-        }
-      ],
-      "rank": 19
-    },
-    {
-      "id": 1427964461,
-      "fullName": "Dev-qvinfor/BloatTokenizer32K",
-      "description": "BloatTokenizer32k is a high-performance, 32K-vocabulary tokenizer for language models, built with C++/Rust and designed for efficient tokenization of natural language, code, and mathematics.",
-      "language": "C++",
-      "stars": 4,
-      "createdAt": "2026-10-21T06:22:35Z",
-      "topics": [],
-      "url": "https://github.com/Dev-qvinfor/BloatTokenizer32K",
-      "communitySourceCount": 1,
-      "mentionCount": 2,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50771146",
-          "title": "A 32k-vocab tokenizer that matches GPT-4’s 100k compression"
-        },
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50781691",
-          "title": "• Matching GPT-4's 100k tokenizer compression with a 32k vocabulary"
-        }
-      ],
       "rank": 20
     }
   ],
   "monthly": {
     "status": "collecting",
     "coveredFrom": "2026-12-06T00:59:38Z",
-    "asOf": "2026-12-24T09:02:08Z",
-    "observedDays": 19,
+    "asOf": "2026-12-25T09:15:29Z",
+    "observedDays": 20,
     "sourceDays": {
-      "hacker-news": 19,
-      "hello-github": 19,
+      "hacker-news": 20,
+      "hello-github": 20,
       "linux-do": 0,
-      "ruanyf-weekly": 19,
+      "ruanyf-weekly": 20,
       "github-repository-metadata": 1
     }
   }
