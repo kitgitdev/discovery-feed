@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "community",
-  "generatedAt": "2026-12-25T09:15:29Z",
+  "generatedAt": "2026-12-26T08:51:00Z",
   "window": {
     "start": "2026-12-01T00:00:00Z",
     "end": "2027-01-01T00:00:00Z"
@@ -65,7 +65,7 @@
       "fullName": "the-shop/mitnc",
       "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "language": null,
-      "stars": 24422,
+      "stars": 24880,
       "createdAt": "2026-12-19T13:24:49Z",
       "topics": [],
       "url": "https://github.com/the-shop/mitnc",
@@ -766,11 +766,11 @@
   "monthly": {
     "status": "collecting",
     "coveredFrom": "2026-12-06T00:59:38Z",
-    "asOf": "2026-12-25T09:15:29Z",
-    "observedDays": 20,
+    "asOf": "2026-12-26T08:50:59Z",
+    "observedDays": 21,
     "sourceDays": {
-      "hacker-news": 20,
-      "hello-github": 20,
+      "hacker-news": 21,
+      "hello-github": 21,
       "linux-do": 0,
       "ruanyf-weekly": 20,
       "github-repository-metadata": 1

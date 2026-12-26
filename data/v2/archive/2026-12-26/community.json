@@ -1,0 +1,573 @@
+{
+  "schemaVersion": 2,
+  "kind": "community",
+  "generatedAt": "2026-12-26T08:50:37Z",
+  "window": {
+    "start": "2026-12-19T08:50:37Z",
+    "end": "2026-12-26T08:50:37Z"
+  },
+  "sources": {
+    "github-search": "ok",
+    "hacker-news": "ok",
+    "hello-github": "ok",
+    "linux-do": "unavailable",
+    "oss-radar": "ok",
+    "github-repository-metadata": "partial",
+    "ruanyf-weekly": "unavailable"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "id": 1511877451,
+      "fullName": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "language": "JavaScript",
+      "stars": 848,
+      "createdAt": "2026-12-25T22:36:33Z",
+      "topics": [
+        "automation",
+        "blood",
+        "browser",
+        "cdp",
+        "headless-browser",
+        "mcp",
+        "playwright",
+        "puppeteer",
+        "selenium",
+        "web-scraping"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": {
+        "value": 630,
+        "estimated": false,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/context-dot-dev/blood-browser"
+      },
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51055207",
+          "title": "Show HN: I built a browser from scratch in blood"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 2,
+      "id": 1507612198,
+      "fullName": "0xB1a60/morodb",
+      "url": "https://github.com/0xB1a60/morodb",
+      "description": "Multi-writer JSON document database built on object storage, with no extra servers to coordinate it.",
+      "language": "Go",
+      "stars": 1,
+      "createdAt": "2026-12-22T19:04:02Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51058323",
+          "title": "Multi-writer JSON document database built on object storage"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 3,
+      "id": 1511968838,
+      "fullName": "ajensenwaud/sparkish",
+      "url": "https://github.com/ajensenwaud/sparkish",
+      "description": "Native Mac app for monitoring, tuning and benchmarking NVIDIA DGX Spark machines over SSH",
+      "language": "Swift",
+      "stars": 4,
+      "createdAt": "2026-12-26T00:59:02Z",
+      "topics": [
+        "dgx-spark",
+        "gb10",
+        "macos",
+        "metal",
+        "monitoring",
+        "swift",
+        "swiftui"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51057166",
+          "title": "Show HN: Sparkish – a Mac-native control plane for DGX Sparks"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 4,
+      "id": 1512017439,
+      "fullName": "akapril/tailnative",
+      "url": "https://github.com/akapril/tailnative",
+      "description": "Zero WebView. Zero Chromium. Zero CGO. Build ~2.5 MB, ~18 MiB-RAM native macOS apps with HTML + Tailwind and pure Go.",
+      "language": "Go",
+      "stars": 2,
+      "createdAt": "2026-12-26T02:14:43Z",
+      "topics": [
+        "appkit",
+        "golang",
+        "gui",
+        "macos",
+        "no-webview",
+        "purego",
+        "tailwind",
+        "zero-cgo"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51056844",
+          "title": "Show HN: TailNative – HTML/Tailwind to Native macOS AppKit in Pure Go (2.5 MB)"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 5,
+      "id": 1511690708,
+      "fullName": "alonsovm47/Inktape",
+      "url": "https://github.com/alonsovm47/Inktape",
+      "description": "Say no to AI Slop and prove you wrote your book with Inktape",
+      "language": "HTML",
+      "stars": 2,
+      "createdAt": "2026-12-25T18:32:55Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51057552",
+          "title": "I made a simple word processor that proves you didn't use AI to write your novel"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 6,
+      "id": 1511005860,
+      "fullName": "andsmi/soundboard-maker",
+      "url": "https://github.com/andsmi/soundboard-maker",
+      "description": "Your family already made the funniest film you'll ever own. Nobody has pressed play since. Paste this link into Claude Code, Codex or Cursor and get the good bits as cartoon buttons that talk.",
+      "language": "Python",
+      "stars": 1,
+      "createdAt": "2026-12-25T06:01:00Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51050621",
+          "title": "Show HN: A {Claude Code} skill that turns family videos into soundboards"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 7,
+      "id": 1492203749,
+      "fullName": "answerwisedev/MailIsle",
+      "url": "https://github.com/answerwisedev/MailIsle",
+      "description": "Calm, fast, open-source multi-account email client & self-hostable mail gateway (Flutter · Kotlin · Nuxt 3). IMAP/SMTP, JMAP, Gmail/Outlook OAuth2, in-place translation & AI.",
+      "language": "Dart",
+      "stars": 2,
+      "createdAt": "2026-12-11T04:52:48Z",
+      "topics": [
+        "ai-email",
+        "cross-platform",
+        "email",
+        "email-client",
+        "flutter",
+        "imap",
+        "jmap",
+        "kotlin",
+        "nuxt",
+        "nuxt3",
+        "open-source",
+        "privacy-first",
+        "self-hosted",
+        "smtp",
+        "spring-boot"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51056604",
+          "title": "Show HN: MailIsle – Open-source, self-hostable multi-account email client"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 8,
+      "id": 1511158445,
+      "fullName": "apiclay/astrology-kundli-app",
+      "url": "https://github.com/apiclay/astrology-kundli-app",
+      "description": "Free open-source Vedic Astrology & Kundli mobile + web app (Android, iOS, Web) built with Flutter & ApiClay MCP. 40 live Vedic endpoints: North & South Indian Kundli, Horoscope, Lo Shu Numerology, Kundli Matching, Lal Kitab, Vastu Shastra, AI Astrologer & Ayurveda — zero backend.",
+      "language": "Dart",
+      "stars": 2,
+      "createdAt": "2026-12-25T08:51:44Z",
+      "topics": [
+        "ai-astrologer",
+        "android",
+        "apiclay",
+        "astrology-api",
+        "astrology-app",
+        "birth-chart",
+        "flutter",
+        "flutter-web",
+        "horoscope",
+        "ios",
+        "kundli",
+        "lal-kitab",
+        "lo-shu-grid",
+        "mcp",
+        "mobile-app",
+        "numerology",
+        "open-source",
+        "vastu-shastra",
+        "vedic-astrology",
+        "web-app"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51049966",
+          "title": "Show HN: Astrology App from Calculating future events to Numerology"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 9,
+      "id": 1511908696,
+      "fullName": "areai51/b-gres",
+      "url": "https://github.com/areai51/b-gres",
+      "description": null,
+      "language": "Shell",
+      "stars": 1,
+      "createdAt": "2026-12-25T23:24:08Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51055506",
+          "title": "Show HN: B-gres a PostgreSQL client written in blood"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 10,
+      "id": 20773773,
+      "fullName": "bazelbuild/bazel",
+      "url": "https://github.com/bazelbuild/bazel",
+      "description": "a fast, scalable, multi-language and extensible build system",
+      "language": "Java",
+      "stars": 26246,
+      "createdAt": "2014-06-12T16:00:38Z",
+      "topics": [
+        "bazel",
+        "build",
+        "build-system",
+        "correct",
+        "fast",
+        "multi-language",
+        "scalable",
+        "test"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51052680",
+          "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 11,
+      "id": 1299472893,
+      "fullName": "BetterWright/betterwright",
+      "url": "https://github.com/BetterWright/betterwright",
+      "description": "A persistent, policy-guarded Playwright browser for AI agents — network policy, encrypted credential vault, proof screenshots, and CAPTCHA solving. ",
+      "language": "TypeScript",
+      "stars": 413,
+      "createdAt": "2026-07-13T15:56:44Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51058797",
+          "title": "BetterWright: Playwright browser for AI – encrypted vault, CAPTCHA solving"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 12,
+      "id": 1512216134,
+      "fullName": "bishonen/klatka",
+      "url": "https://github.com/bishonen/klatka",
+      "description": "Makes films out of the photos and videos on your NAS or Mac, cut to music. Runs entirely on your Mac.",
+      "language": "Swift",
+      "stars": 1,
+      "createdAt": "2026-12-26T06:55:22Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51058393",
+          "title": "Show HN: Klatka – Turn your NAS photos/videos into films cut to music (MAC)"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 13,
+      "id": 1505689371,
+      "fullName": "blaneart/chatporteur",
+      "url": "https://github.com/blaneart/chatporteur",
+      "description": "Run Mistral 5 Nano (95B) and Flash (422B) locally on a 48 GB Mac with Swift and Metal. Native chat app, CLI and local API. Experimental SSD streaming for Flash.",
+      "language": "Swift",
+      "stars": 0,
+      "createdAt": "2026-12-21T13:33:16Z",
+      "topics": [
+        "apple-silicon",
+        "local-llm",
+        "macos",
+        "metal",
+        "mistral",
+        "mixture-of-experts",
+        "mlx",
+        "speculative-decoding",
+        "swift"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51054669",
+          "title": "Show HN: Mistral 5 Nano (58tok/s) and Flash (8.7 tok/s) on a 48 GB Mac"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 14,
+      "id": 1275568129,
+      "fullName": "CathedralOS/Omega",
+      "url": "https://github.com/CathedralOS/Omega",
+      "description": "High-performance systems & proofs language",
+      "language": "Rust",
+      "stars": 6,
+      "createdAt": "2026-06-20T21:36:52Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51053371",
+          "title": "Show HN: Omega – High Performance Proof-Checked Systems Language"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 15,
+      "id": 1510593254,
+      "fullName": "cl3m/swift-native",
+      "url": "https://github.com/cl3m/swift-native",
+      "description": "Write iOS and Android apps in Swift, with real native views and hot reload.",
+      "language": "C",
+      "stars": 34,
+      "createdAt": "2026-12-24T20:21:56Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51049676",
+          "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 16,
+      "id": 1461163097,
+      "fullName": "cleverlang/cleverlang",
+      "url": "https://github.com/cleverlang/cleverlang",
+      "description": "The fast systems programming language with formal verification built-in",
+      "language": "Lean",
+      "stars": 99,
+      "createdAt": "2026-11-17T09:07:13Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51053889",
+          "title": "CleverLang: Fast systems programming language with formal verification built-in"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 17,
+      "id": 1503223482,
+      "fullName": "Cod3XdecodE/agenttrail",
+      "url": "https://github.com/Cod3XdecodE/agenttrail",
+      "description": "See everything your AI coding agents did. Local dashboard for Claude Code, Codex CLI and Aider sessions: timeline, diffs, commands, tokens. No telemetry.",
+      "language": "TypeScript",
+      "stars": 4,
+      "createdAt": "2026-12-19T12:25:43Z",
+      "topics": [
+        "ai-agents",
+        "aider",
+        "claude-code",
+        "codex",
+        "developer-tools",
+        "local-first",
+        "observability"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51052381",
+          "title": "AgentTrail – See what Claude Code, Codex and Aider did on your machine"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 18,
+      "id": 1511541857,
+      "fullName": "cr0sh/leo-public",
+      "url": "https://github.com/cr0sh/leo-public",
+      "description": null,
+      "language": "Rust",
+      "stars": 11,
+      "createdAt": "2026-12-25T15:48:09Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51050915",
+          "title": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 19,
+      "id": 1476825662,
+      "fullName": "daedlock/hyperbox",
+      "url": "https://github.com/daedlock/hyperbox",
+      "description": "Hyper fast email client for the modern human, written in Rust. Linux, macOS and Windows.",
+      "language": "Rust",
+      "stars": 2170,
+      "createdAt": "2026-11-29T16:27:56Z",
+      "topics": [
+        "calendar",
+        "desktop-app",
+        "email",
+        "email-client",
+        "gpl3",
+        "imap",
+        "linux",
+        "local-first",
+        "macos",
+        "mail-client",
+        "qml",
+        "qt",
+        "rust",
+        "smtp",
+        "windows"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51053511",
+          "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 20,
+      "id": 1510723032,
+      "fullName": "David-OConnor/pauli_effect",
+      "url": "https://github.com/David-OConnor/pauli_effect",
+      "description": "Quantum chemistry for rust applications, on GPU",
+      "language": "Rust",
+      "stars": 1,
+      "createdAt": "2026-12-24T23:15:47Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51049157",
+          "title": "Show HN: Quantum chem on GPU, rust lib"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    }
+  ]
+}
