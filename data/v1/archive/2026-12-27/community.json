@@ -1,0 +1,600 @@
+{
+  "schemaVersion": 1,
+  "kind": "community",
+  "generatedAt": "2026-12-27T09:03:15Z",
+  "window": {
+    "start": "2026-12-20T09:03:15Z",
+    "end": "2026-12-27T09:03:15Z"
+  },
+  "sources": {
+    "github-search": "ok",
+    "hacker-news": "ok",
+    "hello-github": "ok",
+    "linux-do": "unavailable",
+    "oss-radar": "ok",
+    "github-repository-metadata": "partial"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "id": 1136590548,
+      "fullName": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "language": "JavaScript",
+      "stars": 329961,
+      "createdAt": "2026-01-18T00:51:51Z",
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "llm",
+        "mcp",
+        "productivity"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": {
+        "value": 4062,
+        "estimated": false,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/affaan-m/ECC"
+      },
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51060820",
+          "title": "Affaan-m/ECC: agent harness performance optimization system"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 2,
+      "id": 1507780126,
+      "fullName": "CyberTofue/Superintelligence-1",
+      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "description": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "language": "Python",
+      "stars": 258,
+      "createdAt": "2026-12-22T21:48:18Z",
+      "topics": [
+        "ai",
+        "frontier",
+        "llm",
+        "ml",
+        "nlp",
+        "open-source",
+        "pytorch",
+        "reasoning"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": {
+        "value": 231,
+        "estimated": false,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/CyberTofue/Superintelligence-1"
+      },
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51062125",
+          "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 3,
+      "id": 1501346750,
+      "fullName": "12123124/0prompt",
+      "url": "https://github.com/12123124/0prompt",
+      "description": "Adaptive red-team testing and security benchmarking CLI for LLM endpoints.",
+      "language": "TypeScript",
+      "stars": 39,
+      "createdAt": "2026-12-17T23:50:54Z",
+      "topics": [
+        "ai",
+        "ai-security",
+        "llm-secuirty",
+        "llm-security",
+        "llm-security-benchmark",
+        "llm-security-compliance-prompt-injection",
+        "llm-security-prompt-injection",
+        "llm-security-testing",
+        "llm-security-tools",
+        "red-teaming",
+        "security-research"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51065553",
+          "title": "Hack an LLM endpoint in 2 commands"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 4,
+      "id": 1266354753,
+      "fullName": "7erry/hvyMETL",
+      "url": "https://github.com/7erry/hvyMETL",
+      "description": "High Volume Yield MongoDB Extract Transform Load is a Multi agentic solution for migrating complex sql schema and data into json adhering to MongoDB Design Patterns.",
+      "language": "TypeScript",
+      "stars": 3,
+      "createdAt": "2026-06-11T14:40:19Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51070458",
+          "title": "Show HN: HvyMETL – SQL to MongoDB schema design using document design patterns"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 5,
+      "id": 1508533186,
+      "fullName": "abedegno/gb-licence-check",
+      "url": "https://github.com/abedegno/gb-licence-check",
+      "description": "Independent TypeScript reconstruction of GB driving licence check letters and a browser calculator",
+      "language": "TypeScript",
+      "stars": 30,
+      "createdAt": "2026-12-23T11:04:55Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51064953",
+          "title": "GB driving licence check letters"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 6,
+      "id": 1367240349,
+      "fullName": "addisonhuddy/kite",
+      "url": "https://github.com/addisonhuddy/kite",
+      "description": "Ultra-lightweight Kafka CLI inspired by kcat. Designed for agents and humans. Written in Zig. All in about a 1MB binary, no JVM.",
+      "language": "Zig",
+      "stars": 12,
+      "createdAt": "2026-09-12T11:37:40Z",
+      "topics": [
+        "agents",
+        "ai-agents",
+        "apachekafka",
+        "cli",
+        "kafka",
+        "unix",
+        "zig"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51067065",
+          "title": "Show HN: Kite – Single-binary Zig Kafka CLI for shell pipelines and AI agents"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 7,
+      "id": 1512879772,
+      "fullName": "awesome-video-skills/awesome-video-skills",
+      "url": "https://github.com/awesome-video-skills/awesome-video-skills",
+      "description": "A skill that makes Claude produce finished videos from code: motion design, voice, music, colour and self-checking. Free, local, MIT.",
+      "language": "JavaScript",
+      "stars": 3,
+      "createdAt": "2026-12-26T18:23:15Z",
+      "topics": [
+        "after-effects",
+        "agent-skills",
+        "ai-video",
+        "animation",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "color-grading",
+        "explainer-video",
+        "ffmpeg",
+        "kinetic-typography",
+        "launch-video",
+        "motion-design",
+        "motion-graphics",
+        "playwright",
+        "text-to-speech",
+        "video",
+        "video-editing",
+        "video-generation"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51071280",
+          "title": "Show HN: Video Skills – Claude makes finished videos in code"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 8,
+      "id": 20773773,
+      "fullName": "bazelbuild/bazel",
+      "url": "https://github.com/bazelbuild/bazel",
+      "description": "a fast, scalable, multi-language and extensible build system",
+      "language": "Java",
+      "stars": 26251,
+      "createdAt": "2014-06-12T16:00:38Z",
+      "topics": [
+        "bazel",
+        "build",
+        "build-system",
+        "correct",
+        "fast",
+        "multi-language",
+        "scalable",
+        "test"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51062232",
+          "title": "Project Skymetal: Google is incrementally porting Bazel from Java to Rust"
+        }
+      ],
+      "streakDays": 2,
+      "rankChange": 2
+    },
+    {
+      "rank": 9,
+      "id": 1421324273,
+      "fullName": "bitilia/es3d",
+      "url": "https://github.com/bitilia/es3d",
+      "description": "Extensible Scalable 3D",
+      "language": "JavaScript",
+      "stars": 7,
+      "createdAt": "2026-10-15T21:06:26Z",
+      "topics": [
+        "3d-graphics",
+        "3d-visualization",
+        "es3d",
+        "extensible-scalable-3d",
+        "file-format",
+        "good-first-issue",
+        "npm",
+        "web-design"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51061491",
+          "title": "Show HN: ES3D – Making 3D files up to 700 times smaller"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 10,
+      "id": 1509449476,
+      "fullName": "boristsr/buncha.ai",
+      "url": "https://github.com/boristsr/buncha.ai",
+      "description": null,
+      "language": "Python",
+      "stars": 1,
+      "createdAt": "2026-12-24T01:20:36Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51068182",
+          "title": "Show HN: Buncha.ai – AI Router Built for Self-Hosted AI with Sharing"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 11,
+      "id": 1511929714,
+      "fullName": "bugenzi/agent-quest",
+      "url": "https://github.com/bugenzi/agent-quest",
+      "description": "Watch your Claude Code agents work, as a real-time strategy game in your browser",
+      "language": "JavaScript",
+      "stars": 0,
+      "createdAt": "2026-12-25T23:57:08Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51068092",
+          "title": "Agent Quest"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 12,
+      "id": 1502967748,
+      "fullName": "bulletphysics/bullet4",
+      "url": "https://github.com/bulletphysics/bullet4",
+      "description": "Bullet Physics 4 simulates rigid bodies, articulated robots and deformables on CUDA or a multithreaded CPU. You can train a PPO policy and run inference directly in C++ without Python, Jax or PyTorch.",
+      "language": "C++",
+      "stars": 41,
+      "createdAt": "2026-12-19T07:15:22Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51061103",
+          "title": "Bullet 4: CUDA/C++ physics and robotics simulator"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 13,
+      "id": 1331428199,
+      "fullName": "calmrocks/ai-engineer-notebooks",
+      "url": "https://github.com/calmrocks/ai-engineer-notebooks",
+      "description": "Free, hands-on AI Engineering course in Python notebooks. Build RAG, AI agents, and LLM evals from scratch with raw APIs, without LangChain or agent frameworks. Covers tool calling, hybrid search, MCP, prompt injection, LLMOps, and model serving. Runs in Google Colab on a free API key.",
+      "language": "Jupyter Notebook",
+      "stars": 801,
+      "createdAt": "2026-08-11T23:17:17Z",
+      "topics": [
+        "ai-agents",
+        "ai-engineer",
+        "ai-engineering",
+        "fine-tuning",
+        "forward-deployed-engineer",
+        "generative-ai",
+        "google-colab",
+        "groq",
+        "jupyter-notebook",
+        "llm",
+        "llm-as-judge",
+        "llm-evaluation",
+        "llmops",
+        "lora",
+        "mcp",
+        "prompt-engineering",
+        "python",
+        "rag",
+        "retrieval-augmented-generation",
+        "tool-calling"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51069760",
+          "title": "How to Detect an Image with One Part Changed?"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 14,
+      "id": 1511019662,
+      "fullName": "canersin/prospero-horizon",
+      "url": "https://github.com/canersin/prospero-horizon",
+      "description": "Unofficial, non-commercial port of the open-source Horizon client to PlayStation 5 homebrew",
+      "language": "Rust",
+      "stars": 4,
+      "createdAt": "2026-12-25T06:17:38Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51062295",
+          "title": "Horizon(Minecraft Ported to Rust) on PS5"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 15,
+      "id": 1512169254,
+      "fullName": "carbongotfound/hench",
+      "url": "https://github.com/carbongotfound/hench",
+      "description": "A crew of little AI bots that do real work on your own computer. Runs on your Claude or ChatGPT plan, an API key, or a local model. Mac and Windows.",
+      "language": "Go",
+      "stars": 1,
+      "createdAt": "2026-12-26T05:55:50Z",
+      "topics": [
+        "ai-agents",
+        "automation",
+        "claude-code",
+        "codex",
+        "desktop-app",
+        "grok-bot-alternative",
+        "local-llm",
+        "macos",
+        "open-source",
+        "windows"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51063163",
+          "title": "Show HN: Hench, a crew of AI bots working with you"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 16,
+      "id": 1513093031,
+      "fullName": "CARSONBOO/2026-schedule-c-csv-categorizer",
+      "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+      "description": "Free starter Python script that sorts a bank or card CSV export into 2026 IRS Schedule C categories (Line 16b/16c, Line 18, Part V) and flags rows for review.",
+      "language": "Python",
+      "stars": 22,
+      "createdAt": "2026-12-26T22:36:42Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51069516",
+          "title": "Offline 2026 IRS Schedule C bank CSV categorizer"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 17,
+      "id": 1455134202,
+      "fullName": "Christian-Gennari/carrel",
+      "url": "https://github.com/Christian-Gennari/carrel",
+      "description": "Carrel OS: your computer, just for writing. A free, open-source operating system that turns an ordinary laptop into a calm, dedicated writing environment.",
+      "language": "Rust",
+      "stars": 4,
+      "createdAt": "2026-11-12T10:13:07Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51066664",
+          "title": "Carrel: Single-Purpose Writing OS"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 18,
+      "id": 132750724,
+      "fullName": "codecrafters-io/build-your-own-x",
+      "url": "https://github.com/codecrafters-io/build-your-own-x",
+      "description": "Master programming by recreating your favorite technologies from scratch.",
+      "language": "Markdown",
+      "stars": 571318,
+      "createdAt": "2018-05-09T12:03:18Z",
+      "topics": [
+        "awesome-list",
+        "free",
+        "programming",
+        "tutorial-code",
+        "tutorial-exercises",
+        "tutorials"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51062453",
+          "title": "Build-your-own-x: Master programming by recreating your favorite technologies"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 19,
+      "id": 1509515034,
+      "fullName": "dougcalobrisi/obsbot-tiny2",
+      "url": "https://github.com/dougcalobrisi/obsbot-tiny2",
+      "description": "Control OBSBOT Tiny 2 and Tiny 2 Lite cameras from Python, the command line, a REST server, or an AI assistant (MCP server and Claude Code plugin). Unofficial.",
+      "language": "Python",
+      "stars": 1,
+      "createdAt": "2026-12-24T02:42:11Z",
+      "topics": [
+        "claude-code",
+        "computer-vision",
+        "gimbal",
+        "linux",
+        "macos",
+        "mcp",
+        "mcp-server",
+        "obsbot",
+        "obsbot-tiny-2",
+        "ptz",
+        "python",
+        "rest-api",
+        "uvc",
+        "webcam"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51065374",
+          "title": "Show HN: Control an OBSBOT Tiny 2 webcam from Python or an AI agent"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 20,
+      "id": 1500182859,
+      "fullName": "dranzer98/axiomlet",
+      "url": "https://github.com/dranzer98/axiomlet",
+      "description": "Deterministic, local-first policy checks for Git changes. Verify required tests, docs, migrations, generated files, and repository rules before merging. Check the patch, not just the code.",
+      "language": "TypeScript",
+      "stars": 1,
+      "createdAt": "2026-12-17T05:08:15Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51070859",
+          "title": "Show HN: Axiomlet – Deterministic policy checks for Git patches"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    }
+  ]
+}
