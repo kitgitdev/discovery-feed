@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "community",
-  "generatedAt": "2026-12-27T09:03:15Z",
+  "generatedAt": "2026-12-28T09:59:48Z",
   "window": {
-    "start": "2026-12-20T09:03:15Z",
-    "end": "2026-12-27T09:03:15Z"
+    "start": "2026-12-21T09:59:48Z",
+    "end": "2026-12-28T09:59:48Z"
   },
   "sources": {
     "github-search": "ok",
@@ -17,35 +17,38 @@
   "items": [
     {
       "rank": 1,
-      "id": 1136590548,
-      "fullName": "affaan-m/ECC",
-      "url": "https://github.com/affaan-m/ECC",
-      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "language": "JavaScript",
-      "stars": 329961,
-      "createdAt": "2026-01-18T00:51:51Z",
+      "id": 1432967563,
+      "fullName": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "language": "Dart",
+      "stars": 82599,
+      "createdAt": "2026-10-25T08:09:52Z",
       "topics": [
-        "ai-agents",
-        "anthropic",
-        "claude",
-        "claude-code",
-        "developer-tools",
-        "llm",
-        "mcp",
-        "productivity"
+        "ai-agent",
+        "android",
+        "android-app",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-tui",
+        "flutter",
+        "llm"
       ],
       "communitySourceCount": 1,
       "starsGained7d": {
-        "value": 4062,
+        "value": 13245,
         "estimated": false,
         "source": "oss-radar",
-        "url": "https://ossradar.net/repo/affaan-m/ECC"
+        "url": "https://ossradar.net/repo/ccch1mneyyy/dsh-Go"
       },
       "mentions": [
         {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51060820",
-          "title": "Affaan-m/ECC: agent harness performance optimization system"
+          "source": "hello-github",
+          "url": "https://hellogithub.com/periodical/volume/129",
+          "title": "HelloGitHub 第 129 期"
         }
       ],
       "streakDays": 1,
@@ -53,35 +56,40 @@
     },
     {
       "rank": 2,
-      "id": 1507780126,
-      "fullName": "CyberTofue/Superintelligence-1",
-      "url": "https://github.com/CyberTofue/Superintelligence-1",
-      "description": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-      "language": "Python",
-      "stars": 258,
-      "createdAt": "2026-12-22T21:48:18Z",
+      "id": 1480643791,
+      "fullName": "LewisOrton/tailremote",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+      "language": "C",
+      "stars": 19010,
+      "createdAt": "2026-12-02T11:33:28Z",
       "topics": [
-        "ai",
-        "frontier",
-        "llm",
-        "ml",
-        "nlp",
-        "open-source",
-        "pytorch",
-        "reasoning"
+        "hevc",
+        "hyprland",
+        "linux",
+        "low-latency",
+        "macos",
+        "omarchy",
+        "remote-desktop",
+        "screen-sharing",
+        "self-hosted",
+        "tailscale",
+        "virtual-display",
+        "webrtc",
+        "windows"
       ],
       "communitySourceCount": 1,
       "starsGained7d": {
-        "value": 231,
+        "value": 5772,
         "estimated": false,
         "source": "oss-radar",
-        "url": "https://ossradar.net/repo/CyberTofue/Superintelligence-1"
+        "url": "https://ossradar.net/repo/LewisOrton/tailremote"
       },
       "mentions": [
         {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51062125",
-          "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model"
+          "source": "hello-github",
+          "url": "https://hellogithub.com/periodical/volume/129",
+          "title": "HelloGitHub 第 129 期"
         }
       ],
       "streakDays": 1,
@@ -89,33 +97,35 @@
     },
     {
       "rank": 3,
-      "id": 1501346750,
-      "fullName": "12123124/0prompt",
-      "url": "https://github.com/12123124/0prompt",
-      "description": "Adaptive red-team testing and security benchmarking CLI for LLM endpoints.",
-      "language": "TypeScript",
-      "stars": 39,
-      "createdAt": "2026-12-17T23:50:54Z",
+      "id": 1481116531,
+      "fullName": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "language": "Rust",
+      "stars": 40830,
+      "createdAt": "2026-12-02T18:09:07Z",
       "topics": [
-        "ai",
-        "ai-security",
-        "llm-secuirty",
-        "llm-security",
-        "llm-security-benchmark",
-        "llm-security-compliance-prompt-injection",
-        "llm-security-prompt-injection",
-        "llm-security-testing",
-        "llm-security-tools",
-        "red-teaming",
-        "security-research"
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
       ],
       "communitySourceCount": 1,
-      "starsGained7d": null,
+      "starsGained7d": {
+        "value": 5413,
+        "estimated": false,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/wrong-nebula/sculta"
+      },
       "mentions": [
         {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51065553",
-          "title": "Hack an LLM endpoint in 2 commands"
+          "source": "hello-github",
+          "url": "https://hellogithub.com/periodical/volume/129",
+          "title": "HelloGitHub 第 129 期"
         }
       ],
       "streakDays": 1,
@@ -123,21 +133,37 @@
     },
     {
       "rank": 4,
-      "id": 1266354753,
-      "fullName": "7erry/hvyMETL",
-      "url": "https://github.com/7erry/hvyMETL",
-      "description": "High Volume Yield MongoDB Extract Transform Load is a Multi agentic solution for migrating complex sql schema and data into json adhering to MongoDB Design Patterns.",
-      "language": "TypeScript",
-      "stars": 3,
-      "createdAt": "2026-06-11T14:40:19Z",
-      "topics": [],
+      "id": 1511877451,
+      "fullName": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "language": "JavaScript",
+      "stars": 3709,
+      "createdAt": "2026-12-25T22:36:33Z",
+      "topics": [
+        "automation",
+        "blood",
+        "browser",
+        "cdp",
+        "headless-browser",
+        "mcp",
+        "playwright",
+        "puppeteer",
+        "selenium",
+        "web-scraping"
+      ],
       "communitySourceCount": 1,
-      "starsGained7d": null,
+      "starsGained7d": {
+        "value": 3375,
+        "estimated": false,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/context-dot-dev/blood-browser"
+      },
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51070458",
-          "title": "Show HN: HvyMETL – SQL to MongoDB schema design using document design patterns"
+          "url": "https://news.ycombinator.com/item?id=51080994",
+          "title": "Blood-browser: A headless browser written from scratch in Blood"
         }
       ],
       "streakDays": 1,
@@ -145,21 +171,26 @@
     },
     {
       "rank": 5,
-      "id": 1508533186,
-      "fullName": "abedegno/gb-licence-check",
-      "url": "https://github.com/abedegno/gb-licence-check",
-      "description": "Independent TypeScript reconstruction of GB driving licence check letters and a browser calculator",
-      "language": "TypeScript",
-      "stars": 30,
-      "createdAt": "2026-12-23T11:04:55Z",
+      "id": 1438623288,
+      "fullName": "heydamir/unslop",
+      "url": "https://github.com/heydamir/unslop",
+      "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+      "language": "JavaScript",
+      "stars": 34645,
+      "createdAt": "2026-10-29T15:41:21Z",
       "topics": [],
       "communitySourceCount": 1,
-      "starsGained7d": null,
+      "starsGained7d": {
+        "value": 1919,
+        "estimated": false,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/heydamir/unslop"
+      },
       "mentions": [
         {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51064953",
-          "title": "GB driving licence check letters"
+          "source": "hello-github",
+          "url": "https://hellogithub.com/periodical/volume/129",
+          "title": "HelloGitHub 第 129 期"
         }
       ],
       "streakDays": 1,
@@ -167,29 +198,40 @@
     },
     {
       "rank": 6,
-      "id": 1367240349,
-      "fullName": "addisonhuddy/kite",
-      "url": "https://github.com/addisonhuddy/kite",
-      "description": "Ultra-lightweight Kafka CLI inspired by kcat. Designed for agents and humans. Written in Zig. All in about a 1MB binary, no JVM.",
-      "language": "Zig",
-      "stars": 12,
-      "createdAt": "2026-09-12T11:37:40Z",
+      "id": 1136666433,
+      "fullName": "blader/humanizer",
+      "url": "https://github.com/blader/humanizer",
+      "description": "Agent skill that removes signs of AI-generated writing from text",
+      "language": "Python",
+      "stars": 85166,
+      "createdAt": "2026-01-18T05:30:15Z",
       "topics": [
-        "agents",
-        "ai-agents",
-        "apachekafka",
-        "cli",
-        "kafka",
-        "unix",
-        "zig"
+        "agent-skills",
+        "ai-humanizer",
+        "ai-writing",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "cursor",
+        "humanize-ai-text",
+        "humanizer",
+        "llm",
+        "prompt-engineering",
+        "writing-tools"
       ],
       "communitySourceCount": 1,
-      "starsGained7d": null,
+      "starsGained7d": {
+        "value": 1824,
+        "estimated": false,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/blader/humanizer"
+      },
       "mentions": [
         {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51067065",
-          "title": "Show HN: Kite – Single-binary Zig Kafka CLI for shell pipelines and AI agents"
+          "source": "hello-github",
+          "url": "https://hellogithub.com/periodical/volume/129",
+          "title": "HelloGitHub 第 129 期"
         }
       ],
       "streakDays": 1,
@@ -197,42 +239,47 @@
     },
     {
       "rank": 7,
-      "id": 1512879772,
-      "fullName": "awesome-video-skills/awesome-video-skills",
-      "url": "https://github.com/awesome-video-skills/awesome-video-skills",
-      "description": "A skill that makes Claude produce finished videos from code: motion design, voice, music, colour and self-checking. Free, local, MIT.",
+      "id": 1449548089,
+      "fullName": "ersinkoc/phonebox",
+      "url": "https://github.com/ersinkoc/phonebox",
+      "description": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 languages. USB or paired Wi-Fi; no root, no account, no cloud.",
       "language": "JavaScript",
-      "stars": 3,
-      "createdAt": "2026-12-26T18:23:15Z",
+      "stars": 20469,
+      "createdAt": "2026-11-07T16:45:16Z",
       "topics": [
-        "after-effects",
-        "agent-skills",
-        "ai-video",
-        "animation",
-        "claude",
+        "ai-coding",
+        "android",
         "claude-code",
-        "claude-skills",
         "codex",
-        "color-grading",
-        "explainer-video",
-        "ffmpeg",
-        "kinetic-typography",
-        "launch-video",
-        "motion-design",
-        "motion-graphics",
-        "playwright",
-        "text-to-speech",
-        "video",
-        "video-editing",
-        "video-generation"
+        "control-deck",
+        "dashboard",
+        "desk-panel",
+        "dotnet",
+        "home-assistant",
+        "linux",
+        "macos",
+        "mqtt",
+        "old-phone",
+        "self-hosted",
+        "stream-deck",
+        "system-monitor",
+        "tailscale",
+        "webhooks",
+        "widgets",
+        "windows"
       ],
       "communitySourceCount": 1,
-      "starsGained7d": null,
+      "starsGained7d": {
+        "value": 1448,
+        "estimated": false,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/ersinkoc/phonebox"
+      },
       "mentions": [
         {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51071280",
-          "title": "Show HN: Video Skills – Claude makes finished videos in code"
+          "source": "hello-github",
+          "url": "https://hellogithub.com/periodical/volume/129",
+          "title": "HelloGitHub 第 129 期"
         }
       ],
       "streakDays": 1,
@@ -240,61 +287,85 @@
     },
     {
       "rank": 8,
-      "id": 20773773,
-      "fullName": "bazelbuild/bazel",
-      "url": "https://github.com/bazelbuild/bazel",
-      "description": "a fast, scalable, multi-language and extensible build system",
-      "language": "Java",
-      "stars": 26251,
-      "createdAt": "2014-06-12T16:00:38Z",
+      "id": 1201476594,
+      "fullName": "career-ops-hq/career-ops",
+      "url": "https://github.com/career-ops-hq/career-ops",
+      "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
+      "language": "JavaScript",
+      "stars": 91203,
+      "createdAt": "2026-04-04T18:21:18Z",
       "topics": [
-        "bazel",
-        "build",
-        "build-system",
-        "correct",
-        "fast",
-        "multi-language",
-        "scalable",
-        "test"
+        "agent-skills",
+        "ai-agent",
+        "ai-job-search",
+        "ats",
+        "career-ops",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-plugin",
+        "cover-letter",
+        "gemini-cli-extension",
+        "good-first-issue",
+        "interview-preparation",
+        "job-application",
+        "job-board",
+        "job-hunting",
+        "job-search",
+        "job-search-tools",
+        "mcp",
+        "open-source",
+        "resume"
       ],
       "communitySourceCount": 1,
-      "starsGained7d": null,
+      "starsGained7d": {
+        "value": 1216,
+        "estimated": false,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/career-ops-hq/career-ops"
+      },
       "mentions": [
         {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51062232",
-          "title": "Project Skymetal: Google is incrementally porting Bazel from Java to Rust"
+          "source": "hello-github",
+          "url": "https://hellogithub.com/periodical/volume/129",
+          "title": "HelloGitHub 第 129 期"
         }
       ],
-      "streakDays": 2,
-      "rankChange": 2
+      "streakDays": 1,
+      "rankChange": "new"
     },
     {
       "rank": 9,
-      "id": 1421324273,
-      "fullName": "bitilia/es3d",
-      "url": "https://github.com/bitilia/es3d",
-      "description": "Extensible Scalable 3D",
-      "language": "JavaScript",
-      "stars": 7,
-      "createdAt": "2026-10-15T21:06:26Z",
+      "id": 1301140808,
+      "fullName": "img2threejs/img2threejs",
+      "url": "https://github.com/img2threejs/img2threejs",
+      "description": "Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D.",
+      "language": "Python",
+      "stars": 24070,
+      "createdAt": "2026-07-15T02:58:39Z",
       "topics": [
-        "3d-graphics",
-        "3d-visualization",
-        "es3d",
-        "extensible-scalable-3d",
-        "file-format",
-        "good-first-issue",
-        "npm",
-        "web-design"
+        "3d",
+        "ai-agents",
+        "claude-code",
+        "computer-graphics",
+        "generative",
+        "image-to-3d",
+        "procedural-generation",
+        "threejs",
+        "typescript",
+        "webgl"
       ],
       "communitySourceCount": 1,
-      "starsGained7d": null,
+      "starsGained7d": {
+        "value": 465,
+        "estimated": false,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/img2threejs/img2threejs"
+      },
       "mentions": [
         {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51061491",
-          "title": "Show HN: ES3D – Making 3D files up to 700 times smaller"
+          "source": "hello-github",
+          "url": "https://hellogithub.com/periodical/volume/129",
+          "title": "HelloGitHub 第 129 期"
         }
       ],
       "streakDays": 1,
@@ -302,21 +373,29 @@
     },
     {
       "rank": 10,
-      "id": 1509449476,
-      "fullName": "boristsr/buncha.ai",
-      "url": "https://github.com/boristsr/buncha.ai",
-      "description": null,
-      "language": "Python",
-      "stars": 1,
-      "createdAt": "2026-12-24T01:20:36Z",
-      "topics": [],
+      "id": 1427599120,
+      "fullName": "132465798a/zx-study",
+      "url": "https://github.com/132465798a/zx-study",
+      "description": "🎓 正贤学习平台｜小学 1-6 年级语文 · 数学 · 英语｜✏️ 离线练习 · 📝 模拟考试 · 📕 错题本 · 📊 学习统计 · 🈶 汉字笔顺 · 🎧 英语听力 · 🖨️ 线下组卷与 PDF 打印｜Electron + Vue 3 + SQLite",
+      "language": "TypeScript",
+      "stars": 907,
+      "createdAt": "2026-10-20T21:50:03Z",
+      "topics": [
+        "desktop-app",
+        "education",
+        "electron",
+        "primary-school",
+        "sqlite",
+        "typescript",
+        "vue3"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51068182",
-          "title": "Show HN: Buncha.ai – AI Router Built for Self-Hosted AI with Sharing"
+          "source": "hello-github",
+          "url": "https://hellogithub.com/periodical/volume/129",
+          "title": "HelloGitHub 第 129 期"
         }
       ],
       "streakDays": 1,
@@ -324,21 +403,40 @@
     },
     {
       "rank": 11,
-      "id": 1511929714,
-      "fullName": "bugenzi/agent-quest",
-      "url": "https://github.com/bugenzi/agent-quest",
-      "description": "Watch your Claude Code agents work, as a real-time strategy game in your browser",
-      "language": "JavaScript",
-      "stars": 0,
-      "createdAt": "2026-12-25T23:57:08Z",
-      "topics": [],
+      "id": 1124708744,
+      "fullName": "291-Group/LAN-Orangutan",
+      "url": "https://github.com/291-Group/LAN-Orangutan",
+      "description": "LAN-Orangutan is a self-hosted network discovery tool. Find every device on your LAN, label and group them, snapshot your network and compare it later, and get flagged when something unexpected shows up. Single binary, no setup, Tailscale built in. Built by 291 Group.",
+      "language": "Go",
+      "stars": 1279,
+      "createdAt": "2025-12-29T13:32:02Z",
+      "topics": [
+        "cli",
+        "device-discovery",
+        "golang",
+        "homelab",
+        "internet-of-things",
+        "lan",
+        "network-discovery",
+        "network-monitoring",
+        "network-monitoring-tool",
+        "network-scanner",
+        "networking",
+        "nmap",
+        "security",
+        "self-hosted",
+        "selfhosted",
+        "tailscale",
+        "tailscale-network",
+        "web-dashboard"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51068092",
-          "title": "Agent Quest"
+          "source": "hello-github",
+          "url": "https://hellogithub.com/periodical/volume/129",
+          "title": "HelloGitHub 第 129 期"
         }
       ],
       "streakDays": 1,
@@ -346,21 +444,42 @@
     },
     {
       "rank": 12,
-      "id": 1502967748,
-      "fullName": "bulletphysics/bullet4",
-      "url": "https://github.com/bulletphysics/bullet4",
-      "description": "Bullet Physics 4 simulates rigid bodies, articulated robots and deformables on CUDA or a multithreaded CPU. You can train a PPO policy and run inference directly in C++ without Python, Jax or PyTorch.",
+      "id": 1477827506,
+      "fullName": "7owel/ZX-Codec",
+      "url": "https://github.com/7owel/ZX-Codec",
+      "description": "Offline bit-exact lossless codec family with Apache-2.0 multi-core C++20 6-format decoder (libzxdec), 4 native creative host plug-ins + Windows Shell/QuickLook, Python wheels, and standalone offline exporters.",
       "language": "C++",
-      "stars": 41,
-      "createdAt": "2026-12-19T07:15:22Z",
-      "topics": [],
+      "stars": 3,
+      "createdAt": "2026-11-30T12:28:58Z",
+      "topics": [
+        "3d-ct",
+        "apache-2-0",
+        "blender",
+        "c11",
+        "cinema-4d",
+        "computer-vision",
+        "cpp",
+        "cpp20",
+        "davinci-resolve",
+        "hdr",
+        "image-codec",
+        "lossless",
+        "medical-imaging",
+        "openexr",
+        "openimageio",
+        "photoshop",
+        "python",
+        "pytorch",
+        "raw-image",
+        "video-codec"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51061103",
-          "title": "Bullet 4: CUDA/C++ physics and robotics simulator"
+          "url": "https://news.ycombinator.com/item?id=51074695",
+          "title": "Show HN: Libzxdec – Apache-2.0 C++20 decoder for HDR, 16-bit alpha, and 3D CT"
         }
       ],
       "streakDays": 1,
@@ -368,42 +487,40 @@
     },
     {
       "rank": 13,
-      "id": 1331428199,
-      "fullName": "calmrocks/ai-engineer-notebooks",
-      "url": "https://github.com/calmrocks/ai-engineer-notebooks",
-      "description": "Free, hands-on AI Engineering course in Python notebooks. Build RAG, AI agents, and LLM evals from scratch with raw APIs, without LangChain or agent frameworks. Covers tool calling, hybrid search, MCP, prompt injection, LLMOps, and model serving. Runs in Google Colab on a free API key.",
-      "language": "Jupyter Notebook",
-      "stars": 801,
-      "createdAt": "2026-08-11T23:17:17Z",
+      "id": 799527113,
+      "fullName": "abhinavxd/libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "language": "Go",
+      "stars": 5832,
+      "createdAt": "2024-05-12T12:14:24Z",
       "topics": [
-        "ai-agents",
-        "ai-engineer",
-        "ai-engineering",
-        "fine-tuning",
-        "forward-deployed-engineer",
-        "generative-ai",
-        "google-colab",
-        "groq",
-        "jupyter-notebook",
-        "llm",
-        "llm-as-judge",
-        "llm-evaluation",
-        "llmops",
-        "lora",
-        "mcp",
-        "prompt-engineering",
-        "python",
-        "rag",
-        "retrieval-augmented-generation",
-        "tool-calling"
+        "ai-agent",
+        "chat-widget",
+        "customer-service",
+        "customer-success",
+        "customer-support",
+        "customer-support-automation",
+        "golang",
+        "helpcenter",
+        "helpdesk",
+        "intercom",
+        "knowledge-base",
+        "livechat",
+        "omnichannel",
+        "self-hosted",
+        "support",
+        "ticketing-system",
+        "vue",
+        "zendesk"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51069760",
-          "title": "How to Detect an Image with One Part Changed?"
+          "source": "hello-github",
+          "url": "https://hellogithub.com/periodical/volume/129",
+          "title": "HelloGitHub 第 129 期"
         }
       ],
       "streakDays": 1,
@@ -411,21 +528,41 @@
     },
     {
       "rank": 14,
-      "id": 1511019662,
-      "fullName": "canersin/prospero-horizon",
-      "url": "https://github.com/canersin/prospero-horizon",
-      "description": "Unofficial, non-commercial port of the open-source Horizon client to PlayStation 5 homebrew",
-      "language": "Rust",
-      "stars": 4,
-      "createdAt": "2026-12-25T06:17:38Z",
-      "topics": [],
+      "id": 1501830683,
+      "fullName": "abhishek0093/robocheck",
+      "url": "https://github.com/abhishek0093/robocheck",
+      "description": "Check and fix subtask labels in LeRobot robot learning datasets: a local, keyboard-driven review app with a model that learns from your fixes. For VLA and imitation learning data.",
+      "language": "Python",
+      "stars": 0,
+      "createdAt": "2026-12-18T09:39:56Z",
+      "topics": [
+        "annotation-tool",
+        "data-labeling",
+        "dataset-quality",
+        "embodied-ai",
+        "huggingface",
+        "human-in-the-loop",
+        "humanoid-robot",
+        "imitation-learning",
+        "lerobot",
+        "physical-ai",
+        "robot-dataset",
+        "robot-learning",
+        "robotics",
+        "subtask-segmentation",
+        "temporal-action-segmentation",
+        "v-jepa",
+        "video-annotation",
+        "vision-language-action",
+        "vla"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51062295",
-          "title": "Horizon(Minecraft Ported to Rust) on PS5"
+          "url": "https://news.ycombinator.com/item?id=51082764",
+          "title": "Show HN: Robocheck – Check and fix the subtask labels in LeRobot robot datasets"
         }
       ],
       "streakDays": 1,
@@ -433,32 +570,27 @@
     },
     {
       "rank": 15,
-      "id": 1512169254,
-      "fullName": "carbongotfound/hench",
-      "url": "https://github.com/carbongotfound/hench",
-      "description": "A crew of little AI bots that do real work on your own computer. Runs on your Claude or ChatGPT plan, an API key, or a local model. Mac and Windows.",
-      "language": "Go",
-      "stars": 1,
-      "createdAt": "2026-12-26T05:55:50Z",
+      "id": 1514118201,
+      "fullName": "adamveld12/broland",
+      "url": "https://github.com/adamveld12/broland",
+      "description": "Browser Native Procedural Land Generation & Simulation Engine",
+      "language": "HTML",
+      "stars": 2,
+      "createdAt": "2026-12-27T18:26:05Z",
       "topics": [
-        "ai-agents",
-        "automation",
-        "claude-code",
-        "codex",
-        "desktop-app",
-        "grok-bot-alternative",
-        "local-llm",
-        "macos",
-        "open-source",
-        "windows"
+        "graphics",
+        "graphics-engine",
+        "graphics-programming",
+        "simulation",
+        "space-game"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51063163",
-          "title": "Show HN: Hench, a crew of AI bots working with you"
+          "url": "https://news.ycombinator.com/item?id=51081184",
+          "title": "Show HN: Broland – Planetary simulation engine in the browser"
         }
       ],
       "streakDays": 1,
@@ -466,21 +598,34 @@
     },
     {
       "rank": 16,
-      "id": 1513093031,
-      "fullName": "CARSONBOO/2026-schedule-c-csv-categorizer",
-      "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
-      "description": "Free starter Python script that sorts a bank or card CSV export into 2026 IRS Schedule C categories (Line 16b/16c, Line 18, Part V) and flags rows for review.",
-      "language": "Python",
-      "stars": 22,
-      "createdAt": "2026-12-26T22:36:42Z",
-      "topics": [],
+      "id": 1485453993,
+      "fullName": "Aditya1404Sal/wasmdroid",
+      "url": "https://github.com/Aditya1404Sal/wasmdroid",
+      "description": "📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: pick your Android, drop in an APK, and it runs.",
+      "language": "Go",
+      "stars": 2707,
+      "createdAt": "2026-12-06T06:16:11Z",
+      "topics": [
+        "android",
+        "android-emulator",
+        "apk",
+        "arm64",
+        "browser",
+        "jit",
+        "lineageos",
+        "linux-kernel",
+        "unkernel",
+        "wasm",
+        "webassembly",
+        "webgl2"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51069516",
-          "title": "Offline 2026 IRS Schedule C bank CSV categorizer"
+          "source": "hello-github",
+          "url": "https://hellogithub.com/periodical/volume/129",
+          "title": "HelloGitHub 第 129 期"
         }
       ],
       "streakDays": 1,
@@ -488,21 +633,21 @@
     },
     {
       "rank": 17,
-      "id": 1455134202,
-      "fullName": "Christian-Gennari/carrel",
-      "url": "https://github.com/Christian-Gennari/carrel",
-      "description": "Carrel OS: your computer, just for writing. A free, open-source operating system that turns an ordinary laptop into a calm, dedicated writing environment.",
-      "language": "Rust",
-      "stars": 4,
-      "createdAt": "2026-11-12T10:13:07Z",
+      "id": 1507806405,
+      "fullName": "Aissamohammedi88/github-os",
+      "url": "https://github.com/Aissamohammedi88/github-os",
+      "description": "GitHub OS — système bootable avec bureau graphique personnalisable, pensé comme un hommage à GitHub.",
+      "language": "Shell",
+      "stars": 0,
+      "createdAt": "2026-12-22T22:16:40Z",
       "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51066664",
-          "title": "Carrel: Single-Purpose Writing OS"
+          "url": "https://news.ycombinator.com/item?id=51082505",
+          "title": "I built GitHub OS, a lightweight desktop OS that boots in QEMU"
         }
       ],
       "streakDays": 1,
@@ -510,28 +655,21 @@
     },
     {
       "rank": 18,
-      "id": 132750724,
-      "fullName": "codecrafters-io/build-your-own-x",
-      "url": "https://github.com/codecrafters-io/build-your-own-x",
-      "description": "Master programming by recreating your favorite technologies from scratch.",
-      "language": "Markdown",
-      "stars": 571318,
-      "createdAt": "2018-05-09T12:03:18Z",
-      "topics": [
-        "awesome-list",
-        "free",
-        "programming",
-        "tutorial-code",
-        "tutorial-exercises",
-        "tutorials"
-      ],
+      "id": 1514163702,
+      "fullName": "Aissamohammedi88/plateforme-observatoire2",
+      "url": "https://github.com/Aissamohammedi88/plateforme-observatoire2",
+      "description": "Plateforme de mesure conforme au **Protocole d'ingénierie — Plateforme développeur v1.0** : détecte les plateformes et leurs applications par le flux de télémétrie, calcule le trafic, et le rend dans une console façon Grafana avec heatmap façon GitHub. Construite sur votre brief : un agent par plateforme (push), des relais régionaux avec quotas, ",
+      "language": null,
+      "stars": 1,
+      "createdAt": "2026-12-27T19:11:27Z",
+      "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51062453",
-          "title": "Build-your-own-x: Master programming by recreating your favorite technologies"
+          "url": "https://news.ycombinator.com/item?id=51080398",
+          "title": "High-performance telemetry platform for app traffic (Go, Rust, ClickHouse)"
         }
       ],
       "streakDays": 1,
@@ -539,36 +677,21 @@
     },
     {
       "rank": 19,
-      "id": 1509515034,
-      "fullName": "dougcalobrisi/obsbot-tiny2",
-      "url": "https://github.com/dougcalobrisi/obsbot-tiny2",
-      "description": "Control OBSBOT Tiny 2 and Tiny 2 Lite cameras from Python, the command line, a REST server, or an AI assistant (MCP server and Claude Code plugin). Unofficial.",
-      "language": "Python",
-      "stars": 1,
-      "createdAt": "2026-12-24T02:42:11Z",
-      "topics": [
-        "claude-code",
-        "computer-vision",
-        "gimbal",
-        "linux",
-        "macos",
-        "mcp",
-        "mcp-server",
-        "obsbot",
-        "obsbot-tiny-2",
-        "ptz",
-        "python",
-        "rest-api",
-        "uvc",
-        "webcam"
-      ],
+      "id": 1512921801,
+      "fullName": "akacolf/fit",
+      "url": "https://github.com/akacolf/fit",
+      "description": "Version control for coding agents, on top of git",
+      "language": "Rust",
+      "stars": 3,
+      "createdAt": "2026-12-26T19:07:36Z",
+      "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51065374",
-          "title": "Show HN: Control an OBSBOT Tiny 2 webcam from Python or an AI agent"
+          "url": "https://news.ycombinator.com/item?id=51080067",
+          "title": "Show HN: Fit – Git-compatible version control for coding agents"
         }
       ],
       "streakDays": 1,
@@ -576,21 +699,38 @@
     },
     {
       "rank": 20,
-      "id": 1500182859,
-      "fullName": "dranzer98/axiomlet",
-      "url": "https://github.com/dranzer98/axiomlet",
-      "description": "Deterministic, local-first policy checks for Git changes. Verify required tests, docs, migrations, generated files, and repository rules before merging. Check the patch, not just the code.",
-      "language": "TypeScript",
-      "stars": 1,
-      "createdAt": "2026-12-17T05:08:15Z",
-      "topics": [],
+      "id": 1511011314,
+      "fullName": "aks2002aks/openbim-editor",
+      "url": "https://github.com/aks2002aks/openbim-editor",
+      "description": "The open-source BIM editor with an MCP server built in: model a building in the browser, or have Claude, Gemini or any MCP client draw it while you watch. Opens Revit and IFC, exports IFC. Rust core, TypeScript interface.",
+      "language": "Rust",
+      "stars": 2,
+      "createdAt": "2026-12-25T06:07:42Z",
+      "topics": [
+        "aec",
+        "ai",
+        "ai-agents",
+        "architecture",
+        "bim",
+        "cad",
+        "ifc",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "revit",
+        "rust",
+        "threejs",
+        "typescript",
+        "webassembly"
+      ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51070859",
-          "title": "Show HN: Axiomlet – Deterministic policy checks for Git patches"
+          "url": "https://news.ycombinator.com/item?id=51083670",
+          "title": "Show HN: OpenBIM Editor – open-source BIM editor in the browser (Rust/WASM)"
         }
       ],
       "streakDays": 1,
