@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "community",
-  "generatedAt": "2026-12-28T10:00:11Z",
+  "generatedAt": "2026-12-29T09:47:19Z",
   "window": {
     "start": "2026-12-01T00:00:00Z",
     "end": "2027-01-01T00:00:00Z"
@@ -19,7 +19,7 @@
       "fullName": "wrong-nebula/sculta",
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "language": "Rust",
-      "stars": 40830,
+      "stars": 41534,
       "createdAt": "2026-12-02T18:09:07Z",
       "topics": [
         "3d",
@@ -63,7 +63,7 @@
       "fullName": "corvus-gateway/corvus",
       "description": "Corvus AWPG: open-source, self-hosted reverse proxy with a built-in WAF. Free SSL, attack blocking, automatic bans, rate limits, bot challenge, live monitoring and a waiting room (access queue).",
       "language": "Go",
-      "stars": 524,
+      "stars": 548,
       "createdAt": "2026-11-03T14:57:26Z",
       "topics": [
         "bot-protection",
@@ -107,9 +107,9 @@
     {
       "id": 1503277210,
       "fullName": "the-shop/mitnc",
-      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
       "language": null,
-      "stars": 25688,
+      "stars": 25952,
       "createdAt": "2026-12-19T13:24:49Z",
       "topics": [],
       "url": "https://github.com/the-shop/mitnc",
@@ -531,6 +531,42 @@
       "rank": 12
     },
     {
+      "id": 1503985920,
+      "fullName": "a2o-labs/zipsr-adamw",
+      "description": "Masterless BF16 + 4-bit stochastic-rounded AdamW optimizer (Triton v3, chunked CE, FSDP2/DTensor/DCP, CPU offload)",
+      "language": "Python",
+      "stars": 10,
+      "createdAt": "2026-12-20T04:46:47Z",
+      "topics": [
+        "4bit",
+        "adamw",
+        "bfloat16",
+        "cuda",
+        "fsdp2",
+        "llm-training",
+        "optimizer",
+        "pytorch",
+        "rocm",
+        "triton"
+      ],
+      "url": "https://github.com/a2o-labs/zipsr-adamw",
+      "communitySourceCount": 1,
+      "mentionCount": 2,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=50973929",
+          "title": "Show HN: ZipSR-AdamW – Masterless BF16 and 4-bit SR AdamW in Triton (3.23B/p)"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51093943",
+          "title": "Show HN: ZipSR-AdamW v0.2.10 – 3B full FT in 11 GiB and Blackwell PTX trilogy"
+        }
+      ],
+      "rank": 13
+    },
+    {
       "id": 1477088548,
       "fullName": "ActionRetro/nugget-linux",
       "description": "Mainline Linux on a stock 4 MB Macintosh Plus, from floppies: a shell, networking and a desktop",
@@ -553,7 +589,7 @@
           "title": "Linux 7.3 on a stock 4 MB Macintosh Plus"
         }
       ],
-      "rank": 13
+      "rank": 14
     },
     {
       "id": 1434082742,
@@ -582,7 +618,7 @@
           "title": "Formally Verified TypeScript"
         }
       ],
-      "rank": 14
+      "rank": 15
     },
     {
       "id": 1481230721,
@@ -607,7 +643,7 @@
           "title": "Really?"
         }
       ],
-      "rank": 15
+      "rank": 16
     },
     {
       "id": 1489602857,
@@ -642,7 +678,7 @@
           "title": "\"Delusional\" Skill"
         }
       ],
-      "rank": 16
+      "rank": 17
     },
     {
       "id": 1488390077,
@@ -680,7 +716,7 @@
           "title": "All-in-one Linux orchestrator and performance layer for Apple's ecosystem"
         }
       ],
-      "rank": 17
+      "rank": 18
     },
     {
       "id": 46130068,
@@ -705,7 +741,7 @@
           "title": "Show HN: OpenNN – a C++ neural network library benchmarked against PyTorch"
         }
       ],
-      "rank": 18
+      "rank": 19
     },
     {
       "id": 20773773,
@@ -739,50 +775,19 @@
           "title": "Project Skymetal: Google is incrementally porting Bazel from Java to Rust"
         }
       ],
-      "rank": 19
-    },
-    {
-      "id": 1261244719,
-      "fullName": "bilalnaseer/wsp-wordpress-mcp",
-      "description": "WSP MCP - Free WordPress MCP For Connecting AI Coding Agents",
-      "language": "PHP",
-      "stars": 82,
-      "createdAt": "2026-06-06T12:35:37Z",
-      "topics": [
-        "ai",
-        "ai-agents",
-        "model-context-protocol",
-        "wordpress",
-        "wordpress-plugin"
-      ],
-      "url": "https://github.com/bilalnaseer/wsp-wordpress-mcp",
-      "communitySourceCount": 1,
-      "mentionCount": 2,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=50851249",
-          "title": "WSP MCP Free MCP Plugin for WordPress: Simplifying AI-Powered Website Management"
-        },
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51034743",
-          "title": "WSP MCP — Free MCP Plugin for WordPress"
-        }
-      ],
       "rank": 20
     }
   ],
   "monthly": {
     "status": "collecting",
     "coveredFrom": "2026-12-06T00:59:38Z",
-    "asOf": "2026-12-28T10:00:09Z",
-    "observedDays": 23,
+    "asOf": "2026-12-29T09:47:18Z",
+    "observedDays": 24,
     "sourceDays": {
-      "hacker-news": 23,
-      "hello-github": 23,
+      "hacker-news": 24,
+      "hello-github": 24,
       "linux-do": 0,
-      "ruanyf-weekly": 22,
+      "ruanyf-weekly": 23,
       "github-repository-metadata": 1
     }
   }
