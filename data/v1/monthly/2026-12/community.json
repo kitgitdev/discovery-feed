@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "community",
-  "generatedAt": "2026-12-29T09:47:19Z",
+  "generatedAt": "2026-12-30T09:38:27Z",
   "window": {
     "start": "2026-12-01T00:00:00Z",
     "end": "2027-01-01T00:00:00Z"
@@ -19,7 +19,7 @@
       "fullName": "wrong-nebula/sculta",
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "language": "Rust",
-      "stars": 41534,
+      "stars": 42163,
       "createdAt": "2026-12-02T18:09:07Z",
       "topics": [
         "3d",
@@ -63,7 +63,7 @@
       "fullName": "corvus-gateway/corvus",
       "description": "Corvus AWPG: open-source, self-hosted reverse proxy with a built-in WAF. Free SSL, attack blocking, automatic bans, rate limits, bot challenge, live monitoring and a waiting room (access queue).",
       "language": "Go",
-      "stars": 548,
+      "stars": 554,
       "createdAt": "2026-11-03T14:57:26Z",
       "topics": [
         "bot-protection",
@@ -109,7 +109,7 @@
       "fullName": "the-shop/mitnc",
       "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
       "language": null,
-      "stars": 25952,
+      "stars": 26205,
       "createdAt": "2026-12-19T13:24:49Z",
       "topics": [],
       "url": "https://github.com/the-shop/mitnc",
@@ -781,13 +781,13 @@
   "monthly": {
     "status": "collecting",
     "coveredFrom": "2026-12-06T00:59:38Z",
-    "asOf": "2026-12-29T09:47:18Z",
-    "observedDays": 24,
+    "asOf": "2026-12-30T09:38:26Z",
+    "observedDays": 25,
     "sourceDays": {
-      "hacker-news": 24,
-      "hello-github": 24,
+      "hacker-news": 25,
+      "hello-github": 25,
       "linux-do": 0,
-      "ruanyf-weekly": 23,
+      "ruanyf-weekly": 24,
       "github-repository-metadata": 1
     }
   }

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "new-stars",
-  "generatedAt": "2026-12-29T09:46:55Z",
+  "generatedAt": "2026-12-30T09:37:58Z",
   "window": {
-    "start": "2026-12-22T09:46:55Z",
-    "end": "2026-12-29T09:46:55Z"
+    "start": "2026-12-23T09:37:58Z",
+    "end": "2026-12-30T09:37:58Z"
   },
   "sources": {
     "github-search": "ok"
@@ -17,10 +17,10 @@
       "url": "https://github.com/fursonek/smooth",
       "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "language": "Rust",
-      "stars": 11288,
+      "stars": 12593,
       "createdAt": "2026-12-24T22:29:12Z",
       "topics": [],
-      "streakDays": 4
+      "streakDays": 5
     },
     {
       "rank": 2,
@@ -29,10 +29,10 @@
       "url": "https://github.com/yetone/alma",
       "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "language": "Go",
-      "stars": 7908,
+      "stars": 8180,
       "createdAt": "2026-12-24T12:09:19Z",
       "topics": [],
-      "streakDays": 5
+      "streakDays": 6
     },
     {
       "rank": 3,
@@ -41,10 +41,10 @@
       "url": "https://github.com/anomalyco/bloodshot",
       "description": "A code-first film studio written in Blood",
       "language": "C",
-      "stars": 6355,
+      "stars": 7214,
       "createdAt": "2026-12-25T22:13:37Z",
       "topics": [],
-      "streakDays": 4
+      "streakDays": 5
     },
     {
       "rank": 4,
@@ -53,7 +53,7 @@
       "url": "https://github.com/context-dot-dev/blood-browser",
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "language": "JavaScript",
-      "stars": 4541,
+      "stars": 5164,
       "createdAt": "2026-12-25T22:36:33Z",
       "topics": [
         "automation",
@@ -67,103 +67,40 @@
         "selenium",
         "web-scraping"
       ],
-      "streakDays": 3
+      "streakDays": 4
     },
     {
       "rank": 5,
-      "id": 1512882431,
-      "fullName": "User-fpj/-NSFW-AI-Image-Video-Generator",
-      "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
-      "description": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
-      "language": null,
-      "stars": 3058,
-      "createdAt": "2026-12-26T18:25:56Z",
+      "id": 1514605974,
+      "fullName": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "language": "C",
+      "stars": 2939,
+      "createdAt": "2026-12-28T04:20:34Z",
       "topics": [
-        "ai-chatbot",
-        "ai-futa-generator",
-        "ai-futanari-generator",
-        "ai-generated-futa",
-        "ai-image-generator-free",
-        "image-to-video-ai",
-        "uncensored-ai-chat",
-        "uncensored-ai-image-video-generator",
-        "unrestricted-ai",
-        "unrestricted-ai-image-generator",
-        "unrestricted-ai-video-generator",
-        "wan-nsfw"
+        "adb",
+        "android",
+        "android-emulator",
+        "arm64",
+        "emulator",
+        "jit",
+        "lightweight",
+        "low-memory",
+        "rust",
+        "webassembly"
       ],
-      "streakDays": 3,
-      "rankChange": 2
+      "streakDays": 2,
+      "rankChange": 9
     },
     {
       "rank": 6,
-      "id": 1508117110,
-      "fullName": "LiteLoaderCC/LiteloaderCC",
-      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-      "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
-      "language": "JavaScript",
-      "stars": 2825,
-      "createdAt": "2026-12-23T04:35:10Z",
-      "topics": [
-        "anthropic",
-        "anthropic-claude",
-        "claude",
-        "claude-code",
-        "network",
-        "network-analysis",
-        "network-security",
-        "reverse-enginnering"
-      ],
-      "streakDays": 2,
-      "rankChange": 4
-    },
-    {
-      "rank": 7,
-      "id": 1511554330,
-      "fullName": "rysana-os/ftlc",
-      "url": "https://github.com/rysana-os/ftlc",
-      "description": "FTLC is a C and C++ compiler",
-      "language": "C++",
-      "stars": 1975,
-      "createdAt": "2026-12-25T16:00:50Z",
-      "topics": [],
-      "streakDays": 3,
-      "rankChange": 4
-    },
-    {
-      "rank": 8,
-      "id": 1509944576,
-      "fullName": "canaone-ca/canada-one",
-      "url": "https://github.com/canaone-ca/canada-one",
-      "description": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
-      "language": "JavaScript",
-      "stars": 1958,
-      "createdAt": "2026-12-24T10:10:00Z",
-      "topics": [
-        "accessibility",
-        "canada",
-        "city-guide",
-        "classifieds",
-        "english-language",
-        "local-news",
-        "newcomers",
-        "offline-first",
-        "progressive-web-app",
-        "public-transit",
-        "russian-language",
-        "toronto",
-        "weather"
-      ],
-      "streakDays": 2
-    },
-    {
-      "rank": 9,
       "id": 1511970976,
       "fullName": "everettjf/PocketNT",
       "url": "https://github.com/everettjf/PocketNT",
       "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
       "language": "C++",
-      "stars": 1949,
+      "stars": 2787,
       "createdAt": "2026-12-26T01:02:34Z",
       "topics": [
         "android",
@@ -180,17 +117,112 @@
         "x64",
         "x86"
       ],
-      "streakDays": 2,
-      "rankChange": 4
+      "streakDays": 3,
+      "rankChange": 3
+    },
+    {
+      "rank": 7,
+      "id": 1516403733,
+      "fullName": "andrew-babo/gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "language": "TypeScript",
+      "stars": 2119,
+      "createdAt": "2026-12-29T09:47:29Z",
+      "topics": [
+        "ai-agents",
+        "chatgpt",
+        "claude",
+        "cursor",
+        "desktop-app",
+        "electron",
+        "google-flow",
+        "image-generation",
+        "mcp",
+        "mcp-server",
+        "open-source",
+        "rest-api",
+        "veo",
+        "video-generation",
+        "windows"
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 8,
+      "id": 1511554330,
+      "fullName": "rysana-os/ftlc",
+      "url": "https://github.com/rysana-os/ftlc",
+      "description": "FTLC is a C and C++ compiler",
+      "language": "C++",
+      "stars": 2094,
+      "createdAt": "2026-12-25T16:00:50Z",
+      "topics": [],
+      "streakDays": 4,
+      "rankChange": -1
+    },
+    {
+      "rank": 9,
+      "id": 1514814516,
+      "fullName": "NarYuki/Droidmony",
+      "url": "https://github.com/NarYuki/Droidmony",
+      "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "language": "Kotlin",
+      "stars": 2066,
+      "createdAt": "2026-12-28T08:05:24Z",
+      "topics": [],
+      "streakDays": 1,
+      "rankChange": "new"
     },
     {
       "rank": 10,
+      "id": 1509944576,
+      "fullName": "canaone-ca/canada-one",
+      "url": "https://github.com/canaone-ca/canada-one",
+      "description": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+      "language": "JavaScript",
+      "stars": 1955,
+      "createdAt": "2026-12-24T10:10:00Z",
+      "topics": [
+        "accessibility",
+        "canada",
+        "city-guide",
+        "classifieds",
+        "english-language",
+        "local-news",
+        "newcomers",
+        "offline-first",
+        "progressive-web-app",
+        "public-transit",
+        "russian-language",
+        "toronto",
+        "weather"
+      ],
+      "streakDays": 3,
+      "rankChange": -2
+    },
+    {
+      "rank": 11,
+      "id": 1516168762,
+      "fullName": "constantterm/gln",
+      "url": "https://github.com/constantterm/gln",
+      "description": null,
+      "language": "Lean",
+      "stars": 1899,
+      "createdAt": "2026-12-29T06:10:22Z",
+      "topics": [],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 12,
       "id": 1510867633,
       "fullName": "brocketdesign/cat-cursor",
       "url": "https://github.com/brocketdesign/cat-cursor",
       "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
       "language": "Swift",
-      "stars": 1578,
+      "stars": 1699,
       "createdAt": "2026-12-25T02:53:11Z",
       "topics": [
         "cat",
@@ -199,30 +231,30 @@
         "menubar-app",
         "swift"
       ],
-      "streakDays": 2,
-      "rankChange": 5
+      "streakDays": 3,
+      "rankChange": -2
     },
     {
-      "rank": 11,
+      "rank": 13,
       "id": 1508604490,
       "fullName": "cihataykas/talktofit-3d-exercises",
       "url": "https://github.com/cihataykas/talktofit-3d-exercises",
       "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
       "language": "Python",
-      "stars": 1515,
+      "stars": 1658,
       "createdAt": "2026-12-23T12:08:43Z",
       "topics": [],
-      "streakDays": 3,
-      "rankChange": 3
+      "streakDays": 4,
+      "rankChange": -2
     },
     {
-      "rank": 12,
+      "rank": 14,
       "id": 1509446859,
       "fullName": "adaptyteam/paywall-expert",
       "url": "https://github.com/adaptyteam/paywall-expert",
       "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
       "language": "Python",
-      "stars": 1265,
+      "stars": 1272,
       "createdAt": "2026-12-24T01:17:11Z",
       "topics": [
         "claude-code",
@@ -231,126 +263,17 @@
         "pricing",
         "subscriptions"
       ],
-      "streakDays": 5,
-      "rankChange": 6
-    },
-    {
-      "rank": 13,
-      "id": 1508306439,
-      "fullName": "imetn/homelab-os",
-      "url": "https://github.com/imetn/homelab-os",
-      "description": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
-      "language": "Go",
-      "stars": 1172,
-      "createdAt": "2026-12-23T07:48:23Z",
-      "topics": [
-        "homelab",
-        "mihomo",
-        "openwrt",
-        "router",
-        "self-hosted"
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 14,
-      "id": 1514605974,
-      "fullName": "zhinea/tinydroid",
-      "url": "https://github.com/zhinea/tinydroid",
-      "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-      "language": "C",
-      "stars": 1145,
-      "createdAt": "2026-12-28T04:20:34Z",
-      "topics": [
-        "adb",
-        "android",
-        "android-emulator",
-        "arm64",
-        "emulator",
-        "jit",
-        "lightweight",
-        "low-memory",
-        "rust",
-        "webassembly"
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
+      "streakDays": 6,
+      "rankChange": -2
     },
     {
       "rank": 15,
-      "id": 1510826636,
-      "fullName": "Symbolia-Assurance/hybrid-cls-v2",
-      "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
-      "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
-      "language": "Python",
-      "stars": 1120,
-      "createdAt": "2026-12-25T01:54:16Z",
-      "topics": [],
-      "streakDays": 4,
-      "rankChange": 5
-    },
-    {
-      "rank": 16,
-      "id": 1511927934,
-      "fullName": "Revealer-team/Terminus",
-      "url": "https://github.com/Revealer-team/Terminus",
-      "description": null,
-      "language": "Objective-C",
-      "stars": 1096,
-      "createdAt": "2026-12-25T23:54:20Z",
-      "topics": [],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 17,
-      "id": 1507858237,
-      "fullName": "erfanzar/inferrax",
-      "url": "https://github.com/erfanzar/inferrax",
-      "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-      "language": "Rust",
-      "stars": 1079,
-      "createdAt": "2026-12-22T23:17:36Z",
-      "topics": [
-        "anthropic-api",
-        "apple-silicon",
-        "inference",
-        "llm",
-        "metal",
-        "mlx",
-        "moe",
-        "openai-api",
-        "rust",
-        "safetensors",
-        "speculative-decoding"
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 18,
-      "id": 1509069760,
-      "fullName": "geliatikah/robrun",
-      "url": "https://github.com/geliatikah/robrun",
-      "description": "Powerful, free utility designed for enhancing your experience across popular titles on multiple platforms.",
-      "language": "CSS",
-      "stars": 1058,
-      "createdAt": "2026-12-23T18:23:32Z",
-      "topics": [
-        "rob-run-cheat-overlay"
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 19,
       "id": 1510296720,
       "fullName": "AgentlyLabs/OpenFactory",
       "url": "https://github.com/AgentlyLabs/OpenFactory",
       "description": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
       "language": "JavaScript",
-      "stars": 997,
+      "stars": 1249,
       "createdAt": "2026-12-24T15:28:49Z",
       "topics": [
         "agents-md",
@@ -358,6 +281,69 @@
         "codex",
         "coding-agents",
         "software-factory"
+      ],
+      "streakDays": 2,
+      "rankChange": 4
+    },
+    {
+      "rank": 16,
+      "id": 1512082345,
+      "fullName": "andrewtdiz/anime-pilot",
+      "url": "https://github.com/andrewtdiz/anime-pilot",
+      "description": "An anime character built from code in Clay Engine",
+      "language": "TypeScript",
+      "stars": 1177,
+      "createdAt": "2026-12-26T03:51:49Z",
+      "topics": [],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 17,
+      "id": 1511927934,
+      "fullName": "Revealer-team/Terminus",
+      "url": "https://github.com/Revealer-team/Terminus",
+      "description": null,
+      "language": "Objective-C",
+      "stars": 1143,
+      "createdAt": "2026-12-25T23:54:20Z",
+      "topics": [],
+      "streakDays": 2,
+      "rankChange": -1
+    },
+    {
+      "rank": 18,
+      "id": 1510826636,
+      "fullName": "Symbolia-Assurance/hybrid-cls-v2",
+      "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+      "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+      "language": "Python",
+      "stars": 1138,
+      "createdAt": "2026-12-25T01:54:16Z",
+      "topics": [],
+      "streakDays": 5,
+      "rankChange": -3
+    },
+    {
+      "rank": 19,
+      "id": 1511521243,
+      "fullName": "AliSharjeell/BUADive",
+      "url": "https://github.com/AliSharjeell/BUADive",
+      "description": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+      "language": "Rust",
+      "stars": 1125,
+      "createdAt": "2026-12-25T15:26:17Z",
+      "topics": [
+        "ai-agent",
+        "computer-use",
+        "computer-vision",
+        "desktop-automation",
+        "local-first",
+        "rust",
+        "speech-recognition",
+        "ui-automation",
+        "voice-control",
+        "windows"
       ],
       "streakDays": 1,
       "rankChange": "new"
@@ -369,7 +355,7 @@
       "url": "https://github.com/devzeroo/PacketTriage",
       "description": "See what is wrong with your network, from a PCAP. More than 300 signatures for troubleshooting and DFIR, root cause, investigation graph, world map of the traffic, asset inventory, incident timeline, topology and before/after comparison. Runs entirely in your browser.",
       "language": "JavaScript",
-      "stars": 987,
+      "stars": 1065,
       "createdAt": "2026-12-23T17:13:21Z",
       "topics": [
         "dfir",
@@ -379,8 +365,7 @@
         "networking",
         "timeline-analysis"
       ],
-      "streakDays": 1,
-      "rankChange": "new"
+      "streakDays": 2
     }
   ]
 }

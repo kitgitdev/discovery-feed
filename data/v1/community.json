@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "community",
-  "generatedAt": "2026-12-29T09:46:55Z",
+  "generatedAt": "2026-12-30T09:37:58Z",
   "window": {
-    "start": "2026-12-22T09:46:55Z",
-    "end": "2026-12-29T09:46:55Z"
+    "start": "2026-12-23T09:37:58Z",
+    "end": "2026-12-30T09:37:58Z"
   },
   "sources": {
     "github-search": "ok",
@@ -22,7 +22,7 @@
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "language": "Dart",
-      "stars": 84031,
+      "stars": 85326,
       "createdAt": "2026-10-25T08:09:52Z",
       "topics": [
         "ai-agent",
@@ -39,7 +39,7 @@
       ],
       "communitySourceCount": 1,
       "starsGained7d": {
-        "value": 13353,
+        "value": 13489,
         "estimated": false,
         "source": "oss-radar",
         "url": "https://ossradar.net/repo/ccch1mneyyy/dsh-Go"
@@ -51,16 +51,52 @@
           "title": "HelloGitHub 第 129 期"
         }
       ],
-      "streakDays": 2
+      "streakDays": 3
     },
     {
       "rank": 2,
+      "id": 1481116531,
+      "fullName": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "language": "Rust",
+      "stars": 42163,
+      "createdAt": "2026-12-02T18:09:07Z",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": {
+        "value": 5112,
+        "estimated": false,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/wrong-nebula/sculta"
+      },
+      "mentions": [
+        {
+          "source": "hello-github",
+          "url": "https://hellogithub.com/periodical/volume/129",
+          "title": "HelloGitHub 第 129 期"
+        }
+      ],
+      "streakDays": 3,
+      "rankChange": 1
+    },
+    {
+      "rank": 3,
       "id": 1480643791,
       "fullName": "LewisOrton/tailremote",
       "url": "https://github.com/LewisOrton/tailremote",
       "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
       "language": "C",
-      "stars": 19711,
+      "stars": 20245,
       "createdAt": "2026-12-02T11:33:28Z",
       "topics": [
         "hevc",
@@ -79,7 +115,7 @@
       ],
       "communitySourceCount": 1,
       "starsGained7d": {
-        "value": 6071,
+        "value": 4997,
         "estimated": false,
         "source": "oss-radar",
         "url": "https://ossradar.net/repo/LewisOrton/tailremote"
@@ -91,42 +127,8 @@
           "title": "HelloGitHub 第 129 期"
         }
       ],
-      "streakDays": 2
-    },
-    {
-      "rank": 3,
-      "id": 1481116531,
-      "fullName": "wrong-nebula/sculta",
-      "url": "https://github.com/wrong-nebula/sculta",
-      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "language": "Rust",
-      "stars": 41534,
-      "createdAt": "2026-12-02T18:09:07Z",
-      "topics": [
-        "3d",
-        "3mf",
-        "ai-agents",
-        "cad",
-        "gltf",
-        "mcp",
-        "rust",
-        "step"
-      ],
-      "communitySourceCount": 1,
-      "starsGained7d": {
-        "value": 5302,
-        "estimated": false,
-        "source": "oss-radar",
-        "url": "https://ossradar.net/repo/wrong-nebula/sculta"
-      },
-      "mentions": [
-        {
-          "source": "hello-github",
-          "url": "https://hellogithub.com/periodical/volume/129",
-          "title": "HelloGitHub 第 129 期"
-        }
-      ],
-      "streakDays": 2
+      "streakDays": 3,
+      "rankChange": -1
     },
     {
       "rank": 4,
@@ -135,12 +137,12 @@
       "url": "https://github.com/heydamir/unslop",
       "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
       "language": "JavaScript",
-      "stars": 35010,
+      "stars": 35395,
       "createdAt": "2026-10-29T15:41:21Z",
       "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": {
-        "value": 1934,
+        "value": 2002,
         "estimated": false,
         "source": "oss-radar",
         "url": "https://ossradar.net/repo/heydamir/unslop"
@@ -152,8 +154,7 @@
           "title": "HelloGitHub 第 129 期"
         }
       ],
-      "streakDays": 2,
-      "rankChange": 1
+      "streakDays": 3
     },
     {
       "rank": 5,
@@ -162,7 +163,7 @@
       "url": "https://github.com/blader/humanizer",
       "description": "Agent skill that removes signs of AI-generated writing from text",
       "language": null,
-      "stars": 85555,
+      "stars": 85887,
       "createdAt": "2026-01-18T05:30:15Z",
       "topics": [
         "agent-skills",
@@ -181,7 +182,7 @@
       ],
       "communitySourceCount": 1,
       "starsGained7d": {
-        "value": 1900,
+        "value": 1861,
         "estimated": false,
         "source": "oss-radar",
         "url": "https://ossradar.net/repo/blader/humanizer"
@@ -193,8 +194,7 @@
           "title": "HelloGitHub 第 129 期"
         }
       ],
-      "streakDays": 2,
-      "rankChange": 1
+      "streakDays": 3
     },
     {
       "rank": 6,
@@ -203,7 +203,7 @@
       "url": "https://github.com/ersinkoc/phonebox",
       "description": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 languages. USB or paired Wi-Fi; no root, no account, no cloud.",
       "language": "JavaScript",
-      "stars": 20764,
+      "stars": 21064,
       "createdAt": "2026-11-07T16:45:16Z",
       "topics": [
         "ai-coding",
@@ -229,7 +229,7 @@
       ],
       "communitySourceCount": 1,
       "starsGained7d": {
-        "value": 1488,
+        "value": 1541,
         "estimated": false,
         "source": "oss-radar",
         "url": "https://ossradar.net/repo/ersinkoc/phonebox"
@@ -241,113 +241,53 @@
           "title": "HelloGitHub 第 129 期"
         }
       ],
-      "streakDays": 2,
-      "rankChange": 1
+      "streakDays": 3
     },
     {
       "rank": 7,
-      "id": 1201476594,
-      "fullName": "career-ops-hq/career-ops",
-      "url": "https://github.com/career-ops-hq/career-ops",
-      "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
-      "language": "JavaScript",
-      "stars": 91451,
-      "createdAt": "2026-04-04T18:21:18Z",
+      "id": 1409246014,
+      "fullName": "tangency-labs/solidcraft",
+      "url": "https://github.com/tangency-labs/solidcraft",
+      "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
+      "language": "Rust",
+      "stars": 23651,
+      "createdAt": "2026-10-07T18:57:48Z",
       "topics": [
-        "agent-skills",
-        "ai-agent",
-        "ai-job-search",
-        "ats",
-        "career-ops",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-plugin",
-        "cover-letter",
-        "gemini-cli-extension",
-        "good-first-issue",
-        "interview-preparation",
-        "job-application",
-        "job-board",
-        "job-hunting",
-        "job-search",
-        "job-search-tools",
+        "3d-modeling",
+        "brep",
+        "cad",
+        "egui",
         "mcp",
-        "open-source",
-        "resume"
+        "parametric-cad",
+        "rust",
+        "step",
+        "wasm"
       ],
       "communitySourceCount": 1,
       "starsGained7d": {
-        "value": 1293,
+        "value": 863,
         "estimated": false,
         "source": "oss-radar",
-        "url": "https://ossradar.net/repo/career-ops-hq/career-ops"
+        "url": "https://ossradar.net/repo/tangency-labs/solidcraft"
       },
       "mentions": [
         {
-          "source": "hello-github",
-          "url": "https://hellogithub.com/periodical/volume/129",
-          "title": "HelloGitHub 第 129 期"
-        }
-      ],
-      "streakDays": 2,
-      "rankChange": 1
-    },
-    {
-      "rank": 8,
-      "id": 1145022970,
-      "fullName": "HBAI-Ltd/Toonflow-app",
-      "url": "https://github.com/HBAI-Ltd/Toonflow-app",
-      "description": "短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible, with a canvas-based approach similar to LibTV and TapNow.",
-      "language": "TypeScript",
-      "stars": 25732,
-      "createdAt": "2026-01-29T10:25:45Z",
-      "topics": [
-        "ai-agents",
-        "ai-comic",
-        "ai-content-creation",
-        "ai-filmmaking",
-        "ai-short-drama",
-        "generative-ai",
-        "image-generation",
-        "image-to-video",
-        "infinite-canvas",
-        "libtv",
-        "motion-comics",
-        "node-based-editor",
-        "open-source",
-        "short-drama",
-        "storyboarding",
-        "tapnow",
-        "text-to-image",
-        "text-to-video",
-        "video-generation",
-        "workflow-automation"
-      ],
-      "communitySourceCount": 1,
-      "starsGained7d": {
-        "value": 634,
-        "estimated": false,
-        "source": "oss-radar",
-        "url": "https://ossradar.net/repo/HBAI-Ltd/Toonflow-app"
-      },
-      "mentions": [
-        {
-          "source": "hello-github",
-          "url": "https://hellogithub.com/periodical/volume/129",
-          "title": "HelloGitHub 第 129 期"
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51116324",
+          "title": "Solidcraft: User config files altered without permission"
         }
       ],
       "streakDays": 1,
       "rankChange": "new"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": 1460452633,
       "fullName": "pierridotite/mobile-agent-testers",
       "url": "https://github.com/pierridotite/mobile-agent-testers",
       "description": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
       "language": "Python",
-      "stars": 5723,
+      "stars": 5866,
       "createdAt": "2026-11-16T19:11:44Z",
       "topics": [
         "accessibility-testing",
@@ -373,7 +313,7 @@
       ],
       "communitySourceCount": 1,
       "starsGained7d": {
-        "value": 455,
+        "value": 548,
         "estimated": false,
         "source": "oss-radar",
         "url": "https://ossradar.net/repo/pierridotite/mobile-agent-testers"
@@ -385,88 +325,17 @@
           "title": "HelloGitHub 第 129 期"
         }
       ],
-      "streakDays": 1,
-      "rankChange": "new"
+      "streakDays": 2,
+      "rankChange": 1
     },
     {
-      "rank": 10,
-      "id": 1492355998,
-      "fullName": "fournarin/claymation",
-      "url": "https://github.com/fournarin/claymation",
-      "description": "Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent.",
-      "language": "JavaScript",
-      "stars": 1466,
-      "createdAt": "2026-12-11T07:48:09Z",
-      "topics": [
-        "agent-skills",
-        "claude-code",
-        "claude-skills",
-        "claymation",
-        "codex",
-        "creative-coding",
-        "procedural-animation",
-        "stop-motion",
-        "threejs",
-        "webgl"
-      ],
-      "communitySourceCount": 1,
-      "starsGained7d": {
-        "value": 466,
-        "estimated": true,
-        "source": "oss-radar",
-        "url": "https://ossradar.net/repo/fournarin/claymation"
-      },
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51090336",
-          "title": "Claymation with Three.js"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 11,
-      "id": 1516320549,
-      "fullName": "0xyjad/cssneuralnets",
-      "url": "https://github.com/0xyjad/cssneuralnets",
-      "description": "Neural networks compiled into pure CSS. 97.52% MNIST accuracy with zero JavaScript inference.",
-      "language": "Python",
-      "stars": 1,
-      "createdAt": "2026-12-29T08:33:36Z",
-      "topics": [
-        "browser",
-        "compiler",
-        "css",
-        "deep-learning",
-        "experimental",
-        "machine-learning",
-        "mnist",
-        "neural-networks",
-        "pure-css",
-        "pytorch"
-      ],
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51100902",
-          "title": "Show HN: I compiled a neural network into CSS and got 97.52% on MNIST"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 12,
+      "rank": 9,
       "id": 1427599120,
       "fullName": "132465798a/zx-study",
       "url": "https://github.com/132465798a/zx-study",
       "description": "🎓 正贤学习平台｜小学 1-6 年级语文 · 数学 · 英语｜✏️ 离线练习 · 📝 模拟考试 · 📕 错题本 · 📊 学习统计 · 🈶 汉字笔顺 · 🎧 英语听力 · 🖨️ 线下组卷与 PDF 打印｜Electron + Vue 3 + SQLite",
       "language": "TypeScript",
-      "stars": 997,
+      "stars": 1075,
       "createdAt": "2026-10-20T21:50:03Z",
       "topics": [
         "desktop-app",
@@ -486,52 +355,17 @@
           "title": "HelloGitHub 第 129 期"
         }
       ],
-      "streakDays": 2,
-      "rankChange": -2
+      "streakDays": 3,
+      "rankChange": 3
     },
     {
-      "rank": 13,
-      "id": 1502673935,
-      "fullName": "1clawAI/redclaw",
-      "url": "https://github.com/1clawAI/redclaw",
-      "description": "RedClaw — AI-driven red-team engine (AGPL-3.0)",
-      "language": "Rust",
-      "stars": 34,
-      "createdAt": "2026-12-18T23:43:20Z",
-      "topics": [
-        "agent-security",
-        "ai-security",
-        "appsec",
-        "dast",
-        "llm-security",
-        "offensive-security",
-        "pentesting",
-        "prompt-injection",
-        "red-team",
-        "rust",
-        "sast",
-        "security"
-      ],
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51093775",
-          "title": "RedClaw, an open-source red team for AI agents"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 14,
+      "rank": 10,
       "id": 1124708744,
       "fullName": "291-Group/LAN-Orangutan",
       "url": "https://github.com/291-Group/LAN-Orangutan",
-      "description": "LAN-Orangutan is a self-hosted network discovery tool. Find every device on your LAN, label and group them, snapshot your network and compare it later, and get flagged when something unexpected shows up. Single binary, no setup, Tailscale built in. Built by 291 Group.",
+      "description": "LAN-Orangutan is a self-hosted network discovery tool. Find every device on your LAN, label and group them, snapshot your network and compare it later, and get flagged when something unexpected shows up. Single binary, no setup, Tailscale support built in. Built by 291 Group.",
       "language": "Go",
-      "stars": 1303,
+      "stars": 1319,
       "createdAt": "2025-12-29T13:32:02Z",
       "topics": [
         "cli",
@@ -562,88 +396,17 @@
           "title": "HelloGitHub 第 129 期"
         }
       ],
-      "streakDays": 2,
-      "rankChange": -3
+      "streakDays": 3,
+      "rankChange": 4
     },
     {
-      "rank": 15,
-      "id": 1503985920,
-      "fullName": "a2o-labs/zipsr-adamw",
-      "url": "https://github.com/a2o-labs/zipsr-adamw",
-      "description": "Masterless BF16 + 4-bit stochastic-rounded AdamW optimizer (Triton v3, chunked CE, FSDP2/DTensor/DCP, CPU offload)",
-      "language": "Python",
-      "stars": 10,
-      "createdAt": "2026-12-20T04:46:47Z",
-      "topics": [
-        "4bit",
-        "adamw",
-        "bfloat16",
-        "cuda",
-        "fsdp2",
-        "llm-training",
-        "optimizer",
-        "pytorch",
-        "rocm",
-        "triton"
-      ],
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51093943",
-          "title": "Show HN: ZipSR-AdamW v0.2.10 – 3B full FT in 11 GiB and Blackwell PTX trilogy"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 16,
-      "id": 1514255185,
-      "fullName": "abedelez/assemblium",
-      "url": "https://github.com/abedelez/assemblium",
-      "description": "A full modern web & AI-agent browser in < 1 MB of pure x86-64 NASM assembly (0 libc, 0 external libs): PQ TLS 1.3 + HTTP/3, H.264 Main/AAC-LC/MSE, Shadow DOM, Set-of-Mark, 10-tool MCP, Playwright CDP, DOOM & WebGPU AVX2 JIT — Linux, Windows & macOS.",
-      "language": "Assembly",
-      "stars": 260,
-      "createdAt": "2026-12-27T20:51:02Z",
-      "topics": [
-        "assembly",
-        "browser-engine",
-        "headless-browser",
-        "http3",
-        "jit-compiler",
-        "mcp",
-        "nasm",
-        "playwright",
-        "post-quantum",
-        "quic",
-        "web-browser",
-        "webassembly",
-        "webgpu",
-        "x86-64",
-        "zero-dependencies"
-      ],
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51100439",
-          "title": "A less than 1MB modern web browser written in Assembly"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 17,
+      "rank": 11,
       "id": 799527113,
       "fullName": "abhinavxd/libredesk",
       "url": "https://github.com/abhinavxd/libredesk",
       "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
       "language": "Go",
-      "stars": 5869,
+      "stars": 5898,
       "createdAt": "2024-05-12T12:14:24Z",
       "topics": [
         "ai-agent",
@@ -674,44 +437,61 @@
           "title": "HelloGitHub 第 129 期"
         }
       ],
-      "streakDays": 2,
-      "rankChange": -4
+      "streakDays": 3,
+      "rankChange": 6
     },
     {
-      "rank": 18,
-      "id": 1438967940,
-      "fullName": "aciru4L/barn",
-      "url": "https://github.com/aciru4L/barn",
-      "description": "Package manager for Goose, written in Goose",
-      "language": null,
-      "stars": 4,
-      "createdAt": "2026-10-29T21:17:01Z",
-      "topics": [
-        "barn",
-        "goose",
-        "goose-lang",
-        "package-manager"
-      ],
+      "rank": 12,
+      "id": 1516322276,
+      "fullName": "abolfazldaneshmand/sketchfetch",
+      "url": "https://github.com/abolfazldaneshmand/sketchfetch",
+      "description": "Sketchfab → GLB converter: download public models (even ones with download disabled) directly from the viewer",
+      "language": "Go",
+      "stars": 3,
+      "createdAt": "2026-12-29T08:35:15Z",
+      "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51090866",
-          "title": "Show HN: Barn – A package manager for Goose, written in Goose"
+          "url": "https://news.ycombinator.com/item?id=51114896",
+          "title": "Fetch the Paid Models in Sketchfab"
         }
       ],
       "streakDays": 1,
       "rankChange": "new"
     },
     {
-      "rank": 19,
+      "rank": 13,
+      "id": 1515910216,
+      "fullName": "AdaskoTheBeAsT/AdaskoTheBeAsT.Hare",
+      "url": "https://github.com/AdaskoTheBeAsT/AdaskoTheBeAsT.Hare",
+      "description": null,
+      "language": "C#",
+      "stars": 0,
+      "createdAt": "2026-12-29T01:14:23Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51109264",
+          "title": "Independent .NET clients for RabbitMQ, written from the protocol specifications"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 14,
       "id": 1485453993,
       "fullName": "Aditya1404Sal/wasmdroid",
       "url": "https://github.com/Aditya1404Sal/wasmdroid",
       "description": "📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: pick your Android, drop in an APK, and it runs.",
       "language": "Go",
-      "stars": 2793,
+      "stars": 2864,
       "createdAt": "2026-12-06T06:16:11Z",
       "topics": [
         "android",
@@ -736,47 +516,171 @@
           "title": "HelloGitHub 第 129 期"
         }
       ],
-      "streakDays": 2,
-      "rankChange": -3
+      "streakDays": 3,
+      "rankChange": 5
     },
     {
-      "rank": 20,
-      "id": 1326387245,
-      "fullName": "AimesSoft/Bern",
-      "url": "https://github.com/AimesSoft/Bern",
-      "description": "Bern UI — A cross-platform native UI framework for Rust, no WebView, no lock-in. Compiles into SwiftUI, WinUI 3, GTK 4, Qt 6, Compose, GPUI & Web across desktop, mobile, watch and TV, with ejectable native projects.",
-      "language": "Rust",
-      "stars": 44,
-      "createdAt": "2026-08-07T08:06:18Z",
+      "rank": 15,
+      "id": 1354610223,
+      "fullName": "aheck/dukebuilder",
+      "url": "https://github.com/aheck/dukebuilder",
+      "description": "Duke 3D level editor inspired by Ultimate Doom Builder",
+      "language": "C++",
+      "stars": 10,
+      "createdAt": "2026-09-02T10:06:46Z",
       "topics": [
-        "ai-agents",
-        "android",
-        "cross-platform",
-        "declarative-ui",
-        "gpui",
-        "gtk4",
-        "ios",
-        "jetpack-compose",
-        "linux",
-        "macos",
-        "material-3",
-        "native-ui",
-        "qt",
-        "rust",
-        "swiftui",
-        "tvos",
-        "watchos",
-        "wearos",
-        "windows",
-        "winui3"
+        "build-engine",
+        "duke3d",
+        "gaming",
+        "level-editor",
+        "mapping-tools"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51093581",
-          "title": "Bern UI – A cross-platform native UI framework for Rust"
+          "url": "https://news.ycombinator.com/item?id=51108849",
+          "title": "Duke 3D Level Editor: Duke Builder 0.7.0 Released"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 16,
+      "id": 1487968984,
+      "fullName": "ai-studio-labs/spreadradar",
+      "url": "https://github.com/ai-studio-labs/spreadradar",
+      "description": "Cross-venue arbitrage scanner for Kalshi x Polymarket - detection-only, public receipts",
+      "language": "JavaScript",
+      "stars": 1,
+      "createdAt": "2026-12-08T04:49:49Z",
+      "topics": [
+        "arbitrage",
+        "aws",
+        "kalshi",
+        "polymarket",
+        "prediction-markets",
+        "typescript"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51111058",
+          "title": "Show HN: SpreadRadar – the scanner found a real spread and traded it itself"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 17,
+      "id": 1517217069,
+      "fullName": "Alex0XX0/wbb-write-budget-benchmark",
+      "url": "https://github.com/Alex0XX0/wbb-write-budget-benchmark",
+      "description": "Reproducible benchmark and formal-verification package for the write-budget law of neuromorphic learning (Dafny, Z3, TLA+, SPICE).",
+      "language": "Python",
+      "stars": 1,
+      "createdAt": "2026-12-29T21:12:41Z",
+      "topics": [
+        "dafny",
+        "formal-verification",
+        "memristor",
+        "neuromorphic-computing",
+        "reproducible-research",
+        "rram",
+        "tlaplus",
+        "write-budget"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51110422",
+          "title": "Write-budget benchmark for neuromorphic learning (Dafny/Z3/TLA+)"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 18,
+      "id": 1517464016,
+      "fullName": "allengeer/gpupipeline",
+      "url": "https://github.com/allengeer/gpupipeline",
+      "description": "GPU Inference Pipeline for OS X with Apple Intelligence GPUs",
+      "language": "Python",
+      "stars": 0,
+      "createdAt": "2026-12-30T02:15:34Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51114539",
+          "title": "Show HN: GPU Pipeline – A shared local AI inference scheduler for Apple Silicon"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 19,
+      "id": 1517121498,
+      "fullName": "ameesme/fiche",
+      "url": "https://github.com/ameesme/fiche",
+      "description": "Self-hosted archive for all your AI chats and coding agents, searchable instantly.",
+      "language": "Python",
+      "stars": 5,
+      "createdAt": "2026-12-29T19:39:31Z",
+      "topics": [
+        "archive",
+        "chatgpt",
+        "claude",
+        "full-text-search",
+        "home-assistant",
+        "self-hosted"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51108949",
+          "title": "Show HN: Self-hosted archive for all your AI chats, instantly searchable"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 20,
+      "id": 1154202423,
+      "fullName": "amrutp24/toil-radar",
+      "url": "https://github.com/amrutp24/toil-radar",
+      "description": "Estimate SRE/DevOps toil from git history and GitHub Actions - reverts, hotfixes, flaky CI - and get a ranked list of what to automate first",
+      "language": "Python",
+      "stars": 0,
+      "createdAt": "2026-02-10T05:50:48Z",
+      "topics": [
+        "automation",
+        "cli",
+        "devops",
+        "productivity",
+        "sre"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51114350",
+          "title": "Show HN: Toil-radar – estimate DevOps toil from Git history and GitHub Actions"
         }
       ],
       "streakDays": 1,
