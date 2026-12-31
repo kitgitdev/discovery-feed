@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "community",
-  "generatedAt": "2026-12-30T09:38:27Z",
+  "generatedAt": "2026-12-31T09:39:02Z",
   "window": {
     "start": "2026-12-01T00:00:00Z",
     "end": "2027-01-01T00:00:00Z"
@@ -19,7 +19,7 @@
       "fullName": "wrong-nebula/sculta",
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "language": "Rust",
-      "stars": 42163,
+      "stars": 42830,
       "createdAt": "2026-12-02T18:09:07Z",
       "topics": [
         "3d",
@@ -63,7 +63,7 @@
       "fullName": "corvus-gateway/corvus",
       "description": "Corvus AWPG: open-source, self-hosted reverse proxy with a built-in WAF. Free SSL, attack blocking, automatic bans, rate limits, bot challenge, live monitoring and a waiting room (access queue).",
       "language": "Go",
-      "stars": 554,
+      "stars": 565,
       "createdAt": "2026-11-03T14:57:26Z",
       "topics": [
         "bot-protection",
@@ -105,11 +105,41 @@
       "rank": 2
     },
     {
+      "id": 1189671154,
+      "fullName": "google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "stars": 11709,
+      "createdAt": "2026-03-23T14:54:38Z",
+      "topics": [
+        "3dmm",
+        "digital-human",
+        "gnm",
+        "parametric-model"
+      ],
+      "url": "https://github.com/google/GNM",
+      "communitySourceCount": 2,
+      "mentionCount": 2,
+      "mentions": [
+        {
+          "source": "hello-github",
+          "url": "https://hellogithub.com/periodical/volume/129",
+          "title": "HelloGitHub 第 129 期"
+        },
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51125478",
+          "title": "GNM: Google's Parametric Human Models"
+        }
+      ],
+      "rank": 3
+    },
+    {
       "id": 1503277210,
       "fullName": "the-shop/mitnc",
       "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
       "language": null,
-      "stars": 26205,
+      "stars": 26519,
       "createdAt": "2026-12-19T13:24:49Z",
       "topics": [],
       "url": "https://github.com/the-shop/mitnc",
@@ -127,7 +157,7 @@
           "title": "MIT + NO CLAUDE License (MITNC-1.0)"
         }
       ],
-      "rank": 3
+      "rank": 4
     },
     {
       "id": 1451867290,
@@ -173,7 +203,7 @@
           "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX"
         }
       ],
-      "rank": 4
+      "rank": 5
     },
     {
       "id": 1500835946,
@@ -243,7 +273,7 @@
           "title": "No Thanks"
         }
       ],
-      "rank": 5
+      "rank": 6
     },
     {
       "id": 1482457390,
@@ -293,7 +323,7 @@
           "title": "Anthropic: Cypto-Notes"
         }
       ],
-      "rank": 6
+      "rank": 7
     },
     {
       "id": 937253475,
@@ -328,7 +358,7 @@
           "title": "Claude Code now has an env var to disable subagent progress summaries"
         }
       ],
-      "rank": 7
+      "rank": 8
     },
     {
       "id": 1480450111,
@@ -363,7 +393,7 @@
           "title": "Xcode Running on Windows"
         }
       ],
-      "rank": 8
+      "rank": 9
     },
     {
       "id": 1501346750,
@@ -405,7 +435,7 @@
           "title": "Hack an LLM endpoint in 2 commands"
         }
       ],
-      "rank": 9
+      "rank": 10
     },
     {
       "id": 1453357079,
@@ -453,7 +483,7 @@
           "title": "Visualize: An Agent Skill that turns one-line requests into visual walkthroughs"
         }
       ],
-      "rank": 10
+      "rank": 11
     },
     {
       "id": 1471422729,
@@ -498,7 +528,7 @@
           "title": "Beyond Linux. Beyond CUDA. Beyond the Operating System"
         }
       ],
-      "rank": 11
+      "rank": 12
     },
     {
       "id": 1221369134,
@@ -528,7 +558,7 @@
           "title": "Show HN: [ccbuild] A C++ build system where your build scripts are C++"
         }
       ],
-      "rank": 12
+      "rank": 13
     },
     {
       "id": 1503985920,
@@ -564,7 +594,7 @@
           "title": "Show HN: ZipSR-AdamW v0.2.10 – 3B full FT in 11 GiB and Blackwell PTX trilogy"
         }
       ],
-      "rank": 13
+      "rank": 14
     },
     {
       "id": 1477088548,
@@ -589,7 +619,7 @@
           "title": "Linux 7.3 on a stock 4 MB Macintosh Plus"
         }
       ],
-      "rank": 14
+      "rank": 15
     },
     {
       "id": 1434082742,
@@ -618,7 +648,7 @@
           "title": "Formally Verified TypeScript"
         }
       ],
-      "rank": 15
+      "rank": 16
     },
     {
       "id": 1481230721,
@@ -643,7 +673,7 @@
           "title": "Really?"
         }
       ],
-      "rank": 16
+      "rank": 17
     },
     {
       "id": 1489602857,
@@ -678,7 +708,7 @@
           "title": "\"Delusional\" Skill"
         }
       ],
-      "rank": 17
+      "rank": 18
     },
     {
       "id": 1488390077,
@@ -716,7 +746,7 @@
           "title": "All-in-one Linux orchestrator and performance layer for Apple's ecosystem"
         }
       ],
-      "rank": 18
+      "rank": 19
     },
     {
       "id": 46130068,
@@ -741,53 +771,19 @@
           "title": "Show HN: OpenNN – a C++ neural network library benchmarked against PyTorch"
         }
       ],
-      "rank": 19
-    },
-    {
-      "id": 20773773,
-      "fullName": "bazelbuild/bazel",
-      "description": "a fast, scalable, multi-language and extensible build system",
-      "language": "Java",
-      "stars": 26251,
-      "createdAt": "2014-06-12T16:00:38Z",
-      "topics": [
-        "bazel",
-        "build",
-        "build-system",
-        "correct",
-        "fast",
-        "multi-language",
-        "scalable",
-        "test"
-      ],
-      "url": "https://github.com/bazelbuild/bazel",
-      "communitySourceCount": 1,
-      "mentionCount": 2,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51052680",
-          "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust"
-        },
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51062232",
-          "title": "Project Skymetal: Google is incrementally porting Bazel from Java to Rust"
-        }
-      ],
       "rank": 20
     }
   ],
   "monthly": {
     "status": "collecting",
     "coveredFrom": "2026-12-06T00:59:38Z",
-    "asOf": "2026-12-30T09:38:26Z",
-    "observedDays": 25,
+    "asOf": "2026-12-31T09:39:01Z",
+    "observedDays": 26,
     "sourceDays": {
-      "hacker-news": 25,
-      "hello-github": 25,
+      "hacker-news": 26,
+      "hello-github": 26,
       "linux-do": 0,
-      "ruanyf-weekly": 24,
+      "ruanyf-weekly": 25,
       "github-repository-metadata": 1
     }
   }

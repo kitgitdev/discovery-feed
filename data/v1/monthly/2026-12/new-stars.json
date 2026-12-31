@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "new-stars",
-  "generatedAt": "2026-12-30T09:38:27Z",
+  "generatedAt": "2026-12-31T09:39:02Z",
   "window": {
     "start": "2026-12-01T00:00:00Z",
     "end": "2027-01-01T00:00:00Z"
@@ -15,7 +15,7 @@
       "fullName": "walidboulanouar/freefall",
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "language": "Python",
-      "stars": 47332,
+      "stars": 47997,
       "createdAt": "2026-12-15T00:03:35Z",
       "topics": [
         "ai-agent",
@@ -45,7 +45,7 @@
       "fullName": "wrong-nebula/sculta",
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "language": "Rust",
-      "stars": 42165,
+      "stars": 42830,
       "createdAt": "2026-12-02T18:09:07Z",
       "topics": [
         "3d",
@@ -65,29 +65,18 @@
       "fullName": "anthropics/rattle",
       "description": null,
       "language": "Rust",
-      "stars": 34440,
+      "stars": 34650,
       "createdAt": "2026-12-17T15:10:54Z",
       "topics": [],
       "url": "https://github.com/anthropics/rattle",
       "rank": 3
     },
     {
-      "id": 1503277210,
-      "fullName": "the-shop/mitnc",
-      "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
-      "language": null,
-      "stars": 26205,
-      "createdAt": "2026-12-19T13:24:49Z",
-      "topics": [],
-      "url": "https://github.com/the-shop/mitnc",
-      "rank": 4
-    },
-    {
       "id": 1493371032,
       "fullName": "anomalyco/blood",
       "description": "A stupidly fast language for building anything.",
       "language": "C",
-      "stars": 25359,
+      "stars": 30270,
       "createdAt": "2026-12-12T01:26:58Z",
       "topics": [
         "blood",
@@ -97,6 +86,17 @@
         "refinement-types"
       ],
       "url": "https://github.com/anomalyco/blood",
+      "rank": 4
+    },
+    {
+      "id": 1503277210,
+      "fullName": "the-shop/mitnc",
+      "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
+      "language": null,
+      "stars": 26519,
+      "createdAt": "2026-12-19T13:24:49Z",
+      "topics": [],
+      "url": "https://github.com/the-shop/mitnc",
       "rank": 5
     },
     {
@@ -104,7 +104,7 @@
       "fullName": "tiann/iDroid",
       "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
       "language": "C++",
-      "stars": 23701,
+      "stars": 24486,
       "createdAt": "2026-12-09T12:52:57Z",
       "topics": [
         "android",
@@ -124,7 +124,7 @@
       "fullName": "LewisOrton/tailremote",
       "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
       "language": "C",
-      "stars": 20245,
+      "stars": 20703,
       "createdAt": "2026-12-02T11:33:28Z",
       "topics": [
         "hevc",
@@ -171,7 +171,7 @@
       "fullName": "fursonek/smooth",
       "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "language": "Rust",
-      "stars": 12595,
+      "stars": 13726,
       "createdAt": "2026-12-24T22:29:12Z",
       "topics": [],
       "url": "https://github.com/fursonek/smooth",
@@ -182,7 +182,7 @@
       "fullName": "jonathanmuller/NoModem",
       "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
       "language": "C",
-      "stars": 12389,
+      "stars": 12494,
       "createdAt": "2026-12-17T08:51:46Z",
       "topics": [],
       "url": "https://github.com/jonathanmuller/NoModem",
@@ -193,7 +193,7 @@
       "fullName": "HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
       "language": "JavaScript",
-      "stars": 10046,
+      "stars": 10147,
       "createdAt": "2026-12-06T05:12:35Z",
       "topics": [
         "agentic-ai",
@@ -215,7 +215,7 @@
       "fullName": "saadkamal/opensky",
       "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "language": "JavaScript",
-      "stars": 9822,
+      "stars": 10042,
       "createdAt": "2026-12-14T22:23:08Z",
       "topics": [
         "ai-agent",
@@ -247,7 +247,7 @@
       "fullName": "51bodila/all-uncensored-ai",
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "language": "Python",
-      "stars": 9733,
+      "stars": 9933,
       "createdAt": "2026-12-10T16:25:28Z",
       "topics": [
         "abliterated",
@@ -272,7 +272,7 @@
       "fullName": "azakhary/humanoit",
       "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
       "language": "JavaScript",
-      "stars": 8946,
+      "stars": 9161,
       "createdAt": "2026-12-15T16:09:30Z",
       "topics": [],
       "url": "https://github.com/azakhary/humanoit",
@@ -283,7 +283,7 @@
       "fullName": "mxhm11cr/WSM",
       "description": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
       "language": "C++",
-      "stars": 8938,
+      "stars": 8995,
       "createdAt": "2026-12-02T08:36:55Z",
       "topics": [],
       "url": "https://github.com/mxhm11cr/WSM",
@@ -294,7 +294,7 @@
       "fullName": "ACE-Music/ACE-Music-V1-Flash",
       "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
       "language": "JavaScript",
-      "stars": 8379,
+      "stars": 8817,
       "createdAt": "2026-12-11T04:21:45Z",
       "topics": [
         "llama-cpp",
@@ -315,7 +315,7 @@
       "fullName": "yetone/alma",
       "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "language": "Go",
-      "stars": 8180,
+      "stars": 8389,
       "createdAt": "2026-12-24T12:09:19Z",
       "topics": [],
       "url": "https://github.com/yetone/alma",
@@ -326,7 +326,7 @@
       "fullName": "future-agi/omega",
       "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
       "language": "TypeScript",
-      "stars": 7885,
+      "stars": 8315,
       "createdAt": "2026-12-10T07:24:56Z",
       "topics": [
         "agent-framework",
@@ -346,7 +346,7 @@
       "fullName": "doorlessai/explainer-video",
       "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
       "language": "HTML",
-      "stars": 7830,
+      "stars": 8114,
       "createdAt": "2026-12-06T11:32:02Z",
       "topics": [
         "agent-skills",
@@ -377,10 +377,10 @@
   "monthly": {
     "status": "collecting",
     "coveredFrom": "2026-12-04T12:33:15Z",
-    "asOf": "2026-12-30T09:38:27Z",
-    "observedDays": 27,
+    "asOf": "2026-12-31T09:39:02Z",
+    "observedDays": 28,
     "sourceDays": {
-      "monthly-github-search": 27
+      "monthly-github-search": 28
     }
   }
 }
