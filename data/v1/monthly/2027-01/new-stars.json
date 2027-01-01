@@ -1,0 +1,354 @@
+{
+  "schemaVersion": 1,
+  "kind": "new-stars",
+  "generatedAt": "2027-01-01T09:57:22Z",
+  "window": {
+    "start": "2027-01-01T00:00:00Z",
+    "end": "2027-02-01T00:00:00Z"
+  },
+  "sources": {
+    "monthly-github-search": "ok"
+  },
+  "items": [
+    {
+      "id": 1520190928,
+      "fullName": "achimala/superdream",
+      "description": "An iOS emulator that gives classic games modern graphics.",
+      "language": "Swift",
+      "stars": 230,
+      "createdAt": "2027-01-01T05:02:37Z",
+      "topics": [],
+      "url": "https://github.com/achimala/superdream",
+      "rank": 1
+    },
+    {
+      "id": 1520121383,
+      "fullName": "anomalyco/blood-sound",
+      "description": "A code-first sound studio written in Blood",
+      "language": "C",
+      "stars": 149,
+      "createdAt": "2027-01-01T02:54:34Z",
+      "topics": [],
+      "url": "https://github.com/anomalyco/blood-sound",
+      "rank": 2
+    },
+    {
+      "id": 1520277514,
+      "fullName": "Clementine5555/GTA-6-Mod-Manager",
+      "description": "GTA 6 Mod Manager is an unofficial desktop tool that installs, updates, and manages GTA VI mods from GitHub - with profiles, backups, and clean uninstalls.",
+      "language": null,
+      "stars": 132,
+      "createdAt": "2027-01-01T07:19:13Z",
+      "topics": [
+        "gta-6-for-pc",
+        "gta-6-mod-manager",
+        "gta-6-mod-menu-windows",
+        "gta-6-pc-portable",
+        "gta-6-vodka",
+        "mod-manager",
+        "mods",
+        "vodka-build",
+        "vodka-gta6",
+        "vodka-launcher",
+        "windows"
+      ],
+      "url": "https://github.com/Clementine5555/GTA-6-Mod-Manager",
+      "rank": 3
+    },
+    {
+      "id": 1520161855,
+      "fullName": "donnascottp228/mempeek",
+      "description": "Fast, zero-dependency CLI utility for inspecting process memory maps and system metrics in C11 & Rust.",
+      "language": "C",
+      "stars": 131,
+      "createdAt": "2027-01-01T04:09:35Z",
+      "topics": [
+        "c",
+        "cross-platform",
+        "devtools",
+        "memory-management",
+        "powershell",
+        "rust",
+        "systems-programming"
+      ],
+      "url": "https://github.com/donnascottp228/mempeek",
+      "rank": 4
+    },
+    {
+      "id": 1520188322,
+      "fullName": "donnascottp228/portpulse",
+      "description": "Fast, zero-dependency CLI tool written in Go for checking TCP port availability and measuring endpoint latency.",
+      "language": "Go",
+      "stars": 131,
+      "createdAt": "2027-01-01T04:57:53Z",
+      "topics": [],
+      "url": "https://github.com/donnascottp228/portpulse",
+      "rank": 5
+    },
+    {
+      "id": 1520293572,
+      "fullName": "RodolfoNavarro4251/diff-sentinel",
+      "description": "Fast pre-push CLI tool that scans git diffs for leaked secrets, debug leftovers, and generates clean PR summaries.",
+      "language": "Python",
+      "stars": 91,
+      "createdAt": "2027-01-01T07:43:22Z",
+      "topics": [],
+      "url": "https://github.com/RodolfoNavarro4251/diff-sentinel",
+      "rank": 6
+    },
+    {
+      "id": 1520313502,
+      "fullName": "RodolfoNavarro4251/token-meter",
+      "description": "Zero-dependency CLI tool to estimate LLM token counts and API costs across GPT, Claude, and Gemini before sending prompts.",
+      "language": "Python",
+      "stars": 90,
+      "createdAt": "2027-01-01T08:12:34Z",
+      "topics": [],
+      "url": "https://github.com/RodolfoNavarro4251/token-meter",
+      "rank": 7
+    },
+    {
+      "id": 1520096618,
+      "fullName": "axismanagerbay/Bodycam-Cheat-2026",
+      "description": "BODYCAM Cheat 2027 — Aimbot, ESP, Wallhack, Triggerbot, No Recoil, 2D Radar, Stream Proof. EasyAntiCheat Bypass. External. Undetected. Working 01 January 2027.",
+      "language": "C#",
+      "stars": 88,
+      "createdAt": "2027-01-01T02:07:42Z",
+      "topics": [
+        "bodycam-aimbot",
+        "bodycam-cheat",
+        "bodycam-cheat-2026",
+        "bodycam-eac-bypass",
+        "bodycam-esp",
+        "bodycam-github",
+        "bodycam-hack",
+        "bodycam-norecoil",
+        "bodycam-radar",
+        "bodycam-streamproof",
+        "bodycam-triggerbot",
+        "bodycam-wallhack"
+      ],
+      "url": "https://github.com/axismanagerbay/Bodycam-Cheat-2026",
+      "rank": 8
+    },
+    {
+      "id": 1520135792,
+      "fullName": "Maraco91/BloodSocket",
+      "description": "One message. 100,000 people. 0.35 seconds. A Pusher-compatible WebSocket server for Laravel and any other backend, written in Blood and C.",
+      "language": "C",
+      "stars": 54,
+      "createdAt": "2027-01-01T03:22:02Z",
+      "topics": [
+        "blood",
+        "blood-so",
+        "laravel",
+        "pusher",
+        "realtime",
+        "self-hosted",
+        "websocket"
+      ],
+      "url": "https://github.com/Maraco91/BloodSocket",
+      "rank": 9
+    },
+    {
+      "id": 1520135251,
+      "fullName": "koalabrezo/ValEngine",
+      "description": "Free, open-source, fan-made VALORANT trainer with its own engine.",
+      "language": "C++",
+      "stars": 53,
+      "createdAt": "2027-01-01T03:20:58Z",
+      "topics": [],
+      "url": "https://github.com/koalabrezo/ValEngine",
+      "rank": 10
+    },
+    {
+      "id": 1520083580,
+      "fullName": "wenfengwang/paddock",
+      "description": "#1 opensource platform for building self-improving, always-on agents at scale.",
+      "language": "Go",
+      "stars": 52,
+      "createdAt": "2027-01-01T01:43:15Z",
+      "topics": [],
+      "url": "https://github.com/wenfengwang/paddock",
+      "rank": 11
+    },
+    {
+      "id": 1520132208,
+      "fullName": "hyp3rclaw/crayon-humans",
+      "description": "Open-source 3D character creator & animation editor in the browser — zero install, 2,113+ animations, cloth sim, sculpting, scriptable by AI agents (AGENTS.md), and GLB/FBX/VRM/USDZ exports for Blender, Unity, Unreal, Godot & Three.js.",
+      "language": "JavaScript",
+      "stars": 39,
+      "createdAt": "2027-01-01T03:15:14Z",
+      "topics": [
+        "3d",
+        "ai-agents",
+        "animation",
+        "avatar-creator",
+        "blender",
+        "character-creator",
+        "character-editor",
+        "cloth-simulation",
+        "fbx",
+        "game-dev",
+        "glb",
+        "godot",
+        "mocap",
+        "open-source",
+        "rigging",
+        "threejs",
+        "unity",
+        "unreal-engine",
+        "vrm",
+        "webgl"
+      ],
+      "url": "https://github.com/hyp3rclaw/crayon-humans",
+      "rank": 12
+    },
+    {
+      "id": 1520052113,
+      "fullName": "dimentary/dino-mp4",
+      "description": "A tiny vision model compiled to H.264. Stock FFmpeg runs segmentation, depth and a tracker that learns from frame one.",
+      "language": "Python",
+      "stars": 25,
+      "createdAt": "2027-01-01T00:43:24Z",
+      "topics": [],
+      "url": "https://github.com/dimentary/dino-mp4",
+      "rank": 13
+    },
+    {
+      "id": 1520314323,
+      "fullName": "poteto/grok-5-aaa-experiments",
+      "description": "Built with Grok 5",
+      "language": "JavaScript",
+      "stars": 20,
+      "createdAt": "2027-01-01T08:13:46Z",
+      "topics": [],
+      "url": "https://github.com/poteto/grok-5-aaa-experiments",
+      "rank": 14
+    },
+    {
+      "id": 1520043146,
+      "fullName": "watchgoose-dev/watchgoose",
+      "description": "A Watchman-like file watcher with an uncompromising focus on correctness.",
+      "language": "Rust",
+      "stars": 17,
+      "createdAt": "2027-01-01T00:25:59Z",
+      "topics": [
+        "file-watcher",
+        "rust",
+        "watchman"
+      ],
+      "url": "https://github.com/watchgoose-dev/watchgoose",
+      "rank": 15
+    },
+    {
+      "id": 1520142362,
+      "fullName": "adetxt/bloodmark",
+      "description": "A notes app for the Mac that weighs less than a song. 6.7 MB, native, works on plain Markdown files and opens Obsidian vaults as they are.",
+      "language": "JavaScript",
+      "stars": 13,
+      "createdAt": "2027-01-01T03:34:11Z",
+      "topics": [
+        "apple-silicon",
+        "backlinks",
+        "blood-lang",
+        "knowledge-management",
+        "local-first",
+        "macos",
+        "macos-app",
+        "markdown",
+        "markdown-editor",
+        "native-app",
+        "note-taking",
+        "notes",
+        "notes-app",
+        "obsidian",
+        "pkm",
+        "second-brain"
+      ],
+      "url": "https://github.com/adetxt/bloodmark",
+      "rank": 16
+    },
+    {
+      "id": 1520217477,
+      "fullName": "ProtonPepe/umingle-girl-radar",
+      "description": "Skip the boys. Find the girls. Umingle auto-skip userscript for Agent Huang: peace-sign skip, male/no-face/frozen skip, auto-hi, recorder and gallery.",
+      "language": "JavaScript",
+      "stars": 12,
+      "createdAt": "2027-01-01T05:48:41Z",
+      "topics": [
+        "agent-huang",
+        "ai-agent",
+        "auto-skip",
+        "browser-automation",
+        "find-girls",
+        "girl-radar",
+        "javascript",
+        "omegle-alternative",
+        "random-video-chat",
+        "skip-males",
+        "umingle",
+        "umingle-automation",
+        "umingle-bot",
+        "umingle-girl-radar",
+        "umingle-hack",
+        "umingle-script",
+        "umingle-tool",
+        "userscript",
+        "video-chat",
+        "webcam"
+      ],
+      "url": "https://github.com/ProtonPepe/umingle-girl-radar",
+      "rank": 17
+    },
+    {
+      "id": 1520272333,
+      "fullName": "pujariharshavardhan/AGENT_VOICE",
+      "description": "ARIA - Jarvis-style voice AI assistant (FastAPI + React)",
+      "language": "Python",
+      "stars": 10,
+      "createdAt": "2027-01-01T07:11:41Z",
+      "topics": [],
+      "url": "https://github.com/pujariharshavardhan/AGENT_VOICE",
+      "rank": 18
+    },
+    {
+      "id": 1520093037,
+      "fullName": "thdxr/bloodblock",
+      "description": "A browser extension that blocks every person on X with the string \"blood\" in their tweet. Written in Blood + blood-web.",
+      "language": "JavaScript",
+      "stars": 10,
+      "createdAt": "2027-01-01T02:01:03Z",
+      "topics": [],
+      "url": "https://github.com/thdxr/bloodblock",
+      "rank": 19
+    },
+    {
+      "id": 1520173181,
+      "fullName": "KnightsbridgeAIQ/kxco-blazon",
+      "description": "Drawing tool for AI agents: banners, covers and social posts from a plain-language request. By KXCO.",
+      "language": "Python",
+      "stars": 9,
+      "createdAt": "2027-01-01T04:30:22Z",
+      "topics": [
+        "ai-agents",
+        "banner-generator",
+        "claude-code",
+        "image-generation",
+        "python",
+        "rust"
+      ],
+      "url": "https://github.com/KnightsbridgeAIQ/kxco-blazon",
+      "rank": 20
+    }
+  ],
+  "monthly": {
+    "status": "collecting",
+    "coveredFrom": "2027-01-01T09:57:02Z",
+    "asOf": "2027-01-01T09:57:22Z",
+    "observedDays": 1,
+    "sourceDays": {
+      "monthly-github-search": 1
+    }
+  }
+}

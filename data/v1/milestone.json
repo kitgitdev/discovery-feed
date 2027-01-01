@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "milestone",
-  "generatedAt": "2026-12-31T09:38:33Z",
+  "generatedAt": "2027-01-01T09:57:02Z",
   "window": {
-    "start": "2026-12-01T09:38:33Z",
-    "end": "2026-12-31T09:38:33Z"
+    "start": "2026-12-02T09:57:02Z",
+    "end": "2027-01-01T09:57:02Z"
   },
   "sources": {
     "github-search": "ok"
@@ -13,6 +13,19 @@
   "items": [
     {
       "rank": 1,
+      "id": 277085996,
+      "fullName": "1Password/arboard",
+      "url": "https://github.com/1Password/arboard",
+      "description": "A clipboard for Rust",
+      "language": "Rust",
+      "stars": 999,
+      "createdAt": "2020-07-04T10:15:12Z",
+      "topics": [],
+      "milestoneTarget": 1000,
+      "starsToTarget": 1
+    },
+    {
+      "rank": 2,
       "id": 569122226,
       "fullName": "ankane/ruby-polars",
       "url": "https://github.com/ankane/ruby-polars",
@@ -25,7 +38,7 @@
       "starsToTarget": 1
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": 493022945,
       "fullName": "apple/unityplugins",
       "url": "https://github.com/apple/unityplugins",
@@ -38,7 +51,23 @@
       "starsToTarget": 1
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "id": 180085554,
+      "fullName": "bnb-chain/BEPs",
+      "url": "https://github.com/bnb-chain/BEPs",
+      "description": "BNB Evolution Proposals",
+      "language": "Solidity",
+      "stars": 999,
+      "createdAt": "2019-04-08T06:37:32Z",
+      "topics": [
+        "bep",
+        "bnb"
+      ],
+      "milestoneTarget": 1000,
+      "starsToTarget": 1
+    },
+    {
+      "rank": 5,
       "id": 606999037,
       "fullName": "directus-labs/agency-os",
       "url": "https://github.com/directus-labs/agency-os",
@@ -61,48 +90,25 @@
       "starsToTarget": 1
     },
     {
-      "rank": 4,
-      "id": 147809279,
-      "fullName": "everget/tradingview-pinescript-indicators",
-      "url": "https://github.com/everget/tradingview-pinescript-indicators",
-      "description": "A collection of various technical indicators implemented in Pine Script for the TradingView platform",
-      "language": null,
+      "rank": 6,
+      "id": 587625828,
+      "fullName": "KarryRen/SCU-CS-Class-Materials",
+      "url": "https://github.com/KarryRen/SCU-CS-Class-Materials",
+      "description": "四川大学计算机学院本科课程资料（更新中 🔥）如果您觉得有帮助，还请点亮一下 Star 🌟 哦~ 万分感谢！",
+      "language": "Jupyter Notebook",
       "stars": 999,
-      "createdAt": "2018-09-07T10:33:17Z",
+      "createdAt": "2023-01-11T07:37:37Z",
       "topics": [
-        "average",
-        "bands",
-        "indicator",
-        "indicators",
-        "moving-average",
-        "oscillator",
-        "pine",
-        "pine-script",
-        "pinescript",
-        "strategy",
-        "technical-indicators",
-        "trading",
-        "tradingview",
-        "volatility"
+        "computer-science",
+        "finance",
+        "notes",
+        "scu"
       ],
       "milestoneTarget": 1000,
       "starsToTarget": 1
     },
     {
-      "rank": 5,
-      "id": 308638334,
-      "fullName": "huggingface/accelerate",
-      "url": "https://github.com/huggingface/accelerate",
-      "description": "🚀 A simple way to launch, train, and use PyTorch models on almost any device and distributed configuration, automatic mixed precision (including fp8), and easy-to-configure FSDP and DeepSpeed support",
-      "language": "Python",
-      "stars": 9999,
-      "createdAt": "2020-10-30T13:27:12Z",
-      "topics": [],
-      "milestoneTarget": 10000,
-      "starsToTarget": 1
-    },
-    {
-      "rank": 6,
+      "rank": 7,
       "id": 168435609,
       "fullName": "reactjs/zh-hans.react.dev",
       "url": "https://github.com/reactjs/zh-hans.react.dev",
@@ -115,47 +121,50 @@
       "starsToTarget": 1
     },
     {
-      "rank": 7,
-      "id": 202413762,
-      "fullName": "scikit-hep/awkward",
-      "url": "https://github.com/scikit-hep/awkward",
-      "description": "Manipulate JSON-like data with NumPy-like idioms.",
-      "language": "Python",
-      "stars": 999,
-      "createdAt": "2019-08-14T19:32:12Z",
-      "topics": [
-        "apache-arrow",
-        "cern-root",
-        "columnar-format",
-        "data-analysis",
-        "jagged-array",
-        "json",
-        "numba",
-        "numpy",
-        "pandas",
-        "python",
-        "ragged-array",
-        "rdataframe",
-        "scikit-hep"
-      ],
-      "milestoneTarget": 1000,
-      "starsToTarget": 1
-    },
-    {
       "rank": 8,
-      "id": 877708884,
-      "fullName": "session-foundation/session-android",
-      "url": "https://github.com/session-foundation/session-android",
-      "description": "Session Android - A Decentralized, Onion Routed, Private Messenger",
-      "language": "Kotlin",
+      "id": 519680875,
+      "fullName": "resend/resend-node",
+      "url": "https://github.com/resend/resend-node",
+      "description": "Resend's Official Node.js SDK",
+      "language": "TypeScript",
       "stars": 999,
-      "createdAt": "2024-10-24T05:34:28Z",
+      "createdAt": "2022-07-31T04:38:52Z",
       "topics": [],
       "milestoneTarget": 1000,
       "starsToTarget": 1
     },
     {
       "rank": 9,
+      "id": 1174059600,
+      "fullName": "SlickAmogus/sh1pc",
+      "url": "https://github.com/SlickAmogus/sh1pc",
+      "description": "Multiplatform and Feature-rich Port based on PSX decompilation of Silent Hill 1 made with Claude and Psycross. Still in beta and is in active development.",
+      "language": "C",
+      "stars": 999,
+      "createdAt": "2026-03-06T02:58:47Z",
+      "topics": [
+        "android",
+        "c",
+        "decompilation",
+        "game-port",
+        "ios",
+        "konami",
+        "n64",
+        "pc-port",
+        "playstation",
+        "ps3",
+        "psp",
+        "psx",
+        "silent-hill",
+        "silent-hill-1",
+        "survival-horror",
+        "xbox"
+      ],
+      "milestoneTarget": 1000,
+      "starsToTarget": 1
+    },
+    {
+      "rank": 10,
       "id": 10926872,
       "fullName": "snape/RVO2",
       "url": "https://github.com/snape/RVO2",
@@ -170,33 +179,6 @@
         "robotics",
         "velocity-obstacles",
         "virtual-agents"
-      ],
-      "milestoneTarget": 1000,
-      "starsToTarget": 1
-    },
-    {
-      "rank": 10,
-      "id": 1330516937,
-      "fullName": "wanshuiyin/HERO-Anti-OverDefense",
-      "url": "https://github.com/wanshuiyin/HERO-Anti-OverDefense",
-      "description": "HERO = Hashing · Edge cases · Rubrics · Overbuild — the four shapes coding agents over-defend in. A paste-in contract that stops them. Works with Claude Code, Codex, Antigravity, Cursor, Copilot, Windsurf, Gemini CLI.",
-      "language": "Python",
-      "stars": 999,
-      "createdAt": "2026-08-11T05:08:30Z",
-      "topics": [
-        "agents-md",
-        "ai-agents",
-        "antigravity",
-        "claude-code",
-        "claude-md",
-        "codex",
-        "coding-agent",
-        "cursor",
-        "gemini-cli",
-        "github-copilot",
-        "llm",
-        "prompt-engineering",
-        "windsurf"
       ],
       "milestoneTarget": 1000,
       "starsToTarget": 1
@@ -241,76 +223,6 @@
     },
     {
       "rank": 13,
-      "id": 277085996,
-      "fullName": "1Password/arboard",
-      "url": "https://github.com/1Password/arboard",
-      "description": "A clipboard for Rust",
-      "language": "Rust",
-      "stars": 998,
-      "createdAt": "2020-07-04T10:15:12Z",
-      "topics": [],
-      "milestoneTarget": 1000,
-      "starsToTarget": 2
-    },
-    {
-      "rank": 14,
-      "id": 1138075273,
-      "fullName": "Anyesh/wardrowbe",
-      "url": "https://github.com/Anyesh/wardrowbe",
-      "description": "Put your wardrobe in rows. Self-hosted AI-powered wardrobe management app.",
-      "language": "Python",
-      "stars": 998,
-      "createdAt": "2026-01-20T08:01:17Z",
-      "topics": [
-        "ai",
-        "outfit-ai",
-        "outfit-pairing",
-        "outfits",
-        "style-ai",
-        "wardrobe",
-        "wardrobe-app",
-        "wardrobe-management",
-        "wardrowbe"
-      ],
-      "milestoneTarget": 1000,
-      "starsToTarget": 2
-    },
-    {
-      "rank": 15,
-      "id": 1495055625,
-      "fullName": "crispens/fanqiecli",
-      "url": "https://github.com/crispens/fanqiecli",
-      "description": "🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader",
-      "language": "PowerShell",
-      "stars": 998,
-      "createdAt": "2026-12-13T13:25:49Z",
-      "topics": [
-        "agent-skill",
-        "ai-agent",
-        "chinese-novel",
-        "claude-code",
-        "claude-code-skill",
-        "cli",
-        "codex",
-        "cursor",
-        "downloader",
-        "ebook-downloader",
-        "fanqie",
-        "fanqie-cli",
-        "fanqie-novel",
-        "fanqie-novel-downloader",
-        "fanqienovel",
-        "novel",
-        "novel-downloader",
-        "novel-reader",
-        "tomato-novel",
-        "web-novel"
-      ],
-      "milestoneTarget": 1000,
-      "starsToTarget": 2
-    },
-    {
-      "rank": 16,
       "id": 10761190,
       "fullName": "deajan/osync",
       "url": "https://github.com/deajan/osync",
@@ -332,7 +244,7 @@
       "starsToTarget": 2
     },
     {
-      "rank": 17,
+      "rank": 14,
       "id": 376439965,
       "fullName": "geerlingguy/my-backup-plan",
       "url": "https://github.com/geerlingguy/my-backup-plan",
@@ -345,7 +257,7 @@
       "starsToTarget": 2
     },
     {
-      "rank": 18,
+      "rank": 15,
       "id": 780635287,
       "fullName": "livekit/agents-js",
       "url": "https://github.com/livekit/agents-js",
@@ -358,7 +270,7 @@
       "starsToTarget": 2
     },
     {
-      "rank": 19,
+      "rank": 16,
       "id": 4246391,
       "fullName": "matsumotory/ngx_mruby",
       "url": "https://github.com/matsumotory/ngx_mruby",
@@ -375,7 +287,7 @@
       "starsToTarget": 2
     },
     {
-      "rank": 20,
+      "rank": 17,
       "id": 225087307,
       "fullName": "melange-re/melange",
       "url": "https://github.com/melange-re/melange",
@@ -388,32 +300,7 @@
       "starsToTarget": 2
     },
     {
-      "rank": 21,
-      "id": 1462921880,
-      "fullName": "midudev/midulive",
-      "url": "https://github.com/midudev/midulive",
-      "description": "Native macOS app to stream live to Twitch, YouTube, Kick, TikTok, Instagram and X at once. One hardware encode, light on your Mac. Written in Rust.",
-      "language": "Rust",
-      "stars": 998,
-      "createdAt": "2026-11-18T14:38:37Z",
-      "topics": [
-        "gpui",
-        "live-streaming",
-        "macos",
-        "metal",
-        "multistreaming",
-        "rtmp",
-        "rust",
-        "streaming",
-        "twitch",
-        "videotoolbox",
-        "youtube"
-      ],
-      "milestoneTarget": 1000,
-      "starsToTarget": 2
-    },
-    {
-      "rank": 22,
+      "rank": 18,
       "id": 63887741,
       "fullName": "mitchellkrogza/apache-ultimate-bad-bot-blocker",
       "url": "https://github.com/mitchellkrogza/apache-ultimate-bad-bot-blocker",
@@ -447,7 +334,7 @@
       "starsToTarget": 2
     },
     {
-      "rank": 23,
+      "rank": 19,
       "id": 185763586,
       "fullName": "nghorbani/human_body_prior",
       "url": "https://github.com/nghorbani/human_body_prior",
@@ -467,7 +354,7 @@
       "starsToTarget": 2
     },
     {
-      "rank": 24,
+      "rank": 20,
       "id": 10597809,
       "fullName": "nuxsmin/sysPass",
       "url": "https://github.com/nuxsmin/sysPass",
@@ -487,7 +374,7 @@
       "starsToTarget": 2
     },
     {
-      "rank": 25,
+      "rank": 21,
       "id": 163032991,
       "fullName": "redblobgames/mapgen4",
       "url": "https://github.com/redblobgames/mapgen4",
@@ -506,44 +393,67 @@
       "starsToTarget": 2
     },
     {
-      "rank": 26,
-      "id": 519680875,
-      "fullName": "resend/resend-node",
-      "url": "https://github.com/resend/resend-node",
-      "description": "Resend's Official Node.js SDK",
-      "language": "TypeScript",
+      "rank": 22,
+      "id": 1318382587,
+      "fullName": "s1dashu/video-director",
+      "url": "https://github.com/s1dashu/video-director",
+      "description": "An agent skill that makes product films for your software: real UI shot in 3D, with voice-over, music and editing. 让 Agent 给你的软件拍宣传片",
+      "language": "Python",
       "stars": 998,
-      "createdAt": "2022-07-31T04:38:52Z",
-      "topics": [],
-      "milestoneTarget": 1000,
-      "starsToTarget": 2
-    },
-    {
-      "rank": 27,
-      "id": 40749402,
-      "fullName": "salesforce/design-system-react",
-      "url": "https://github.com/salesforce/design-system-react",
-      "description": "Salesforce Lightning Design System for React",
-      "language": "TypeScript",
-      "stars": 998,
-      "createdAt": "2015-08-15T06:29:58Z",
+      "createdAt": "2026-07-31T13:32:12Z",
       "topics": [
-        "design-systems",
-        "frontend",
-        "javascript",
-        "lightning",
-        "react",
-        "reactjs",
-        "salesforce",
-        "salesforce-lightning",
-        "slds",
-        "ui"
+        "agent-skill",
+        "animated-video",
+        "codex-skill",
+        "storytelling",
+        "video-director",
+        "video-production",
+        "visual-journalism"
       ],
       "milestoneTarget": 1000,
       "starsToTarget": 2
     },
     {
-      "rank": 28,
+      "rank": 23,
+      "id": 1135245641,
+      "fullName": "vayun-mathur/Modern-Apps",
+      "url": "https://github.com/vayun-mathur/Modern-Apps",
+      "description": "A full mobile ecosystem",
+      "language": "Kotlin",
+      "stars": 998,
+      "createdAt": "2026-01-15T20:52:36Z",
+      "topics": [],
+      "milestoneTarget": 1000,
+      "starsToTarget": 2
+    },
+    {
+      "rank": 24,
+      "id": 1498843022,
+      "fullName": "voyager-so/physika",
+      "url": "https://github.com/voyager-so/physika",
+      "description": "Open-source physics engine for AI agents, starting in Blender. Cloth, soft bodies, rigid bodies, fracture and destruction, smoke, fire, liquid, particles and hair (preview). Keep your Blender scene and press Bake, or write it in Python.",
+      "language": "C++",
+      "stars": 998,
+      "createdAt": "2026-12-16T06:51:36Z",
+      "topics": [
+        "blender",
+        "blender-addon",
+        "game-development",
+        "gamedev",
+        "jolt-physics",
+        "physics",
+        "physics-engine",
+        "physics-simulation",
+        "procedural",
+        "simulation",
+        "vfx",
+        "vfx-plugins"
+      ],
+      "milestoneTarget": 1000,
+      "starsToTarget": 2
+    },
+    {
+      "rank": 25,
       "id": 26513148,
       "fullName": "WebGLSamples/WebGLSamples.github.io",
       "url": "https://github.com/WebGLSamples/WebGLSamples.github.io",
@@ -556,20 +466,36 @@
       "starsToTarget": 2
     },
     {
-      "rank": 29,
-      "id": 1166560642,
-      "fullName": "yazinsai/tilawa",
-      "url": "https://github.com/yazinsai/tilawa",
-      "description": "Offline Quran verse recognition — identify surah and ayah from audio. (Formerly offline-tarteel; renamed to Tilawa.)",
-      "language": "Python",
-      "stars": 998,
-      "createdAt": "2026-02-25T11:00:36Z",
-      "topics": [],
+      "rank": 26,
+      "id": 1422007849,
+      "fullName": "25Dark25/Tinycorder",
+      "url": "https://github.com/25Dark25/Tinycorder",
+      "description": "Tinycorder: lightweight screen recorder for Windows and Linux. Hardware H.264 to MP4, desktop audio and mic, replay buffer, global hotkeys. Free and open source.",
+      "language": "Rust",
+      "stars": 997,
+      "createdAt": "2026-10-16T10:26:31Z",
+      "topics": [
+        "flatpak",
+        "lightweight",
+        "linux",
+        "low-end-pc",
+        "mp4",
+        "quicksync",
+        "replay-buffer",
+        "rust",
+        "screen-capture",
+        "screen-recorder",
+        "screen-recording",
+        "tinycorder",
+        "video-recorder",
+        "wayland",
+        "windows"
+      ],
       "milestoneTarget": 1000,
-      "starsToTarget": 2
+      "starsToTarget": 3
     },
     {
-      "rank": 30,
+      "rank": 27,
       "id": 903876306,
       "fullName": "ChanIok/SpinningMomo",
       "url": "https://github.com/ChanIok/SpinningMomo",
@@ -588,7 +514,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 31,
+      "rank": 28,
       "id": 351085488,
       "fullName": "cpvalente/ontime",
       "url": "https://github.com/cpvalente/ontime",
@@ -607,7 +533,20 @@
       "starsToTarget": 3
     },
     {
-      "rank": 32,
+      "rank": 29,
+      "id": 1440300557,
+      "fullName": "cx342662/CatTV",
+      "url": "https://github.com/cx342662/CatTV",
+      "description": null,
+      "language": "Kotlin",
+      "stars": 997,
+      "createdAt": "2026-10-30T22:47:18Z",
+      "topics": [],
+      "milestoneTarget": 1000,
+      "starsToTarget": 3
+    },
+    {
+      "rank": 30,
       "id": 207988802,
       "fullName": "ghostdogpr/caliban",
       "url": "https://github.com/ghostdogpr/caliban",
@@ -626,7 +565,24 @@
       "starsToTarget": 3
     },
     {
-      "rank": 33,
+      "rank": 31,
+      "id": 43258349,
+      "fullName": "image-rs/imageproc",
+      "url": "https://github.com/image-rs/imageproc",
+      "description": "Image processing operations",
+      "language": "Rust",
+      "stars": 997,
+      "createdAt": "2015-09-27T18:11:32Z",
+      "topics": [
+        "image-processing",
+        "imageproc",
+        "rust-library"
+      ],
+      "milestoneTarget": 1000,
+      "starsToTarget": 3
+    },
+    {
+      "rank": 32,
       "id": 131619333,
       "fullName": "jae-jae/Camtd",
       "url": "https://github.com/jae-jae/Camtd",
@@ -642,38 +598,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 34,
-      "id": 1506552617,
-      "fullName": "justinterviewed/interview-questions",
-      "url": "https://github.com/justinterviewed/interview-questions",
-      "description": "Real interview questions by company, with report counts and dates",
-      "language": "Python",
-      "stars": 997,
-      "createdAt": "2026-12-22T04:08:36Z",
-      "topics": [],
-      "milestoneTarget": 1000,
-      "starsToTarget": 3
-    },
-    {
-      "rank": 35,
-      "id": 587625828,
-      "fullName": "KarryRen/SCU-CS-Class-Materials",
-      "url": "https://github.com/KarryRen/SCU-CS-Class-Materials",
-      "description": "四川大学计算机学院本科课程资料（更新中 🔥）如果您觉得有帮助，还请点亮一下 Star 🌟 哦~ 万分感谢！",
-      "language": "Jupyter Notebook",
-      "stars": 997,
-      "createdAt": "2023-01-11T07:37:37Z",
-      "topics": [
-        "computer-science",
-        "finance",
-        "notes",
-        "scu"
-      ],
-      "milestoneTarget": 1000,
-      "starsToTarget": 3
-    },
-    {
-      "rank": 36,
+      "rank": 33,
       "id": 66314075,
       "fullName": "kubernetes/k8s.io",
       "url": "https://github.com/kubernetes/k8s.io",
@@ -689,7 +614,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 37,
+      "rank": 34,
       "id": 29669711,
       "fullName": "libgd/libgd",
       "url": "https://github.com/libgd/libgd",
@@ -723,7 +648,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 38,
+      "rank": 35,
       "id": 149085734,
       "fullName": "PicGo/PicGo-Core",
       "url": "https://github.com/PicGo/PicGo-Core",
@@ -741,7 +666,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 39,
+      "rank": 36,
       "id": 9062260,
       "fullName": "piotrnar/gocoin",
       "url": "https://github.com/piotrnar/gocoin",
@@ -775,7 +700,55 @@
       "starsToTarget": 3
     },
     {
-      "rank": 40,
+      "rank": 37,
+      "id": 1445876569,
+      "fullName": "relatedb/relate",
+      "url": "https://github.com/relatedb/relate",
+      "description": "An embedded local, agent-native graph database supporting Cypher 25 written in Rust. Memory or transactional filesystem. By Neo4j.",
+      "language": "Rust",
+      "stars": 997,
+      "createdAt": "2026-11-04T15:55:34Z",
+      "topics": [
+        "agent-memory",
+        "agent-sandbox-tools",
+        "agentic-ai",
+        "cypher",
+        "emedded-database",
+        "graph-database",
+        "graphdb",
+        "neo4j",
+        "relate",
+        "relatedb"
+      ],
+      "milestoneTarget": 1000,
+      "starsToTarget": 3
+    },
+    {
+      "rank": 38,
+      "id": 40749402,
+      "fullName": "salesforce/design-system-react",
+      "url": "https://github.com/salesforce/design-system-react",
+      "description": "Salesforce Lightning Design System for React",
+      "language": "TypeScript",
+      "stars": 997,
+      "createdAt": "2015-08-15T06:29:58Z",
+      "topics": [
+        "design-systems",
+        "frontend",
+        "javascript",
+        "lightning",
+        "react",
+        "reactjs",
+        "salesforce",
+        "salesforce-lightning",
+        "slds",
+        "ui"
+      ],
+      "milestoneTarget": 1000,
+      "starsToTarget": 3
+    },
+    {
+      "rank": 39,
       "id": 1281633872,
       "fullName": "skymanbp/autoshade",
       "url": "https://github.com/skymanbp/autoshade",
@@ -801,33 +774,7 @@
       "starsToTarget": 3
     },
     {
-      "rank": 41,
-      "id": 1354138401,
-      "fullName": "thiagodmont/greeg",
-      "url": "https://github.com/thiagodmont/greeg",
-      "description": "Code search for coding agents: speaks ripgrep's flags, answers from an index, definitions first, fits a token budget.",
-      "language": "Rust",
-      "stars": 997,
-      "createdAt": "2026-09-02T00:06:26Z",
-      "topics": [
-        "ai-agents",
-        "claude-code",
-        "cli",
-        "code-search",
-        "codex",
-        "coding-agents",
-        "developer-tools",
-        "grep",
-        "llm",
-        "ripgrep",
-        "rust",
-        "tree-sitter"
-      ],
-      "milestoneTarget": 1000,
-      "starsToTarget": 3
-    },
-    {
-      "rank": 42,
+      "rank": 40,
       "id": 17098256,
       "fullName": "tox-dev/filelock",
       "url": "https://github.com/tox-dev/filelock",
@@ -845,7 +792,31 @@
       "starsToTarget": 3
     },
     {
-      "rank": 43,
+      "rank": 41,
+      "id": 1070665896,
+      "fullName": "BryceWG/BiBi-Keyboard",
+      "url": "https://github.com/BryceWG/BiBi-Keyboard",
+      "description": "说点啥（BiBi Keyboard）:一个基于 Kotlin 的 Android 平台的 LLM 与 ASR 语音输入法键盘应用  An LLM ASR voice input method keyboard application for the Android platform based on Kotlin",
+      "language": "Kotlin",
+      "stars": 996,
+      "createdAt": "2025-10-06T09:18:49Z",
+      "topics": [
+        "android-app",
+        "asr",
+        "doubao",
+        "elevenlabs",
+        "keyboard",
+        "kotlin",
+        "llm",
+        "qwen-asr",
+        "speech-to-text",
+        "whisper"
+      ],
+      "milestoneTarget": 1000,
+      "starsToTarget": 4
+    },
+    {
+      "rank": 42,
       "id": 17545088,
       "fullName": "douglascrockford/DEC64",
       "url": "https://github.com/douglascrockford/DEC64",
@@ -858,7 +829,7 @@
       "starsToTarget": 4
     },
     {
-      "rank": 44,
+      "rank": 43,
       "id": 874294324,
       "fullName": "element-hq/dendrite",
       "url": "https://github.com/element-hq/dendrite",
@@ -871,20 +842,27 @@
       "starsToTarget": 4
     },
     {
-      "rank": 45,
-      "id": 1471451808,
-      "fullName": "fxfall/ZWRT",
-      "url": "https://github.com/fxfall/ZWRT",
-      "description": "Open-source ImmortalWrt firmware for ZTE ZX279133, ZX279132, and ZX279131 routers and 10G PON/FTTR gateways — with NPU hardware packet offload, native 10G fiber access, and open-source Wi-Fi 6/7",
-      "language": "C",
+      "rank": 44,
+      "id": 692410066,
+      "fullName": "mhdzumair/MediaFusion",
+      "url": "https://github.com/mhdzumair/MediaFusion",
+      "description": "The ultimate open-source streaming platform",
+      "language": "Rust",
       "stars": 996,
-      "createdAt": "2026-11-25T07:57:45Z",
-      "topics": [],
+      "createdAt": "2023-09-16T11:45:46Z",
+      "topics": [
+        "bollywood",
+        "debrid",
+        "movies",
+        "series",
+        "stremio-addon",
+        "stremio-addons"
+      ],
       "milestoneTarget": 1000,
       "starsToTarget": 4
     },
     {
-      "rank": 46,
+      "rank": 45,
       "id": 10585653,
       "fullName": "php-mime-mail-parser/php-mime-mail-parser",
       "url": "https://github.com/php-mime-mail-parser/php-mime-mail-parser",
@@ -904,7 +882,7 @@
       "starsToTarget": 4
     },
     {
-      "rank": 47,
+      "rank": 46,
       "id": 175003826,
       "fullName": "py2exe/py2exe",
       "url": "https://github.com/py2exe/py2exe",
@@ -922,7 +900,7 @@
       "starsToTarget": 4
     },
     {
-      "rank": 48,
+      "rank": 47,
       "id": 293316066,
       "fullName": "sijms/go-ora",
       "url": "https://github.com/sijms/go-ora",
@@ -940,37 +918,7 @@
       "starsToTarget": 4
     },
     {
-      "rank": 49,
-      "id": 1174059600,
-      "fullName": "SlickAmogus/sh1pc",
-      "url": "https://github.com/SlickAmogus/sh1pc",
-      "description": "Multiplatform and Feature-rich Port based on PSX decompilation of Silent Hill 1 made with Claude and Psycross. Still in beta and is in active development.",
-      "language": "C",
-      "stars": 996,
-      "createdAt": "2026-03-06T02:58:47Z",
-      "topics": [
-        "android",
-        "c",
-        "decompilation",
-        "game-port",
-        "ios",
-        "konami",
-        "n64",
-        "pc-port",
-        "playstation",
-        "ps3",
-        "psp",
-        "psx",
-        "silent-hill",
-        "silent-hill-1",
-        "survival-horror",
-        "xbox"
-      ],
-      "milestoneTarget": 1000,
-      "starsToTarget": 4
-    },
-    {
-      "rank": 50,
+      "rank": 48,
       "id": 84738742,
       "fullName": "soto-project/soto",
       "url": "https://github.com/soto-project/soto",
@@ -990,7 +938,7 @@
       "starsToTarget": 4
     },
     {
-      "rank": 51,
+      "rank": 49,
       "id": 1009671693,
       "fullName": "sudo-tee/opencode.nvim",
       "url": "https://github.com/sudo-tee/opencode.nvim",
@@ -1003,279 +951,34 @@
       "starsToTarget": 4
     },
     {
-      "rank": 52,
-      "id": 1333111893,
-      "fullName": "ccch1mneyyy/dsh-TUI",
-      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
-      "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
-      "language": "TypeScript",
-      "stars": 9993,
-      "createdAt": "2026-08-13T12:49:31Z",
-      "topics": [
-        "claude-code",
-        "coding-agent",
-        "deepseek",
-        "deepseek-harness",
-        "dsh-plugin",
-        "ink",
-        "react",
-        "terminal",
-        "tui"
-      ],
-      "milestoneTarget": 10000,
-      "starsToTarget": 7
-    },
-    {
-      "rank": 53,
-      "id": 158025849,
-      "fullName": "AutoDarkMode/Windows-Auto-Night-Mode",
-      "url": "https://github.com/AutoDarkMode/Windows-Auto-Night-Mode",
-      "description": "Automatically switches between the dark and light theme of Windows 10 and Windows 11",
-      "language": "C#",
-      "stars": 9988,
-      "createdAt": "2018-11-17T21:19:37Z",
-      "topics": [
-        "csharp",
-        "dark-theme",
-        "darkmode",
-        "light-theme",
-        "lightweight",
-        "theme-switch",
-        "wallpaper-changer",
-        "windows",
-        "windows-10",
-        "windows-11",
-        "windows-desktop",
-        "windowsappsdk",
-        "winui3",
-        "wpf"
-      ],
-      "milestoneTarget": 10000,
-      "starsToTarget": 12
-    },
-    {
-      "rank": 54,
-      "id": 1471422729,
-      "fullName": "alesha-pro/llm.asm",
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
-      "language": "Assembly",
-      "stars": 9986,
-      "createdAt": "2026-11-25T07:28:51Z",
-      "topics": [
-        "assembly",
-        "avx2",
-        "bare-metal",
-        "gpu",
-        "llm",
-        "machine-learning",
-        "nasm",
-        "nvidia",
-        "osdev",
-        "qwen",
-        "rtx3090",
-        "sass",
-        "transformer",
-        "x86-64"
-      ],
-      "milestoneTarget": 10000,
-      "starsToTarget": 14
-    },
-    {
-      "rank": 55,
-      "id": 144708327,
-      "fullName": "gorse-io/gorse",
-      "url": "https://github.com/gorse-io/gorse",
-      "description": "AI powered open source recommender system engine supports classical/LLM rankers and multimodal content via embedding",
-      "language": "Go",
-      "stars": 9984,
-      "createdAt": "2018-08-14T11:01:09Z",
-      "topics": [
-        "collaborative-filtering",
-        "go",
-        "knn",
-        "machine-learning",
-        "recommender-system"
-      ],
-      "milestoneTarget": 10000,
-      "starsToTarget": 16
-    },
-    {
-      "rank": 56,
-      "id": 87067212,
-      "fullName": "google-deepmind/sonnet",
-      "url": "https://github.com/google-deepmind/sonnet",
-      "description": "TensorFlow-based neural network library",
-      "language": "Python",
-      "stars": 9981,
-      "createdAt": "2017-04-03T11:34:35Z",
-      "topics": [
-        "artificial-intelligence",
-        "deep-learning",
-        "machine-learning",
-        "neural-networks",
-        "tensorflow"
-      ],
-      "milestoneTarget": 10000,
-      "starsToTarget": 19
-    },
-    {
-      "rank": 57,
-      "id": 134949638,
-      "fullName": "hoochanlon/fq-book",
-      "url": "https://github.com/hoochanlon/fq-book",
-      "description": "📖《这本书能让你连接互联网》 详细阐述代理、隧道、VPN运作过程，并对GFW策略如：地址端口封锁、服务器缓存投毒、数字验证攻击、SSL连接阻断做相关的原理说明",
-      "language": "Shell",
-      "stars": 9980,
-      "createdAt": "2018-05-26T09:57:13Z",
-      "topics": [
-        "deep-web",
-        "digital-certificate",
-        "fq-book",
-        "gfw",
-        "https",
-        "ip-blocking",
-        "ipfs",
-        "proxy",
-        "rst",
-        "shadowsocks",
-        "ssh",
-        "ssr",
-        "tcp",
-        "tunnel",
-        "vpn"
-      ],
-      "milestoneTarget": 10000,
-      "starsToTarget": 20
-    },
-    {
-      "rank": 58,
-      "id": 3698588,
-      "fullName": "lib/pq",
-      "url": "https://github.com/lib/pq",
-      "description": "Go PostgreSQL driver for database/sql",
-      "language": "Go",
-      "stars": 9980,
-      "createdAt": "2012-03-12T18:50:22Z",
-      "topics": [],
-      "milestoneTarget": 10000,
-      "starsToTarget": 20
-    },
-    {
-      "rank": 59,
-      "id": 59522149,
-      "fullName": "gruntwork-io/terragrunt",
-      "url": "https://github.com/gruntwork-io/terragrunt",
-      "description": "Terragrunt is a flexible orchestration tool that allows Infrastructure as Code written in OpenTofu/Terraform to scale.",
-      "language": "Go",
-      "stars": 9970,
-      "createdAt": "2016-05-23T22:17:48Z",
-      "topics": [
-        "aws",
-        "cli",
-        "developer-tools",
-        "devops",
-        "opentofu",
-        "terraform"
-      ],
-      "milestoneTarget": 10000,
-      "starsToTarget": 30
-    },
-    {
-      "rank": 60,
-      "id": 258973148,
-      "fullName": "LmeSzinc/AzurLaneAutoScript",
-      "url": "https://github.com/LmeSzinc/AzurLaneAutoScript",
-      "description": "Azur Lane bot (CN/EN/JP/TW) 碧蓝航线脚本 | 无缝委托科研，全自动大世界",
-      "language": "Python",
-      "stars": 9966,
-      "createdAt": "2020-04-26T07:58:15Z",
-      "topics": [
-        "alas",
-        "azur-lane",
-        "azurlane",
-        "bot"
-      ],
-      "milestoneTarget": 10000,
-      "starsToTarget": 34
-    },
-    {
-      "rank": 61,
-      "id": 20989983,
-      "fullName": "evolus/pencil",
-      "url": "https://github.com/evolus/pencil",
-      "description": "The Pencil Project's unique mission is to build a free and opensource tool for making diagrams and GUI prototyping that everyone can use. ",
+      "rank": 50,
+      "id": 331362202,
+      "fullName": "themesberg/volt-react-dashboard",
+      "url": "https://github.com/themesberg/volt-react-dashboard",
+      "description": "Free and open source React.js admin dashboard template and UI library based on Bootstrap 5",
       "language": "JavaScript",
-      "stars": 9961,
-      "createdAt": "2014-06-19T06:23:06Z",
+      "stars": 996,
+      "createdAt": "2021-01-20T16:17:34Z",
       "topics": [
-        "drawing",
-        "electron",
-        "javascript",
-        "mockup",
-        "nodejs",
-        "pencil",
-        "prototyping",
-        "sketching",
-        "ui-design",
-        "wireframe"
+        "bootstrap",
+        "bootstrap-5",
+        "react",
+        "react-admin-template",
+        "react-bootstrap",
+        "react-bootstrap-5",
+        "react-dashboard"
       ],
-      "milestoneTarget": 10000,
-      "starsToTarget": 39
+      "milestoneTarget": 1000,
+      "starsToTarget": 4
     },
     {
-      "rank": 62,
-      "id": 537085161,
-      "fullName": "cloudflare/workerd",
-      "url": "https://github.com/cloudflare/workerd",
-      "description": "The JavaScript / Wasm runtime that powers Cloudflare Workers",
-      "language": "C++",
-      "stars": 9960,
-      "createdAt": "2022-09-15T15:15:16Z",
-      "topics": [],
-      "milestoneTarget": 10000,
-      "starsToTarget": 40
-    },
-    {
-      "rank": 63,
-      "id": 24774658,
-      "fullName": "boto/boto3",
-      "url": "https://github.com/boto/boto3",
-      "description": "AWS SDK for Python (Boto3)",
-      "language": "Python",
-      "stars": 9956,
-      "createdAt": "2014-10-03T21:38:03Z",
-      "topics": [
-        "aws",
-        "aws-sdk",
-        "cloud",
-        "cloud-management",
-        "python"
-      ],
-      "milestoneTarget": 10000,
-      "starsToTarget": 44
-    },
-    {
-      "rank": 64,
-      "id": 94593596,
-      "fullName": "etcd-io/bbolt",
-      "url": "https://github.com/etcd-io/bbolt",
-      "description": "An embedded key/value database for Go.",
-      "language": "Go",
-      "stars": 9955,
-      "createdAt": "2017-06-17T01:42:09Z",
-      "topics": [],
-      "milestoneTarget": 10000,
-      "starsToTarget": 45
-    },
-    {
-      "rank": 65,
+      "rank": 51,
       "id": 599547518,
       "fullName": "vllm-project/vllm",
       "url": "https://github.com/vllm-project/vllm",
       "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
       "language": "Python",
-      "stars": 99955,
+      "stars": 99991,
       "createdAt": "2023-02-09T11:23:20Z",
       "topics": [
         "amd",
@@ -1300,10 +1003,271 @@
         "transformer"
       ],
       "milestoneTarget": 100000,
+      "starsToTarget": 9
+    },
+    {
+      "rank": 52,
+      "id": 158025849,
+      "fullName": "AutoDarkMode/Windows-Auto-Night-Mode",
+      "url": "https://github.com/AutoDarkMode/Windows-Auto-Night-Mode",
+      "description": "Automatically switches between the dark and light theme of Windows 10 and Windows 11",
+      "language": "C#",
+      "stars": 9990,
+      "createdAt": "2018-11-17T21:19:37Z",
+      "topics": [
+        "csharp",
+        "dark-theme",
+        "darkmode",
+        "light-theme",
+        "lightweight",
+        "theme-switch",
+        "wallpaper-changer",
+        "windows",
+        "windows-10",
+        "windows-11",
+        "windows-desktop",
+        "windowsappsdk",
+        "winui3",
+        "wpf"
+      ],
+      "milestoneTarget": 10000,
+      "starsToTarget": 10
+    },
+    {
+      "rank": 53,
+      "id": 144708327,
+      "fullName": "gorse-io/gorse",
+      "url": "https://github.com/gorse-io/gorse",
+      "description": "AI powered open source recommender system engine supports classical/LLM rankers and multimodal content via embedding",
+      "language": "Go",
+      "stars": 9984,
+      "createdAt": "2018-08-14T11:01:09Z",
+      "topics": [
+        "collaborative-filtering",
+        "go",
+        "knn",
+        "machine-learning",
+        "recommender-system"
+      ],
+      "milestoneTarget": 10000,
+      "starsToTarget": 16
+    },
+    {
+      "rank": 54,
+      "id": 87067212,
+      "fullName": "google-deepmind/sonnet",
+      "url": "https://github.com/google-deepmind/sonnet",
+      "description": "TensorFlow-based neural network library",
+      "language": "Python",
+      "stars": 9982,
+      "createdAt": "2017-04-03T11:34:35Z",
+      "topics": [
+        "artificial-intelligence",
+        "deep-learning",
+        "machine-learning",
+        "neural-networks",
+        "tensorflow"
+      ],
+      "milestoneTarget": 10000,
+      "starsToTarget": 18
+    },
+    {
+      "rank": 55,
+      "id": 134949638,
+      "fullName": "hoochanlon/fq-book",
+      "url": "https://github.com/hoochanlon/fq-book",
+      "description": "📖《这本书能让你连接互联网》 详细阐述代理、隧道、VPN运作过程，并对GFW策略如：地址端口封锁、服务器缓存投毒、数字验证攻击、SSL连接阻断做相关的原理说明",
+      "language": "Shell",
+      "stars": 9982,
+      "createdAt": "2018-05-26T09:57:13Z",
+      "topics": [
+        "deep-web",
+        "digital-certificate",
+        "fq-book",
+        "gfw",
+        "https",
+        "ip-blocking",
+        "ipfs",
+        "proxy",
+        "rst",
+        "shadowsocks",
+        "ssh",
+        "ssr",
+        "tcp",
+        "tunnel",
+        "vpn"
+      ],
+      "milestoneTarget": 10000,
+      "starsToTarget": 18
+    },
+    {
+      "rank": 56,
+      "id": 3698588,
+      "fullName": "lib/pq",
+      "url": "https://github.com/lib/pq",
+      "description": "Go PostgreSQL driver for database/sql",
+      "language": "Go",
+      "stars": 9980,
+      "createdAt": "2012-03-12T18:50:22Z",
+      "topics": [],
+      "milestoneTarget": 10000,
+      "starsToTarget": 20
+    },
+    {
+      "rank": 57,
+      "id": 1424671157,
+      "fullName": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "language": "TypeScript",
+      "stars": 9978,
+      "createdAt": "2026-10-18T18:08:48Z",
+      "topics": [
+        "3d",
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "bevy",
+        "claude-code",
+        "game-engine",
+        "gpu",
+        "linux",
+        "macos",
+        "motion-design",
+        "motion-graphics",
+        "react",
+        "rust",
+        "typescript",
+        "video-editing",
+        "video-rendering",
+        "wgpu",
+        "windows"
+      ],
+      "milestoneTarget": 10000,
+      "starsToTarget": 22
+    },
+    {
+      "rank": 58,
+      "id": 59522149,
+      "fullName": "gruntwork-io/terragrunt",
+      "url": "https://github.com/gruntwork-io/terragrunt",
+      "description": "Terragrunt is a flexible orchestration tool that allows Infrastructure as Code written in OpenTofu/Terraform to scale.",
+      "language": "Go",
+      "stars": 9970,
+      "createdAt": "2016-05-23T22:17:48Z",
+      "topics": [
+        "aws",
+        "cli",
+        "developer-tools",
+        "devops",
+        "opentofu",
+        "terraform"
+      ],
+      "milestoneTarget": 10000,
+      "starsToTarget": 30
+    },
+    {
+      "rank": 59,
+      "id": 258973148,
+      "fullName": "LmeSzinc/AzurLaneAutoScript",
+      "url": "https://github.com/LmeSzinc/AzurLaneAutoScript",
+      "description": "Azur Lane bot (CN/EN/JP/TW) 碧蓝航线脚本 | 无缝委托科研，全自动大世界",
+      "language": "Python",
+      "stars": 9969,
+      "createdAt": "2020-04-26T07:58:15Z",
+      "topics": [
+        "alas",
+        "azur-lane",
+        "azurlane",
+        "bot"
+      ],
+      "milestoneTarget": 10000,
+      "starsToTarget": 31
+    },
+    {
+      "rank": 60,
+      "id": 537085161,
+      "fullName": "cloudflare/workerd",
+      "url": "https://github.com/cloudflare/workerd",
+      "description": "The JavaScript / Wasm runtime that powers Cloudflare Workers",
+      "language": "C++",
+      "stars": 9967,
+      "createdAt": "2022-09-15T15:15:16Z",
+      "topics": [],
+      "milestoneTarget": 10000,
+      "starsToTarget": 33
+    },
+    {
+      "rank": 61,
+      "id": 20989983,
+      "fullName": "evolus/pencil",
+      "url": "https://github.com/evolus/pencil",
+      "description": "The Pencil Project's unique mission is to build a free and opensource tool for making diagrams and GUI prototyping that everyone can use. ",
+      "language": "JavaScript",
+      "stars": 9963,
+      "createdAt": "2014-06-19T06:23:06Z",
+      "topics": [
+        "drawing",
+        "electron",
+        "javascript",
+        "mockup",
+        "nodejs",
+        "pencil",
+        "prototyping",
+        "sketching",
+        "ui-design",
+        "wireframe"
+      ],
+      "milestoneTarget": 10000,
+      "starsToTarget": 37
+    },
+    {
+      "rank": 62,
+      "id": 24774658,
+      "fullName": "boto/boto3",
+      "url": "https://github.com/boto/boto3",
+      "description": "AWS SDK for Python (Boto3)",
+      "language": "Python",
+      "stars": 9956,
+      "createdAt": "2014-10-03T21:38:03Z",
+      "topics": [
+        "aws",
+        "aws-sdk",
+        "cloud",
+        "cloud-management",
+        "python"
+      ],
+      "milestoneTarget": 10000,
+      "starsToTarget": 44
+    },
+    {
+      "rank": 63,
+      "id": 94593596,
+      "fullName": "etcd-io/bbolt",
+      "url": "https://github.com/etcd-io/bbolt",
+      "description": "An embedded key/value database for Go.",
+      "language": "Go",
+      "stars": 9955,
+      "createdAt": "2017-06-17T01:42:09Z",
+      "topics": [],
+      "milestoneTarget": 10000,
       "starsToTarget": 45
     },
     {
-      "rank": 66,
+      "rank": 64,
+      "id": 1188718672,
+      "fullName": "agegr/pi-web",
+      "url": "https://github.com/agegr/pi-web",
+      "description": "Web UI for the pi coding agent",
+      "language": "TypeScript",
+      "stars": 9952,
+      "createdAt": "2026-03-22T13:46:04Z",
+      "topics": [],
+      "milestoneTarget": 10000,
+      "starsToTarget": 48
+    },
+    {
+      "rank": 65,
       "id": 430183021,
       "fullName": "pkgxdev/pkgx",
       "url": "https://github.com/pkgxdev/pkgx",
@@ -1320,13 +1284,13 @@
       "starsToTarget": 48
     },
     {
-      "rank": 67,
+      "rank": 66,
       "id": 22117770,
       "fullName": "ashishb/android-security-awesome",
       "url": "https://github.com/ashishb/android-security-awesome",
       "description": "A collection of android security related resources",
       "language": "Makefile",
-      "stars": 9948,
+      "stars": 9950,
       "createdAt": "2014-07-22T19:30:51Z",
       "topics": [
         "android",
@@ -1336,7 +1300,26 @@
         "security"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 52
+      "starsToTarget": 50
+    },
+    {
+      "rank": 67,
+      "id": 1320594,
+      "fullName": "owasp-modsecurity/ModSecurity",
+      "url": "https://github.com/owasp-modsecurity/ModSecurity",
+      "description": "ModSecurity is an open source, cross platform web application firewall (WAF) engine for Apache, IIS and Nginx. It has a robust event-based programming language which provides protection from a range of attacks against web applications and allows for HTTP traffic monitoring, logging and real-time analysis.",
+      "language": "C++",
+      "stars": 9943,
+      "createdAt": "2011-02-02T14:57:01Z",
+      "topics": [
+        "apache",
+        "apache2",
+        "modsecurity",
+        "nginx",
+        "waf"
+      ],
+      "milestoneTarget": 10000,
+      "starsToTarget": 57
     },
     {
       "rank": 68,
@@ -1345,7 +1328,7 @@
       "url": "https://github.com/google/go-cloud",
       "description": "The Go Cloud Development Kit (Go CDK): A library and tools for open cloud development in Go.",
       "language": "Go",
-      "stars": 9942,
+      "stars": 9941,
       "createdAt": "2018-03-21T22:57:26Z",
       "topics": [
         "aws",
@@ -1360,35 +1343,16 @@
         "server"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 58
+      "starsToTarget": 59
     },
     {
       "rank": 69,
-      "id": 1320594,
-      "fullName": "owasp-modsecurity/ModSecurity",
-      "url": "https://github.com/owasp-modsecurity/ModSecurity",
-      "description": "ModSecurity is an open source, cross platform web application firewall (WAF) engine for Apache, IIS and Nginx. It has a robust event-based programming language which provides protection from a range of attacks against web applications and allows for HTTP traffic monitoring, logging and real-time analysis.",
-      "language": "C++",
-      "stars": 9939,
-      "createdAt": "2011-02-02T14:57:01Z",
-      "topics": [
-        "apache",
-        "apache2",
-        "modsecurity",
-        "nginx",
-        "waf"
-      ],
-      "milestoneTarget": 10000,
-      "starsToTarget": 61
-    },
-    {
-      "rank": 70,
       "id": 357671824,
       "fullName": "ghostfolio/ghostfolio",
       "url": "https://github.com/ghostfolio/ghostfolio",
       "description": "Open Source Wealth Management Software. Angular + NestJS + Prisma + Nx + TypeScript 🤍",
       "language": "TypeScript",
-      "stars": 9935,
+      "stars": 9937,
       "createdAt": "2021-04-13T19:51:25Z",
       "topics": [
         "angular",
@@ -1411,16 +1375,16 @@
         "web"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 65
+      "starsToTarget": 63
     },
     {
-      "rank": 71,
+      "rank": 70,
       "id": 99412308,
       "fullName": "apache/seatunnel",
       "url": "https://github.com/apache/seatunnel",
       "description": "SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool.",
       "language": "Java",
-      "stars": 9934,
+      "stars": 9936,
       "createdAt": "2017-08-05T09:14:47Z",
       "topics": [
         "apache",
@@ -1439,34 +1403,50 @@
         "streaming"
       ],
       "milestoneTarget": 10000,
+      "starsToTarget": 64
+    },
+    {
+      "rank": 71,
+      "id": 42976210,
+      "fullName": "star-history/star-history",
+      "url": "https://github.com/star-history/star-history",
+      "description": "The de facto GitHub star history graph.",
+      "language": "TypeScript",
+      "stars": 9934,
+      "createdAt": "2015-09-23T03:30:28Z",
+      "topics": [
+        "github",
+        "github-star",
+        "github-star-history",
+        "github-trending",
+        "graph",
+        "history",
+        "star",
+        "star-history"
+      ],
+      "milestoneTarget": 10000,
       "starsToTarget": 66
     },
     {
       "rank": 72,
-      "id": 1491559010,
-      "fullName": "51bodila/all-uncensored-ai",
-      "url": "https://github.com/51bodila/all-uncensored-ai",
-      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "language": "Python",
-      "stars": 9933,
-      "createdAt": "2026-12-10T16:25:28Z",
+      "id": 27275442,
+      "fullName": "telekom-security/tpotce",
+      "url": "https://github.com/telekom-security/tpotce",
+      "description": "🍯 T-Pot - The All In One Multi Honeypot Platform 🐝",
+      "language": "Shell",
+      "stars": 9934,
+      "createdAt": "2014-11-28T16:57:47Z",
       "topics": [
-        "abliterated",
-        "cli",
-        "gguf",
-        "llm",
-        "local-ai",
-        "local-llm",
-        "offline-ai",
-        "ollama",
-        "privacy",
-        "python",
-        "self-hosted",
-        "uncensored",
-        "uncensored-ai"
+        "deception",
+        "docker",
+        "elk",
+        "honeypot",
+        "network-security",
+        "security",
+        "t-pot"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 67
+      "starsToTarget": 66
     },
     {
       "rank": 73,
@@ -1483,104 +1463,29 @@
     },
     {
       "rank": 74,
-      "id": 42976210,
-      "fullName": "star-history/star-history",
-      "url": "https://github.com/star-history/star-history",
-      "description": "The de facto GitHub star history graph.",
-      "language": "TypeScript",
-      "stars": 9930,
-      "createdAt": "2015-09-23T03:30:28Z",
+      "id": 716719284,
+      "fullName": "openbao/openbao",
+      "url": "https://github.com/openbao/openbao",
+      "description": "OpenBao is a software solution to manage, store, and distribute sensitive data including secrets, certificates, and keys.",
+      "language": "Go",
+      "stars": 9932,
+      "createdAt": "2023-11-09T18:17:33Z",
       "topics": [
-        "github",
-        "github-star",
-        "github-star-history",
-        "github-trending",
-        "graph",
-        "history",
-        "star",
-        "star-history"
+        "go",
+        "secret-management",
+        "security"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 70
+      "starsToTarget": 68
     },
     {
       "rank": 75,
-      "id": 929868765,
-      "fullName": "LearningCircuit/local-deep-research",
-      "url": "https://github.com/LearningCircuit/local-deep-research",
-      "description": " ~95% on SimpleQA (e.g. Qwen3.6-27B on a 3090). Supports all local and cloud LLMs (llama.cpp, Ollama, Google, ...). 10+ search engines - arXiv, PubMed, your private documents. Everything Local & Encrypted.",
-      "language": "Python",
-      "stars": 9927,
-      "createdAt": "2025-02-09T15:41:32Z",
-      "topics": [
-        "academia",
-        "anthropic",
-        "arxiv",
-        "brave",
-        "deep-research",
-        "encryption",
-        "home-automation",
-        "homeserver",
-        "local",
-        "local-deep-research",
-        "local-llm",
-        "mistral",
-        "ollama",
-        "openai",
-        "pubmed",
-        "research",
-        "research-tool",
-        "retrieval-augmented-generation",
-        "searxng",
-        "self-hosted"
-      ],
-      "milestoneTarget": 10000,
-      "starsToTarget": 73
-    },
-    {
-      "rank": 76,
-      "id": 27275442,
-      "fullName": "telekom-security/tpotce",
-      "url": "https://github.com/telekom-security/tpotce",
-      "description": "🍯 T-Pot - The All In One Multi Honeypot Platform 🐝",
-      "language": "Shell",
-      "stars": 9927,
-      "createdAt": "2014-11-28T16:57:47Z",
-      "topics": [
-        "deception",
-        "docker",
-        "elk",
-        "honeypot",
-        "network-security",
-        "security",
-        "t-pot"
-      ],
-      "milestoneTarget": 10000,
-      "starsToTarget": 73
-    },
-    {
-      "rank": 77,
-      "id": 66509131,
-      "fullName": "kubernetes/client-go",
-      "url": "https://github.com/kubernetes/client-go",
-      "description": "Go client for Kubernetes.",
-      "language": "Go",
-      "stars": 9926,
-      "createdAt": "2016-08-25T00:19:38Z",
-      "topics": [
-        "k8s-staging"
-      ],
-      "milestoneTarget": 10000,
-      "starsToTarget": 74
-    },
-    {
-      "rank": 78,
       "id": 541755332,
       "fullName": "hiddify/Hiddify-Manager",
       "url": "https://github.com/hiddify/Hiddify-Manager",
       "description": "Multi-user anti-filtering panel, with an effortless installation and supporting more than 20 protocols to circumvent filtering plus the telegram proxy. ",
       "language": "Shell",
-      "stars": 9924,
+      "stars": 9931,
       "createdAt": "2022-09-26T19:40:26Z",
       "topics": [
         "clash",
@@ -1605,10 +1510,59 @@
         "xray"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 76
+      "starsToTarget": 69
     },
     {
-      "rank": 79,
+      "rank": 76,
+      "id": 929868765,
+      "fullName": "LearningCircuit/local-deep-research",
+      "url": "https://github.com/LearningCircuit/local-deep-research",
+      "description": " ~95% on SimpleQA (e.g. Qwen3.6-27B on a 3090). Supports all local and cloud LLMs (llama.cpp, Ollama, Google, ...). 10+ search engines - arXiv, PubMed, your private documents. Everything Local & Encrypted.",
+      "language": "Python",
+      "stars": 9930,
+      "createdAt": "2025-02-09T15:41:32Z",
+      "topics": [
+        "academia",
+        "anthropic",
+        "arxiv",
+        "brave",
+        "deep-research",
+        "encryption",
+        "home-automation",
+        "homeserver",
+        "local",
+        "local-deep-research",
+        "local-llm",
+        "mistral",
+        "ollama",
+        "openai",
+        "pubmed",
+        "research",
+        "research-tool",
+        "retrieval-augmented-generation",
+        "searxng",
+        "self-hosted"
+      ],
+      "milestoneTarget": 10000,
+      "starsToTarget": 70
+    },
+    {
+      "rank": 77,
+      "id": 66509131,
+      "fullName": "kubernetes/client-go",
+      "url": "https://github.com/kubernetes/client-go",
+      "description": "Go client for Kubernetes.",
+      "language": "Go",
+      "stars": 9926,
+      "createdAt": "2016-08-25T00:19:38Z",
+      "topics": [
+        "k8s-staging"
+      ],
+      "milestoneTarget": 10000,
+      "starsToTarget": 74
+    },
+    {
+      "rank": 78,
       "id": 4994614,
       "fullName": "wpscanteam/wpscan",
       "url": "https://github.com/wpscanteam/wpscan",
@@ -1630,30 +1584,13 @@
       "starsToTarget": 76
     },
     {
-      "rank": 80,
-      "id": 716719284,
-      "fullName": "openbao/openbao",
-      "url": "https://github.com/openbao/openbao",
-      "description": "OpenBao is a software solution to manage, store, and distribute sensitive data including secrets, certificates, and keys.",
-      "language": "Go",
-      "stars": 9922,
-      "createdAt": "2023-11-09T18:17:33Z",
-      "topics": [
-        "go",
-        "secret-management",
-        "security"
-      ],
-      "milestoneTarget": 10000,
-      "starsToTarget": 78
-    },
-    {
-      "rank": 81,
+      "rank": 79,
       "id": 427166323,
       "fullName": "gyroflow/gyroflow",
       "url": "https://github.com/gyroflow/gyroflow",
       "description": "Video stabilization using gyroscope data",
       "language": "Rust",
-      "stars": 9920,
+      "stars": 9922,
       "createdAt": "2021-11-11T22:55:00Z",
       "topics": [
         "fpv",
@@ -1670,7 +1607,41 @@
         "video-processing"
       ],
       "milestoneTarget": 10000,
-      "starsToTarget": 80
+      "starsToTarget": 78
+    },
+    {
+      "rank": 80,
+      "id": 347277349,
+      "fullName": "tobymao/sqlglot",
+      "url": "https://github.com/tobymao/sqlglot",
+      "description": "Python SQL Parser and Transpiler",
+      "language": "Python",
+      "stars": 9922,
+      "createdAt": "2021-03-13T05:01:56Z",
+      "topics": [
+        "bigquery",
+        "clickhouse",
+        "databricks",
+        "duckdb",
+        "hive",
+        "mysql",
+        "optimizer",
+        "parser",
+        "postgres",
+        "presto",
+        "python",
+        "redshift",
+        "snowflake",
+        "spark",
+        "sql",
+        "sqlite",
+        "sqlparser",
+        "transpiler",
+        "trino",
+        "tsql"
+      ],
+      "milestoneTarget": 10000,
+      "starsToTarget": 78
     }
   ]
 }

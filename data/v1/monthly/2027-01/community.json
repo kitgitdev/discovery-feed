@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 1,
+  "kind": "community",
+  "generatedAt": "2027-01-01T09:57:22Z",
+  "window": {
+    "start": "2027-01-01T00:00:00Z",
+    "end": "2027-02-01T00:00:00Z"
+  },
+  "sources": {
+    "hacker-news": "ok",
+    "hello-github": "ok",
+    "linux-do": "unavailable",
+    "ruanyf-weekly": "ok",
+    "github-repository-metadata": "partial"
+  },
+  "items": [
+    {
+      "id": 1407990784,
+      "fullName": "0ldStaph/FloppoScope",
+      "description": "Browser-based floppy disk image analyzer: decode KryoFlux/SCP flux and raw sector images, browse FAT, ProDOS, Amiga, C64, Mac and other filesystems, spot copy-protection signs and bad sectors, find deleted files and unmapped data, and export to IMG/IMD/HFE. One HTML file, no install, nothing uploaded.",
+      "language": "HTML",
+      "stars": 84,
+      "createdAt": "2026-10-06T22:44:26Z",
+      "topics": [
+        "amiga",
+        "apple-ii",
+        "atari",
+        "commodore-64",
+        "emulation",
+        "fat12",
+        "floppy-disk-images",
+        "flux",
+        "gcr",
+        "greaseweazle",
+        "hxc",
+        "ibm-pc",
+        "kryoflux",
+        "macintosh",
+        "mfm",
+        "mfs",
+        "retrocomputing",
+        "scp",
+        "sharp-mz700",
+        "vintage-computing"
+      ],
+      "url": "https://github.com/0ldStaph/FloppoScope",
+      "communitySourceCount": 1,
+      "mentionCount": 1,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51143096",
+          "title": "1989 letter and EGA sprites found in unallocated sectors of Prince of Persia"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "id": 1511728143,
+      "fullName": "adriantips/thunderos",
+      "description": "A desktop operating system for x86-64 PCs on its own from-scratch kernel, no Linux inside. Runs Debian's programs as they are: Firefox, Minecraft, Wine.",
+      "language": "C",
+      "stars": 1,
+      "createdAt": "2026-12-25T19:17:51Z",
+      "topics": [
+        "asm",
+        "assembly",
+        "boltkernel",
+        "boltos",
+        "c",
+        "hobby",
+        "kernel",
+        "operating-system",
+        "os",
+        "osde",
+        "x86-64"
+      ],
+      "url": "https://github.com/adriantips/thunderos",
+      "communitySourceCount": 1,
+      "mentionCount": 1,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51143404",
+          "title": "Show HN: ThunderOS, x86-64 Operating System to Run Windows/Linux Apps"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "id": 1520239384,
+      "fullName": "anshghone44-dotcom/Delvy-demo",
+      "description": "AI local MCP gate verification and review before agentic and merged PRs. ",
+      "language": null,
+      "stars": 0,
+      "createdAt": "2027-01-01T06:22:53Z",
+      "topics": [
+        "agentic",
+        "agentic-ai",
+        "code-quality",
+        "code-review",
+        "code-review-assistant-active",
+        "developer-tools",
+        "devops",
+        "devtools",
+        "review"
+      ],
+      "url": "https://github.com/anshghone44-dotcom/Delvy-demo",
+      "communitySourceCount": 1,
+      "mentionCount": 1,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51143657",
+          "title": "Show HN: Delvy – local MCP gate for test integrity and review before agent PRs"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "id": 1515031146,
+      "fullName": "AshishBora/awesome-remote-instruments",
+      "description": "Curated catalog of 179 free remote-access real physical scientific instruments & hardware testbeds (telescopes, QPUs, tokamaks, synchrotrons, robotics, IoT, ocean observatories)",
+      "language": "Python",
+      "stars": 17,
+      "createdAt": "2026-12-28T11:27:43Z",
+      "topics": [
+        "astronomy",
+        "awesome-list",
+        "hardware",
+        "iot",
+        "open-science",
+        "physics",
+        "quantum-computing",
+        "robotics",
+        "scientific-instruments"
+      ],
+      "url": "https://github.com/AshishBora/awesome-remote-instruments",
+      "communitySourceCount": 1,
+      "mentionCount": 1,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51140900",
+          "title": "Show HN: Remote Instruments – 179 free physical scientific instruments"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "id": 184166340,
+      "fullName": "BinomialLLC/basis_universal",
+      "description": "Basis Universal GPU Texture Codec",
+      "language": "C++",
+      "stars": 3196,
+      "createdAt": "2019-04-30T00:59:14Z",
+      "topics": [
+        "compression",
+        "dds",
+        "gpu-texture-compression",
+        "image-processing",
+        "jpeg",
+        "ktx",
+        "mipmapping",
+        "png",
+        "qoi",
+        "texture-compression"
+      ],
+      "url": "https://github.com/BinomialLLC/basis_universal",
+      "communitySourceCount": 1,
+      "mentionCount": 1,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51142317",
+          "title": "Basis Universal v3.0.0"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "id": 1455879258,
+      "fullName": "pithings/unkernel",
+      "description": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
+      "language": "TypeScript",
+      "stars": 8141,
+      "createdAt": "2026-11-12T22:06:00Z",
+      "topics": [],
+      "url": "https://github.com/pithings/unkernel",
+      "communitySourceCount": 1,
+      "mentionCount": 1,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51140847",
+          "title": "Unkernel"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "id": 1490508481,
+      "fullName": "warpdotdev/open-factory-spec",
+      "description": "Open Factory Spec is an open, declarative specification for building software factories.",
+      "language": null,
+      "stars": 2064,
+      "createdAt": "2026-12-09T22:12:08Z",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "coding-agents",
+        "developer-tools",
+        "factories-as-code",
+        "open-specification",
+        "software-factory"
+      ],
+      "url": "https://github.com/warpdotdev/open-factory-spec",
+      "communitySourceCount": 1,
+      "mentionCount": 1,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51144247",
+          "title": "Open Factory Spec"
+        }
+      ],
+      "rank": 7
+    }
+  ],
+  "monthly": {
+    "status": "collecting",
+    "coveredFrom": "2027-01-01T09:57:02Z",
+    "asOf": "2027-01-01T09:57:21Z",
+    "observedDays": 1,
+    "sourceDays": {
+      "hacker-news": 1,
+      "hello-github": 1,
+      "linux-do": 0,
+      "ruanyf-weekly": 1,
+      "github-repository-metadata": 0
+    }
+  }
+}

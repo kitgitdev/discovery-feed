@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "new-stars",
-  "generatedAt": "2026-12-31T09:39:02Z",
+  "generatedAt": "2027-01-01T09:57:22Z",
   "window": {
     "start": "2026-12-01T00:00:00Z",
     "end": "2027-01-01T00:00:00Z"
@@ -375,7 +375,7 @@
     }
   ],
   "monthly": {
-    "status": "collecting",
+    "status": "final",
     "coveredFrom": "2026-12-04T12:33:15Z",
     "asOf": "2026-12-31T09:39:02Z",
     "observedDays": 28,

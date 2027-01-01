@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "community",
-  "generatedAt": "2026-12-31T09:38:33Z",
+  "generatedAt": "2027-01-01T09:57:02Z",
   "window": {
-    "start": "2026-12-24T09:38:33Z",
-    "end": "2026-12-31T09:38:33Z"
+    "start": "2026-12-25T09:57:02Z",
+    "end": "2027-01-01T09:57:02Z"
   },
   "sources": {
     "github-search": "ok",
@@ -17,26 +17,21 @@
   "items": [
     {
       "rank": 1,
-      "id": 1189671154,
-      "fullName": "google/GNM",
-      "url": "https://github.com/google/GNM",
-      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "language": "Python",
-      "stars": 11709,
-      "createdAt": "2026-03-23T14:54:38Z",
-      "topics": [
-        "3dmm",
-        "digital-human",
-        "gnm",
-        "parametric-model"
-      ],
+      "id": 1455879258,
+      "fullName": "pithings/unkernel",
+      "url": "https://github.com/pithings/unkernel",
+      "description": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
+      "language": "TypeScript",
+      "stars": 8141,
+      "createdAt": "2026-11-12T22:06:00Z",
+      "topics": [],
       "communitySourceCount": 2,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51125478",
-          "title": "GNM: Google's Parametric Human Models"
+          "url": "https://news.ycombinator.com/item?id=51140847",
+          "title": "Unkernel"
         },
         {
           "source": "hello-github",
@@ -54,7 +49,7 @@
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "language": "Dart",
-      "stars": 86644,
+      "stars": 87945,
       "createdAt": "2026-10-25T08:09:52Z",
       "topics": [
         "ai-agent",
@@ -71,7 +66,7 @@
       ],
       "communitySourceCount": 1,
       "starsGained7d": {
-        "value": 11142,
+        "value": 10014,
         "estimated": false,
         "source": "oss-radar",
         "url": "https://ossradar.net/repo/ccch1mneyyy/dsh-Go"
@@ -83,8 +78,7 @@
           "title": "HelloGitHub 第 129 期"
         }
       ],
-      "streakDays": 4,
-      "rankChange": -1
+      "streakDays": 5
     },
     {
       "rank": 3,
@@ -93,7 +87,7 @@
       "url": "https://github.com/wrong-nebula/sculta",
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "language": "Rust",
-      "stars": 42830,
+      "stars": 43304,
       "createdAt": "2026-12-02T18:09:07Z",
       "topics": [
         "3d",
@@ -107,10 +101,10 @@
       ],
       "communitySourceCount": 1,
       "starsGained7d": {
-        "value": 5707,
+        "value": 4850,
         "estimated": false,
-        "source": "github-snapshots",
-        "baselineAt": "2026-12-24T09:01:47Z"
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/wrong-nebula/sculta"
       },
       "mentions": [
         {
@@ -119,8 +113,7 @@
           "title": "HelloGitHub 第 129 期"
         }
       ],
-      "streakDays": 4,
-      "rankChange": -1
+      "streakDays": 5
     },
     {
       "rank": 4,
@@ -129,7 +122,7 @@
       "url": "https://github.com/LewisOrton/tailremote",
       "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
       "language": "C",
-      "stars": 20703,
+      "stars": 20980,
       "createdAt": "2026-12-02T11:33:28Z",
       "topics": [
         "hevc",
@@ -148,7 +141,7 @@
       ],
       "communitySourceCount": 1,
       "starsGained7d": {
-        "value": 4408,
+        "value": 4175,
         "estimated": false,
         "source": "oss-radar",
         "url": "https://ossradar.net/repo/LewisOrton/tailremote"
@@ -160,8 +153,7 @@
           "title": "HelloGitHub 第 129 期"
         }
       ],
-      "streakDays": 4,
-      "rankChange": -1
+      "streakDays": 5
     },
     {
       "rank": 5,
@@ -170,12 +162,12 @@
       "url": "https://github.com/heydamir/unslop",
       "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
       "language": "JavaScript",
-      "stars": 35801,
+      "stars": 36128,
       "createdAt": "2026-10-29T15:41:21Z",
       "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": {
-        "value": 2156,
+        "value": 2228,
         "estimated": false,
         "source": "oss-radar",
         "url": "https://ossradar.net/repo/heydamir/unslop"
@@ -187,8 +179,7 @@
           "title": "HelloGitHub 第 129 期"
         }
       ],
-      "streakDays": 4,
-      "rankChange": -1
+      "streakDays": 5
     },
     {
       "rank": 6,
@@ -197,7 +188,7 @@
       "url": "https://github.com/blader/humanizer",
       "description": "Agent skill that removes signs of AI-generated writing from text",
       "language": null,
-      "stars": 86182,
+      "stars": 86389,
       "createdAt": "2026-01-18T05:30:15Z",
       "topics": [
         "agent-skills",
@@ -216,7 +207,7 @@
       ],
       "communitySourceCount": 1,
       "starsGained7d": {
-        "value": 1959,
+        "value": 1930,
         "estimated": false,
         "source": "oss-radar",
         "url": "https://ossradar.net/repo/blader/humanizer"
@@ -228,8 +219,7 @@
           "title": "HelloGitHub 第 129 期"
         }
       ],
-      "streakDays": 4,
-      "rankChange": -1
+      "streakDays": 5
     },
     {
       "rank": 7,
@@ -238,7 +228,7 @@
       "url": "https://github.com/ersinkoc/phonebox",
       "description": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 languages. USB or paired Wi-Fi; no root, no account, no cloud.",
       "language": "JavaScript",
-      "stars": 21362,
+      "stars": 21598,
       "createdAt": "2026-11-07T16:45:16Z",
       "topics": [
         "ai-coding",
@@ -264,7 +254,7 @@
       ],
       "communitySourceCount": 1,
       "starsGained7d": {
-        "value": 1709,
+        "value": 1776,
         "estimated": false,
         "source": "oss-radar",
         "url": "https://ossradar.net/repo/ersinkoc/phonebox"
@@ -276,8 +266,7 @@
           "title": "HelloGitHub 第 129 期"
         }
       ],
-      "streakDays": 4,
-      "rankChange": -1
+      "streakDays": 5
     },
     {
       "rank": 8,
@@ -286,7 +275,7 @@
       "url": "https://github.com/career-ops-hq/career-ops",
       "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
       "language": "JavaScript",
-      "stars": 91875,
+      "stars": 92089,
       "createdAt": "2026-04-04T18:21:18Z",
       "topics": [
         "agent-skills",
@@ -312,7 +301,7 @@
       ],
       "communitySourceCount": 1,
       "starsGained7d": {
-        "value": 1350,
+        "value": 1414,
         "estimated": false,
         "source": "oss-radar",
         "url": "https://ossradar.net/repo/career-ops-hq/career-ops"
@@ -324,94 +313,35 @@
           "title": "HelloGitHub 第 129 期"
         }
       ],
-      "streakDays": 1,
-      "rankChange": "new"
+      "streakDays": 2
     },
     {
       "rank": 9,
-      "id": 725205304,
-      "fullName": "unslothai/unsloth",
-      "url": "https://github.com/unslothai/unsloth",
-      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "id": 1301140808,
+      "fullName": "img2threejs/img2threejs",
+      "url": "https://github.com/img2threejs/img2threejs",
+      "description": "Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D.",
       "language": "Python",
-      "stars": 86123,
-      "createdAt": "2023-11-29T16:50:09Z",
+      "stars": 24449,
+      "createdAt": "2026-07-15T02:58:39Z",
       "topics": [
-        "agent",
-        "ai",
-        "chatgpt",
-        "deepseek",
-        "fine-tuning",
-        "gemma",
-        "image-generation",
-        "llama",
-        "llm",
-        "llms",
-        "openai",
-        "python",
-        "qwen",
-        "reinforcement-learning",
-        "self-hosted",
-        "stable-diffusion",
-        "text-to-speech",
-        "tts",
-        "ui",
-        "unsloth"
-      ],
-      "communitySourceCount": 1,
-      "starsGained7d": {
-        "value": 968,
-        "estimated": false,
-        "source": "oss-radar",
-        "url": "https://ossradar.net/repo/unslothai/unsloth"
-      },
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51129535",
-          "title": "Run and train LLMs and diffusion models locally"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 10,
-      "id": 1145022970,
-      "fullName": "HBAI-Ltd/Toonflow-app",
-      "url": "https://github.com/HBAI-Ltd/Toonflow-app",
-      "description": "短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible, with a canvas-based approach similar to LibTV and TapNow.",
-      "language": "TypeScript",
-      "stars": 25982,
-      "createdAt": "2026-01-29T10:25:45Z",
-      "topics": [
+        "3d",
         "ai-agents",
-        "ai-comic",
-        "ai-content-creation",
-        "ai-filmmaking",
-        "ai-short-drama",
-        "generative-ai",
-        "image-generation",
-        "image-to-video",
-        "infinite-canvas",
-        "libtv",
-        "motion-comics",
-        "node-based-editor",
-        "open-source",
-        "short-drama",
-        "storyboarding",
-        "tapnow",
-        "text-to-image",
-        "text-to-video",
-        "video-generation",
-        "workflow-automation"
+        "claude-code",
+        "computer-graphics",
+        "generative",
+        "image-to-3d",
+        "procedural-generation",
+        "threejs",
+        "typescript",
+        "webgl"
       ],
       "communitySourceCount": 1,
       "starsGained7d": {
-        "value": 763,
+        "value": 638,
         "estimated": false,
         "source": "oss-radar",
-        "url": "https://ossradar.net/repo/HBAI-Ltd/Toonflow-app"
+        "url": "https://ossradar.net/repo/img2threejs/img2threejs"
       },
       "mentions": [
         {
@@ -424,13 +354,113 @@
       "rankChange": "new"
     },
     {
+      "rank": 10,
+      "id": 1490508481,
+      "fullName": "warpdotdev/open-factory-spec",
+      "url": "https://github.com/warpdotdev/open-factory-spec",
+      "description": "Open Factory Spec is an open, declarative specification for building software factories.",
+      "language": null,
+      "stars": 2064,
+      "createdAt": "2026-12-09T22:12:08Z",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "coding-agents",
+        "developer-tools",
+        "factories-as-code",
+        "open-specification",
+        "software-factory"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": {
+        "value": 161,
+        "estimated": false,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/warpdotdev/open-factory-spec"
+      },
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51144247",
+          "title": "Open Factory Spec"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
       "rank": 11,
+      "id": 1407990784,
+      "fullName": "0ldStaph/FloppoScope",
+      "url": "https://github.com/0ldStaph/FloppoScope",
+      "description": "Browser-based floppy disk image analyzer: decode KryoFlux/SCP flux and raw sector images, browse FAT, ProDOS, Amiga, C64, Mac and other filesystems, spot copy-protection signs and bad sectors, find deleted files and unmapped data, and export to IMG/IMD/HFE. One HTML file, no install, nothing uploaded.",
+      "language": "HTML",
+      "stars": 84,
+      "createdAt": "2026-10-06T22:44:26Z",
+      "topics": [
+        "amiga",
+        "apple-ii",
+        "atari",
+        "commodore-64",
+        "emulation",
+        "fat12",
+        "floppy-disk-images",
+        "flux",
+        "gcr",
+        "greaseweazle",
+        "hxc",
+        "ibm-pc",
+        "kryoflux",
+        "macintosh",
+        "mfm",
+        "mfs",
+        "retrocomputing",
+        "scp",
+        "sharp-mz700",
+        "vintage-computing"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51143096",
+          "title": "1989 letter and EGA sprites found in unallocated sectors of Prince of Persia"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 12,
+      "id": 1507612198,
+      "fullName": "0xB1a60/morodb",
+      "url": "https://github.com/0xB1a60/morodb",
+      "description": "Multi-writer JSON document database built on object storage, with no extra servers to coordinate it.",
+      "language": "Go",
+      "stars": 2,
+      "createdAt": "2026-12-22T19:04:02Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51138400",
+          "title": "Morodb – JSON database on S3 with many writers and no coordinator"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 13,
       "id": 1427599120,
       "fullName": "132465798a/zx-study",
       "url": "https://github.com/132465798a/zx-study",
       "description": "🎓 正贤学习平台｜小学 1-6 年级语文 · 数学 · 英语｜✏️ 离线练习 · 📝 模拟考试 · 📕 错题本 · 📊 学习统计 · 🈶 汉字笔顺 · 🎧 英语听力 · 🖨️ 线下组卷与 PDF 打印｜Electron + Vue 3 + SQLite",
       "language": "TypeScript",
-      "stars": 1150,
+      "stars": 1184,
       "createdAt": "2026-10-20T21:50:03Z",
       "topics": [
         "desktop-app",
@@ -450,17 +480,17 @@
           "title": "HelloGitHub 第 129 期"
         }
       ],
-      "streakDays": 4,
+      "streakDays": 5,
       "rankChange": -2
     },
     {
-      "rank": 12,
+      "rank": 14,
       "id": 1124708744,
       "fullName": "291-Group/LAN-Orangutan",
       "url": "https://github.com/291-Group/LAN-Orangutan",
       "description": "LAN-Orangutan is a self-hosted network discovery tool. Find every device on your LAN, label and group them, snapshot your network and compare it later, and get flagged when something unexpected shows up. Single binary, no setup, Tailscale support built in. Built by 291 Group.",
       "language": "Go",
-      "stars": 1331,
+      "stars": 1333,
       "createdAt": "2025-12-29T13:32:02Z",
       "topics": [
         "cli",
@@ -491,126 +521,17 @@
           "title": "HelloGitHub 第 129 期"
         }
       ],
-      "streakDays": 4,
+      "streakDays": 5,
       "rankChange": -2
     },
     {
-      "rank": 13,
-      "id": 1517026313,
-      "fullName": "3kh0/portal-2-web",
-      "url": "https://github.com/3kh0/portal-2-web",
-      "description": "This is the actual Source engine compiled to WebAssembly. This is not a remake nor is it some kind of Valve's C++ goes in, a browser tab with Wheatley calling you a fatty comes out.",
-      "language": "C++",
-      "stars": 15,
-      "createdAt": "2026-12-29T18:16:35Z",
-      "topics": [],
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51129580",
-          "title": "Portal 2 Web"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 14,
-      "id": 1516880816,
-      "fullName": "7ucina/yaruo-aa-base",
-      "url": "https://github.com/7ucina/yaruo-aa-base",
-      "description": "Character-level 2D-RoPE language models for Japanese Shift_JIS ASCII Art (195M & 63M)",
-      "language": "Python",
-      "stars": 4,
-      "createdAt": "2026-12-29T16:19:48Z",
-      "topics": [],
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51126358",
-          "title": "Yaruo-AA-Base: Language Models for Shift_JIS ASCII Art"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
       "rank": 15,
-      "id": 1518989305,
-      "fullName": "aashsach/bloodstream",
-      "url": "https://github.com/aashsach/bloodstream",
-      "description": "Real-time voice agents in Blood, inspired by Pipecat. Stream speech, handle interruptions and manage multi-turn conversations.",
-      "language": "Python",
-      "stars": 3,
-      "createdAt": "2026-12-31T04:23:01Z",
-      "topics": [
-        "audio-processing",
-        "blood-lang",
-        "cartesia",
-        "deepgram",
-        "elevenlabs",
-        "openai",
-        "protobuf",
-        "speech-to-text",
-        "text-to-speech",
-        "voice-agents",
-        "voice-ai",
-        "webrtc",
-        "websocket"
-      ],
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51130080",
-          "title": "Bloodstream: Real-time voice agents in Blood"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 16,
-      "id": 1517354846,
-      "fullName": "Abdullahbinaqeel/Terminal-Themes",
-      "url": "https://github.com/Abdullahbinaqeel/Terminal-Themes",
-      "description": "40 illustrated themes for Windows Terminal, PowerShell and Claude Code. Switch with one command.",
-      "language": "C#",
-      "stars": 0,
-      "createdAt": "2026-12-29T23:55:42Z",
-      "topics": [
-        "claude-code",
-        "powershell",
-        "prompt",
-        "terminal-themes",
-        "windows-11",
-        "windows-terminal"
-      ],
-      "communitySourceCount": 1,
-      "starsGained7d": null,
-      "mentions": [
-        {
-          "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51127782",
-          "title": "Show HN: Illustrated themes for Windows Terminal and Mac terminals"
-        }
-      ],
-      "streakDays": 1,
-      "rankChange": "new"
-    },
-    {
-      "rank": 17,
       "id": 799527113,
       "fullName": "abhinavxd/libredesk",
       "url": "https://github.com/abhinavxd/libredesk",
       "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
       "language": "Go",
-      "stars": 5914,
+      "stars": 5928,
       "createdAt": "2024-05-12T12:14:24Z",
       "topics": [
         "ai-agent",
@@ -641,17 +562,17 @@
           "title": "HelloGitHub 第 129 期"
         }
       ],
-      "streakDays": 4,
-      "rankChange": -6
+      "streakDays": 5,
+      "rankChange": 2
     },
     {
-      "rank": 18,
+      "rank": 16,
       "id": 1485453993,
       "fullName": "Aditya1404Sal/wasmdroid",
       "url": "https://github.com/Aditya1404Sal/wasmdroid",
       "description": "📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: pick your Android, drop in an APK, and it runs.",
       "language": "Go",
-      "stars": 2929,
+      "stars": 2958,
       "createdAt": "2026-12-06T06:16:11Z",
       "topics": [
         "android",
@@ -676,26 +597,103 @@
           "title": "HelloGitHub 第 129 期"
         }
       ],
-      "streakDays": 4,
-      "rankChange": -4
+      "streakDays": 5,
+      "rankChange": 2
+    },
+    {
+      "rank": 17,
+      "id": 1511728143,
+      "fullName": "adriantips/thunderos",
+      "url": "https://github.com/adriantips/thunderos",
+      "description": "A desktop operating system for x86-64 PCs on its own from-scratch kernel, no Linux inside. Runs Debian's programs as they are: Firefox, Minecraft, Wine.",
+      "language": "C",
+      "stars": 1,
+      "createdAt": "2026-12-25T19:17:51Z",
+      "topics": [
+        "asm",
+        "assembly",
+        "boltkernel",
+        "boltos",
+        "c",
+        "hobby",
+        "kernel",
+        "operating-system",
+        "os",
+        "osde",
+        "x86-64"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51143404",
+          "title": "Show HN: ThunderOS, x86-64 Operating System to Run Windows/Linux Apps"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 18,
+      "id": 1137883254,
+      "fullName": "andyrewlee/awesome-agent-orchestrators",
+      "url": "https://github.com/andyrewlee/awesome-agent-orchestrators",
+      "description": "List of agent orchestrators",
+      "language": null,
+      "stars": 2652,
+      "createdAt": "2026-01-20T01:00:32Z",
+      "topics": [
+        "agent-coordination",
+        "agent-orchestration",
+        "agent-swarm",
+        "agentic-ai",
+        "ai-agents",
+        "ai-coding",
+        "ai-orchestration",
+        "awesome",
+        "awesome-list",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "gemini-cli",
+        "git-worktree",
+        "multi-agent-systems",
+        "opencode",
+        "parallel-agents",
+        "ralph-loop",
+        "ralph-wiggum",
+        "vibe-coding"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51139176",
+          "title": "Awesome Agent Orchestrators"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
     },
     {
       "rank": 19,
-      "id": 1438103412,
-      "fullName": "arashnikoo/WinSpotLight",
-      "url": "https://github.com/arashnikoo/WinSpotLight",
-      "description": null,
-      "language": "C#",
+      "id": 1519653486,
+      "fullName": "Anharmoniclabs/APieceofthePi",
+      "url": "https://github.com/Anharmoniclabs/APieceofthePi",
+      "description": "paper / test ",
+      "language": "TeX",
       "stars": 0,
-      "createdAt": "2026-10-29T07:45:59Z",
+      "createdAt": "2026-12-31T15:48:51Z",
       "topics": [],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51127340",
-          "title": "I needed Mac's Spotlight for Windows, so I decided to create one"
+          "url": "https://news.ycombinator.com/item?id=51135894",
+          "title": "I used a Raspberry Pi 5's image processor to train a neural network"
         }
       ],
       "streakDays": 1,
@@ -703,27 +701,31 @@
     },
     {
       "rank": 20,
-      "id": 1518107089,
-      "fullName": "arsh-infinity/pythagorean-circle",
-      "url": "https://github.com/arsh-infinity/pythagorean-circle",
-      "description": "Helps you find what real people would notice in your work, and the AI missed.",
-      "language": "JavaScript",
-      "stars": 1,
-      "createdAt": "2026-12-30T13:08:35Z",
+      "id": 1520239384,
+      "fullName": "anshghone44-dotcom/Delvy-demo",
+      "url": "https://github.com/anshghone44-dotcom/Delvy-demo",
+      "description": "AI local MCP gate verification and review before agentic and merged PRs. ",
+      "language": null,
+      "stars": 0,
+      "createdAt": "2027-01-01T06:22:53Z",
       "topics": [
-        "agent-skills",
-        "ai-review",
-        "claude-code-plugin",
-        "claude-code-skills",
-        "claude-skills"
+        "agentic",
+        "agentic-ai",
+        "code-quality",
+        "code-review",
+        "code-review-assistant-active",
+        "developer-tools",
+        "devops",
+        "devtools",
+        "review"
       ],
       "communitySourceCount": 1,
       "starsGained7d": null,
       "mentions": [
         {
           "source": "hacker-news",
-          "url": "https://news.ycombinator.com/item?id=51127682",
-          "title": "Ask HN: Has your AI missed things People spotted easily?"
+          "url": "https://news.ycombinator.com/item?id=51143657",
+          "title": "Show HN: Delvy – local MCP gate for test integrity and review before agent PRs"
         }
       ],
       "streakDays": 1,

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "community",
-  "generatedAt": "2026-12-31T09:39:02Z",
+  "generatedAt": "2027-01-01T09:57:22Z",
   "window": {
     "start": "2026-12-01T00:00:00Z",
     "end": "2027-01-01T00:00:00Z"
@@ -775,7 +775,7 @@
     }
   ],
   "monthly": {
-    "status": "collecting",
+    "status": "final",
     "coveredFrom": "2026-12-06T00:59:38Z",
     "asOf": "2026-12-31T09:39:01Z",
     "observedDays": 26,
