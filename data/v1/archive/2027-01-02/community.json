@@ -1,0 +1,722 @@
+{
+  "schemaVersion": 1,
+  "kind": "community",
+  "generatedAt": "2027-01-02T09:23:57Z",
+  "window": {
+    "start": "2026-12-26T09:23:57Z",
+    "end": "2027-01-02T09:23:57Z"
+  },
+  "sources": {
+    "github-search": "ok",
+    "hacker-news": "ok",
+    "hello-github": "ok",
+    "linux-do": "unavailable",
+    "oss-radar": "ok",
+    "github-repository-metadata": "partial"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "id": 1432967563,
+      "fullName": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "language": "Dart",
+      "stars": 89354,
+      "createdAt": "2026-10-25T08:09:52Z",
+      "topics": [
+        "ai-agent",
+        "android",
+        "android-app",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-tui",
+        "flutter",
+        "llm"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": {
+        "value": 9350,
+        "estimated": false,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/ccch1mneyyy/dsh-Go"
+      },
+      "mentions": [
+        {
+          "source": "hello-github",
+          "url": "https://hellogithub.com/periodical/volume/129",
+          "title": "HelloGitHub 第 129 期"
+        }
+      ],
+      "streakDays": 6,
+      "rankChange": 1
+    },
+    {
+      "rank": 2,
+      "id": 1481116531,
+      "fullName": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "language": "Rust",
+      "stars": 43935,
+      "createdAt": "2026-12-02T18:09:07Z",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": {
+        "value": 4377,
+        "estimated": false,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/wrong-nebula/sculta"
+      },
+      "mentions": [
+        {
+          "source": "hello-github",
+          "url": "https://hellogithub.com/periodical/volume/129",
+          "title": "HelloGitHub 第 129 期"
+        }
+      ],
+      "streakDays": 6,
+      "rankChange": 1
+    },
+    {
+      "rank": 3,
+      "id": 1480643791,
+      "fullName": "LewisOrton/tailremote",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+      "language": "C",
+      "stars": 21286,
+      "createdAt": "2026-12-02T11:33:28Z",
+      "topics": [
+        "hevc",
+        "hyprland",
+        "linux",
+        "low-latency",
+        "macos",
+        "omarchy",
+        "remote-desktop",
+        "screen-sharing",
+        "self-hosted",
+        "tailscale",
+        "virtual-display",
+        "webrtc",
+        "windows"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": {
+        "value": 3744,
+        "estimated": false,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/LewisOrton/tailremote"
+      },
+      "mentions": [
+        {
+          "source": "hello-github",
+          "url": "https://hellogithub.com/periodical/volume/129",
+          "title": "HelloGitHub 第 129 期"
+        }
+      ],
+      "streakDays": 6,
+      "rankChange": 1
+    },
+    {
+      "rank": 4,
+      "id": 1438623288,
+      "fullName": "heydamir/unslop",
+      "url": "https://github.com/heydamir/unslop",
+      "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+      "language": "JavaScript",
+      "stars": 36448,
+      "createdAt": "2026-10-29T15:41:21Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": {
+        "value": 2350,
+        "estimated": false,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/heydamir/unslop"
+      },
+      "mentions": [
+        {
+          "source": "hello-github",
+          "url": "https://hellogithub.com/periodical/volume/129",
+          "title": "HelloGitHub 第 129 期"
+        }
+      ],
+      "streakDays": 6,
+      "rankChange": 1
+    },
+    {
+      "rank": 5,
+      "id": 1136666433,
+      "fullName": "blader/humanizer",
+      "url": "https://github.com/blader/humanizer",
+      "description": "Agent skill that removes signs of AI-generated writing from text",
+      "language": null,
+      "stars": 86633,
+      "createdAt": "2026-01-18T05:30:15Z",
+      "topics": [
+        "agent-skills",
+        "ai-humanizer",
+        "ai-writing",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "cursor",
+        "humanize-ai-text",
+        "humanizer",
+        "llm",
+        "prompt-engineering",
+        "writing-tools"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": {
+        "value": 1928,
+        "estimated": false,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/blader/humanizer"
+      },
+      "mentions": [
+        {
+          "source": "hello-github",
+          "url": "https://hellogithub.com/periodical/volume/129",
+          "title": "HelloGitHub 第 129 期"
+        }
+      ],
+      "streakDays": 6,
+      "rankChange": 1
+    },
+    {
+      "rank": 6,
+      "id": 1449548089,
+      "fullName": "ersinkoc/phonebox",
+      "url": "https://github.com/ersinkoc/phonebox",
+      "description": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 languages. USB or paired Wi-Fi; no root, no account, no cloud.",
+      "language": "JavaScript",
+      "stars": 21810,
+      "createdAt": "2026-11-07T16:45:16Z",
+      "topics": [
+        "ai-coding",
+        "android",
+        "claude-code",
+        "codex",
+        "control-deck",
+        "dashboard",
+        "desk-panel",
+        "dotnet",
+        "home-assistant",
+        "linux",
+        "macos",
+        "mqtt",
+        "old-phone",
+        "self-hosted",
+        "stream-deck",
+        "system-monitor",
+        "tailscale",
+        "webhooks",
+        "widgets",
+        "windows"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": {
+        "value": 1793,
+        "estimated": false,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/ersinkoc/phonebox"
+      },
+      "mentions": [
+        {
+          "source": "hello-github",
+          "url": "https://hellogithub.com/periodical/volume/129",
+          "title": "HelloGitHub 第 129 期"
+        }
+      ],
+      "streakDays": 6,
+      "rankChange": 1
+    },
+    {
+      "rank": 7,
+      "id": 1201476594,
+      "fullName": "career-ops-hq/career-ops",
+      "url": "https://github.com/career-ops-hq/career-ops",
+      "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
+      "language": "JavaScript",
+      "stars": 92346,
+      "createdAt": "2026-04-04T18:21:18Z",
+      "topics": [
+        "agent-skills",
+        "ai-agent",
+        "ai-job-search",
+        "ats",
+        "career-ops",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-plugin",
+        "cover-letter",
+        "gemini-cli-extension",
+        "good-first-issue",
+        "interview-preparation",
+        "job-application",
+        "job-board",
+        "job-hunting",
+        "job-search",
+        "job-search-tools",
+        "mcp",
+        "open-source",
+        "resume"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": {
+        "value": 1499,
+        "estimated": false,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/career-ops-hq/career-ops"
+      },
+      "mentions": [
+        {
+          "source": "hello-github",
+          "url": "https://hellogithub.com/periodical/volume/129",
+          "title": "HelloGitHub 第 129 期"
+        }
+      ],
+      "streakDays": 3,
+      "rankChange": 1
+    },
+    {
+      "rank": 8,
+      "id": 1461163610,
+      "fullName": "microsoft/FreeHand",
+      "url": "https://github.com/microsoft/FreeHand",
+      "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+      "language": "Python",
+      "stars": 15694,
+      "createdAt": "2026-11-17T09:07:41Z",
+      "topics": [
+        "agent-harness",
+        "agentopt",
+        "ai-agents",
+        "cli",
+        "coding-agent",
+        "llm-agents",
+        "terminal-agent"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": {
+        "value": 874,
+        "estimated": false,
+        "source": "oss-radar",
+        "url": "https://ossradar.net/repo/microsoft/FreeHand"
+      },
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51156633",
+          "title": "Freehand: An agent harness that leaves the decisions to the model"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 9,
+      "id": 1512202723,
+      "fullName": "0xARYA/bet365-solver",
+      "url": "https://github.com/0xARYA/bet365-solver",
+      "description": "Generates bet365's X-Net-Sync-Term header in pure Rust, and a decompiler for it's JS VM",
+      "language": "Rust",
+      "stars": 11,
+      "createdAt": "2026-12-26T06:38:49Z",
+      "topics": [
+        "anti-bot",
+        "bet365",
+        "browser-fingerprinting",
+        "decompiler",
+        "deobfuscation",
+        "devirtualization",
+        "disassembler",
+        "javascript",
+        "oxc",
+        "reverse-engineering",
+        "rust",
+        "virtual-machine"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51152264",
+          "title": "Show HN: Reverse engineering bet365's bytecode VM and integrity header in Rust"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 10,
+      "id": 810861466,
+      "fullName": "0xPlaygrounds/rig",
+      "url": "https://github.com/0xPlaygrounds/rig",
+      "description": "⚙️🦀 Build modular and scalable LLM Applications in Rust",
+      "language": "Rust",
+      "stars": 9595,
+      "createdAt": "2024-06-05T13:42:28Z",
+      "topics": [
+        "agent",
+        "ai",
+        "artificial-intelligence",
+        "automation",
+        "generative-ai",
+        "large-language-model",
+        "llm",
+        "llmops",
+        "rust",
+        "scalable-ai"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51153201",
+          "title": "Rig: Harness: Rust library for writing AI agents, and a coding agent on top"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 11,
+      "id": 1427599120,
+      "fullName": "132465798a/zx-study",
+      "url": "https://github.com/132465798a/zx-study",
+      "description": "🎓 正贤学习平台｜小学 1-6 年级语文 · 数学 · 英语｜✏️ 离线练习 · 📝 模拟考试 · 📕 错题本 · 📊 学习统计 · 🈶 汉字笔顺 · 🎧 英语听力 · 🖨️ 线下组卷与 PDF 打印｜Electron + Vue 3 + SQLite",
+      "language": "TypeScript",
+      "stars": 1207,
+      "createdAt": "2026-10-20T21:50:03Z",
+      "topics": [
+        "desktop-app",
+        "education",
+        "electron",
+        "primary-school",
+        "sqlite",
+        "typescript",
+        "vue3"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hello-github",
+          "url": "https://hellogithub.com/periodical/volume/129",
+          "title": "HelloGitHub 第 129 期"
+        }
+      ],
+      "streakDays": 6,
+      "rankChange": 2
+    },
+    {
+      "rank": 12,
+      "id": 1124708744,
+      "fullName": "291-Group/LAN-Orangutan",
+      "url": "https://github.com/291-Group/LAN-Orangutan",
+      "description": "LAN-Orangutan is a self-hosted network discovery tool. Find every device on your LAN, label and group them, snapshot your network and compare it later, and get flagged when something unexpected shows up. Single binary, no setup, Tailscale support built in. Built by 291 Group.",
+      "language": "Go",
+      "stars": 1341,
+      "createdAt": "2025-12-29T13:32:02Z",
+      "topics": [
+        "cli",
+        "device-discovery",
+        "golang",
+        "homelab",
+        "internet-of-things",
+        "lan",
+        "network-discovery",
+        "network-monitoring",
+        "network-monitoring-tool",
+        "network-scanner",
+        "networking",
+        "nmap",
+        "security",
+        "self-hosted",
+        "selfhosted",
+        "tailscale",
+        "tailscale-network",
+        "web-dashboard"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hello-github",
+          "url": "https://hellogithub.com/periodical/volume/129",
+          "title": "HelloGitHub 第 129 期"
+        }
+      ],
+      "streakDays": 6,
+      "rankChange": 2
+    },
+    {
+      "rank": 13,
+      "id": 1509464033,
+      "fullName": "aabiji/page",
+      "url": "https://github.com/aabiji/page",
+      "description": "Ebook reader",
+      "language": "TypeScript",
+      "stars": 1,
+      "createdAt": "2026-12-24T01:39:05Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51152673",
+          "title": "Show HN: Page, a stupid simple eBook reader"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 14,
+      "id": 857307239,
+      "fullName": "abetusk/neatocal",
+      "url": "https://github.com/abetusk/neatocal",
+      "description": "A single page printable calendar",
+      "language": "JavaScript",
+      "stars": 890,
+      "createdAt": "2024-09-14T09:56:51Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51154224",
+          "title": "NeatoCal: Full year, single page, printable calendar"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 15,
+      "id": 799527113,
+      "fullName": "abhinavxd/libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "language": "Go",
+      "stars": 5942,
+      "createdAt": "2024-05-12T12:14:24Z",
+      "topics": [
+        "ai-agent",
+        "chat-widget",
+        "customer-service",
+        "customer-success",
+        "customer-support",
+        "customer-support-automation",
+        "golang",
+        "helpcenter",
+        "helpdesk",
+        "intercom",
+        "knowledge-base",
+        "livechat",
+        "omnichannel",
+        "self-hosted",
+        "support",
+        "ticketing-system",
+        "vue",
+        "zendesk"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hello-github",
+          "url": "https://hellogithub.com/periodical/volume/129",
+          "title": "HelloGitHub 第 129 期"
+        }
+      ],
+      "streakDays": 6
+    },
+    {
+      "rank": 16,
+      "id": 640790165,
+      "fullName": "abhiTronix/Orthotile",
+      "url": "https://github.com/abhiTronix/Orthotile",
+      "description": "Tile huge GeoTIFFs and orthomosaics, run any model, and get one georeferenced map back. Framework agnostic, low memory.",
+      "language": "Python",
+      "stars": 0,
+      "createdAt": "2023-05-15T06:17:34Z",
+      "topics": [
+        "aerial-imagery",
+        "computer-vision",
+        "deep-learning",
+        "drone",
+        "geospatial",
+        "geotiff",
+        "gis",
+        "image-segmentation",
+        "image-stitching",
+        "large-image",
+        "machine-learning",
+        "object-detection",
+        "orthomosaic",
+        "photogrammetry",
+        "python",
+        "rasterio",
+        "remote-sensing",
+        "satellite-imagery",
+        "semantic-segmentation",
+        "tiling"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51157148",
+          "title": "Show HN: Orthotile – Run any model on 20,000px aerial images too big for memory"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 17,
+      "id": 1520748941,
+      "fullName": "ActuallyFlamey/Onioninator",
+      "url": "https://github.com/ActuallyFlamey/Onioninator",
+      "description": "Simple GUI Tor-based VPN application",
+      "language": "Rust",
+      "stars": 3,
+      "createdAt": "2027-01-01T16:35:38Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51153804",
+          "title": "Onioninator: Tor routing GUI for Linux (Rust and Kirigami)"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 18,
+      "id": 1485453993,
+      "fullName": "Aditya1404Sal/wasmdroid",
+      "url": "https://github.com/Aditya1404Sal/wasmdroid",
+      "description": "📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: pick your Android, drop in an APK, and it runs.",
+      "language": "Go",
+      "stars": 3004,
+      "createdAt": "2026-12-06T06:16:11Z",
+      "topics": [
+        "android",
+        "android-emulator",
+        "apk",
+        "arm64",
+        "browser",
+        "jit",
+        "lineageos",
+        "linux-kernel",
+        "unkernel",
+        "wasm",
+        "webassembly",
+        "webgl2"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hello-github",
+          "url": "https://hellogithub.com/periodical/volume/129",
+          "title": "HelloGitHub 第 129 期"
+        }
+      ],
+      "streakDays": 6,
+      "rankChange": -2
+    },
+    {
+      "rank": 19,
+      "id": 1188718672,
+      "fullName": "agegr/pi-web",
+      "url": "https://github.com/agegr/pi-web",
+      "description": "Web UI for the pi coding agent",
+      "language": "TypeScript",
+      "stars": 9992,
+      "createdAt": "2026-03-22T13:46:04Z",
+      "topics": [],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51156601",
+          "title": "Pi Web"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    },
+    {
+      "rank": 20,
+      "id": 1258962324,
+      "fullName": "agentlas-ai/Agentlas-OS",
+      "url": "https://github.com/agentlas-ai/Agentlas-OS",
+      "description": "The Open-Source AI Agent OS inspired by OpenAI Dots, Meta Muse, OpenClaw, Hermes & Mem0. Autonomous 3-tier headhunting, Receipt & Verifier loops, scoped memory, and BYOM for Claude Code, Codex & Cursor.",
+      "language": "Python",
+      "stars": 1424,
+      "createdAt": "2026-06-04T04:33:26Z",
+      "topics": [
+        "agent-orchestration",
+        "agentic-ai",
+        "ai-agent",
+        "ai-agents",
+        "ai-assistant",
+        "ai-coworker",
+        "ai-tools",
+        "autonomous-agents",
+        "claude",
+        "claude-code",
+        "computer-use",
+        "cowork",
+        "desktop-agent",
+        "desktop-app",
+        "local-first",
+        "mobile-app",
+        "multi-agent",
+        "multi-agent-systems",
+        "ollama",
+        "personal-assistant"
+      ],
+      "communitySourceCount": 1,
+      "starsGained7d": null,
+      "mentions": [
+        {
+          "source": "hacker-news",
+          "url": "https://news.ycombinator.com/item?id=51148921",
+          "title": "Agentlas OS Build, share, staff agents from the code assistant you use"
+        }
+      ],
+      "streakDays": 1,
+      "rankChange": "new"
+    }
+  ]
+}
